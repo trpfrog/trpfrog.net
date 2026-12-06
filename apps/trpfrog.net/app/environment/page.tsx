@@ -2,12 +2,11 @@ import { Fragment } from 'react'
 
 import { Metadata } from 'next'
 
-import { load } from 'js-yaml'
-
 import { MainWrapper } from '@/components/atoms/MainWrapper'
 import { Block } from '@/components/molecules/Block'
 import { Title } from '@/components/organisms/Title'
 import { H3, Li, UnorderedList } from '@/components/wrappers'
+import { parseYaml } from '@/lib/yaml'
 
 import { GadgetIntro } from './GadgetIntro'
 import yamlText from './items.yaml?raw'
@@ -68,7 +67,7 @@ export const metadata = {
 } satisfies Metadata
 
 export default async function Index() {
-  const items = load(yamlText) as Items
+  const items = parseYaml(yamlText) as Items
 
   return (
     <MainWrapper gridLayout>

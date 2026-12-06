@@ -79,14 +79,6 @@ function plugins(mode: string): PluginOption[] {
 
 export default defineConfig(({ mode }) => ({
   plugins: plugins(mode),
-  resolve: {
-    // gray-matter は Workers で読み込めないので、同じ結果を返す実装に差し替える。
-    // テストでは本物と結果を比べるので差し替えない
-    alias:
-      mode === 'test'
-        ? undefined
-        : { 'gray-matter': path.resolve(import.meta.dirname, './src/lib/gray-matter.ts') },
-  },
   server: {
     // portless が渡す PORT で起動する
     port: Number(process.env.PORT) || undefined,

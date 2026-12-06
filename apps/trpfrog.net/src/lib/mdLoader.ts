@@ -1,6 +1,6 @@
 import { StandardSchemaV1 } from '@standard-schema/spec'
-import matter from 'gray-matter'
 
+import { parseFrontMatter } from '@trpfrog.net/posts'
 import { validateUnknown } from '@trpfrog.net/utils'
 
 export type MarkdownWithFrontmatter<T> = {
@@ -20,11 +20,11 @@ export function parseMarkdowns<S extends StandardSchemaV1<unknown, { date: Date 
 ): MarkdownWithFrontmatter<StandardSchemaV1.InferOutput<S>>[] {
   return Object.entries(sources)
     .map(([filePath, source]) => {
-      const matterResult = matter(source)
+      const { attrs, body } = parseFrontMatter(source)
       return {
         filename: filePath.split('/').at(-1) ?? filePath,
-        metadata: validateUnknown(schema, matterResult.data),
-        content: matterResult.content,
+        metadata: validateUnknown(schema, attrs),
+        content: body,
       }
     })
     .sort((a, b) => (a.metadata.date < b.metadata.date ? 1 : -1))

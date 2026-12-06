@@ -31,8 +31,9 @@
     "pack:watch": "vp pack --watch --no-clean"
   },
   "dependencies": {
+    "@std/front-matter": "catalog:",
+    "@std/yaml": "catalog:",
     "date-fns": "catalog:",
-    "gray-matter": "catalog:",
     "microcms-js-sdk": "catalog:",
     "ts-pattern": "catalog:",
     "@trpfrog.net/utils": "workspace:*"

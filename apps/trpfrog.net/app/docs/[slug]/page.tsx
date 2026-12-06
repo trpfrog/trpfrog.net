@@ -1,10 +1,9 @@
 import { notFound } from 'next/navigation'
 
-import matter from 'gray-matter'
 import * as v from 'valibot'
 
-import { preprocess } from '@trpfrog.net/posts'
-import { validate } from '@trpfrog.net/utils'
+import { parseFrontMatter, preprocess } from '@trpfrog.net/posts'
+import { validateUnknown } from '@trpfrog.net/utils'
 
 import { MainWrapper } from '@/components/atoms/MainWrapper'
 import { RichButton } from '@/components/atoms/RichButton'
@@ -29,8 +28,8 @@ export default async function DocsMarkdown(props: PageProps<'/docs/[slug]'>) {
   if (content === undefined) {
     notFound()
   }
-  const { content: rawMarkdown, data: rawData } = matter(content)
-  const { title, description } = validate(MetadataSchema, rawData)
+  const { body: rawMarkdown, attrs: rawData } = parseFrontMatter(content)
+  const { title, description } = validateUnknown(MetadataSchema, rawData)
   const markdownList = preprocess(rawMarkdown)
 
   return (

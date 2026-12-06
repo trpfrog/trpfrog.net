@@ -1,7 +1,8 @@
-import { load } from 'js-yaml'
 import * as v from 'valibot'
 
 import { validateUnknown, InferSchemaOutput } from '@trpfrog.net/utils'
+
+import { parseYaml } from '@/lib/yaml'
 
 import yamlText from './mutual_links.yaml?raw'
 
@@ -16,7 +17,7 @@ const MutualLinkRecordSchema = v.object({
 export type MutualLinkRecord = InferSchemaOutput<typeof MutualLinkRecordSchema>
 
 export const loadMutualLinkRecords: () => Promise<MutualLinkRecord[]> = async () => {
-  const links = validateUnknown(v.array(MutualLinkRecordSchema), load(yamlText))
+  const links = validateUnknown(v.array(MutualLinkRecordSchema), parseYaml(yamlText))
 
   return links.sort(({ ownerName: a }, { ownerName: b }) => {
     if (a < b) {

@@ -1,10 +1,9 @@
 import { Metadata } from 'next'
 
-import { load } from 'js-yaml'
-
 import { MainWrapper } from '@/components/atoms/MainWrapper'
 import { Block } from '@/components/molecules/Block'
 import { Title } from '@/components/organisms/Title'
+import { parseYaml } from '@/lib/yaml'
 
 import yamlText from './certification.yaml?raw'
 
@@ -23,7 +22,7 @@ export const metadata = {
 
 export default async function Index() {
   const f = (x: Cert) => x.year * 100 + x.month
-  const certs: Cert[] = (load(yamlText) as Cert[]).sort((a: Cert, b: Cert) => f(b) - f(a))
+  const certs: Cert[] = (parseYaml(yamlText) as Cert[]).sort((a: Cert, b: Cert) => f(b) - f(a))
 
   return (
     <MainWrapper gridLayout>

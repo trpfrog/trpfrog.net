@@ -1,9 +1,9 @@
-import { load } from 'js-yaml'
 import * as v from 'valibot'
 
 import { validateUnknown, InferSchemaOutput } from '@trpfrog.net/utils'
 
 import { ErrorFallback } from '@/components/atoms/ErrorFallback'
+import { parseYaml } from '@/lib/yaml'
 
 import { CustomCodeBlockComponent } from '../types'
 
@@ -67,7 +67,7 @@ export const defineComponentCCBC: CustomCodeBlockComponent = {
  */
 export const useDefinedComponentCCBC: CustomCodeBlockComponent = {
   Component: async ({ markdown, context, Render }) => {
-    const { use: name, ...props } = load(markdown) as {
+    const { use: name, ...props } = parseYaml(markdown) as {
       use?: string
     } & Record<string, string>
 
