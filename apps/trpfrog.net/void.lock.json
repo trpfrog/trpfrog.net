@@ -5,6 +5,9 @@
     "assets": {
       "binding": "ASSETS"
     },
+    "observability": {
+      "enabled": true
+    },
     "ratelimits": [
       {
         "name": "FUZZY_RATE_LIMITER",
@@ -18,6 +21,9 @@
   },
   "resolved": {
     "name": "trpfrog-net",
+    "assets": {
+      "binding": "ASSETS"
+    },
     "ratelimits": [
       {
         "name": "FUZZY_RATE_LIMITER",
@@ -29,9 +35,9 @@
       }
     ],
     "compatibility_date": "2026-03-24",
-    "assets": {
-      "binding": "ASSETS"
+    "observability": {
+      "enabled": true
     }
   },
-  "text": "{\n  \"name\": \"trpfrog-net\",\n  \"ratelimits\": [\n    {\n      \"name\": \"FUZZY_RATE_LIMITER\",\n      \"namespace_id\": \"1001\",\n      \"simple\": {\n        \"limit\": 5,\n        \"period\": 60\n      }\n    }\n  ],\n  \"compatibility_date\": \"2026-03-24\",\n  \"assets\": {\n    \"binding\": \"ASSETS\"\n  }\n}\n"
+  "text": "{\n  \"name\": \"trpfrog-net\",\n  \"assets\": {\n    \"binding\": \"ASSETS\"\n  },\n  \"ratelimits\": [\n    {\n      \"name\": \"FUZZY_RATE_LIMITER\",\n      \"namespace_id\": \"1001\",\n      \"simple\": {\n        \"limit\": 5,\n        \"period\": 60\n      }\n    }\n  ],\n  \"compatibility_date\": \"2026-03-24\",\n  \"observability\": {\n    \"enabled\": true\n  }\n}\n"
 }
