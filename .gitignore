@@ -26,6 +26,8 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+# Void は .env だけを読むので、vp run secrets:dev は .env に書き出す
+.env
 .env.local
 .env.development.local
 .env.test.local
@@ -66,3 +68,12 @@ posts/_*.md
 .agents/skills
 .claude/skills
 .codex/skills
+
+# void / vinext
+# project.json はデプロイ先 (Cloudflare) を記録するのでコミットする
+**/.void/*
+!**/.void/project.json
+.cloudflare/
+.void-wrangler.jsonc
+.wrangler/
+.vinext/

@@ -4,3 +4,6 @@ posts/_*
 # prisma
 /src/prisma/migrations/
 /src/generated/prisma/
+
+# tools/exportBlogStaticFiles.ts がビルド前に書き出す
+/public/blog/

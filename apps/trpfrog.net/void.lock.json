@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "source": {
+    "name": "trpfrog-net",
+    "assets": {
+      "binding": "ASSETS"
+    },
+    "ratelimits": [
+      {
+        "name": "FUZZY_RATE_LIMITER",
+        "namespace_id": "1001",
+        "simple": {
+          "limit": 5,
+          "period": 60
+        }
+      }
+    ]
+  },
+  "resolved": {
+    "name": "trpfrog-net",
+    "ratelimits": [
+      {
+        "name": "FUZZY_RATE_LIMITER",
+        "namespace_id": "1001",
+        "simple": {
+          "limit": 5,
+          "period": 60
+        }
+      }
+    ],
+    "compatibility_date": "2026-03-24",
+    "assets": {
+      "binding": "ASSETS"
+    }
+  },
+  "text": "{\n  \"name\": \"trpfrog-net\",\n  \"ratelimits\": [\n    {\n      \"name\": \"FUZZY_RATE_LIMITER\",\n      \"namespace_id\": \"1001\",\n      \"simple\": {\n        \"limit\": 5,\n        \"period\": 60\n      }\n    }\n  ],\n  \"compatibility_date\": \"2026-03-24\",\n  \"assets\": {\n    \"binding\": \"ASSETS\"\n  }\n}\n"
+}

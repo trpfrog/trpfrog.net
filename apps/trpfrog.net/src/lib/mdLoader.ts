@@ -1,32 +1,31 @@
-import fs from 'fs/promises'
-import * as path from 'path'
-
 import { StandardSchemaV1 } from '@standard-schema/spec'
 import matter from 'gray-matter'
 
 import { validateUnknown } from '@trpfrog.net/utils'
+
 export type MarkdownWithFrontmatter<T> = {
   filename: string
   metadata: T
   content: string
 }
 
-export async function readMarkdowns<S extends StandardSchemaV1<unknown, { date: Date }>>(
-  dirpath: string,
+/**
+ * `import.meta.glob('./contents/*.md', { query: '?raw', import: 'default', eager: true })`
+ * で取り込んだ Markdown を、frontmatter を検証して日付の新しい順に並べる。
+ * ファイルはビルド時にバンドルするので、実行時にファイルシステムを読まない。
+ */
+export function parseMarkdowns<S extends StandardSchemaV1<unknown, { date: Date }>>(
+  sources: Record<string, string>,
   schema: S,
-): Promise<MarkdownWithFrontmatter<StandardSchemaV1.InferOutput<S>>[]> {
-  const files = await fs.readdir(dirpath)
-  const markdowns = files.filter(file => path.extname(file) === '.md')
-  const markdownsWithFrontmatter = await Promise.all(
-    markdowns.map(async filename => {
-      const fileContent = await fs.readFile(path.join(dirpath, filename), 'utf8')
-      const matterResult = matter(fileContent)
+): MarkdownWithFrontmatter<StandardSchemaV1.InferOutput<S>>[] {
+  return Object.entries(sources)
+    .map(([filePath, source]) => {
+      const matterResult = matter(source)
       return {
-        filename,
+        filename: filePath.split('/').at(-1) ?? filePath,
         metadata: validateUnknown(schema, matterResult.data),
         content: matterResult.content,
       }
-    }),
-  )
-  return markdownsWithFrontmatter.sort((a, b) => (a.metadata.date < b.metadata.date ? 1 : -1))
+    })
+    .sort((a, b) => (a.metadata.date < b.metadata.date ? 1 : -1))
 }

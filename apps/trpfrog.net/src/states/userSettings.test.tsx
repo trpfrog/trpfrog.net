@@ -99,4 +99,27 @@ describe('persisted user settings', () => {
     rerender()
     expect(result.current).toBe(true)
   })
+
+  it('keeps ?kawaii=true for later pages in the tab until ?kawaii=false', async () => {
+    sessionStorage.clear()
+    setSearchParams('kawaii=true')
+    const first = renderHook(useIsKawaiiLogo)
+    await act(async () => {})
+    first.unmount()
+
+    setSearchParams('')
+    const next = renderHook(useIsKawaiiLogo)
+    await waitFor(() => expect(next.result.current).toBe(true))
+    next.unmount()
+
+    setSearchParams('kawaii=false')
+    const off = renderHook(useIsKawaiiLogo)
+    await act(async () => {})
+    off.unmount()
+
+    setSearchParams('')
+    const after = renderHook(useIsKawaiiLogo)
+    await act(async () => {})
+    expect(after.result.current).toBe(false)
+  })
 })

@@ -2,8 +2,6 @@ import * as v from 'valibot'
 
 import { createURL, safeValidateUnknown } from '@trpfrog.net/utils'
 
-import { env } from '@/env/server'
-
 const FontInfoSchema = v.object({
   items: v.array(
     v.object({
@@ -13,8 +11,13 @@ const FontInfoSchema = v.object({
   ),
 })
 
-export async function fetchFont(familyName: string, weight: string | number): Promise<ArrayBuffer> {
-  if (!env.GOOGLE_FONTS_API_KEY) {
+/** Google Fonts API で探したフォントファイルを取得する。ビルド前のスクリプトからも呼ぶので env は引数で受け取る。 */
+export async function fetchFont(
+  familyName: string,
+  weight: string | number,
+  apiKey: string | undefined,
+): Promise<ArrayBuffer> {
+  if (!apiKey) {
     throw new Error('GOOGLE_FONTS_API_KEY is not set')
   }
 
@@ -24,7 +27,7 @@ export async function fetchFont(familyName: string, weight: string | number): Pr
 
   const endpoint = createURL('/webfonts/v1/webfonts', 'https://www.googleapis.com', {
     family: familyName,
-    key: env.GOOGLE_FONTS_API_KEY,
+    key: apiKey,
   })
 
   const rawGoogleFontsInfo = await fetch(endpoint).then(res => res.json())

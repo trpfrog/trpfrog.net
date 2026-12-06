@@ -8,7 +8,7 @@ import {
   transformerNotationHighlight,
 } from '@shikijs/transformers'
 import { addClassToHast, bundledLanguages, createHighlighter } from 'shiki'
-import { createOnigurumaEngine } from 'shiki/engine/oniguruma'
+import { createJavaScriptRegexEngine } from 'shiki/engine/javascript'
 import type { Except } from 'type-fest'
 
 import { tv } from '@/lib/tailwind'
@@ -48,7 +48,8 @@ const createStyles = tv({
 
 /**
  * v3: getSingletonHighlighter は使わず、モジュールスコープのシングルトンを自前で確保。
- * Oniguruma エンジンを明示し、WASM を遅延 import。
+ * Cloudflare Workers は WASM を実行時にコンパイルできないので、Oniguruma (WASM) ではなく
+ * JavaScript の正規表現エンジンを使う。対応しない正規表現があっても、その部分だけ色付けを諦める (forgiving)。
  */
 let highlighterPromise: Promise<import('shiki').Highlighter> | undefined
 
@@ -57,7 +58,7 @@ function getHighlighter() {
     highlighterPromise = createHighlighter({
       themes: ['github-light', 'github-dark'],
       langs: [], // 言語は後から lazy load
-      engine: createOnigurumaEngine(() => import('shiki/wasm')),
+      engine: createJavaScriptRegexEngine({ forgiving: true }),
     })
   }
   return highlighterPromise

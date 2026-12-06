@@ -4,11 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "portless",
-    "dev:app": "next dev",
-    "secrets:dev": "op inject --force --in-file .env.local.tpl --out-file .env.local",
-    "build": "next build",
-    "typegen": "next typegen",
-    "start": "next start"
+    "dev:app": "vp dev",
+    "secrets:dev": "op inject --force --in-file env.dev.tpl --out-file .env",
+    "build": "vp build",
+    "typegen": "vinext typegen",
+    "start": "vp preview",
+    "secrets:push": "op inject --in-file env.prod.tpl | void secret sync /dev/stdin --yes",
+    "deploy": "void deploy --platform cloudflare",
+    "deploy:prod": "void deploy --platform cloudflare && vp run secrets:push"
   },
   "portless": {
     "name": "admin.trpfrog",
@@ -45,9 +48,17 @@
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "@vitejs/plugin-rsc": "catalog:",
+    "oxc-transform-react": "catalog:",
     "postcss": "catalog:",
     "postcss-preset-mantine": "catalog:",
     "postcss-simple-vars": "catalog:",
-    "tailwindcss": "catalog:"
-  }
+    "react-server-dom-webpack": "catalog:",
+    "tailwindcss": "catalog:",
+    "vinext": "catalog:",
+    "vite": "catalog:",
+    "void": "catalog:"
+  },
+  "type": "module"
 }
