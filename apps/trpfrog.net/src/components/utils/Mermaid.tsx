@@ -20,6 +20,9 @@ export function useMermaid(chart: string) {
 
   useEffect(() => {
     const renderDiagram = async () => {
+      // ビルド時に typeof window はサーバーで 'undefined' に置き換わり、以降の import ごと消える。
+      // これがないと、実行されない mermaid がサーバーのバンドルに入る
+      if (typeof window === 'undefined') return
       const { default: mermaid } = await import('mermaid')
       mermaid.initialize({
         startOnLoad: false,
