@@ -1,11 +1,8 @@
 'use client'
 
-import { memo, Suspense } from 'react'
-
-import dynamic from 'next/dynamic'
+import { memo } from 'react'
 
 import { YouTube } from '@/components/organisms/YouTube'
-const ReactPlayer = dynamic(() => import('react-player'), { ssr: false })
 
 function parseIdAndParams(content: string): { id: string; params: URLSearchParams } {
   const lines = content.split('\n')
@@ -36,33 +33,12 @@ export const InnerYouTube = memo(function InnerYouTube({ content }: { content: s
   return <YouTube videoId={id} params={params.toString()} />
 })
 
+/** 音を消した動画を自動で再生し、繰り返す */
 export const InnerAutoYouTube = function InnerAutoYouTube({ content }: { content: string }) {
   const lines = content.split('\n')
   const { id } = parseIdAndParams(lines[0].trim())
+  // ループには playlist も要る
+  const params = new URLSearchParams({ mute: '1', loop: '1', playlist: id, playsinline: '1' })
 
-  return (
-    <div className="tw:flex tw:items-center tw:justify-center">
-      <Suspense fallback={<div className="tw:bg-gray-200 tw:aspect-video tw:w-2/3" />}>
-        <div className="tw:w-full tw:aspect-video">
-          <ReactPlayer
-            src={`https://www.youtube.com/watch?v=${id}`}
-            playing
-            playsInline
-            volume={0}
-            loop
-            muted
-            config={{
-              youtube: {
-                playlist: id, // it is needed to loop video
-              },
-            }}
-            // レスポンシブ気味のサイズ指定（必要なら調整）
-            width="100%"
-            height="auto"
-            style={{ aspectRatio: '16 / 9' }}
-          />
-        </div>
-      </Suspense>
-    </div>
-  )
+  return <YouTube videoId={id} params={params.toString()} autoplay />
 }

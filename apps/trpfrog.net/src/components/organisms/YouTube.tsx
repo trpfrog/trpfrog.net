@@ -11,6 +11,8 @@ import { tv } from '@/lib/tailwind'
 interface YouTubeProps {
   videoId: string
   params?: string
+  /** サムネイルを挟まず、最初から再生する */
+  autoplay?: boolean
 }
 
 const styles = tv({
@@ -28,8 +30,8 @@ const styles = tv({
 })()
 
 // 再生されるまでは YouTube の iframe を読み込まず、サムネイルと再生ボタンだけを表示する
-export function YouTube({ videoId, params }: YouTubeProps) {
-  const [playing, setPlaying] = useState(false)
+export function YouTube({ videoId, params, autoplay = false }: YouTubeProps) {
+  const [playing, setPlaying] = useState(autoplay)
 
   if (playing) {
     const query = new URLSearchParams(params)
