@@ -9,11 +9,8 @@ import { collectPagePaths } from './tools/fuzzyPagePaths'
 
 const pageExtensions = ['ts', 'tsx', 'js', 'jsx', 'md', 'mdx']
 
-// 本番では、ページも 'use cache' もビルド時の結果を次のデプロイまで使い続け、時間経過では描画し直さない。
-// 記事の更新は content-server のデプロイ後の再デプロイで、日付や外部リンクの OGP は毎日の定期デプロイで反映する
-// (.github/workflows/deploy-trpfrog-net.yml)。Workers でリクエスト時に描画しないための設定。
-// Infinity にすると vinext が静的ページの保存先を読まずに毎回描画するので、有限の値にする。
-// 毎日デプロイし直すので、1 年の期限に届くことはない
+// 本番では、ページも 'use cache' も次のデプロイまで描画し直さない。内容は再デプロイで更新する
+// (.github/workflows/deploy-trpfrog-net.yml)。Infinity だと vinext が静的ページを使わないので有限にする
 const ONE_YEAR = 60 * 60 * 24 * 365
 const forever = { stale: 300, revalidate: ONE_YEAR, expire: ONE_YEAR * 2 }
 const untilNextDeploy = Object.fromEntries(
@@ -91,7 +88,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        // OG 画像は静的ファイルとして配るため拡張子付きの URL に移した
+        // 拡張子のない旧 URL。OG 画像は静的ファイルとして配るので .png を付ける
         source: '/blog/:slug/og-image',
         destination: '/blog/:slug/og-image.png',
         permanent: true,

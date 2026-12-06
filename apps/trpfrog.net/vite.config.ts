@@ -13,10 +13,7 @@ const alias = {
   '@blog': path.resolve(import.meta.dirname, './app/blog'),
 }
 
-/**
- * vinext は動的な route handler をプリレンダーしないので、記事の OG 画像と Markdown は
- * ビルドの最初に public/blog/ へ書き出し、静的ファイルとして配る。
- */
+/** ビルドの最初に tools/exportBlogStaticFiles.ts で、記事の OG 画像と Markdown を書き出す */
 function exportBlogStaticFilesPlugin(): Plugin {
   return {
     name: 'trpfrog:export-blog-static-files',
@@ -85,11 +82,10 @@ export default defineConfig(({ mode }) => ({
   resolve: {
     // gray-matter は Workers で読み込めないので、同じ結果を返す実装に差し替える。
     // テストでは本物と結果を比べるので差し替えない
-    alias: Object.fromEntries(
+    alias:
       mode === 'test'
-        ? []
-        : [['gray-matter', path.resolve(import.meta.dirname, './src/lib/gray-matter.ts')]],
-    ),
+        ? undefined
+        : { 'gray-matter': path.resolve(import.meta.dirname, './src/lib/gray-matter.ts') },
   },
   server: {
     // portless が渡す PORT で起動する

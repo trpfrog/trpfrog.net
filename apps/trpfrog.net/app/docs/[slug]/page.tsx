@@ -40,7 +40,7 @@ export default async function DocsMarkdown(props: PageProps<'/docs/[slug]'>) {
       </Title>
       {markdownList.map((markdown, idx) => (
         <Block key={idx}>
-          <RenderMarkdown key={idx} markdown={markdown} mode="block" />
+          <RenderMarkdown markdown={markdown} mode="block" />
         </Block>
       ))}
     </MainWrapper>
