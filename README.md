@@ -32,7 +32,6 @@ trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --pla
 - Workers deploy on pushes to `main` that touch their sources (`deploy-*.yml`), or manually from the Actions tab.
 - trpfrog.net renders pages, blog OG images and Markdown at build time and does not re-render them on request (no time-based ISR). Its content is updated by redeploying:
   - after `Deploy content-server` succeeds, for new and updated posts. Until that redeploy finishes, a new post is rendered on every request and has no OG image.
-  - every day at 00:00 JST, for the age, the copyright year and the OGP of link cards.
   - by hand with Run workflow on the workflow page in the Actions tab.
 - `deploy:prod` syncs the Worker Secrets first, so new code never runs without a key it needs, then builds with the `Production` vault loaded by `op run` and deploys.
 - Pull requests from branches of this repository get a [Worker Preview](https://developers.cloudflare.com/workers/previews/) of trpfrog.net and admin (`preview-*.yml`), deployed with `cf previews deploy` and commented on the pull request. Closing the pull request deletes it. Previews do not inherit production secrets, so `deploy:preview` uploads the `Production` vault with each Preview.

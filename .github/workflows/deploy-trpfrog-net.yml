@@ -17,10 +17,6 @@ on:
     workflows: ['Deploy content-server']
     types: [completed]
     branches: ['main']
-  # Pages are not re-rendered on request, so refresh the ones that depend on the
-  # date (age, copyright year) and on external sites (link card OGP) every day.
-  schedule:
-    - cron: '0 15 * * *' # 00:00 JST
   workflow_dispatch:
 
 permissions:
