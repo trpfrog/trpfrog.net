@@ -22,7 +22,7 @@ export function SearchBox() {
             e.preventDefault()
             const query = new FormData(e.currentTarget).get('fuzzy-string')
             if (typeof query === 'string' && query) {
-              window.location.href = `https://trpfrog.net/fuzzy/${encodeURIComponent(query)}`
+              window.location.href = `/fuzzy/${encodeURIComponent(query)}`
             }
           }}
         />

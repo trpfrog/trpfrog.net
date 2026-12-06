@@ -16,7 +16,7 @@ describe('SearchBox', () => {
     await act(async () => {
       screen.getByRole('button', { name: 'Go' }).click()
     })
-    expect(window.location.href).toBe(`https://trpfrog.net/fuzzy/${encodeURIComponent('つまみ/x')}`)
+    expect(window.location.href).toBe(`/fuzzy/${encodeURIComponent('つまみ/x')}`)
   })
 
   it('stays put when the field is empty', async () => {
