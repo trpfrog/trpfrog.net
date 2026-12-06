@@ -7,6 +7,10 @@ on:
         description: Directory name under apps/
         required: true
         type: string
+      worker:
+        description: Worker name in the app's void.config.ts
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -66,8 +70,7 @@ jobs:
 
       - name: Deploy Preview
         working-directory: apps/${{ inputs.app }}
-        run: vp run deploy:preview 2>&1 | tee "$RUNNER_TEMP/preview.log"
-        shell: bash -eo pipefail {0}
+        run: vp run deploy:preview
         env:
           OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
 
@@ -75,13 +78,19 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           APP: ${{ inputs.app }}
+          WORKER: ${{ inputs.worker }}
           PR: ${{ github.event.pull_request.number }}
           SHA: ${{ github.event.pull_request.head.sha }}
+        # op run masks secret values in the deploy log, which hides parts of the URL there,
+        # so build it from the account's workers.dev subdomain instead.
         run: |
-          url=$(grep -oE "https://${PREVIEW_NAME}-[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev" "$RUNNER_TEMP/preview.log" | head -n 1 || true)
+          subdomain=$(curl -fsS -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+            "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/subdomain" \
+            | jq -er '.result.subdomain')
+          url="https://${PREVIEW_NAME}-${WORKER}.${subdomain}.workers.dev"
           marker="<!-- preview:${APP} -->"
           body="${marker}
-          **Preview (${APP})**: ${url:-URL was not found in the log. See the Workers dashboard.}
+          **Preview (${APP})**: ${url}
           Deployed ${SHA}"
           id=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" --paginate \
             --jq ".[] | select(.body | startswith(\"${marker}\")) | .id" | head -n 1)

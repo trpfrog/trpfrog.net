@@ -24,4 +24,5 @@ jobs:
       pull-requests: write
     with:
       app: trpfrog.net
+      worker: trpfrog-net
     secrets: inherit
