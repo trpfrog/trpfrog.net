@@ -1,7 +1,6 @@
-import matter from 'gray-matter'
 import * as v from 'valibot'
 
-import { validate, InferSchemaInput } from '@trpfrog.net/utils'
+import { validate, validateUnknown, InferSchemaInput } from '@trpfrog.net/utils'
 import { vNarrowInputType } from '@trpfrog.net/utils/valibot'
 
 import {
@@ -15,6 +14,7 @@ import {
   BlogPageNumberSchema,
   BlogPost,
 } from './blogPost.ts'
+import { parseFrontMatter, stringifyFrontMatter } from './frontMatter.ts'
 import { preprocess } from './preprocess.ts'
 
 const BlogPostBuildOptionSchema = v.object({
@@ -43,20 +43,16 @@ export function buildBlogPost(
 ): BlogPost {
   const options = validate(BlogPostBuildOptionSchema, _options ?? {})
 
-  const matterResult = matter(markdownString)
+  const { attrs, body } = parseFrontMatter(markdownString)
 
-  const frontMatter = validate(BlogFrontMatterSchema, matterResult.data)
+  const frontMatter = validateUnknown(BlogFrontMatterSchema, attrs)
 
-  const numberOfPhotos = matterResult.content
-    .split('\n')
-    .filter(e => /^(!\[)|(<img)|(image[234]?:)/.test(e)).length
+  const numberOfPhotos = body.split('\n').filter(e => /^(!\[)|(<img)|(image[234]?:)/.test(e)).length
 
-  const pageContent = options?.metadataOnly
-    ? []
-    : preprocess(matterResult.content, options.pagePos1Indexed)
+  const pageContent = options?.metadataOnly ? [] : preprocess(body, options.pagePos1Indexed)
 
   const pageBreakRegex = /<!--+ page break --+>/g
-  const numberOfPages = matterResult.content.split(pageBreakRegex).length
+  const numberOfPages = body.split(pageBreakRegex).length
 
   if (typeof options.pagePos1Indexed === 'number' && options.pagePos1Indexed > numberOfPages) {
     throw new InvalidPagePositionError(options.pagePos1Indexed)
@@ -68,7 +64,7 @@ export function buildBlogPost(
     content: pageContent,
     numberOfPages,
     currentPage: options.pagePos1Indexed,
-    readTime: computeReadTimeSecondFrom(matterResult.content, options.readTimeOption),
+    readTime: computeReadTimeSecondFrom(body, options.readTimeOption),
     numberOfPhotos,
     previewContentId: options?.previewContentId,
     // temporary, will be overwritten below
@@ -89,5 +85,5 @@ export const blogPostToMarkdown = (blogPost: BlogPost) => {
   if (blogPost.currentPage === 'all') {
     delete frontMatter.page
   }
-  return matter.stringify(content.join('\n\n<!-- page break -->\n\n'), frontMatter)
+  return stringifyFrontMatter(content.join('\n\n<!-- page break -->\n\n'), frontMatter)
 }

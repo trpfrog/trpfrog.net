@@ -1,0 +1,10 @@
+# Worker secrets uploaded by `vp run secrets:push` (`void secret sync`).
+CLOUDINARY_CLOUD_NAME=op://Production/trpfrog.net/CLOUDINARY_CLOUD_NAME
+CLOUDINARY_API_KEY=op://Production/trpfrog.net/CLOUDINARY_API_KEY
+CLOUDINARY_API_SECRET=op://Production/trpfrog.net/CLOUDINARY_API_SECRET
+DATABASE_URL=op://Production/trpfrog.net/DATABASE_URL
+MICRO_CMS_API_KEY=op://Production/trpfrog.net/MICRO_CMS_API_KEY
+GOOGLE_FONTS_API_KEY=op://Production/trpfrog.net/GOOGLE_FONTS_API_KEY
+OPENAI_API_KEY=op://Production/trpfrog.net/OPENAI_API_KEY
+TRPFROG_FUNCTIONS_SECRET=op://Production/trpfrog.net/TRPFROG_FUNCTIONS_SECRET
+TEMP_TWITTER_CONTENT_ID=op://Production/trpfrog.net/TEMP_TWITTER_CONTENT_ID

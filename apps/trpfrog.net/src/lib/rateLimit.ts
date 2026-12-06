@@ -1,36 +1,20 @@
-import { NextResponse } from 'next/server'
+import { env } from 'cloudflare:workers'
 
-import { LRUCache } from 'lru-cache'
-
-type Options = {
-  uniqueTokenPerInterval?: number
-  interval?: number
+type RateLimiter = {
+  limit(options: { key: string }): Promise<{ success: boolean }>
 }
 
-export function createRateLimit(options?: Options) {
-  const tokenCache = new LRUCache<string, number[]>({
-    max: options?.uniqueTokenPerInterval || 500,
-    ttl: options?.interval || 60000,
-  })
-
-  return {
-    check: (res: NextResponse, limit: number, token: string) =>
-      new Promise<void>((resolve, reject) => {
-        const tokenCount = tokenCache.get(token) || [0]
-        if (tokenCount[0] === 0) {
-          tokenCache.set(token, tokenCount)
-        }
-        tokenCount[0] += 1
-
-        const currentUsage = tokenCount[0]
-        const isRateLimited = currentUsage >= limit
-        res.headers.set('X-RateLimit-Limit', limit.toString(10))
-        res.headers.set(
-          'X-RateLimit-Remaining',
-          (isRateLimited ? 0 : limit - currentUsage).toString(10),
-        )
-
-        return isRateLimited ? reject() : resolve()
-      }),
+/**
+ * Workers の Rate Limiting binding で、キーごとのリクエスト数を数える。
+ * 上限は void.config.ts の `ratelimits` で決める。カウントは Cloudflare 側で共有されるので、
+ * Worker のインスタンスが入れ替わっても効く。binding がない環境 (テストなど) では制限しない。
+ */
+export async function isRateLimited(binding: string, key: string): Promise<boolean> {
+  const limiter = (env as Record<string, RateLimiter | undefined>)[binding]
+  if (!limiter) {
+    console.warn(`Rate limiting binding ${binding} is not configured`)
+    return false
   }
+  const { success } = await limiter.limit({ key })
+  return !success
 }

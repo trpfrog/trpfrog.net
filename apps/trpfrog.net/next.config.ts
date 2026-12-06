@@ -1,20 +1,31 @@
 import { globSync } from 'node:fs'
 import path from 'node:path'
 
-import bundleAnalyer from '@next/bundle-analyzer'
-import mdx from '@next/mdx'
 import type { NextConfig } from 'next'
 
 import { servicesEnvForNext } from '@trpfrog.net/constants'
-import { composeFunctions } from '@trpfrog.net/utils'
 
 import { collectPagePaths } from './tools/fuzzyPagePaths'
 
 const pageExtensions = ['ts', 'tsx', 'js', 'jsx', 'md', 'mdx']
 
+// 本番では、ページも 'use cache' も次のデプロイまで描画し直さない。内容は再デプロイで更新する
+// (.github/workflows/deploy-trpfrog-net.yml)。Infinity だと vinext が静的ページを使わないので有限にする
+const ONE_YEAR = 60 * 60 * 24 * 365
+const forever = { stale: 300, revalidate: ONE_YEAR, expire: ONE_YEAR * 2 }
+const untilNextDeploy = Object.fromEntries(
+  ['default', 'seconds', 'minutes', 'hours', 'days', 'weeks', 'max', 'cache-if-production'].map(
+    name => [name, forever],
+  ),
+)
+
+// 開発中は記事の変更をすぐ見たいので、記事のキャッシュを使わない
+const noCacheInDevelopment = {
+  'cache-if-production': { stale: 0, revalidate: 0, expire: 0 },
+}
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  reactCompiler: true,
   pageExtensions,
 
   // Discover pages before bundling; deployed functions do not need the source tree.
@@ -23,40 +34,16 @@ const nextConfig: NextConfig = {
     FUZZY_PAGE_PATHS: JSON.stringify(
       collectPagePaths(
         globSync(`**/page.{${pageExtensions.join(',')}}`, {
-          cwd: path.join(import.meta.dirname, 'src/app'),
+          cwd: path.join(import.meta.dirname, 'app'),
         }),
       ),
     ),
   },
 
   cacheComponents: true,
-  cacheLife: {
-    'cache-if-production':
-      process.env.NODE_ENV === 'production'
-        ? // same as 'max'
-          {
-            stale: 60 * 5, // 5 minutes
-            revalidate: 60 * 60 * 24 * 30, // 30 days
-            expire: 60 * 60 * 24 * 365, // 1 year
-          }
-        : // in development, no caching
-          {
-            stale: 0,
-            revalidate: 0,
-            expire: 0,
-          },
-  },
-
-  images: {
-    loader: 'cloudinary',
-    path: 'https://res.cloudinary.com/trpfrog/image/upload/',
-  },
+  cacheLife: process.env.NODE_ENV === 'production' ? untilNextDeploy : noCacheInDevelopment,
 
   experimental: {
-    agentUpgrade: 'latest',
-    mdxRs: {
-      mdxType: 'gfm',
-    },
     serverActions: {
       bodySizeLimit: '10mb',
     },
@@ -66,6 +53,16 @@ const nextConfig: NextConfig = {
       '@fortawesome/free-solid-svg-icons',
       '@fortawesome/react-fontawesome',
     ],
+  },
+
+  async rewrites() {
+    return {
+      // 記事ページの動的ルートより先に、`.md` 付きの URL を Markdown のルートへ振り分ける
+      beforeFiles: [
+        { source: '/blog/:slug.md', destination: '/blog-md/:slug/all' },
+        { source: '/blog/:slug/:page.md', destination: '/blog-md/:slug/:page' },
+      ],
+    }
   },
 
   async redirects() {
@@ -91,6 +88,12 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        // 拡張子のない旧 URL。OG 画像は静的ファイルとして配るので .png を付ける
+        source: '/blog/:slug/og-image',
+        destination: '/blog/:slug/og-image.png',
+        permanent: true,
+      },
+      {
         source: '/blog/entry/:slug',
         destination: '/blog/:slug',
         permanent: true,
@@ -99,11 +102,4 @@ const nextConfig: NextConfig = {
   },
 }
 
-const withMdx = mdx({
-  extension: /\.mdx?$/,
-})
-const withBundleAnalyzer = bundleAnalyer({
-  enabled: process.env.ANALYZE === 'true',
-})
-
-export default composeFunctions(withBundleAnalyzer, withMdx)(nextConfig)
+export default nextConfig

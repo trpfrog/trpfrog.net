@@ -1,16 +1,17 @@
 import 'server-only'
 import { Suspense } from 'react'
 
-import { cacheLife, cacheTag } from 'next/cache'
+import { cacheLife } from 'next/cache'
 import dynamic from 'next/dynamic'
 
-import { cacheTags } from '@trpfrog.net/constants'
 import { parsePageInfo } from '@trpfrog.net/utils/dom'
 
 import { SkeletonLinkCard } from './SkeletonLinkCard'
 
 const ServerStreamedLinkCard_Client = dynamic(() =>
-  import('./ServerStreamLinkCardClientSide').then(m => m.ServerStreamedLinkCard_Client),
+  import('./ServerStreamLinkCardClientSide').then(m => ({
+    default: m.ServerStreamedLinkCard_Client,
+  })),
 )
 
 export type ServerStreamedLinkCard = {
@@ -29,7 +30,6 @@ export type LinkCardResult =
 
 async function fetcher(url: string): Promise<LinkCardResult> {
   'use cache'
-  cacheTag(cacheTags.allOgp.tag, cacheTags.ogp.tag(url))
   cacheLife('weeks')
 
   try {

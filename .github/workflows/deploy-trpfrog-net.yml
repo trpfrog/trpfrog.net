@@ -1,0 +1,31 @@
+name: Deploy trpfrog.net
+
+on:
+  push:
+    branches: ['main']
+    paths:
+      - 'apps/trpfrog.net/**'
+      - 'packages/**'
+      - 'patches/**'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - '.github/workflows/deploy-trpfrog-net.yml'
+      - '.github/workflows/deploy-worker.yml'
+  # Blog pages, OG images and Markdown are generated at build time from the
+  # content server, so redeploy once a new content server is live.
+  workflow_run:
+    workflows: ['Deploy content-server']
+    types: [completed]
+    branches: ['main']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    uses: ./.github/workflows/deploy-worker.yml
+    with:
+      app: trpfrog.net
+    secrets: inherit

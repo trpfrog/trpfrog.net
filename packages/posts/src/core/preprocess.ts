@@ -85,7 +85,8 @@ export const preprocess = (
   if (pageIdx1Indexed === 'all') {
     markdown = markdown
       .split(pageBreakRegex)
-      .map((content, idx) => `<span id="original-page-${idx + 1}"/>\n${content}`)
+      // 空行で区切らないと直後の Markdown が HTML ブロックの一部になる
+      .map((content, idx) => `<span id="original-page-${idx + 1}"/>\n\n${content}`)
       .join('<!-- window break -->')
   }
 

@@ -18,7 +18,7 @@ type ConversationItemProps = React.ComponentPropsWithoutRef<'div'> & {
   outOfComment?: React.ReactNode
 }
 
-Talk.Item = React.memo(function Item(props: ConversationItemProps) {
+export const TalkItem = React.memo(function Item(props: ConversationItemProps) {
   const { speaker, outOfComment, className = '', children, ...rest } = props
   return (
     <>

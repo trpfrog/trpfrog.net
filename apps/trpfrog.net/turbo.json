@@ -3,9 +3,9 @@
   "extends": ["//"],
   "tasks": {
     "build": {
-      // build スクリプトは prisma generate も実行し、.next はその生成物を参照する。
-      // キャッシュから復元したときにも揃うよう、生成物も outputs に含める
-      "outputs": [".next/**", "!.next/cache/**", "src/generated/**"]
+      // build スクリプトは prisma generate を実行し、ビルドの最初に記事の OG 画像と Markdown を
+      // public/blog/ に書き出す。キャッシュから復元したときにも揃うよう、これらも outputs に含める
+      "outputs": ["dist/**", ".cloudflare/**", "src/generated/**", "public/blog/**"]
     }
   }
 }

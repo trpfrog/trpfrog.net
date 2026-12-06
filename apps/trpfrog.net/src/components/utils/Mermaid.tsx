@@ -20,6 +20,8 @@ export function useMermaid(chart: string) {
 
   useEffect(() => {
     const renderDiagram = async () => {
+      // サーバーでは return してサーバーのバンドルサイズを節約する
+      if (typeof window === 'undefined') return
       const { default: mermaid } = await import('mermaid')
       mermaid.initialize({
         startOnLoad: false,

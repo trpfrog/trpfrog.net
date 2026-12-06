@@ -36,15 +36,6 @@ export const ServerEnvSchema = v.object({
   KV_URL: v.optional(v.pipe(v.string(), v.url())),
 
   /**
-   * Google Fonts API Key. Used for fetching font files.
-   * Used for rendering blog OG images.
-   */
-  GOOGLE_FONTS_API_KEY: v.optional(v.string(), () => {
-    console.warn('GOOGLE_FONTS_API_KEY is not set, this may cause some functions to fail')
-    return undefined
-  }),
-
-  /**
    * OpenAI API Key.
    * Used for /fuzzy routing and AI icon generation.
    */
@@ -66,16 +57,6 @@ export const ServerEnvSchema = v.object({
    * Content ID for the temporary Twitter content in microCMS.
    */
   TEMP_TWITTER_CONTENT_ID: v.optional(v.string()),
-
-  /**
-   * Server-side secret key for the admin API.
-   * You can set any string here.
-   * Used for protecting the admin API.
-   */
-  TRPFROG_ADMIN_KEY: v.optional(v.string(), () => {
-    console.warn('TRPFROG_ADMIN_KEY is not set, using default value')
-    return 'default'
-  }),
 
   /**
    * Dev flag for enabling the realtime blog preview.

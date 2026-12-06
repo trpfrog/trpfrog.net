@@ -10,7 +10,7 @@
       "dependsOn": ["typegen", "^typegen", "^build", "^pack"],
       // note: output globs are relative to each package's `package.json`
       // (and not the monorepo root)
-      "outputs": [".next/**", "!.next/cache/**"]
+      "outputs": [".next/**", "!.next/cache/**", "dist/**", ".cloudflare/**"]
     },
     "deploy": {
       // A package's `deploy` script depends on the `build`,
