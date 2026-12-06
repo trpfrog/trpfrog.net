@@ -7,7 +7,6 @@ MICRO_CMS_API_KEY=op://Development/trpfrog.net/MICRO_CMS_API_KEY
 GOOGLE_FONTS_API_KEY=op://Development/trpfrog.net/GOOGLE_FONTS_API_KEY
 OPENAI_API_KEY=op://Development/trpfrog.net/OPENAI_API_KEY
 TRPFROG_FUNCTIONS_SECRET=op://Development/trpfrog.net/TRPFROG_FUNCTIONS_SECRET
-TRPFROG_ADMIN_KEY=op://Development/trpfrog.net/TRPFROG_ADMIN_KEY
 TEMP_TWITTER_CONTENT_ID=op://Development/trpfrog.net/TEMP_TWITTER_CONTENT_ID
 EDGE_CONFIG=op://Development/trpfrog.net/EDGE_CONFIG
 KV_URL=op://Development/trpfrog.net/KV_URL

@@ -28,7 +28,6 @@
     "@fortawesome/free-brands-svg-icons": "catalog:",
     "@fortawesome/free-solid-svg-icons": "catalog:",
     "@fortawesome/react-fontawesome": "catalog:",
-    "@hono/standard-validator": "catalog:",
     "@mdx-js/react": "catalog:",
     "@prisma/adapter-planetscale": "catalog:",
     "@prisma/client": "catalog:",

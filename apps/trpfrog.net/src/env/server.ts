@@ -59,16 +59,6 @@ export const ServerEnvSchema = v.object({
   TEMP_TWITTER_CONTENT_ID: v.optional(v.string()),
 
   /**
-   * Server-side secret key for the admin API.
-   * You can set any string here.
-   * Used for protecting the admin API.
-   */
-  TRPFROG_ADMIN_KEY: v.optional(v.string(), () => {
-    console.warn('TRPFROG_ADMIN_KEY is not set, using default value')
-    return 'default'
-  }),
-
-  /**
    * Dev flag for enabling the realtime blog preview.
    */
   USE_DEV_REALTIME_BLOG_PREVIEW: v.optional(v.pipe(v.string(), v.toLowerCase(), v.trim()), 'true'),
