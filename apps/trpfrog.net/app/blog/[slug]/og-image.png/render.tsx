@@ -41,19 +41,17 @@ export type OgImagePost = Pick<BlogPost, 'title' | 'subtitle' | 'thumbnail' | 't
 export async function loadOgFonts(
   googleFontsApiKey: string | undefined,
 ): Promise<NonNullable<ImageResponseOptions['fonts']>> {
-  const fonts: NonNullable<ImageResponseOptions['fonts']> = []
-  for (const font of Object.values(ogFonts as Record<string, { name: string; weight: number }>)) {
-    try {
-      fonts.push({
-        name: font.name,
-        data: await fetchFont(font.name, font.weight, googleFontsApiKey),
-        style: 'normal',
-      })
-    } catch (e) {
-      consola.error('Failed to fetch font', e)
+  const fonts = Object.values(ogFonts as Record<string, { name: string; weight: number }>)
+  const results = await Promise.allSettled(
+    fonts.map(font => fetchFont(font.name, font.weight, googleFontsApiKey)),
+  )
+  return results.flatMap((result, i) => {
+    if (result.status === 'rejected') {
+      consola.error('Failed to fetch font', result.reason)
+      return []
     }
-  }
-  return fonts
+    return [{ name: fonts[i].name, data: result.value, style: 'normal' as const }]
+  })
 }
 
 /**

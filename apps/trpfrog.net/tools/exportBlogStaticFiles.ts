@@ -62,16 +62,22 @@ export async function exportBlogStaticFiles(options: { googleFontsApiKey: string
   await forEachLimited(posts, 8, async post => {
     const { slug, numberOfPages } = post
 
-    const image = await renderOgImage(post, { fonts })
-    await write(`${slug}/og-image.png`, new Uint8Array(await image.arrayBuffer()))
+    const writeOgImage = async () => {
+      const image = await renderOgImage(post, { fonts })
+      await write(`${slug}/og-image.png`, new Uint8Array(await image.arrayBuffer()))
+    }
 
     // /blog/:slug.md と /blog/:slug/all.md は全ページ、/blog/:slug/:page.md はそのページ
-    const { markdown } = await fetchPost(slug, 'all')
-    await write(`${slug}.md`, markdown)
-    await write(`${slug}/all.md`, markdown)
-    for (let page = 1; page <= numberOfPages; page++) {
+    const writeAll = async () => {
+      const { markdown } = await fetchPost(slug, 'all')
+      await Promise.all([write(`${slug}.md`, markdown), write(`${slug}/all.md`, markdown)])
+    }
+    const writePage = async (page: number) => {
       await write(`${slug}/${page}.md`, (await fetchPost(slug, String(page))).markdown)
     }
+    const pages = Array.from({ length: numberOfPages }, (_, i) => i + 1)
+
+    await Promise.all([writeOgImage(), writeAll(), ...pages.map(writePage)])
   })
 
   console.log(`  Exported OG images and Markdown of ${posts.length} posts to public/blog/`)
