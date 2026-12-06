@@ -33,13 +33,13 @@ trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --pla
 - trpfrog.net renders pages, blog OG images and Markdown at build time and does not re-render them on request (no time-based ISR). Its content is updated by redeploying:
   - after `Deploy content-server` succeeds, for new and updated posts. Until that redeploy finishes, a new post is rendered on every request and has no OG image.
   - every day at 00:00 JST, for the age, the copyright year and the OGP of link cards.
-  - from the Redeploy page of the admin app, which starts the workflow with `GITHUB_DEPLOY_TOKEN`.
+  - by hand with Run workflow on the workflow page, which the Redeploy page of the admin app links to.
 - `deploy:prod` syncs the Worker Secrets first, so new code never runs without a key it needs, then builds with the `Production` vault loaded by `op run` and deploys.
 - Pull requests from branches of this repository get a [Worker Preview](https://developers.cloudflare.com/workers/previews/) of trpfrog.net and admin (`preview-*.yml`), deployed with `cf previews deploy` and commented on the pull request. Closing the pull request deletes it. Previews do not inherit production secrets, so `deploy:preview` uploads the `Production` vault with each Preview.
 
 ### First-time setup
 
-1. In 1Password, create a Login or Secure Note item named `trpfrog.net` in both the `Development` and `Production` vaults, with one field per key in the templates. `GITHUB_DEPLOY_TOKEN` is a fine-grained token for this repository with `Actions: Read and write`.
+1. In 1Password, create a Login or Secure Note item named `trpfrog.net` in both the `Development` and `Production` vaults, with one field per key in the templates.
 2. In the `Production` vault, create an item named `trpfrog.net-deploy` with these fields:
    - `CLOUDFLARE_API_TOKEN`: edit access to Workers Scripts, Workers KV Storage, Workers R2 Storage, D1, Workers Routes and the DNS of the zone, plus read access to Account Settings
    - `CLOUDFLARE_ACCOUNT_ID`
