@@ -31,10 +31,10 @@ trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --pla
 
 - Workers deploy on pushes to `main` that touch their sources (`deploy-*.yml`), or manually from the Actions tab.
 - trpfrog.net renders pages, blog OG images and Markdown at build time and does not re-render them on request (no time-based ISR). Its content is updated by redeploying:
-  - after `Deploy content-server` succeeds, for new and updated posts. Until that redeploy finishes, a new post is rendered on every request.
+  - after `Deploy content-server` succeeds, for new and updated posts. Until that redeploy finishes, a new post is rendered on every request and has no OG image.
   - every day at 00:00 JST, for the age, the copyright year and the OGP of link cards.
   - from the Redeploy page of the admin app, which starts the workflow with `GITHUB_DEPLOY_TOKEN`.
-- `deploy:prod` builds with the `Production` vault loaded by `op run`, deploys, then syncs the Worker Secrets.
+- `deploy:prod` syncs the Worker Secrets first, so new code never runs without a key it needs, then builds with the `Production` vault loaded by `op run` and deploys.
 - Pull requests from branches of this repository get a [Worker Preview](https://developers.cloudflare.com/workers/previews/) of trpfrog.net and admin (`preview-*.yml`), deployed with `cf previews deploy` and commented on the pull request. Closing the pull request deletes it. Previews do not inherit production secrets, so `deploy:preview` uploads the `Production` vault with each Preview.
 
 ### First-time setup
@@ -46,6 +46,7 @@ trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --pla
 3. Create a 1Password Service Account with read-only access to the `Production` vault.
 4. Create a GitHub Environment named `deploy`, limit its deployment branches to `main`, and add the Service Account token as the `OP_SERVICE_ACCOUNT_TOKEN` secret.
 5. Create a GitHub Environment named `preview` without a branch limit and add the same `OP_SERVICE_ACCOUNT_TOKEN` secret. Pull request code runs with it, which is why forks and Dependabot get no Preview.
+6. If syncing secrets fails because a Worker does not exist yet, deploy it once with `vp run deploy` (under `op run --env-file env.prod.tpl` for trpfrog.net) before running `deploy:prod`.
 
 ## 🧩 Technology Stack
 

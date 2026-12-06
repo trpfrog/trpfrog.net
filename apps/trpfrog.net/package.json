@@ -13,7 +13,7 @@
     "check-unused": "ts-remove-unused --skip '.*\\.(test|spec)\\.tsx?' --skip '(\\.next|\\.config\\.[jt]sx?|\\/article\\-parts\\/)' --skip '(layout|page|loading|not-found|error|global-error|route|template|default|mdx-components|middleware).[jt]sx?' --check",
     "secrets:push": "op inject --in-file env.prod.tpl | void secret sync /dev/stdin --yes",
     "deploy": "void deploy --platform cloudflare",
-    "deploy:prod": "op run --env-file env.prod.tpl -- vp run deploy && vp run secrets:push",
+    "deploy:prod": "vp run secrets:push && op run --env-file env.prod.tpl -- vp run deploy",
     "deploy:preview": "CLOUDFLARE_PREVIEW_BUILD=true op run --env-file env.prod.tpl -- sh -c 'vp run build && cf previews deploy --prebuilt --preview-name \"$PREVIEW_NAME\" --secrets-file env.prod.tpl'",
     "preview:delete": "cf previews delete \"$PREVIEW_NAME\" --worker trpfrog-net --force"
   },

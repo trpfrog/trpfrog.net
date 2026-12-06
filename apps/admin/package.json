@@ -11,7 +11,7 @@
     "start": "vp preview",
     "secrets:push": "op inject --in-file env.prod.tpl | void secret sync /dev/stdin --yes",
     "deploy": "void deploy --platform cloudflare",
-    "deploy:prod": "vp run deploy && vp run secrets:push",
+    "deploy:prod": "vp run secrets:push && vp run deploy",
     "deploy:preview": "CLOUDFLARE_PREVIEW_BUILD=true vp run build && op run --env-file env.prod.tpl -- cf previews deploy --prebuilt --preview-name \"$PREVIEW_NAME\" --secrets-file env.prod.tpl",
     "preview:delete": "cf previews delete \"$PREVIEW_NAME\" --worker trpfrog-admin --force"
   },
