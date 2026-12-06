@@ -1,8 +1,6 @@
 import { ImageResponse } from 'next/og'
 import { ImageResponseOptions } from 'next/server'
 
-import consola from 'consola'
-
 import type { BlogPost } from '@trpfrog.net/posts'
 
 import { splitIntoPhrases } from '@/lib/budoux'
@@ -42,25 +40,21 @@ export async function loadOgFonts(
   googleFontsApiKey: string | undefined,
 ): Promise<NonNullable<ImageResponseOptions['fonts']>> {
   const fonts = Object.values(ogFonts as Record<string, { name: string; weight: number }>)
-  const results = await Promise.allSettled(
-    fonts.map(font => fetchFont(font.name, font.weight, googleFontsApiKey)),
+  return Promise.all(
+    fonts.map(async font => ({
+      name: font.name,
+      data: await fetchFont(font.name, font.weight, googleFontsApiKey),
+      style: 'normal' as const,
+    })),
   )
-  return results.flatMap((result, i) => {
-    if (result.status === 'rejected') {
-      consola.error('Failed to fetch font', result.reason)
-      return []
-    }
-    return [{ name: fonts[i].name, data: result.value, style: 'normal' as const }]
-  })
 }
 
 /**
- * 記事の OG 画像を描画する。Next の実行環境に依存しないので、ビルド前に
- * tools/exportBlogStaticFiles.ts から呼んで静的ファイルとして書き出せる。
+ * 記事の OG 画像を描画する。tools/exportBlogStaticFiles.ts がビルド前に呼び、静的ファイルとして書き出す。
  */
 export async function renderOgImage(
   post: OgImagePost,
-  options: Pick<ImageResponseOptions, 'headers' | 'fonts'>,
+  fonts: NonNullable<ImageResponseOptions['fonts']>,
 ): Promise<ImageResponse> {
   const { title, subtitle, tags, date } = post
   const thumbnail = toOgThumbnailUrl(post.thumbnail)
@@ -91,7 +85,7 @@ export async function renderOgImage(
     </OgBody>,
     {
       ...ogpImageSize,
-      ...options,
+      fonts,
     },
   )
 }

@@ -16,7 +16,8 @@
     "src/**/*.tsx",
     "app/**/*.ts",
     "app/**/*.tsx",
-    "tools/**/*.ts"
+    "tools/**/*.ts",
+    "tools/**/*.tsx"
   ],
   "exclude": ["node_modules"]
 }

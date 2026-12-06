@@ -4,7 +4,9 @@
  *
  * vinext のプリレンダーは動的な route handler を書き出さないので、ここで静的ファイルにしておく。
  * Cloudflare では静的ファイルが Worker より先に返るため、リクエスト時の描画は起きない。
- * ビルド後に追加された記事と dev では、同じ URL の route handler が代わりに描画する。
+ * OG 画像は Worker では描画しない。ビルド後に追加された記事の OG 画像は、content-server の
+ * デプロイ後の再デプロイまでない。dev でも表示されない。
+ * Markdown は、ビルド後に追加された記事と dev では app/blog-md の route handler が返す。
  */
 import fs from 'node:fs/promises'
 import path from 'node:path'
@@ -14,7 +16,7 @@ import { parseResponse } from 'hono/client'
 import { createContentServerClient } from '@trpfrog.net/content-server'
 import type { BlogPost } from '@trpfrog.net/posts'
 
-import { loadOgFonts, renderOgImage } from '../app/blog/[slug]/og-image.png/render'
+import { loadOgFonts, renderOgImage } from './og-image/render'
 
 const outDir = path.join(import.meta.dirname, '../public/blog')
 const client = createContentServerClient(
@@ -52,9 +54,6 @@ export async function exportBlogStaticFiles(options: { googleFontsApiKey: string
   const posts = await client.alpha.posts.$get({ query: {} }).then(parseResponse)
 
   const fonts = await loadOgFonts(options.googleFontsApiKey)
-  if (fonts.length === 0) {
-    throw new Error('Failed to load fonts for OG images. Is GOOGLE_FONTS_API_KEY set?')
-  }
 
   // 前回のビルドで書き出した、今はない記事のファイルを残さない
   await fs.rm(outDir, { recursive: true, force: true })
@@ -63,7 +62,7 @@ export async function exportBlogStaticFiles(options: { googleFontsApiKey: string
     const { slug, numberOfPages } = post
 
     const writeOgImage = async () => {
-      const image = await renderOgImage(post, { fonts })
+      const image = await renderOgImage(post, fonts)
       await write(`${slug}/og-image.png`, new Uint8Array(await image.arrayBuffer()))
     }
 
