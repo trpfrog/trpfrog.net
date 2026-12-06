@@ -10,10 +10,6 @@ export const navigations = [
     displayName: 'AI Icons',
   },
   {
-    path: '/redeploy',
-    displayName: 'Redeploy',
-  },
-  {
     path: '/blog',
     displayName: 'Blog',
   },

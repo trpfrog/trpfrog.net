@@ -2,7 +2,6 @@
 import { Table, Title } from '@mantine/core'
 import useSWR from 'swr'
 
-import { RedeployButton } from '../redeploy/RedeployButton'
 import { fetchPostList } from './actions'
 import { JSONModal } from './JSONModal'
 
@@ -38,10 +37,6 @@ export default function BlogPage() {
           ))}
         </Table.Tbody>
       </Table>
-      <Title order={2} my="md">
-        Operations
-      </Title>
-      <RedeployButton />
     </>
   )
 }

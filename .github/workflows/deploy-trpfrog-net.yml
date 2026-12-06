@@ -21,7 +21,6 @@ on:
   # date (age, copyright year) and on external sites (link card OGP) every day.
   schedule:
     - cron: '0 15 * * *' # 00:00 JST
-  # Run by hand from the page the admin app's Redeploy button links to.
   workflow_dispatch:
 
 permissions:
