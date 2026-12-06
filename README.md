@@ -22,10 +22,9 @@
 
 ```sh
 vp run -r secrets:dev                            # writes .env, .env.local and .dev.vars, overwriting existing files
-vp run --filter trpfrog.net secrets:push         # uploads Worker Secrets with `void secret sync`
 ```
 
-trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --platform cloudflare`). Void reads only `.env`, so the templates are not named `.env.*`.
+trpfrog.net and admin are built with Void and run on Cloudflare Workers. Void reads only `.env`, so the templates are not named `.env.*`.
 
 ### Deployment
 
@@ -33,8 +32,8 @@ trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --pla
 - trpfrog.net renders pages, blog OG images and Markdown at build time and does not re-render them on request (no time-based ISR). Its content is updated by redeploying:
   - after `Deploy content-server` succeeds, for new and updated posts. Until that redeploy finishes, a new post is rendered on every request and has no OG image.
   - by hand with Run workflow on the workflow page in the Actions tab.
-- `deploy:prod` syncs the Worker Secrets first, so new code never runs without a key it needs, then builds with the `Production` vault loaded by `op run` and deploys.
-- Pull requests from branches of this repository get a [Worker Preview](https://developers.cloudflare.com/workers/previews/) of trpfrog.net and admin (`preview-*.yml`), deployed with `cf previews deploy` and commented on the pull request. Closing the pull request deletes it. Previews do not inherit production secrets, so `deploy:preview` uploads the `Production` vault with each Preview.
+- Production and Previews deploy the same way: `deploy:prod` and `deploy:preview` build with the `Production` vault loaded by `op run`, then upload the build with `cf deploy` or `cf previews deploy`. The Worker Secrets in `env.prod.tpl` go up with each deploy (`--secrets-file`), so code and secrets never get out of step.
+- Pull requests from branches of this repository get a [Worker Preview](https://developers.cloudflare.com/workers/previews/) of trpfrog.net and admin (`preview-*.yml`), commented on the pull request. Closing the pull request deletes it.
 
 ### First-time setup
 
@@ -45,7 +44,6 @@ trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --pla
 3. Create a 1Password Service Account with read-only access to the `Production` vault.
 4. Create a GitHub Environment named `deploy`, limit its deployment branches to `main`, and add the Service Account token as the `OP_SERVICE_ACCOUNT_TOKEN` secret.
 5. Create a GitHub Environment named `preview` without a branch limit and add the same `OP_SERVICE_ACCOUNT_TOKEN` secret. Pull request code runs with it, which is why forks and Dependabot get no Preview.
-6. If syncing secrets fails because a Worker does not exist yet, deploy it once with `vp run deploy` (under `op run --env-file env.prod.tpl` for trpfrog.net) before running `deploy:prod`.
 
 ## 🧩 Technology Stack
 
