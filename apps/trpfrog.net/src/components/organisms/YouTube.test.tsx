@@ -23,4 +23,13 @@ describe('YouTube', () => {
       'https://www.youtube-nocookie.com/embed/VO64Ih8c1yU?start=30&autoplay=1',
     )
   })
+
+  it('loads the player right away with autoplay', () => {
+    render(<YouTube videoId="VO64Ih8c1yU" params="mute=1" autoplay />)
+    expect(screen.queryByRole('button', { name: 'YouTube 動画を再生' })).toBeNull()
+    expect(screen.getByTitle('YouTube 動画')).toHaveAttribute(
+      'src',
+      'https://www.youtube-nocookie.com/embed/VO64Ih8c1yU?mute=1&autoplay=1',
+    )
+  })
 })

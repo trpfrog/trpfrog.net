@@ -18,7 +18,7 @@ type ConversationItemProps = React.ComponentPropsWithoutRef<'div'> & {
   outOfComment?: React.ReactNode
 }
 
-Talk.Item = React.memo(function Item(props: ConversationItemProps) {
+export const TalkItem = React.memo(function Item(props: ConversationItemProps) {
   const { speaker, outOfComment, className = '', children, ...rest } = props
   return (
     <>
@@ -34,3 +34,6 @@ Talk.Item = React.memo(function Item(props: ConversationItemProps) {
     </>
   )
 })
+
+// vinext の RSC では関数に生やしたプロパティ経由の参照が undefined になるので、呼び出し側は TalkItem を使う
+Talk.Item = TalkItem

@@ -1,0 +1,27 @@
+name: Preview trpfrog.net
+
+on:
+  pull_request:
+    # closed deletes the Preview
+    types: [opened, synchronize, reopened, closed]
+    paths:
+      - 'apps/trpfrog.net/**'
+      - 'packages/**'
+      - 'patches/**'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - '.github/workflows/preview-trpfrog-net.yml'
+      - '.github/workflows/preview-worker.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    uses: ./.github/workflows/preview-worker.yml
+    permissions:
+      contents: read
+      pull-requests: write
+    with:
+      app: trpfrog.net
+    secrets: inherit

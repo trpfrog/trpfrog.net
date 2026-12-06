@@ -17,31 +17,35 @@
 
 | File | Purpose |
 | --- | --- |
-| `apps/*/.env.local.tpl`, `apps/image-generation/.dev.vars.tpl` | Local development (`Development` vault) |
-| `apps/image-generation/.prod.vars.tpl` | Worker Secrets (`Production` vault) |
-| `apps/trpfrog.net/.prod.vars.tpl` | Vercel variables (`Production` vault) |
+| `apps/{trpfrog.net,admin}/env.dev.tpl`, `apps/dev-blog-server/.env.local.tpl`, `apps/image-generation/.dev.vars.tpl` | Local development (`Development` vault) |
+| `apps/{trpfrog.net,admin}/env.prod.tpl`, `apps/image-generation/.prod.vars.tpl` | Worker Secrets (`Production` vault) |
 
 ```sh
-vp run -r secrets:dev               # writes .env.local and .dev.vars, overwriting existing files
-vp run --filter trpfrog.net env:push --dry-run  # prints the changes to Vercel
-vp run --filter trpfrog.net env:push            # applies them; redeploy to pick them up
+vp run -r secrets:dev                            # writes .env, .env.local and .dev.vars, overwriting existing files
+vp run --filter trpfrog.net secrets:push         # uploads Worker Secrets with `void secret sync`
 ```
+
+trpfrog.net and admin run on Cloudflare Workers through Void (`void deploy --platform cloudflare`). Void reads only `.env`, so the templates are not named `.env.*`.
 
 ### Deployment
 
-- Workers deploy on pushes to `main` that touch their sources (`deploy-content-server.yml`, `deploy-image-generation.yml`), or manually from the Actions tab.
-- Vercel variables are pushed manually by the `Push Vercel env` workflow, which defaults to a dry run.
-- Vercel skips builds with no change relevant to the website (`apps/trpfrog.net/tools/ignoreBuild.sh`).
+- Workers deploy on pushes to `main` that touch their sources (`deploy-*.yml`), or manually from the Actions tab.
+- trpfrog.net renders pages, blog OG images and Markdown at build time and does not re-render them on request (no time-based ISR). Its content is updated by redeploying:
+  - after `Deploy content-server` succeeds, for new and updated posts. Until that redeploy finishes, a new post is rendered on every request.
+  - every day at 00:00 JST, for the age, the copyright year and the OGP of link cards.
+  - from the Redeploy page of the admin app, which starts the workflow with `GITHUB_DEPLOY_TOKEN`.
+- `deploy:prod` builds with the `Production` vault loaded by `op run`, deploys, then syncs the Worker Secrets.
+- Pull requests from branches of this repository get a [Worker Preview](https://developers.cloudflare.com/workers/previews/) of trpfrog.net and admin (`preview-*.yml`), deployed with `cf previews deploy` and commented on the pull request. Closing the pull request deletes it. Previews do not inherit production secrets, so `deploy:preview` uploads the `Production` vault with each Preview.
 
 ### First-time setup
 
-1. In 1Password, create a Login or Secure Note item named `trpfrog.net` in both the `Development` and `Production` vaults, with one field per key in the templates.
+1. In 1Password, create a Login or Secure Note item named `trpfrog.net` in both the `Development` and `Production` vaults, with one field per key in the templates. `GITHUB_DEPLOY_TOKEN` is a fine-grained token for this repository with `Actions: Read and write`.
 2. In the `Production` vault, create an item named `trpfrog.net-deploy` with these fields:
    - `CLOUDFLARE_API_TOKEN`: edit access to Workers Scripts, Workers KV Storage, Workers R2 Storage, D1, Workers Routes and the DNS of the zone, plus read access to Account Settings
    - `CLOUDFLARE_ACCOUNT_ID`
-   - `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`
 3. Create a 1Password Service Account with read-only access to the `Production` vault.
 4. Create a GitHub Environment named `deploy`, limit its deployment branches to `main`, and add the Service Account token as the `OP_SERVICE_ACCOUNT_TOKEN` secret.
+5. Create a GitHub Environment named `preview` without a branch limit and add the same `OP_SERVICE_ACCOUNT_TOKEN` secret. Pull request code runs with it, which is why forks and Dependabot get no Preview.
 
 ## 🧩 Technology Stack
 
@@ -57,13 +61,13 @@ vp run --filter trpfrog.net env:push            # applies them; redeploy to pick
 
 ### trpfrog.net
 
-- **Next.js** for building the website
-- **Vercel** for website hosting
+- **Next.js** APIs on **vinext** (Vite) for building the website
+- **Void** on **Cloudflare Workers** for website hosting
 - **CSS Modules** for *complex* styling
 - **Vanilla Extract** for *more complex* styling
-- **Hono** for BFF (`hono/vercel`) and middlewares
+- **Hono** for BFF
 - **Cloudinary** for image CDN
-- **next-mdx-remote** for rendering blog articles from Markdown
+- **unified** (remark / rehype) for rendering blog articles from Markdown
 - **OpenAI API** for resolving ambiguous URLs (`trpfrog.net/fuzzy`)
 - **microCMS** for hosting draft articles
 - ~~**PlanetScale** for database of Twitter archives~~

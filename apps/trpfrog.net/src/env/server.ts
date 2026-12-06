@@ -36,15 +36,6 @@ export const ServerEnvSchema = v.object({
   KV_URL: v.optional(v.pipe(v.string(), v.url())),
 
   /**
-   * Google Fonts API Key. Used for fetching font files.
-   * Used for rendering blog OG images.
-   */
-  GOOGLE_FONTS_API_KEY: v.optional(v.string(), () => {
-    console.warn('GOOGLE_FONTS_API_KEY is not set, this may cause some functions to fail')
-    return undefined
-  }),
-
-  /**
    * OpenAI API Key.
    * Used for /fuzzy routing and AI icon generation.
    */

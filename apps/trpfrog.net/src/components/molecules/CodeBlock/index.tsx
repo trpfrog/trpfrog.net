@@ -7,8 +7,8 @@ import {
   transformerNotationErrorLevel,
   transformerNotationHighlight,
 } from '@shikijs/transformers'
-import { addClassToHast, bundledLanguages, createHighlighter } from 'shiki'
-import { createOnigurumaEngine } from 'shiki/engine/oniguruma'
+import { addClassToHast, createHighlighterCore, type HighlighterCore } from 'shiki/core'
+import { createJavaScriptRegexEngine } from 'shiki/engine/javascript'
 import type { Except } from 'type-fest'
 
 import { tv } from '@/lib/tailwind'
@@ -47,32 +47,43 @@ const createStyles = tv({
 })
 
 /**
- * v3: getSingletonHighlighter は使わず、モジュールスコープのシングルトンを自前で確保。
- * Oniguruma エンジンを明示し、WASM を遅延 import。
+ * Cloudflare Workers は WASM を実行時にコンパイルできないので、Oniguruma (WASM) ではなく
+ * JavaScript の正規表現エンジンを使う。対応しない正規表現があっても、その部分だけ色付けを諦める (forgiving)。
+ * `shiki` から読むと全言語・全テーマが Worker に入るので、`shiki/core` に使う分だけ渡す。
  */
-let highlighterPromise: Promise<import('shiki').Highlighter> | undefined
+let highlighterPromise: Promise<HighlighterCore> | undefined
 
 function getHighlighter() {
-  if (!highlighterPromise) {
-    highlighterPromise = createHighlighter({
-      themes: ['github-light', 'github-dark'],
-      langs: [], // 言語は後から lazy load
-      engine: createOnigurumaEngine(() => import('shiki/wasm')),
-    })
-  }
+  highlighterPromise ??= createHighlighterCore({
+    themes: [import('shiki/themes/github-light.mjs'), import('shiki/themes/github-dark.mjs')],
+    langs: [], // 言語は後から lazy load
+    engine: createJavaScriptRegexEngine({ forgiving: true }),
+  })
   return highlighterPromise
 }
 
-async function loadLanguage(languageCode: LanguageCode): Promise<void> {
-  const highlighter = await getHighlighter()
+const languageModules = {
+  js: () => import('shiki/langs/javascript.mjs'),
+  ts: () => import('shiki/langs/typescript.mjs'),
+  sh: () => import('shiki/langs/shellscript.mjs'),
+  html: () => import('shiki/langs/html.mjs'),
+  yaml: () => import('shiki/langs/yaml.mjs'),
+  css: () => import('shiki/langs/css.mjs'),
+  scss: () => import('shiki/langs/scss.mjs'),
+  tsx: () => import('shiki/langs/tsx.mjs'),
+  jsx: () => import('shiki/langs/jsx.mjs'),
+  json: () => import('shiki/langs/json.mjs'),
+  go: () => import('shiki/langs/go.mjs'),
+  markdown: () => import('shiki/langs/markdown.mjs'),
+} satisfies Record<Exclude<LanguageCode, 'text' | 'ansi'>, unknown>
 
-  // built-in languages
+async function loadLanguage(languageCode: LanguageCode): Promise<void> {
+  // text と ansi は shiki に組み込まれている
   if (languageCode === 'text' || languageCode === 'ansi') {
     return
   }
-  // lazy load the language
-  const langModule = await bundledLanguages[languageCode]()
-  await highlighter.loadLanguage(langModule)
+  const highlighter = await getHighlighter()
+  await highlighter.loadLanguage(languageModules[languageCode]())
 }
 
 export async function CodeBlock(props: CodeBlockProps) {

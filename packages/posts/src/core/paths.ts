@@ -1,13 +1,13 @@
 import * as path from 'node:path'
 
 // TODO: make posts directory configurable
-const postsDirectory = path.join(process.cwd(), '..', '..', 'posts')
-
+// ブラウザ向けのバンドルにも入るので、読み込んだ時点では process を触らない
 export function getPostsDirectory() {
-  return postsDirectory
+  return path.join(process.cwd(), '..', '..', 'posts')
 }
 
 export function resolvePostPath(slug: string): string {
+  const postsDirectory = getPostsDirectory()
   // Resolve to an absolute path and ensure it stays under postsDirectory to block path traversal.
   const resolved = path.resolve(postsDirectory, `${slug}.md`)
   const relative = path.relative(postsDirectory, resolved)

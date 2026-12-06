@@ -1,0 +1,68 @@
+import { Metadata } from 'next'
+
+import { Image } from '@/components/atoms/Image'
+import { MainWrapper } from '@/components/atoms/MainWrapper'
+import { RichButton } from '@/components/atoms/RichButton'
+import { Block } from '@/components/molecules/Block'
+import { Title } from '@/components/organisms/Title'
+import { formatDateToDisplay } from '@/lib/date'
+import { parseMarkdowns } from '@/lib/mdLoader'
+import { RenderMarkdown } from '@/markdown/RenderMarkdown'
+
+import { Keywords } from './Keywords'
+import { WorksFrontmatterSchema } from './schema'
+
+export const metadata = {
+  title: 'Works',
+  description: 'つまみさんの作った作品・ソフトウェア・Webサイトのまとめページです。',
+} satisfies Metadata
+
+export const instant = false
+
+export default async function Index() {
+  const contents = parseMarkdowns(
+    import.meta.glob<string>('./contents/*.md', {
+      query: '?raw',
+      import: 'default',
+      eager: true,
+    }),
+    WorksFrontmatterSchema,
+  )
+
+  return (
+    <MainWrapper gridLayout>
+      <Title title={metadata.title} description={metadata.description}>
+        <p>最終更新: 2023/5/31</p>
+      </Title>
+      {contents.map(({ metadata, content }) => {
+        return (
+          <Block key={metadata.title} title={metadata.title} h2icon={metadata.h2icon}>
+            {metadata.image && (
+              <Image
+                className="tw:mx-auto tw:my-4 tw:bg-transparent"
+                src={metadata.image?.path}
+                width={metadata.image?.width}
+                height={metadata.image?.height}
+                alt={metadata.title + 'の画像'}
+              />
+            )}
+            {metadata.keywords && <Keywords keywords={metadata.keywords} />}
+            <p>
+              <b>Released:</b> {formatDateToDisplay(metadata.date)}{' '}
+            </p>
+            <RenderMarkdown markdown={content} mode="block" />
+            <p style={{ display: 'flex', flexFlow: 'row wrap', gap: '8px 6px' }}>
+              {Object.entries(metadata.links ?? {}).map(([linkTxt, url]) => {
+                return (
+                  <RichButton openInNewTab href={url as string} key={linkTxt}>
+                    {linkTxt}
+                  </RichButton>
+                )
+              })}
+            </p>
+          </Block>
+        )
+      })}
+    </MainWrapper>
+  )
+}
