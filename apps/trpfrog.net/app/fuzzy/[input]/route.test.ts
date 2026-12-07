@@ -43,9 +43,26 @@ describe('fuzzy GET', () => {
     expect(suggestFuzzyPath).not.toHaveBeenCalled()
   })
 
-  it('counts requests per client IP', async () => {
+  it('counts requests per client IP and across all clients', async () => {
     await GET(request(), context())
     expect(isRateLimited).toHaveBeenCalledWith('FUZZY_RATE_LIMITER', '203.0.113.1')
+    expect(isRateLimited).toHaveBeenCalledWith('FUZZY_GLOBAL_RATE_LIMITER', 'global')
+  })
+
+  it('counts IPv6 clients per /64 prefix', async () => {
+    const req = new NextRequest('https://trpfrog.net/fuzzy/weblog', {
+      headers: { 'cf-connecting-ip': '2001:db8:1:2:3:4:5:6' },
+    })
+    await GET(req, context())
+    expect(isRateLimited).toHaveBeenCalledWith('FUZZY_RATE_LIMITER', '2001:db8:1:2::/64')
+  })
+
+  it('does not call OpenAI when the global limit is reached', async () => {
+    vi.mocked(isRateLimited).mockImplementation(
+      async binding => binding === 'FUZZY_GLOBAL_RATE_LIMITER',
+    )
+    expect((await GET(request(), context())).headers.get('location')).toBe('https://trpfrog.net/')
+    expect(suggestFuzzyPath).not.toHaveBeenCalled()
   })
 
   it('returns home if the decision fails', async () => {
