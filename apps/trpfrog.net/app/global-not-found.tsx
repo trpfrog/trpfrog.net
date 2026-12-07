@@ -10,7 +10,6 @@ export const metadata: Metadata = {
   title: `404 Not Found - ${SITE_NAME}`,
 }
 
-/** ボットが大量に送る存在しない URL 用に layout とフォントを使わず描画する */
 export default function GlobalNotFound() {
   return (
     <html lang="ja">
