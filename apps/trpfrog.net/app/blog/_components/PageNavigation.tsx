@@ -7,6 +7,8 @@ import { BlogPost } from '@trpfrog.net/posts'
 import { PageNavigation as SharedPageNavigation } from '@/components/organisms/PageNavigation'
 import { NODE_ENV } from '@/env/client'
 
+import { blogPostPagePath } from '../paths'
+
 type Props = {
   entry: BlogPost
   doNotShowOnFirst?: boolean
@@ -17,7 +19,7 @@ export const PageNavigation = ({ entry, doNotShowOnFirst = false }: Props) => {
     (pageNo: number) => {
       let href = entry.previewContentId
         ? `/blog/preview/${entry.previewContentId}/${pageNo}`
-        : `/blog/${entry.slug}/${pageNo}`
+        : blogPostPagePath(entry.slug, pageNo)
 
       if (NODE_ENV === 'production') {
         href += '#article'
