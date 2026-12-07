@@ -44,6 +44,8 @@ const nextConfig: NextConfig = {
   cacheLife: process.env.NODE_ENV === 'production' ? untilNextDeploy : noCacheInDevelopment,
 
   experimental: {
+    // どのルートにも当たらない URL では layout を描画せず app/global-not-found.tsx を返す
+    globalNotFound: true,
     serverActions: {
       bodySizeLimit: '10mb',
     },
