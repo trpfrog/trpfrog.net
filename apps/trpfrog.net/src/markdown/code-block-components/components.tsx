@@ -15,6 +15,7 @@ import { linkEmbedCCBC } from './definitions/link-embed'
 import { markdownExampleCCBC } from './definitions/markdown-example'
 import { mermaidCCBC } from './definitions/mermaid'
 import { nextPageCCBC } from './definitions/next-page'
+import { postModuleCCBC, useComponentCCBC } from './definitions/post-module'
 import { profileCardsCCBC } from './definitions/profile-cards'
 import { resultBoxCCBC } from './definitions/result-box'
 import { deprecatedShowAllCCBC } from './definitions/show-all'
@@ -52,5 +53,7 @@ export const components = {
   'use-effect': markdownUseEffectCCBC,
   'define-component': defineComponentCCBC,
   'use-defined-component': useDefinedComponentCCBC,
+  'post-module': postModuleCCBC,
+  'use-component': useComponentCCBC,
   'markdown-example': markdownExampleCCBC,
 } as const satisfies Record<string, CustomCodeBlockComponent>
