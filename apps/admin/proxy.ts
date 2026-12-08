@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server'
 
+import { handle } from '@hono/vercel'
 import { Hono } from 'hono'
 import { basicAuth } from 'hono/basic-auth'
-import { handle } from 'hono/vercel'
 
 import { env } from '@/server-env'
 
