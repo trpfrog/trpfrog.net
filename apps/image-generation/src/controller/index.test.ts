@@ -168,3 +168,21 @@ describe('API key', () => {
     expect(res.status).toBe(200)
   })
 })
+
+describe('Method Not Allowed', () => {
+  const createMockedApp = () => createApp(prepareUsecasesBuilder(createDefaultDeps()).build())
+
+  it.each(['/current', '/icongen/current'])(
+    'returns 405 for an unsupported method on %s',
+    async path => {
+      const res = await createMockedApp().request(path, { method: 'PUT' })
+      expect(res.status).toBe(405)
+      expect(res.headers.get('Allow')).toBe('GET, HEAD')
+    },
+  )
+
+  it('still returns 404 for an unknown path', async () => {
+    const res = await createMockedApp().request('/unknown', { method: 'PUT' })
+    expect(res.status).toBe(404)
+  })
+})
