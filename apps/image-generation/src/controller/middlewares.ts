@@ -1,28 +1,23 @@
 import { env } from 'hono/adapter'
-import { createMiddleware } from 'hono/factory'
+import { defineMiddleware } from 'hono/handler'
 import { HTTPException } from 'hono/http-exception'
+import { timingSafeEqual } from 'hono/utils/buffer'
+
+import type { Env } from '../env'
 
 export function requiresApiKey() {
-  return createMiddleware<
-    // oxlint-disable-next-line typescript/no-explicit-any -- Hono middleware generic uses any here.
-    any,
-    // oxlint-disable-next-line typescript/no-explicit-any -- Hono middleware generic uses any here.
-    any,
-    {
-      in: {
-        header: {
-          'x-api-key': string
-        }
-      }
-      out: Record<string, never>
-    }
-  >(async (c, next) => {
-    const requestedApiKey = c.req.header('x-api-key')
-    const { TRPFROG_FUNCTIONS_SECRET } = env(c)
+  return defineMiddleware<Env, string, { in: { header: { 'x-api-key': string } } }>(
+    async (c, next) => {
+      const { TRPFROG_FUNCTIONS_SECRET } = env(c)
+      const requestedApiKey = c.req.header('x-api-key') ?? ''
 
-    if (TRPFROG_FUNCTIONS_SECRET && TRPFROG_FUNCTIONS_SECRET !== requestedApiKey) {
-      throw new HTTPException(401)
-    }
-    await next()
-  })
+      if (
+        TRPFROG_FUNCTIONS_SECRET &&
+        !(await timingSafeEqual(TRPFROG_FUNCTIONS_SECRET, requestedApiKey))
+      ) {
+        throw new HTTPException(401)
+      }
+      await next()
+    },
+  )
 }
