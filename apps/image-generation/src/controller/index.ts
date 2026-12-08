@@ -4,8 +4,6 @@ import { cors } from 'hono/cors'
 import { prettyJSON } from 'hono/pretty-json'
 import { trimTrailingSlash } from 'hono/trailing-slash'
 
-import { services } from '@trpfrog.net/constants'
-
 import { Env } from '../env'
 import { UseCases } from '../wire'
 import { adminSandboxApp } from './admin-sandbox'
@@ -13,9 +11,10 @@ import { queryApp } from './query'
 import { resourceApp } from './resource'
 import { updateApp } from './update'
 
+const apiTrpfrogNetRoutePrefix = '/icongen'
+
 export function createApp(ucs: UseCases) {
-  return new Hono<Env>()
-    .basePath(services.imageGeneration.basePath)
+  const api = new Hono<Env>()
     .use(contextStorage())
     .use(prettyJSON())
     .use(trimTrailingSlash())
@@ -43,6 +42,7 @@ export function createApp(ucs: UseCases) {
     .route('/generate', adminSandboxApp)
     .route('/query', queryApp)
     .route('/resource', resourceApp)
+  return new Hono<Env>().route('/', api).route(apiTrpfrogNetRoutePrefix, api)
 }
 
 export type AppType = ReturnType<typeof createApp>

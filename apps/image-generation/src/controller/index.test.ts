@@ -52,7 +52,7 @@ function createMockedClient(
     ...overrides,
   })
   const app = createApp(inject(ucsBuilder).build())
-  return testClient(app).icongen
+  return testClient(app)
 }
 
 describe('Image Generation App', () => {
@@ -70,6 +70,12 @@ describe('Image Generation App', () => {
     const res = await app.current.$get()
     expect(res.status).toBe(200)
     expect(await res.arrayBuffer()).toEqual(new ArrayBuffer(0))
+  })
+
+  it('also serves the API under /icongen for the api.trpfrog.net route', async () => {
+    const app = createMockedClient()
+    const res = await app.icongen.current.metadata.$get()
+    expect(res.status).toBe(200)
   })
 
   it('should return the current metadata', async () => {

@@ -30,7 +30,6 @@ export const services = defineServices(
     imageGeneration: {
       name: 'api.trpfrog',
       production: 'https://icongen.api.trpfrog.net',
-      basePath: '/icongen',
     },
     mdServer: { name: 'md.trpfrog', production: null },
     contentServer: { name: 'content.trpfrog', production: 'https://content.trpfrog.net' },
