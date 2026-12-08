@@ -44,6 +44,7 @@ const nextConfig: NextConfig = {
   cacheLife: process.env.NODE_ENV === 'production' ? untilNextDeploy : noCacheInDevelopment,
 
   experimental: {
+    globalNotFound: true,
     serverActions: {
       bodySizeLimit: '10mb',
     },

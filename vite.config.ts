@@ -154,7 +154,9 @@ export default defineConfig({
         },
       },
       {
-        files: ['**/{page,layout,route,loading,not-found,opengraph-image,proxy}.{js,jsx,ts,tsx}'],
+        files: [
+          '**/{page,layout,route,loading,not-found,global-not-found,opengraph-image,proxy}.{js,jsx,ts,tsx}',
+        ],
         rules: {
           'eslint/no-restricted-exports': 'off',
         },
