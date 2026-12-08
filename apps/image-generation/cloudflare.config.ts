@@ -6,6 +6,7 @@ export default defineConfig({
     compatibilityDate: '2023-12-01',
     compatibilityFlags: ['nodejs_compat', 'nodejs_compat_v2', 'rpc'],
     entrypoint: './src/index.ts',
+    domains: ['icongen.api.trpfrog.net'],
     observability: {
       enabled: true,
     },

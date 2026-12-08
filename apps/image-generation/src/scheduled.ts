@@ -1,5 +1,3 @@
-import { services } from '@trpfrog.net/constants'
-
 import type { Bindings } from '../worker-configuration'
 import { app } from './app'
 
@@ -10,7 +8,7 @@ export const scheduled = async (
 ) => {
   const res = await app.request(
     // HTTP 起点の waitUntil は 30 秒で打ち切られるので、cron では完了まで待つ
-    `${services.imageGeneration.basePath}/update?wait=true`,
+    '/update?wait=true',
     {
       method: 'POST',
       headers: {

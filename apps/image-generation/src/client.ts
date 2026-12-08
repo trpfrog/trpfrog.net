@@ -9,12 +9,12 @@ export function createTrpFrogImageGenerationClient(env: 'development' | 'product
   if (origin == null) {
     throw new Error('Image generation service is not available in this environment')
   }
-  return hc<AppType>(origin).icongen
+  return hc<AppType>(origin)
 }
 
 export function createTrpFrogImageGenerationClientFromOrigin(origin: string) {
   if (!origin) {
     throw new Error('origin must be provided')
   }
-  return hc<AppType>(origin).icongen
+  return hc<AppType>(origin)
 }
