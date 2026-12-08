@@ -1,7 +1,7 @@
 import { cacheLife } from 'next/cache'
 import { notFound } from 'next/navigation'
 
-import { parseResponse } from 'hono/client'
+import { DetailedError, parseResponse } from 'hono/client'
 
 import { createContentServerClient } from '@trpfrog.net/content-server'
 import { type BlogPost, BLOG_PAGE_NUMBER__1, BlogPageNumber } from '@trpfrog.net/posts'
@@ -15,14 +15,18 @@ export async function fetchPost(
   'use cache'
   cacheLife('cache-if-production')
 
-  const post = await client.alpha.posts[':slug']
+  return client.alpha.posts[':slug']
     .$get({ param: { slug }, query: { page: page.toString() } })
-    .then(async e => e.json())
-
-  if ('error' in post) {
-    return notFound()
-  }
-  return post
+    .then(parseResponse)
+    .catch((error: unknown) => {
+      if (
+        error instanceof DetailedError &&
+        (error.statusCode === 400 || error.statusCode === 404)
+      ) {
+        return notFound()
+      }
+      throw error
+    })
 }
 
 export async function fetchPostList(tag?: string): Promise<BlogPost[]> {
@@ -36,5 +40,5 @@ export async function fetchSlugs(): Promise<string[]> {
   'use cache'
   cacheLife('cache-if-production')
 
-  return await client.alpha.slugs.$get().then(e => e.json())
+  return client.alpha.slugs.$get().then(parseResponse)
 }

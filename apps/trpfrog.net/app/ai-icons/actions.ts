@@ -1,5 +1,6 @@
 'use server'
 
+import { parseResponse } from 'hono/client'
 import * as v from 'valibot'
 
 import { createTrpFrogImageGenerationClient } from '@trpfrog.net/image-generation'
@@ -22,8 +23,8 @@ const prodImageGenClient = createTrpFrogImageGenerationClient('production')
 
 export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
   const query = validate(fetchImageRecordsQuerySchema, rawQuery)
-  const { result, total } = await prodImageGenClient.query
-    .$get({
+  const { result, total } = await parseResponse(
+    prodImageGenClient.query.$get({
       query: {
         limit: query.iconsPerPage.toString(),
         offset: ((query.page - 1) * query.iconsPerPage).toString(),
@@ -31,14 +32,8 @@ export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
       header: {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET ?? '',
       },
-    })
-    .then(res => {
-      if (res.ok) {
-        return res.json()
-      } else {
-        throw new Error('Failed to fetch images')
-      }
-    })
+    }),
+  )
 
   return { result, total, numPages: Math.ceil(total / query.iconsPerPage) }
 }

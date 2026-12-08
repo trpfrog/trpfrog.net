@@ -1,5 +1,7 @@
 'use server'
 
+import { parseResponse } from 'hono/client'
+
 import { createTrpFrogImageGenerationClientFromOrigin } from '@trpfrog.net/image-generation'
 
 import { env } from '@/server-env'
@@ -9,16 +11,14 @@ function client(origin: string) {
 }
 
 export async function fetchSeedWords(origin: string) {
-  const res = await client(origin).generate['seed-words'].$get({
-    header: {
-      'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
-    },
-  })
-  if (!res.ok) {
-    throw new Error('Failed to fetch seed words')
-  }
-  const json = (await res.json()) as { words: string[] }
-  return json.words
+  const { words } = await parseResponse(
+    client(origin).generate['seed-words'].$get({
+      header: {
+        'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
+      },
+    }),
+  )
+  return words
 }
 
 export type ImageBrief = {
@@ -38,16 +38,14 @@ export async function generatePromptFromWords(
   words: string[],
   origin: string,
 ): Promise<GeneratedPrompt> {
-  const res = await client(origin).generate.prompt.$post({
-    json: { words },
-    header: {
-      'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
-    },
-  })
-  if (!res.ok) {
-    throw new Error('Failed to generate prompt')
-  }
-  return (await res.json()) as GeneratedPrompt
+  return parseResponse(
+    client(origin).generate.prompt.$post({
+      json: { words },
+      header: {
+        'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
+      },
+    }),
+  )
 }
 
 export type GeneratedImageBase64 = {
@@ -61,16 +59,14 @@ export async function generateImageFromText(
   origin: string,
   brief?: ImageBrief,
 ): Promise<GeneratedImageBase64> {
-  const res = await client(origin).generate.image.$post({
-    json: { text, brief },
-    header: {
-      'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
-    },
-  })
-  if (!res.ok) {
-    throw new Error('Failed to generate image')
-  }
-  const json = (await res.json()) as { base64: string; extension: string; modelName: string }
+  const json = await parseResponse(
+    client(origin).generate.image.$post({
+      json: { text, brief },
+      header: {
+        'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
+      },
+    }),
+  )
   return {
     dataUrl: `data:image/${json.extension};base64,${json.base64}`,
     extension: json.extension,

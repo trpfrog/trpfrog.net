@@ -1,5 +1,5 @@
 import { Context } from 'hono'
-import { hc } from 'hono/client'
+import { hc, parseResponse } from 'hono/client'
 import { match } from 'ts-pattern'
 
 import { devBlogServerClient } from '@trpfrog.net/dev-blog-server'
@@ -22,22 +22,12 @@ type AssetsRpc = DevSsgAssetsRpc | ProdAssetsRpc
 // Create an AssetClient from a client with the same shape as assets routes
 function createAssetClientFromRPC(rpc: AssetsRpc): AssetClient {
   return {
-    fetchSlugs: async () => {
-      return rpc.slugs.$get().then(res => res.json())
-    },
-    fetchTags: async () => {
-      return rpc.tags.$get().then(res => res.json())
-    },
-    fetchPosts: async () => {
-      return rpc.posts.$get().then(res => res.json())
-    },
+    fetchSlugs: () => rpc.slugs.$get().then(parseResponse),
+    fetchTags: () => rpc.tags.$get().then(parseResponse),
+    fetchPosts: () => rpc.posts.$get().then(parseResponse),
     fetchContent: async (slug: string) => {
-      const res = await rpc.posts[':slug'].$get({ param: { slug } })
-      const data = await res.json()
-      if ('error' in data) {
-        throw new Error('Content not found')
-      }
-      return data.content
+      const { content } = await rpc.posts[':slug'].$get({ param: { slug } }).then(parseResponse)
+      return content
     },
   }
 }

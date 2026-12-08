@@ -2,6 +2,7 @@
 
 import { useCallback } from 'react'
 
+import { parseResponse } from 'hono/client'
 import useSWRImmutable from 'swr/immutable'
 
 import { createTrpFrogImageGenerationClient } from '@trpfrog.net/image-generation'
@@ -51,16 +52,7 @@ const createStyles = tv({
 const imgGenClient = createTrpFrogImageGenerationClient('production')
 
 export function IconFrame() {
-  const fetcher = useCallback(
-    () =>
-      imgGenClient.current.metadata.$get().then(res => {
-        if (!res.ok) {
-          throw new Error('Failed to fetch metadata')
-        }
-        return res.json()
-      }),
-    [],
-  )
+  const fetcher = useCallback(() => imgGenClient.current.metadata.$get().then(parseResponse), [])
   const { isLoading, data, error } = useSWRImmutable('/', fetcher)
 
   if (isLoading) {
