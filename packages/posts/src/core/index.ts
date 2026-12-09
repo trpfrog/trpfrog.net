@@ -13,6 +13,7 @@ export { preprocess } from './preprocess.ts'
 export { parseFrontMatter, stringifyFrontMatter } from './frontMatter.ts'
 export { getPostSlugFromPath, getPostsDirectory, resolvePostPath } from './paths.ts'
 export {
+  type ArticleImageLocation,
   type ArticleImageSrc,
   formatArticleImageSrc,
   parseArticleImageSrc,
