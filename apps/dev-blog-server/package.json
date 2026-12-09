@@ -24,20 +24,21 @@
   "dependencies": {
     "@ai-sdk/openai": "catalog:",
     "@hono/standard-validator": "catalog:",
+    "@trpfrog.net/constants": "workspace:*",
     "@trpfrog.net/posts": "workspace:*",
     "@trpfrog.net/utils": "workspace:*",
     "@valibot/to-json-schema": "catalog:",
     "ai": "catalog:",
-    "clipboardy": "catalog:",
     "chokidar": "catalog:",
-    "cloudinary": "catalog:",
+    "clipboardy": "catalog:",
     "happy-dom": "catalog:",
     "hono": "catalog:",
+    "sharp": "catalog:",
+    "thumbhash": "catalog:",
     "ts-dedent": "catalog:"
   },
   "devDependencies": {
     "@trpfrog.net/config-typescript": "workspace:*",
-    "@trpfrog.net/constants": "workspace:*",
     "@types/bun": "catalog:"
   }
 }

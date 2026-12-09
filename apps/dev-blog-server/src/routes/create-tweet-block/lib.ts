@@ -1,6 +1,7 @@
 import { Window } from 'happy-dom'
 import * as v from 'valibot'
 
+import { mediaUrl } from '@trpfrog.net/constants'
 import { createURL, validateUnknown } from '@trpfrog.net/utils'
 
 export type FetchedTweet = {
@@ -101,7 +102,7 @@ export async function fetchTweet(tweetUrl: string): Promise<FetchedTweet> {
 
   const rawTweet = document.querySelector('p')?.innerHTML ?? ''
   const images = countImages(rawTweet)
-  const imagePrefix = 'https://res.cloudinary.com/trpfrog'
+  const imagePrefix = mediaUrl('')
 
   return {
     id: content.url.split('/').pop() ?? '',

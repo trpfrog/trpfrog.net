@@ -4,9 +4,10 @@ import { validateUnknown } from '@trpfrog.net/utils'
 
 export const env = validateUnknown(
   v.object({
-    CLOUDINARY_CLOUD_NAME: v.pipe(v.string(), v.nonEmpty()),
-    CLOUDINARY_API_KEY: v.pipe(v.string(), v.nonEmpty()),
-    CLOUDINARY_API_SECRET: v.pipe(v.string(), v.nonEmpty()),
+    R2_ACCOUNT_ID: v.pipe(v.string(), v.nonEmpty()),
+    R2_ACCESS_KEY_ID: v.pipe(v.string(), v.nonEmpty()),
+    R2_SECRET_ACCESS_KEY: v.pipe(v.string(), v.nonEmpty()),
+    R2_BUCKET: v.optional(v.pipe(v.string(), v.nonEmpty()), 'trpfrog-media'),
     OPENAI_API_KEY: v.pipe(v.string(), v.nonEmpty()),
   }),
   // oxlint-disable-next-line node/no-process-env -- 検証済みの env を作るため、ここでだけ読む
