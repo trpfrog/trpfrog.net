@@ -1,14 +1,17 @@
 const MEDIA_ORIGIN = 'https://media.trpfrog.net'
+const mediaOriginPattern = /^https?:\/\/media\.trpfrog\.net(?=\/|$)/
+// data: や //example.com/a.png のようにスキームかホストを持つ
+const absoluteUrlPattern = /^([a-z][a-z\d+.-]*:|\/\/)/i
 
 /** URL や先頭のスラッシュ付きのパスを R2 のキーにする */
 export function toMediaKey(src: string) {
-  const [path = ''] = src.replace(MEDIA_ORIGIN, '').split('?')
+  const [path = ''] = src.replace(mediaOriginPattern, '').split('?')
   return path.replace(/^\/+/, '')
 }
 
 /** R2 のキーか media.trpfrog.net の URL なら true */
 export function isMediaSrc(src: string) {
-  return !/^https?:\/\//.test(src) || src.startsWith(`${MEDIA_ORIGIN}/`)
+  return mediaOriginPattern.test(src) || !absoluteUrlPattern.test(src)
 }
 
 export function mediaUrl(src: string) {

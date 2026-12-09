@@ -7,6 +7,7 @@ describe('toMediaKey', () => {
     ['blog/0123456789abcdef.jpg', 'blog/0123456789abcdef.jpg'],
     ['/blog/0123456789abcdef.jpg?w=10&h=20&th=abc', 'blog/0123456789abcdef.jpg'],
     ['https://media.trpfrog.net/stickers/1.png', 'stickers/1.png'],
+    ['http://media.trpfrog.net/stickers/1.png', 'stickers/1.png'],
   ])('%s のキーは %s', (src, key) => {
     expect(toMediaKey(src)).toBe(key)
   })
@@ -18,6 +19,9 @@ describe('isMediaSrc', () => {
     ['/blog/a.jpg?w=1', true],
     ['https://media.trpfrog.net/blog/a.jpg', true],
     ['https://res.cloudinary.com/trpfrog/image/upload/v1/blog/a.jpg', false],
+    ['https://media.trpfrog.net.example.com/a.jpg', false],
+    ['//example.com/a.jpg', false],
+    ['data:image/png;base64,AAAA', false],
   ])('%s は %s', (src, expected) => {
     expect(isMediaSrc(src)).toBe(expected)
   })
