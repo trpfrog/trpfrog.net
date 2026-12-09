@@ -49,6 +49,14 @@ describe('toPublishableImage', () => {
     })
   })
 
+  it('HEIC の色空間のプロファイルを引き継ぐ', async () => {
+    const heic = await readFile(new URL('./fixtures/64x48-display-p3.heic', import.meta.url))
+    const { icc } = await sharp(await toPublishableImage(heic)).metadata()
+    // ICC のプロファイル名は UTF-16BE で入っている
+    const name = Buffer.from('Display P3', 'utf16le').swap16()
+    expect(icc?.includes(name)).toBe(true)
+  })
+
   it('SVG はそのまま返す', async () => {
     const svg = Buffer.from(
       '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><rect width="10" height="10"/></svg>',

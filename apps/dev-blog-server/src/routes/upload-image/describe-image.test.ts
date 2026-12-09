@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vite-plus/test'
 
 import { describeImage, UnsupportedImageFormatError } from './describe-image'
 
-function createImage(width: number, height: number, format: 'png' | 'jpeg') {
+function createImage(width: number, height: number, format: 'png' | 'jpeg' | 'avif') {
   return sharp({
     create: { width, height, channels: 3, background: { r: 80, g: 160, b: 80 } },
   })
@@ -28,6 +28,14 @@ describe('describeImage', () => {
   it('JPEG の拡張子は jpg にする', async () => {
     const image = await describeImage(await createImage(10, 10, 'jpeg'))
     expect(image.key).toMatch(/\.jpg$/)
+  })
+
+  it('AVIF は avif として受け付ける', async () => {
+    const image = await describeImage(await createImage(10, 10, 'avif'))
+    expect(image).toMatchObject({
+      key: expect.stringMatching(/\.avif$/),
+      contentType: 'image/avif',
+    })
   })
 
   it('EXIF の向きを反映したサイズを返す', async () => {

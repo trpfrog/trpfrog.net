@@ -9,24 +9,38 @@ import sharp from 'sharp'
 const jpegQuality = 90
 const metadataNeededForDisplay = ['Orientation', 'ICC_Profile']
 
-/** sharp は出力にメタデータを書かないので撮影場所なども残らない */
-async function heicToJpeg(image: Uint8Array) {
-  const { width, height, data } = await decodeHeic({ buffer: image })
-  return sharp(data, { raw: { width, height, channels: 4 } })
-    .jpeg({ quality: jpegQuality })
-    .toBuffer()
-}
-
-async function stripMetadata(image: Uint8Array) {
+async function withTempDir<T>(fn: (dir: string) => Promise<T>) {
   const dir = await mkdtemp(path.join(tmpdir(), 'dev-blog-image-'))
   try {
-    const file = path.join(dir, 'image')
-    await writeFile(file, image)
-    await exiftool.deleteAllTags(file, { retain: metadataNeededForDisplay })
-    return await readFile(file)
+    return await fn(dir)
   } finally {
     await rm(dir, { recursive: true, force: true })
   }
+}
+
+/** sharp は出力にメタデータを書かないので撮影場所なども残らない */
+async function heicToJpeg(image: Uint8Array) {
+  const { width, height, data } = await decodeHeic({ buffer: image })
+  const jpeg = await sharp(data, { raw: { width, height, channels: 4 } })
+    .jpeg({ quality: jpegQuality })
+    .toBuffer()
+  // 画素は HEIC の色空間のままなので iPhone の Display P3 などのプロファイルを引き継ぐ
+  return withTempDir(async dir => {
+    const heicFile = path.join(dir, 'source.heic')
+    const jpegFile = path.join(dir, 'image.jpg')
+    await Promise.all([writeFile(heicFile, image), writeFile(jpegFile, jpeg)])
+    await exiftool.write(jpegFile, {}, { writeArgs: ['-tagsFromFile', heicFile, '-ICC_Profile'] })
+    return readFile(jpegFile)
+  })
+}
+
+async function stripMetadata(image: Uint8Array) {
+  return withTempDir(async dir => {
+    const file = path.join(dir, 'image')
+    await writeFile(file, image)
+    await exiftool.deleteAllTags(file, { retain: metadataNeededForDisplay })
+    return readFile(file)
+  })
 }
 
 /**

@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto'
 
-import sharp, { type Sharp } from 'sharp'
+import sharp, { type Metadata, type Sharp } from 'sharp'
 import { rgbaToThumbHash } from 'thumbhash'
 
 const formats = {
@@ -24,6 +24,11 @@ function isSupportedFormat(format: string | undefined): format is SupportedForma
   return format !== undefined && format in formats
 }
 
+// sharp は AVIF を AV1 で圧縮した HEIF として報告する
+function formatOf({ format, compression }: Metadata) {
+  return format === 'heif' && compression === 'av1' ? 'avif' : format
+}
+
 async function computeThumbHash(image: Sharp) {
   const { data, info } = await image
     .rotate()
@@ -38,12 +43,13 @@ async function computeThumbHash(image: Sharp) {
 export async function describeImage(image: Uint8Array) {
   const pipeline = sharp(image, { animated: false })
   const metadata = await pipeline.metadata()
-  if (!isSupportedFormat(metadata.format)) {
-    throw new UnsupportedImageFormatError(`${metadata.format ?? '不明な形式'} には対応していません`)
+  const format = formatOf(metadata)
+  if (!isSupportedFormat(format)) {
+    throw new UnsupportedImageFormatError(`${format ?? '不明な形式'} には対応していません`)
   }
 
   const hash = createHash('sha256').update(image).digest('hex').slice(0, contentHashLength)
-  const { extension, contentType } = formats[metadata.format]
+  const { extension, contentType } = formats[format]
   const { width, height } = metadata.autoOrient
 
   return {
