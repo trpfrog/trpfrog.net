@@ -1,7 +1,7 @@
 ---
 title: 60 分で作ったリバーシ
 image: 
-  path: works/reversi-tweets
+  path: works/reversi-tweets.png
   width: 641
   height: 787
 keywords:

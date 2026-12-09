@@ -12,3 +12,8 @@ export { buildBlogPost, InvalidPagePositionError } from './buildBlogPost.ts'
 export { preprocess } from './preprocess.ts'
 export { parseFrontMatter, stringifyFrontMatter } from './frontMatter.ts'
 export { getPostSlugFromPath, getPostsDirectory, resolvePostPath } from './paths.ts'
+export {
+  type ArticleImageSrc,
+  formatArticleImageSrc,
+  parseArticleImageSrc,
+} from './articleImageSrc.ts'

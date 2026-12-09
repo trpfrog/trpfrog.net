@@ -1,7 +1,7 @@
 ---
 title: PPO + ICM による MountainCar-v0 の強化学習
 image:
-  path: works/ppo-icm
+  path: works/ppo-icm.gif
   width: 550
   height: 360
 keywords:

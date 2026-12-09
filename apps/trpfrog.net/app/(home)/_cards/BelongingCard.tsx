@@ -1,11 +1,10 @@
 import { TopCard } from '@app/(home)/_components/TopCard'
 
-import { tv } from '@/lib/tailwind'
-import { replaceWithLighterImageFormat } from '@/lib/utils'
+import { mediaImageUrl } from '@trpfrog.net/constants'
 
-const src = replaceWithLighterImageFormat(
-  'https://res.cloudinary.com/trpfrog/image/upload/w_500/working-tsmami-half.webp',
-)
+import { tv } from '@/lib/tailwind'
+
+const src = mediaImageUrl('working-tsmami-half.jpg', { width: 500 })
 
 const styles = tv({
   slots: {

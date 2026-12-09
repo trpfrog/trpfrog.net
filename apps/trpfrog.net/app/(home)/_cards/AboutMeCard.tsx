@@ -2,13 +2,12 @@ import { cacheLife } from 'next/cache'
 
 import { TopCard } from '@app/(home)/_components/TopCard'
 
+import { mediaImageUrl } from '@trpfrog.net/constants'
+
 import { getCurrentAge } from '@/lib/date'
 import { tv } from '@/lib/tailwind'
-import { replaceWithLighterImageFormat } from '@/lib/utils'
 
-const image = replaceWithLighterImageFormat(
-  'https://res.cloudinary.com/trpfrog/image/upload/w_1000/blog/sugadaira-travel/42C94C5A-04C6-4DEC-9D41-2C87F87D79B7_1_105_c.jpg',
-)
+const image = mediaImageUrl('blog/c11bffe991204ac9.jpg', { width: 1000 })
 
 const styles = tv({
   slots: {

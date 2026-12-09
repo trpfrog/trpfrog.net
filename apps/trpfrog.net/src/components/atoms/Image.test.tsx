@@ -1,11 +1,31 @@
-import { act, render, screen } from '@testing-library/react'
+import { act, fireEvent, render, screen } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vite-plus/test'
 
 import { Image } from './Image'
 
-vi.mock('@/components/utils/CldImageWrapper', () => ({
-  CldImageWrapper: (props: { alt: string }) => <img alt={props.alt} />,
+vi.mock('@/components/utils/MediaImage', () => ({
+  MediaImage: ({ alt, style, onLoad }: React.ComponentProps<'img'>) => (
+    <img alt={alt} style={style} onLoad={onLoad} />
+  ),
 }))
+
+describe('Image placeholder', () => {
+  const thumbHash = 'sdgFFIKAeYaWh6eDZ3ZvTAloKQ'
+
+  it('ThumbHash を読み込みが終わるまで背景に敷く', () => {
+    render(<Image src="blog/a.jpg" alt="写真" width={1000} height={500} thumbHash={thumbHash} />)
+    const image = screen.getByAltText('写真')
+    expect(image.style.backgroundImage).toMatch(/^url\("?data:image\/png/)
+
+    fireEvent.load(image)
+    expect(image.style.backgroundImage).toBe('')
+  })
+
+  it('ThumbHash がなければ背景を敷かない', () => {
+    render(<Image src="blog/a.jpg" alt="写真" width={1000} height={500} />)
+    expect(screen.getByAltText('写真').style.backgroundImage).toBe('')
+  })
+})
 
 describe('Image spoiler', () => {
   it('has no spoiler button by default', () => {

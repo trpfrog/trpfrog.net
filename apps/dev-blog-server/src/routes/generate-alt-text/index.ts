@@ -2,6 +2,7 @@ import { sValidator } from '@hono/standard-validator'
 import { Hono } from 'hono'
 import * as v from 'valibot'
 
+import { toPublishableImage } from '../../lib/publishable-image'
 import { generateAltText } from './generator'
 
 export const route = new Hono().post(
@@ -10,7 +11,8 @@ export const route = new Hono().post(
   async c => {
     const { image } = c.req.valid('form')
     try {
-      const altText = await generateAltText(await image.arrayBuffer())
+      const body = await toPublishableImage(new Uint8Array(await image.arrayBuffer()))
+      const altText = await generateAltText(body)
       return c.json({ altText })
     } catch (error) {
       console.error(error)

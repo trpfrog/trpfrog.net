@@ -25,7 +25,7 @@ export default async function Index(context: PageProps<'/stickers/[id]'>) {
   return (
     <MainWrapper gridLayout>
       <Block>
-        <ImageViewer src={'stickers/' + id} alt={id + '番目のスタンプ画像'} />
+        <ImageViewer src={`stickers/${id}.png`} alt={id + '番目のスタンプ画像'} />
       </Block>
       <Block>
         <ImageNavigation
@@ -33,7 +33,7 @@ export default async function Index(context: PageProps<'/stickers/[id]'>) {
             .map(k => (idInt + k - 2 + NUMBER_OF_IMAGES) % NUMBER_OF_IMAGES)
             .map(k => ({
               key: k,
-              src: 'stickers/' + k,
+              src: `stickers/${k}.png`,
               alt: k + '番目のスタンプ画像',
             }))}
           nextHref={'/stickers/' + ((idInt + 1) % NUMBER_OF_IMAGES).toString()}

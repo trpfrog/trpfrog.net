@@ -5,7 +5,7 @@ updated: 2022-06-09
 held: 2020-12-28
 tags: 徒歩, 長編記事
 description: 楽しいね
-thumbnail: https://res.cloudinary.com/trpfrog/blog/enoshima-walk/20201229040920
+thumbnail: https://media.trpfrog.net/blog/cbeef4f590a14f91.png
 ---
 
 この記事は「[楽しい江ノ島観光](https://trpfrog.hateblo.jp/entry/enoshima-walk)」「[苦しい鎌倉徒歩会](https://trpfrog.hateblo.jp/entry/kamakura-walk)」を読み直してあんまりよくない文章とリンク切れのツイートをカットして頑張って繋ぎ合わせて一本にまとめたものです。**オタクもうツイート消すな**
@@ -80,15 +80,15 @@ description: 歩くときにぐるぐる回ったりとか、いきなりダッ�
 
 前日に18時間睡眠をキメた私は始発できゅ〜さんと江ノ島へ向かいました。到着は午前7時。まだうっすら暗い時間です。徒歩部の朝は早い。**集合は8時半なのに。** バカだろ
 
-![](/blog/enoshima-walk/20201229041515?w=1200&h=900 "到着する鬼")
+![](/blog/33646f08382a1cef.jpg?w=1200&h=900&th=4AcODYJGhHpvp3aJeqiImeeQkT8J "到着する鬼")
 
-![](/blog/enoshima-walk/20201229174007?w=1200&h=900 "くらげ〜(本物)")
+![](/blog/b5aa2ef198978407.jpg?w=1200&h=900&th=k0gGRYZw2rm0d2aImLRnfPOLHu_5 "くらげ〜(本物)")
 
 そういえばきゅ〜さんが「くらげは飼うのがとても楽」と言っていました。だから駅にいるのかな
 
  
 
-![](/blog/enoshima-walk/20201229041632?w=1200&h=900 "駅")
+![](/blog/edeb98d4d2398f81.jpg?w=1200&h=900&th=3tYJLYanZ3l_eYeLhrhHd0lglAM3 "駅")
 
 早く来ているのは僕たちだけではなく、ふみさんもその一人でした。
 
@@ -97,17 +97,17 @@ id: 1343319876996198401
 name: ふみ
 userid: fmnpt
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654510573/blog/enoshima-walk/EqRuTjQVQAA0upm.jpg
+image: https://media.trpfrog.net/blog/3e434122f4230ef9.jpg
 ```
 ということで**意味は分かりませんが**、合流……集合時間まで余裕があるのでお散歩をしました。
 
  
 
-![](/blog/enoshima-walk/20201229042024?w=1200&h=900 "反射する江ノ島")
+![](/blog/91812ff65d76b7d7.jpg?w=1200&h=900&th=pvcNBYCXiIh_eHiNdYeHgAWBWwHX "反射する江ノ島")
 
-![](/blog/enoshima-walk/20201229042059?w=1200&h=900 "を、撮影するオタク")
+![](/blog/0519c7a8db0e0a2a.jpg?w=1200&h=900&th=5fcRFYJ3iHiPh3eIiFd3h3aAaQeo "を、撮影するオタク")
 
-![](/blog/enoshima-walk/20201229042256?w=1200&h=900 "海に伸びてるやつの先まで行く")
+![](/blog/bbeecf0186b585a9.jpg?w=1200&h=900&th=JtcRFYJniHh_iHeFeHd3iXaAaQip "海に伸びてるやつの先まで行く")
 
 変な人とも遭遇しました。(羽田の記事を参照)
 
@@ -115,7 +115,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654510573/blog/enoshima
 id: 1343336271435862016
 date: 2020-12-28
 tweet: 食われています
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654510917/blog/enoshima-walk/EqR9NolUYAI8I79.jpg
+image: https://media.trpfrog.net/blog/d6d2941deeeb8459.jpg
 ```
 
 
@@ -128,7 +128,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654510917/blog/enoshima
 もともと運命さんが「**(普通に)** 江ノ島に行かないか？」と言って来たのに、バカの人……じゃなくて徒歩部((徒歩部って何？))が 「江ノ島に **(めちゃくちゃ歩きに)** 行くぞ！」と言い出したせいで全部巡る羽目になってしまいました。
 ですから、当然意味わからんチェックポイントもあります。**「なんか行き止まりになってるところ」とか**
 
-![](/blog/enoshima-walk/20201229042855?w=1200&h=649 "全18チェックポイント")
+![](/blog/2add2d917210e113.jpg?w=1200&h=649&th=s9YFHIQHeXaDeHqCe4wIc3BABw "全18チェックポイント")
 
 江ノ島、あまり見るところがなく……というのは**語弊がありまくり**ますが、**微妙に面白い**ところというのがあまり見つかりません。**全部面白観光地**なせいで「全部楽しみたいわんぱく観光客」みたいな徒歩計画になってしまうのも癪であります。逆張りオタクとして……**(？)** 
 
@@ -150,7 +150,7 @@ eno=passをご存知ですか？
 **それを1000円にまとめた**、**eno=pass**なるものが存在するのです！
 ということでまずそれを10人分買います。再発行はできないので注意しましょう。
 
-![](/blog/enoshima-walk/20201229053747?w=1200&h=900 "eno=pass")
+![](/blog/e478185b62e2c2cd.jpg?w=1200&h=900&th=4ucNFYKHiYh_iXeOd2ZohUiAlgSI "eno=pass")
 
 今回は行っていませんが、スパとか水族館とかもこれで割引になるらしいです。
 
@@ -170,17 +170,17 @@ name: デビルクロース
 color: royalblue
 userid: _devikuro
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654510998/blog/enoshima-walk/EqSDTceVQAAkUvZ.jpg
+image: https://media.trpfrog.net/blog/035e0753f7e06d1e.jpg
 ```
 
 
 ## 入島
 
-![](/blog/enoshima-walk/20201229173311?w=1200&h=900 "江ノ島の入り口")
+![](/blog/6d44e7618e1d080f.jpg?w=1200&h=900&th=5PcRHYJ5d3d6iIhvhneYd5aAZwl4 "江ノ島の入り口")
 
 江ノ島に入ります。にゅうとうって温泉に入るみたいですね。きゅ〜さんにこの話をしたらケーキの話を始めました。
 
-![](/blog/enoshima-walk/20201229173607?w=900&h=1200 "公衆電話")
+![](/blog/f3d1a8ec5429e4b7.jpg?w=900&h=1200&th=4egRFQSWiV-XWXiYd3dniI2GMK73 "公衆電話")
 
 公衆電話を見つけました。最近の**オタク・ウォーキング**のルールとして、公衆電話を見つけたら[あすなろママ](https://twitter.com/Asunarowasabi_U)に電話をしなくてはいけない……ではなくて連絡を取らないといけないのでTwitterで写真を送ります。微笑んでくれるといいですね。
 
@@ -191,7 +191,7 @@ id: 1343300931283140608
 date: 2020-12-27
 reply: @Asunarowasabi_U
 tweet: 📞
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654774635/blog/enoshima-walk/EqRdEhLUYAAECHP.jpg
+image: https://media.trpfrog.net/blog/55061a5b22df023d.jpg
 style: {"width": "300px"}
 ```
 
@@ -202,7 +202,7 @@ userid: kyu_099
 date: 2020-12-27
 reply: @Asunarowasabi_U
 tweet: &phone;
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654774644/blog/enoshima-walk/EqReD90VEAAYtW7.jpg
+image: https://media.trpfrog.net/blog/9af51bbecaa3023c.jpg
 style: {"width": "300px"}
 ```
 
@@ -212,7 +212,7 @@ name: きゅ〜
 userid: kyu_099
 date: 2020-12-27
 reply: @Asunarowasabi_U
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654774648/blog/enoshima-walk/EqSFXMYUcAIOCmD.jpg
+image: https://media.trpfrog.net/blog/1dd9673cf5a51707.jpg
 style: {"width": "300px"}
 ```
 
@@ -221,7 +221,7 @@ id: 1343345267483922432
 date: 2020-12-27
 reply: @Asunarowasabi_U
 tweet: 📞
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654774658/blog/enoshima-walk/EqSFZLbVoAACaXn.jpg
+image: https://media.trpfrog.net/blog/9f734dcf82bcb9f7.jpg
 style: {"width": "300px"}
 ```
 
@@ -240,12 +240,12 @@ userid: megane_sukore
 color: lightgray
 date: 2020-12-28
 tweet: 江ノ島に上陸しました❗❗
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654511079/blog/enoshima-walk/EqSHduZVoAAVx9e.jpg
+image: https://media.trpfrog.net/blog/32116aeb683d3244.jpg
 ```
 
 **これをあえて避けて**左に曲がり、横断歩道をわたり、しばらく進んで左に曲がると第一チェックポイント、**モース記念碑**が現れます。苔むしてたらモス記念碑だったな(爆笑)
 
-![](/blog/enoshima-walk/20201229170622?w=1200&h=900 "モース記念碑")
+![](/blog/de67f017c8fecc30.jpg?w=1200&h=900&th=YggSNYh4d4iJeYd_eHdndniAhgeI "モース記念碑")
 
 海洋生物の研究をしたエドワード・S・モースの功績を讃える記念碑、らしいです。江ノ島に実験所があったとか。**「ここにあったんじゃない？」みたいな碑** があったらしいのですが調査不足により巡り忘れてしまいました……。
 
@@ -258,8 +258,8 @@ tweet: しょぼいチェックポイント
 ```
 
 ```horizontal-images
-![](/blog/enoshima-walk/EqSH_ouVQAAEw9e?w=1536&h=2048)
-![](/blog/enoshima-walk/EqSH-fVVoAI5F-c?w=2048&h=1536)
+![](/blog/3665006136eae97d.jpg?w=1536&h=2048&th=mRgGFQIMekyYZreXeGllaNd7v6j1)
+![](/blog/be3e64b51ed489e0.jpg?w=2048&h=1536&th=WggKDYIgaIiGlIiWlplmV6812giW)
 撮影: fmnpt
 ```
 
@@ -269,7 +269,7 @@ tweet: しょぼいチェックポイント
 
 ### 弁財天と世界女性群像噴水池
 
-![](/blog/enoshima-walk/20201229171953?w=1200&h=900 "弁財天と世界女性群像噴水池")
+![](/blog/44cb7a8a47e75911.jpg?w=1200&h=900&th=5ecJHYJNd4ePh3lNmWZ2o7KANwmI "弁財天と世界女性群像噴水池")
 
 こちらはチェックポイントではありません。チェックポイントらしいといえばらしいのですが、なんとなく省きました。モース記念碑と近かったため……
 
@@ -289,7 +289,7 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 ### なんか行き止まりになってるところ (チェックポイント2/18)
 
-![](/blog/enoshima-walk/20201229174621?w=1200&h=900 "なんか行き止まりになってるところ")
+![](/blog/28f76bf35ccc516d.jpg?w=1200&h=900&th=5_cJDYJsd4mrh4c_hseUhUByBxOn "なんか行き止まりになってるところ")
 
 穴場休憩スペースという感じがします。ただ**バカのオタクが侵攻してくる可能性**((普通はない))があるのでデートにはお勧めはしません。
 
@@ -299,7 +299,7 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 ### 江ノ島ヨットハーバー (チェックポイント 3/18)
 
-![](/blog/enoshima-walk/20201229175005?w=1200&h=900 "江ノ島ヨットハーバー展望デッキ")
+![](/blog/66ac2a67c48a795e.jpg?w=1200&h=900&th=Z-cNDYJXinePWXd3lkiIaIZwYgk4 "江ノ島ヨットハーバー展望デッキ")
 
 建物を撮るのを忘れてしまいましたが、江ノ島ヨットハーバーの展望デッキです。こっちも穴場ではないでしょうか？というか**江ノ島の東側は普通来ない。**
 
@@ -313,7 +313,7 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 展望デッキからは海が見えます。あと江ノ島と、海が見えます。
 
-![](/blog/enoshima-walk/20201229175306?w=1200&h=900 "江ノ島とか崖とかが見える")
+![](/blog/80755304537f7b85.jpg?w=1200&h=900&th=ZecNFYKpiHd_hodqd0iJhneAdgh3 "江ノ島とか崖とかが見える")
 
 曇っているのであんまり良い景色には見えないけど、晴れてたら良い景色だと思います。分かりません。
 
@@ -325,11 +325,11 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 航空写真見てたら**ぐるぐるしてる公園**がありました。
 
-![](/blog/enoshima-walk/20201229180004?w=1002&h=874 "ぐるぐる (画像はGoogleマップ)")
+![](/blog/a7a67249b3e0323b.png?w=1002&h=874&th=JfgJFoJ_mYSilXiYiJemdoiHC6jEUE0 "ぐるぐる (画像はGoogleマップ)")
 
 ということで当然行きます。楽しそうですね！
 
-![](/blog/enoshima-walk/20201229180102?w=1200&h=900 "工事中")
+![](/blog/d9b8faf131668d6d.jpg?w=1200&h=900&th=o-cNHYRzh3h_h3eKhoZ5m4mAiQaZ "工事中")
 
 オリンピックか何かの**工事をしていて入れませんでした**……泣いちゃった。
 
@@ -343,7 +343,7 @@ id: 1343356703442550785
 name: めがすこ
 userid: megane_sukore
 tweet: 電通大⁉️
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696610063/blog/enoshima-walk/EqSPzAzUYAEIH0H.jpg
+image: https://media.trpfrog.net/blog/0cd8f43c5c1a4c68.jpg
 date: 2020-12-28
 ```
 
@@ -353,7 +353,7 @@ date: 2020-12-28
 
 ### 湘南港灯台 (チェックポイント5/18)
 
-![](/blog/enoshima-walk/20201229184332?w=1200&h=900 "湘南港灯台")
+![](/blog/af461038af9f51a2.jpg?w=1200&h=900&th=rOcNFYJ4eHePeIh0d3iHiXiAiQio "湘南港灯台")
 
 江ノ島の最東端、**湘南港灯台**です。結構灯台という感じ。これで僕は灯台にも東大((国立天文台にある東大生協))にも行ったことがある人間になりました。
 
@@ -365,7 +365,7 @@ date: 2020-12-28
 
 
 
-![](/blog/enoshima-walk/20201229184803?w=1200&h=900 "テトラちゃん")
+![](/blog/e82d36e3bf3172d9.jpg?w=1200&h=900&th=5_cJFYSKeIePd4hrh6h1h2ZwZQdn "テトラちゃん")
 
 ナフサくんと**テトラポッド**を見に行きました。テトラテトラしている。テトラポッドを見に行ったつもりだったのに何故か**謎の儀式が始まってしまいました。**
 
@@ -375,7 +375,7 @@ name: ふみ
 userid: fmnpt
 date: 2020-12-28
 tweet: これなんの儀式？
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654511538/blog/enoshima-walk/EqSRbbBUwAANQg6.jpg
+image: https://media.trpfrog.net/blog/a8ec4a2d874c2c29.jpg
 ```
 
 
@@ -397,7 +397,7 @@ userid: muse_daybreak
 date: 2020-12-28
 tweet: これは釣りしてる人達と灯台と電通大生
 color: linear-gradient(120deg, rgba(115,189,48,1) 0%, rgba(153,254,60,1) 49%, rgba(221,48,255,1) 50%, rgba(182,41,210,1) 100%)
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654511937/blog/enoshima-walk/EqSQlawUYAAgpx7.jpg
+image: https://media.trpfrog.net/blog/70939b6018637de6.jpg
 ```
 
 オタクがTwitterで無限に実況してるせいで簡単に合流できるのウケる
@@ -410,7 +410,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654511937/blog/enoshima
 ```twitter-archived
 id: 1343360643936694275
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/video/upload/v1696610676/blog/enoshima-walk/ashitsubo-240p.mp4
+image: https://media.trpfrog.net/blog/d633c757d5ae0bf1.mp4
 ```
 
 
@@ -418,13 +418,13 @@ image: https://res.cloudinary.com/trpfrog/video/upload/v1696610676/blog/enoshima
 id: 1343360747024207873
 date: 2020-12-28
 tweet: オタク足つぼ行列嫌すぎる
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512038/blog/enoshima-walk/EqSTegDU0AEsmV9.jpg
+image: https://media.trpfrog.net/blog/dd5c2e8f2fe194f7.jpg
 ```
 ところで雨降りませんね！？予報だと結構ざーざーしそうだったのですが。良いことだ……
 
 ### なんか立入禁止のところ (チェックポイント 6/18)
 
-![](/blog/enoshima-walk/20201229185725?w=1200&h=900 "立入危険、だった")
+![](/blog/b6c15a5277a954f5.jpg?w=1200&h=900&th=pBgGFYKOWpj6W3V9OYhqZDBSCDSX "立入危険、だった")
 
 なんか立入**禁止**、だった気がするのですが立入禁止ではありませんでした。あれー？
 
@@ -436,7 +436,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512038/blog/enoshima
 
 この先は磯場で釣り人がたくさんいました。釣具は持っていませんが、オタクも突進します。**楽しそうなので。**
 
-![](/blog/enoshima-walk/20201229185919?w=1200&h=900 "磯場")
+![](/blog/54b0178ab6551f7f.jpg?w=1200&h=900&th=5PcNLYZneGiPiIhqaIiXhnaQZwhp "磯場")
 
 濡れているところは結構ぬめっているので避けて歩く必要があります。誰かコケそうだなって思ったけど誰もコケてなかった、と思います。**残念〜**
 
@@ -448,7 +448,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512038/blog/enoshima
 id: 1343363834359123969
 date: 2020-12-28
 tweet: 🦀
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512075/blog/enoshima-walk/EqSWSO-UwAAIMFx.jpg
+image: https://media.trpfrog.net/blog/07dc88478b1ac118.jpg
 ```
 
 
@@ -456,7 +456,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512075/blog/enoshima
 
 この近くの立入危険エリアでは岩が**イワイワ**していました。
 
-![](/blog/enoshima-walk/20201229191226?w=1200&h=900 "立入危険！")
+![](/blog/787d2e233eb1fe0e.jpg?w=1200&h=900&th=3_cFBYBkime0eWp3dfZ4lR-Q-SWJ "立入危険！")
 
 あの看板も危険を覚悟で設置しに行ったのでしょうか。
 
@@ -466,7 +466,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512075/blog/enoshima
 
 ### 聖天島公園 (チェックポイント 7/18)
 
-![](/blog/enoshima-walk/20201229191714?w=1200&h=900 "聖天島公園")
+![](/blog/4d122837db2e996e.jpg?w=1200&h=900&th=JfgJLYgwmmdsdneuaNeLpHiQhwdp "聖天島公園")
 
 たぶん唯一の公園です。観光地にある割には普通に公園公園していました。いや、観光地に公園がないわけではないんだけどこう、狭いエリアにもあるんだなあ、と。
 
@@ -475,7 +475,7 @@ id: 1343365979636518912
 userid: fmnpt
 name: ふみ
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/video/upload/v1696611099/blog/enoshima-walk/suberidai.mp4
+image: https://media.trpfrog.net/blog/24def0e81ac0ffb7.mp4
 ```
 
 
@@ -486,7 +486,7 @@ image: https://res.cloudinary.com/trpfrog/video/upload/v1696611099/blog/enoshima
 
 ### さざえ島 (チェックポイント 8/18)
 
-![](/blog/enoshima-walk/20201229193646?w=1200&h=900 "さざえ島")
+![](/blog/19377c3c2d20e7e7.jpg?w=1200&h=900&th=p-cRJYZ6d3h_iIh2h2eIiGiAiQaY "さざえ島")
 
 ヨットハーバーの奥に進むと行けるのですが、さっき行き忘れていたのでここで回収します。
 
@@ -496,23 +496,23 @@ name: るぴしあ
 userid: lupicure20
 date: 2020-12-28
 tweet: フォトスポットあった
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513241/blog/enoshima-walk/EqScyxdUUAArbzw.jpg
+image: https://media.trpfrog.net/blog/b4c21ce11f32b480.jpg
 ```
 
 
 ```twitter-archived
 id: 1343371699308228610
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512117/blog/enoshima-walk/EqSdbyQUwAIyVRa.jpg
+image: https://media.trpfrog.net/blog/150590e527e93df2.jpg
 ```
 
-![](/blog/enoshima-walk/20201229193715?w=900&h=1200 "オリンピックの聖火台")
+![](/blog/359820522e6dc539.jpg?w=900&h=1200&th=JvgNHQR4eI-I14dXZ4OniHdwdAdn "オリンピックの聖火台")
 
-![](/blog/enoshima-walk/20201229193725?w=1200&h=900)
+![](/blog/26745a583b4fba27.jpg?w=1200&h=900&th=pOcVJYZ4d3d_d4iGiGh4d3aAaQeY)
 
-![](/blog/enoshima-walk/20201229193736?w=1200&h=900 "さざえ島までの景色")
+![](/blog/59c98c757c92288c.jpg?w=1200&h=900&th=YvgNFYSPaHipdohrdXl3h3FgWQi4 "さざえ島までの景色")
 
-![](/blog/enoshima-walk/20201229194123?w=1200&h=900 "磯遊び？ができるスペース？磯遊べなかったけども")
+![](/blog/3157bb821a265086.jpg?w=1200&h=900&th=4PcNDYJHd4h8d3h8efiIe5RwUgcH "磯遊び？ができるスペース？磯遊べなかったけども")
 
 
 
@@ -528,7 +528,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512117/blog/enoshima
 
 そういう声も聞こえましたが、これから<b>ご飯食べずにチェックポイント回るぞ！</b>とか言い出すバカは出てくると思うし、そもそもお昼時間帯でこんな大人数受け付けてくれる店があるとは思えません。ここは食べに行くところでしょう！**行くぞ！**
 
-![](/blog/enoshima-walk/20201229195622?w=1200&h=900 "テラス席！")
+![](/blog/80ed092165c250fe.jpg?w=1200&h=900&th=5fcJFYSHeZmMd6h_d6iWd7eCgApI "テラス席！")
 
 というわけでテラス席につきました。**こんなとこに来てまでツイッターすんな**
 
@@ -545,7 +545,7 @@ tweet: オタクテラス席占領❗️
 
 僕は無難に**生しらす丼**(たしか税込1265円くらい？)を注文しました。
 
-![](/blog/enoshima-walk/20201229200153?w=1200&h=900 "生しらす丼")
+![](/blog/eaee2a5918be3815.jpg?w=1200&h=900&th=GQgGDYCSmZafZne3W8qZbGOZAJhc "生しらす丼")
 
 過去2, 3回江ノ島には来ているんだけども、生しらす丼は初めて食べた来た気がします。**つるつるしてて良いですね！** おいしかったです！
 
@@ -557,7 +557,7 @@ name: きゅ〜
 userid: kyu_099
 date: 2020-12-28
 tweet: しらす丼です
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512344/blog/enoshima-walk/EqSkpQ2U8AAVW3k.jpg
+image: https://media.trpfrog.net/blog/7192fb3c7e8e59c7.jpg
 ```
 
 ```twitter-archived
@@ -567,7 +567,7 @@ color: darkblue
 userid: ya_to_UEC_
 date: 2020-12-28
 tweet: 早めのおひる！
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512389/blog/enoshima-walk/EqSk_kiU8AEkfzQ.jpg
+image: https://media.trpfrog.net/blog/ebb152b56786cc61.jpg
 ```
 
 ```twitter-archived
@@ -576,7 +576,7 @@ color: royalblue
 name: デビルクロース
 userid: _devikuro
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512358/blog/enoshima-walk/EqSphfIVEAAveZA.jpg
+image: https://media.trpfrog.net/blog/5e21bd2ffad0bbef.jpg
 ```
 
 ```twitter-archived
@@ -585,7 +585,7 @@ name: ふみ
 userid: fmnpt
 date: 2020-12-28
 tweet: よくこれで飯食えるな
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512373/blog/enoshima-walk/EqSnPYHUcAAzkZP.jpg
+image: https://media.trpfrog.net/blog/b17eaa918e80eb09.jpg
 ```
 
 景色も良いし、味も良い。うふふ。
@@ -663,7 +663,7 @@ userid: megane_sukore
 color: lightgray
 date: 2020-12-28
 tweet: え
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512655/blog/enoshima-walk/EqSvnS5U0AEw8mu.jpg
+image: https://media.trpfrog.net/blog/a2ab9d50745d06a5.jpg
 ```
 
 ```centering
@@ -677,7 +677,7 @@ userid: megane_sukore
 date: 2020-12-28
 color: lightgray
 tweet: ❗❗❗❗❗
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512744/blog/enoshima-walk/EqSzKLNUcAA8Mxy.jpg
+image: https://media.trpfrog.net/blog/ecada00012de37ad.jpg
 ```
 
 ```centering
@@ -693,7 +693,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512744/blog/enoshima
 id: 1343395469490147328
 date: 2020-12-28
 tweet: 徒歩会終了した
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512790/blog/enoshima-walk/EqSzDNVVgAElncu.jpg
+image: https://media.trpfrog.net/blog/148391941ed52249.jpg
 ```
 
 ```twitter-archived
@@ -707,7 +707,7 @@ tweet: エスカー勢全員ツイッターしてないか？おかしいよ
 
 ### 江島神社 (チェックポイント 9/18)
 
-![](/blog/enoshima-walk/20201229203809?w=1200&h=900 "江島神社")
+![](/blog/960b66aad59cd148.jpg?w=1200&h=900&th=n-cRHYSIdnivd4eniFeId06Q_BPp "江島神社")
 
 
 100分ぶりぐらいのチェックポイントです。神社の紋章が三角形三つだからか、後ろに並んでた小学生が「トライフォースだ！」と嬉しそうでした。**大学生も嬉しそうです。**
@@ -719,7 +719,7 @@ userid: betyogohangaH
 color: gray
 date: 2020-12-28
 tweet: ゼルダの伝説です
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512906/blog/enoshima-walk/EqS0EC8U8AAcsqU.jpg
+image: https://media.trpfrog.net/blog/637e5376f4c7d660.jpg
 ```
 
 
@@ -727,13 +727,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512906/blog/enoshima
 id: 1343396425757954048
 date: 2020-12-28
 tweet: 感染症対策だ
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512841/blog/enoshima-walk/EqSz6zoVgAIzVQ0.jpg
+image: https://media.trpfrog.net/blog/5f2bb0654b3e67cf.jpg
 ```
 
 手を清めるところが567対策されていました。にしても水がちょろちょろすぎる、端っこ何も流れてなかった。
 
 
-![](/blog/enoshima-walk/20201229204337?w=1200&h=900 "上から見た景色")
+![](/blog/8f9528b6a95f1e2b.jpg?w=1200&h=900&th=VQgKDYAIx2h2iId3mXeId_eTqeP8 "上から見た景色")
 
 **縁結びの絵馬**が吊るされてて、それを見てまわってキャッキャしてるオタクがいっぱいいました。**恥ずかしいからやめてくれ……** 
 
@@ -741,13 +741,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512841/blog/enoshima
 
 ### 児玉神社 (チェックポイント 10/18)
 
-![](/blog/enoshima-walk/20201229204628?w=1200&h=900 "児玉神社")
+![](/blog/7b0f9915856b4608.jpg?w=1200&h=900&th=mAgKFYIHuGdshnh8driIhsiQ8xmJ "児玉神社")
 
 下に降りていくと**児玉神社**に行けます。看板の解説によると神楽殿が建て直しされるらしく、今だけ本殿を覗くことができるみたいです。レア。
 
 **激穴場スポット**なのか、本当に人が誰もいませんでした。確かに誰も行かなそうなひっそりした感じの所に道がありました。**こういう微おもしろスポットが見つかるとアツいんですよ！！！！！！！！！！(大声)(失礼)**
 
-![](/blog/enoshima-walk/20201229205024?w=1200&h=900 "神社へと向かう道")
+![](/blog/87d4cbb84a492654.jpg?w=1200&h=900&th=FzkGFYhRqXXAbHildnlneJ-4BUwZ "神社へと向かう道")
 
 神社へと向かう道がなんか隠れた感じの、崖沿いの細い道で良かったです。こういう雰囲気好き！
 
@@ -757,11 +757,11 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512841/blog/enoshima
 
 ### 展望台広場ウッドデッキ (チェックポイント 11/18)
 
-![](/blog/enoshima-walk/20201229210110?w=1200&h=900 "ウッドデッキ")
+![](/blog/d09db6324f7dd6ec.jpg?w=1200&h=900&th=IfgJHYRVeIhfiIl-d2aKiHpQUgVG "ウッドデッキ")
 
 ウッドなデッキに来ました。
 
-![](/blog/enoshima-walk/20201229211327?w=1200&h=900 "ウッドデッキからの眺め")
+![](/blog/5eb84d34b69a3008.jpg?w=1200&h=900&th=Y9cVLYh2d4h_iIh0iHh3d4ZQVghU "ウッドデッキからの眺め")
 
 右側も撮れ！
 
@@ -771,17 +771,17 @@ name: るぴしあ
 userid: lupicure20
 date: 2020-12-28
 tweet: これはナフサを食べるゴジラ
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513085/blog/enoshima-walk/EqS7Xx5UUAAb95m.jpg
+image: https://media.trpfrog.net/blog/5f52cd3a8fdfadc6.jpg
 ```
 
 
 ### 江ノ島展望台(名称不明) (チェックポイント 12/18)
 
-![](/blog/enoshima-walk/20201229211846?w=1200&h=900 "Enoshima Aussichtsplatform")
+![](/blog/cf95385f6b7d5d1f.jpg?w=1200&h=900&th=4_cRHYZ2eHifeHiXeDiHeJiApwiG "Enoshima Aussichtsplatform")
 
 Googleマップには「**Enoshima Aussichtsplatform**」と書いてあったので直訳したチェックポイントですが、正式名称は謎。まさかEnoshima Aussichtsplatformが正式名称とは思えないしな……。展望台と聞いてパッとAussichtsplatformが思い浮かぶ人もそう多くはないと思うし、Aussichtsplatformと聞いて展望台が浮かぶ人もそんなにいないと思います。僕はAussichtsplatformを見てGoogle翻訳にかけてしまいました。ダメ学生でごめんなAussichtsplatform。読み方わからないけど
 
-![](/blog/enoshima-walk/20201229212402?w=1200&h=900 "富士山")
+![](/blog/695aba023680228d.jpg?w=1200&h=900&th=45URPYqYiIh-d3eAiLiHdomAmAiI "富士山")
 
 富士山がよく見えました。すごいぞ、Enoshima Aussichtsplatform
  
@@ -796,16 +796,16 @@ name: ふみ
 userid: fmnpt
 date: 2020-12-28
 tweet: #CHOFUMELTDOWN
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654512955/blog/enoshima-walk/EqS-1PYUYAAcgzo.jpg
+image: https://media.trpfrog.net/blog/b3838d47b80c51c7.jpg
 ```
 
 めちゃくちゃ寝ている男女がいました。(画像はイメージです)
 
 **そんな寝ることある？** と思いましたが、調布から江ノ島まで歩いていく会をしていた可能性を話したらみんな納得していました。**納得するな**
 
-![](/blog/enoshima-walk/20201229220254?w=1200&h=900 "自撮りできるスタンドがあったので撮った")
+![](/blog/6de592559650423c.jpg?w=1200&h=900&th=J8cNPYqjZ4hveIdzh3mHiZZQRwh1 "自撮りできるスタンドがあったので撮った")
 
-![](/blog/enoshima-walk/20201229221152?w=1200&h=900 "こんな感じの道がある、おもしろい")
+![](/blog/d457a4aee3c2c318.jpg?w=1200&h=900&th=1wgKDYIFymaEinR3d5d2iOh_fAdn "こんな感じの道がある、おもしろい")
 
 ここ自体は植物園？花がいっぱい咲いてるところ？とかそんな感じのお庭((お庭の鬼の部分))です。奥まで進むと次のチェックポイント、シーキャンドルにたどり着きます。
 
@@ -813,13 +813,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654512955/blog/enoshima
 
 ### 江ノ島シーキャンドル (展望灯台) (チェックポイント 13/18)
 
-![](/blog/enoshima-walk/20201229221459?w=900&h=1200 "シーキャンドル")
+![](/blog/9d883cba27c8a0c4.jpg?w=900&h=1200&th=4NYFJQj8KK2JJ1bodoln1x6gzzP5 "シーキャンドル")
 
 海のろうそく、**シーキャンドル**です。**螺旋階段**が魅力的です。しかし上りはエレベーター強制らしく、泣いてしまいました。今度**東京タワーを階段使って上りましょう！** 皆さん
 
 
 
-![](/blog/enoshima-walk/20201229221933?w=1200&h=900 "海が二色！")
+![](/blog/af904af2cffaa9fd.jpg?w=1200&h=900&th=ocYNNYiKd4efd4eBiKiJeG-k-FaK "海が二色！")
 
 ```twitter-archived
 id: 1343413393621807104
@@ -832,7 +832,7 @@ tweet: みんな２つの海の色の写真あげてるかど最初に見つけ�
 
  
 
-![](/blog/enoshima-walk/20201229222127?w=1200&h=472 "パノラマ")
+![](/blog/7d0102f2159d6f1d.jpg?w=1200&h=472&th=IKYNK4aGmIifiBiH25DGD1o "パノラマ")
 
 ```twitter-archived
 id: 1343413149895065600
@@ -840,15 +840,15 @@ name: 🍁
 userid: kyu_099
 date: 2020-12-28
 tweet: てっぺん
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696611192/blog/enoshima-walk/EqTDIwCUUAI422w.jpg
-image2: https://res.cloudinary.com/trpfrog/image/upload/v1696611193/blog/enoshima-walk/EqTDIv_UUAMOXQt.jpg
+image: https://media.trpfrog.net/blog/afa5d7fd19647350.jpg
+image2: https://media.trpfrog.net/blog/7625cc791089359e.jpg
 ```
 
 ```twitter-archived
 id: 1343413328996024320
 date: 2020-12-28
 tweet: 一般通過仮面
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513441/blog/enoshima-walk/EqTDTHjVQAIYzZZ.jpg
+image: https://media.trpfrog.net/blog/01d0a78388e1d1ce.jpg
 ```
 
 ```centering
@@ -860,7 +860,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513441/blog/enoshima
 id: 1343414046939172865
 date: 2020-12-28
 tweet: &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;🚣
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513414/blog/enoshima-walk/EqTD8tnVEAAteoF.jpg
+image: https://media.trpfrog.net/blog/4e88bf5353e1bf56.jpg
 ```
 
 ```twitter-archived
@@ -870,12 +870,12 @@ userid: lupicure20
 date: 2020-12-28
 reply: @TrpFrog
 tweet: 美味しくいただきました
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513541/blog/enoshima-walk/EqTEPnkU8AEWjLw.jpg
+image: https://media.trpfrog.net/blog/7351027a96d266fc.jpg
 ```
 
 帰りは当然階段を使います。
 
-![](/blog/enoshima-walk/20201229222436?w=1200&h=900 "下り階段")
+![](/blog/46652c1b72d756cd.jpg?w=1200&h=900&th=3-cJFYSWZnmPlnmdiJeXaVUwNQd0 "下り階段")
 
 下の売店ではお土産を売っています。
 
@@ -883,7 +883,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513541/blog/enoshima
 id: 1343420355973529600
 date: 2020-12-28
 tweet: シャツ
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513512/blog/enoshima-walk/EqTJr0TVoAEmj6R.jpg
+image: https://media.trpfrog.net/blog/eae0de22cfd90cb2.jpg
 ```
 
 
@@ -903,7 +903,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513512/blog/enoshima
 
 ### 山ふたつ
 
-![](/blog/enoshima-walk/20201229223943?w=1024&h=768 "山ふたつ")
+![](/blog/3cabe56b42c6693e.jpg?w=1024&h=768&th=X9cRHYQIh4h9eHZ6eod3d6hxjzr3 "山ふたつ")
 
 山が二つあるところです。
 
@@ -917,7 +917,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513512/blog/enoshima
 id: 1343425692348780544
 date: 2020-12-28
 tweet: 龍恋の鐘
-image: https://res.cloudinary.com/trpfrog/video/upload/v1696611291/blog/enoshima-walk/1343425638091264000.mp4
+image: https://media.trpfrog.net/blog/7bcd1f32fdd2319c.mp4
 ```
 
 
@@ -930,7 +930,7 @@ image: https://res.cloudinary.com/trpfrog/video/upload/v1696611291/blog/enoshima
 
 ### 稚児ヶ淵 (チェックポイント 15/18)
 
-![](/blog/enoshima-walk/20201229231158?w=1200&h=900 "稚児ヶ淵")
+![](/blog/c183ac4f91b794e1.jpg?w=1200&h=900&th=YtcNHYRph3ifeIeTd4iIeD-i-TSq "稚児ヶ淵")
 
 ここは磯場です。しかし**整備されすぎていて**さっきの磯場で遊んだオタクの皆さんは不満を垂れていました。**なんでだよ**
 
@@ -941,14 +941,14 @@ id: 1343429546364682240
 name: るぴしあ
 userid: lupicure20
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513710/blog/enoshima-walk/EqTSBYjUUAAxjA8.jpg
+image: https://media.trpfrog.net/blog/462c0c29d5c48098.jpg
 ```
 
  
 
 ### べんてん丸乗り場 (チェックポイント 16/18)
 
-![](/blog/enoshima-walk/20201229231537?w=1200&h=900 "べんてん丸乗り場")
+![](/blog/0bae2aea0541b048.jpg?w=1200&h=900&th=4NYFTYoaSFuNyIZQK1mjmJZwZgl3 "べんてん丸乗り場")
 
 別に乗るわけではないですが、べんてん丸乗り場まで来ました。
 今回の目標が**江ノ島の行ける場所だいたい全部行く**((そのつもりだけど結構網羅できてなそう))、
@@ -960,21 +960,21 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513710/blog/enoshima
 
 ### 江ノ島岩屋 (チェックポイント 17/18)
 
-![](/blog/enoshima-walk/20201229232019?w=1200&h=900)
+![](/blog/231093b139a2fb68.jpg?w=1200&h=900&th=lBgKJYQFmWfDaHhoeHZ4iMiweQ2b)
 
 
-![](/blog/enoshima-walk/20201229232040?w=1200&h=900 "江ノ島岩屋")
+![](/blog/752384298aecac3b.jpg?w=1200&h=900&th=SAgGDYAKpImKdodxm4ZndymLUL9X "江ノ島岩屋")
 
 **岩屋！** 洞窟みたいなやつです。洞窟なのかな？穴の一番奥まで辿ると富士山の地下の洞窟にまでつながるらしいです。行きてえ〜〜〜(行けない)
 
-![](/blog/enoshima-walk/20201229232558?w=1200&h=900 "岩屋から見た海")
+![](/blog/bc45c7f85150a4e9.jpg?w=1200&h=900&th=0AcODYIJqIZ2h3hzi2aYh_l2p0-H "岩屋から見た海")
 
 
-![](/blog/enoshima-walk/20201229232402?w=900&h=1200 "岩屋・イルミネーション")
+![](/blog/f6ebefa03b99db30.jpg?w=900&h=1200&th=EkoKFQJUVJB3l4iIh6WXZgSgTATZ "岩屋・イルミネーション")
 
 イルミネーションされた岩屋がありました。イルミネーテッド岩屋、岩屋ネーション。
 
-![](/blog/enoshima-walk/20201229232929?w=900&h=1200 "ナフサくんがめちゃくちゃ「エロい……！」って言ってた龍、たぶん言ってた")
+![](/blog/70e1bba7ff80c6fb.jpg?w=900&h=1200&th=E-YGJQiEep59B6inVpSXdn9IjPgn "ナフサくんがめちゃくちゃ「エロい……！」って言ってた龍、たぶん言ってた")
 
 ### オタク・インターバル
 
@@ -988,27 +988,27 @@ color: gray
 date: 2020-12-28
 reply: @lupicure20
 tweet: 親をも喰らう子どもです
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513770/blog/enoshima-walk/EqTZe8BUYAECHv5.jpg
+image: https://media.trpfrog.net/blog/66cb4d8e8698313a.jpg
 ```
 
 
 
-![](/blog/enoshima-walk/20201229233241?w=1200&h=900 "ヤギとか住んでそう")
+![](/blog/6ee7688cd314ce9b.jpg?w=1200&h=900&th=H_gFVYogQ4jVqnmteoeXeJaAZAlI "ヤギとか住んでそう")
 
 **寝不足オタクがだいぶ厳しそう**にしていました。あとチェックポイント1つだから頑張って！僕は死にかけのiPhoneをこの隙に充電します。
 
 ### 西浦漁港 (チェックポイント 18/18)
 
-![](/blog/enoshima-walk/20201229233543?w=1200&h=487 "西浦漁港")
+![](/blog/97d224f0e6f12eda.jpg?w=1200&h=487&th=oucJE4IWx3kMg1l6PvTiIi8 "西浦漁港")
 
 漁港です。細い道を伝わないといけない場所なのであまり人がいません。もう1組ぐらい学生グループがいたくらいでした。そういうところです。雰囲気が良いのでデートにおすすめ！**オタクが突撃します！**
 
-![](/blog/enoshima-walk/20201229233824?w=900&h=1200 "漁港への道")
+![](/blog/ee6ca42fe11ae3c4.jpg?w=900&h=1200&th=IggKFQIpjYqF-ZjWmouJd-828x1i "漁港への道")
 
 
 奥の出っ張ってるところには歩いて行けるのでちゃんと行きます。
 
-![](/blog/enoshima-walk/20201229233953?w=1200&h=303 "出っ張りからの景色")
+![](/blog/20d048c6ca1f32ce.png?w=1200&h=303&th=3NYRGoRXV2V_dmenvKDQChs "出っ張りからの景色")
 
 **オタク、来い！** と構えていたのですが、来たのはkissyくんだけでした。**オタク疲れてる？** あと、ふみさんからの「早く戻ってこーい」という電話をガン無視(気づかなかった)したので怒られました。**ガハハ**
 
@@ -1019,7 +1019,7 @@ userid: betyogohangaH
 color: gray
 date: 2020-12-28
 tweet: 最強の2人です
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654513867/blog/enoshima-walk/EqThkO7VgAM0Fct.jpg
+image: https://media.trpfrog.net/blog/d95bd1522dbab3e0.jpg
 ```
 
 ```centering
@@ -1036,13 +1036,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513867/blog/enoshima
 
 楽しかったですね！ということで、楽しく入り口の通りのお店でいろいろ買って食べます。アイスクリームのリベンジとか僕はしました。
 
-![](/blog/enoshima-walk/20201229234652?w=900&h=1200 "しらすアイス")
+![](/blog/a0ae0797f0f09881.jpg?w=900&h=1200&th=J_gJDQL4eYKIaEcHh4I4OMCXKo75 "しらすアイス")
 
 しらす入りミルクアイスを食べました。**しらすが入っているなあ**。しらすアイスは普通に美味しいです。しらす風味はあまりしないです。しらすが入ってるだけ。おすすめです！
 
  
 
-![](/blog/enoshima-walk/20201229235320?w=1200&h=900 "しらすコロッケ")
+![](/blog/47b0e94fecddbc9e.jpg?w=1200&h=900&th=ZBgGDYKyeYegg4ukRi2HYRPnEGEO "しらすコロッケ")
 
 こちらはしらすコロッケ。しらすが入ったコロッケです。**しらすが入っているなあ**。いや、それだけではなかった、イモ部分が結構もちもちしていました。いももちと一緒に売ってたからかな？(？) おすすめです！(雑な締め)
 
@@ -1066,7 +1066,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513867/blog/enoshima
 
 ## 第二部 鎌倉観光会
 
-![](/blog/enoshima-walk/20201230073210?w=995&h=789)
+![](/blog/9a65d1a9c865035e.png?w=995&h=789&th=UAgKHoR5WXYIiLioiWlIKHaKgq8AxQo)
 
 
 <div style="text-align: center">
@@ -1087,7 +1087,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654513867/blog/enoshima
 
 ### いざ鎌倉
 
-![](/blog/enoshima-walk/20201230034431?w=1200&h=900 "第二部開始！")
+![](/blog/995d7b64c354a154.jpg?w=1200&h=900&th=nxgODYJId4aAh3d2iJh4eLh1jzn4 "第二部開始！")
 
 ということで始まりました。現時点で総歩行距離はだいたい15km。 しょぼい〜！徒歩部にとっては15kmなぞ、
 **電通大から国立天文台まで行って府中の丸亀製麺に行くぐらいの距離**なのです。**伝わらない例えやめろ**
@@ -1117,7 +1117,7 @@ date: 2020-12-28
 tweet: <b>死の行軍が始まってしまいました</b>
 ```
 
-![](/blog/enoshima-walk/20201229044910?w=1200&h=900 "一旦江ノ島を離れます")
+![](/blog/2a64dce85ad26934.jpg?w=1200&h=900&th=3AcSJYSHd4hvh3hyiGiJeZVxMAoI "一旦江ノ島を離れます")
 
 **<span style="font-size:1.5em">楽しいね！！！！！</span>**
 
@@ -1131,7 +1131,7 @@ tweet: <b>死の行軍が始まってしまいました</b>
 
 そんなことを思いつつ、中間地点の**稲村ヶ崎**を目指します。((最初はみんな最終を稲村ヶ崎にしよう！とか言ってた、弱気すぎるだろ))
 
-![](/blog/enoshima-walk/20201230033626?w=1200&h=671 "稲村ヶ崎までの道のり")
+![](/blog/20b0ea0e7b518962.png?w=1200&h=671&th=NucFLISGh4aPh4eGiHaHj3X3SA "稲村ヶ崎までの道のり")
 
 ### 1km地点 鎌倉市
 
@@ -1141,7 +1141,7 @@ name: きゅ〜
 userid: kyu_099
 date: 2020-12-28
 tweet: 鎌倉
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654514742/blog/enoshima-walk/EqTt2raU8AEHY5_.jpg
+image: https://media.trpfrog.net/blog/dc6a7a6aab70fadc.jpg
 ```
 
 
@@ -1151,18 +1151,18 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1654514742/blog/enoshima
 
 ### 2km地点 鎌倉高校前
 
-![](/blog/enoshima-walk/20201230035535?w=962&h=1200 "江ノ電")
+![](/blog/b609234408741f3d.jpg?w=962&h=1200&th=3fcJHgTFh_lkd4lVh4iFeWVov6P0Czo "江ノ電")
 
 江ノ電の線路と歩道がセットになっているところです。つまりめっちゃ真横を江ノ電が走ります。
 そういえば3年前写真部((僕が1年生のときはまともに活動してたけど、2年になってわしの代になってから全てが破壊された。主に僕のせい、たぶん))のときも同じところに来た気がします。
 
  
 
-![](/blog/enoshima-walk/20201230040006?w=1200&h=900 "フォントがかわいい")
+![](/blog/84998488b199018f.jpg?w=1200&h=900&th=5tYFJYTzV4ehiXd2hMpYhWeAigWp "フォントがかわいい")
 
 ### 3km地点
 
-![](/blog/enoshima-walk/20201230040252?w=1200&h=900 "火を吹く店")
+![](/blog/276868f2a48a008d.jpg?w=1200&h=900&th=yvcFFYJGl3eZiIhweZaHikdweQOY "火を吹く店")
 
 火を噴く店がありました。ファイヤー！ファイヤーエンブレム。死ぬほどどうでもいいんだけど、なんか珍しくてみんな写真を撮っています。常識人チームは「撮るほどか？」みたいに言っています。**お前らにこの気持ちはわからないぜ……**(？)
 
@@ -1172,10 +1172,10 @@ name: るぴしあ
 userid: lupicure20
 date: 2020-12-28
 tweet: ゴジラビーム‼️‼️‼️
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654514905/blog/enoshima-walk/EqTzrT5VEAATs6Q.jpg
+image: https://media.trpfrog.net/blog/6711435b11c0f6b2.jpg
 ```
 
-![](/blog/enoshima-walk/20201230041054?w=1200&h=900 "結構離れた")
+![](/blog/9baf1c90d1e9b8e1.jpg?w=1200&h=900&th=2gcSNYiKd3h_h4djiGiIiIqCsDgI "結構離れた")
 
 **シーキャンドルが白く光っています。** そうなのです。江ノ島ではイルミネーション((イルミネーションってなんかイリュージョンしてるイルカみたいな感じしませんか？))をやっているのです。これに間に合うためにも早く帰る必要があります。この時点で17時、イルミネーション会場のサムエル・コッキング苑の入場は20時30分まで、つまり**残り3時間30分。**
 
@@ -1194,10 +1194,10 @@ tweet: <b>皆さんは自転車やバイク、電車などと言った文明の�
 
 ### 4km地点 稲村ヶ崎
 
-![](/blog/enoshima-walk/20201230041930?w=1200&h=900)
+![](/blog/9afe678ad247f9ab.jpg?w=1200&h=900&th=kxgOPYRmeHeAh3d8h2h4dYiAhweo)
 
 
-![](/blog/enoshima-walk/20201230041940?w=1200&h=900 "稲村ヶ崎とそこから見た江ノ島")
+![](/blog/2a9812c1e2cff9db.jpg?w=1200&h=900&th=FRgKJYJKaIiYd3hAeEeIioeQlgYI "稲村ヶ崎とそこから見た江ノ島")
 
 というわけで特に難なく稲村ヶ崎まで到着しました。**なーんだ！楽勝じゃん！**
 
@@ -1217,7 +1217,7 @@ name: きゅ〜
 userid: kyu_099
 date: 2020-12-28
 reply: @Asunarowasabi_U
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654775632/blog/enoshima-walk/EqT6GZ_UwAEmCRU.jpg
+image: https://media.trpfrog.net/blog/a9c6f3291182029f.jpg
 style: {"width": "250px"}
 ```
 
@@ -1226,7 +1226,7 @@ id: 1343473603367485440
 date: 2020-12-28
 reply: @Asunarowasabi_U
 tweet: 📞
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654775316/blog/enoshima-walk/EqT6HQuVgAApCv9.jpg
+image: https://media.trpfrog.net/blog/9d72f462575c069f.jpg
 style: {"width": "250px"}
 ```
 
@@ -1236,7 +1236,7 @@ name: ふみ
 userid: fmnpt
 date: 2020-12-28
 reply: @Asunarowasabi_U
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654775322/blog/enoshima-walk/EqT6H_PUcAEewR7.jpg
+image: https://media.trpfrog.net/blog/7584fbd20c1046d0.jpg
 style: {"width": "250px"}
 ```
 
@@ -1255,7 +1255,7 @@ tweet: <b>ざけんな</b>
 
 ということで残り**4km**、**鶴岡八幡宮**を目指します。
 
-![](/blog/enoshima-walk/20201230043254?w=1200&h=671 "鶴岡八幡宮への道のり")
+![](/blog/4251dadb260803e8.png?w=1200&h=671&th=NucFLISGh4aPh4eHiHaHj3X3WA "鶴岡八幡宮への道のり")
 
 ところで、鶴岡八幡宮の鶴岡は「つるおか」じゃなくて「つる**が**おか」と読むんですね。なんか小学生の移動教室((林間学校のこと。うちの小学校ではそう言っていました。だからなんか教室移動のことを移動教室って言ってるの見るとめちゃめちゃ大袈裟に感じる、これ地域によるのかしら？漫画とかでたまに見るので))で行った時に「つるおか」とみんな読んでた記憶があり、僕もずっとそう読んでいました。いや、歴史知識がカスなので普通に僕が悪いのかもしれないけれども、むむむ。
 
@@ -1265,7 +1265,7 @@ tweet: <b>ざけんな</b>
 
 時刻は17時半。残り**3時間**。楽勝な気がしますが徒歩会は順調に進むとは限りません。なぜなら寄り道するバカが現れたり、足が痛んで速度が落ちたりするからです。**前者は防げるだろ**
 
-![](/blog/enoshima-walk/20201230044016?w=1200&h=900 "誰がなんと言おうと真っ暗な海")
+![](/blog/a40412a1b3b9af1f.jpg?w=1200&h=900&th=lwcOJYZVd3ePd4dyiEiIeYaQSAiY "誰がなんと言おうと真っ暗な海")
 
 真っ黒の海を撮ったつもりだったのにiPhoneのナイトモードのせいで青い海が撮れてキレています。ナイトモードを切れ！
 
@@ -1305,7 +1305,7 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 ### 6.5km地点 ローソン休憩
 
-![](/blog/enoshima-walk/20201230050659?w=900&h=1200 "羽田のときも食べた気がする")
+![](/blog/15ecef25f884d72d.jpg?w=900&h=1200&th=lSgODQSGh5-Hl4eWd2dnZ0V-YIQJ "羽田のときも食べた気がする")
 
 ローソンがありました！**休憩タイム**です！やったー！……じゃなかった、クソ〜まだ歩き足りないぜ！
 
@@ -1313,20 +1313,20 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 ここのローソンのトイレは素敵でした。
 
-![](/blog/enoshima-walk/20201230050734?w=1200&h=900 "予備から消費されるトイレットペーパー")
+![](/blog/08ad8844c037c756.jpg?w=1200&h=900&th=2ygWDYJ3eIePiIh3eGh3drSkf2r6 "予備から消費されるトイレットペーパー")
 
 
-![](/blog/enoshima-walk/20201230050800?w=1200&h=900 "あのさあ")
+![](/blog/f204a894a03140b5.jpg?w=1200&h=900&th=4hgKFYK6tpdvhmm1d7d2eCuLoLMI "あのさあ")
 
 ### 7.5km地点 鶴岡八幡宮 段葛
 
-![](/blog/enoshima-walk/20201230051156?w=1200&h=900 "段葛")
+![](/blog/19e907617164c3e6.jpg?w=1200&h=900&th=iwgKFYKDZ3mAeXiEh3hpiWpQtgdz "段葛")
 
 現在時刻は18時40分。タイムリミットは2時間を切り、**残り110分**です。ここをどう乗り切るかがカギとなります。とか言ってるけどあまり時間は気にしていません。**江ノ電**もあるし、**エスカー**もあるので。
 
 段葛は「だんかずら」と読みます。道路より一段高くなった鶴岡八幡宮へと続く参道のことらしいです。神社の土地のくせに、檀家ずらするな！
 
-![](/blog/enoshima-walk/20201230053501?w=900&h=1200 "段葛 (2)")
+![](/blog/49b19f5f0b9b9348.jpg?w=900&h=1200&th=0igKLQZneIB5V4d4d3mJZ3iAmQao "段葛 (2)")
 
 ラスト500m。足がしんどい人々が大勢いるわけですが、乗り切れるでしょうか。僕ときゅ〜さんとふみさんは **「5本目の国旗まで競争な！」** と言って競争しました。げんき、げんきー！
 
@@ -1338,7 +1338,7 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 ### 目的地 鶴岡八幡宮
 
-![](/blog/enoshima-walk/20201230053728?w=1200&h=900 "八幡宮前")
+![](/blog/576552bab0af0751.jpg?w=1200&h=900&th=FhgOLYSHl5dweIhreHiXdXdwiAXG "八幡宮前")
 
 すごい！着いてしまいました。
 
@@ -1346,10 +1346,10 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
  
 
-![](/blog/enoshima-walk/20201230054126?w=1200&h=900)
+![](/blog/e4e2a831063da0af.jpg?w=1200&h=900&th=EQgOJYRnd3iAeHiJh3d3d3mBcDMI)
 
 
-![](/blog/enoshima-walk/20201230054151?w=1200&h=900 "最後の関門、大階段")
+![](/blog/5014765d4d4e2fae.jpg?w=1200&h=900&th=TwgOHYRIh3dwiId5iXd4d6VQkgmG "最後の関門、大階段")
 
 出た！デカい階段が現れました！勝負です。実は**足の痛みは引いている**ので、なんとなく場の空気に合わせてとりあえず「ウワー！階段があります！」と嫌がる声を出しました。大げさ。
 
@@ -1357,7 +1357,7 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 実際、神社の階段でグリコされたら神様はどうするのでしょうか？僕だったら階段から突き落とします。
 
-![](/blog/enoshima-walk/20201230054732?w=1200&h=952 "オタク・スナイパー")
+![](/blog/687f5271a29f6551.jpg?w=1200&h=952&th=kAgKFoIUZ2hQeoiHeKlIKIech4QQRAY "オタク・スナイパー")
 
 階段を上りきり後ろを振り返ると、スローオタクが下にいました。意外と早い。**よく見てみるとレンズでこっちを撃ち抜こうと狙っています**。怖すぎる
 
@@ -1367,7 +1367,7 @@ name: kissy
 userid: muse_daybreak
 date: 2020-12-28
 tweet: 着いたわね………
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654778607/blog/enoshima-walk/EqUNzbPUcAEwVr0.jpg
+image: https://media.trpfrog.net/blog/22be3e30c2b12699.jpg
 color: linear-gradient(120deg, rgba(115,189,48,1) 0%, rgba(153,254,60,1) 49%, rgba(221,48,255,1) 50%, rgba(182,41,210,1) 100%)
 ```
 
@@ -1387,7 +1387,7 @@ name: ふみ
 userid: fmnpt
 reply: @Asunarowasabi_U
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654775353/blog/enoshima-walk/EqUSZ5XUcAI2vyh.jpg
+image: https://media.trpfrog.net/blog/05b89d0dac537f07.jpg
 style: {"width": "250px", "height": "460px"}
 ```
 
@@ -1397,7 +1397,7 @@ name: きゅ〜
 userid: kyu_099
 reply: @Asunarowasabi_U
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654775713/blog/enoshima-walk/EqUScPXU8AUa6RH.jpg
+image: https://media.trpfrog.net/blog/1a1b3c0d035f1844.jpg
 style: {"width": "250px", "height": "460px"}
 ```
 
@@ -1406,7 +1406,7 @@ id: 1343500566836568065
 date: 2020-12-28
 reply: @Asunarowasabi_U
 tweet: 📞
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654775367/blog/enoshima-walk/EqUSo6lU8AA6-y9.jpg
+image: https://media.trpfrog.net/blog/7936c9b118aa2c76.jpg
 style: {"width": "250px", "height": "460px"}
 ```
 
@@ -1425,10 +1425,10 @@ style: {"width": "250px", "height": "460px"}
 
 間に合うわけがないので仕方なく江ノ電です。まあ観光しにきた感じがするしいいよね。
 
-![](/blog/enoshima-walk/20201230060133?w=1200&h=900)
+![](/blog/669e622d40185966.jpg?w=1200&h=900&th=CQgKDYJIiXZweYiGiMd3hiaAZgOJ)
 
 
-![](/blog/enoshima-walk/20201230060138?w=1200&h=900 "鎌倉駅から江ノ電で向かう")
+![](/blog/283f90b8851a5937.jpg?w=1200&h=900&th=2xgKJYSKhGZvmHeImHeHiWKMMMcI "鎌倉駅から江ノ電で向かう")
 
 鎌倉駅につき、江ノ電で江ノ島駅へと向かいます。
 
@@ -1479,7 +1479,7 @@ id:
 
  
 
-![](/blog/enoshima-walk/20201230060707?w=1200&h=900 "江ノ島駅")
+![](/blog/3334b405ae7246c5.jpg?w=1200&h=900&th=ERkGHYBVR5lgdGZniBhGmYZ_Mp9q "江ノ島駅")
 
 電車に揺らされること30分。江ノ島駅につきました。時刻は19時48分。**残り42分**です。**勝ちました。** ゆっくり行ってエスカーに乗れば、間に合います。**エスカー最高！**
 
@@ -1493,7 +1493,7 @@ name: ふみ
 userid: fmnpt
 reply: @Asunarowasabi_U
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654775426/blog/enoshima-walk/EqUb6hBUYAEg4Rc.jpg
+image: https://media.trpfrog.net/blog/936bf56a93a635b6.jpg
 style: {"width": "250px"}
 ```
 
@@ -1502,7 +1502,7 @@ id: 1343510798811840519
 date: 2020-12-28
 reply: @Asunarowasabi_U
 tweet: 📞
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654515320/blog/enoshima-walk/EqUb8WyUwAIGRJr.jpg
+image: https://media.trpfrog.net/blog/90ce43df464b603f.jpg
 style: {"width": "250px"}
 ```
 
@@ -1512,7 +1512,7 @@ name: きゅ〜
 userid: kyu_099
 reply: @Asunarowasabi_U
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654515316/blog/enoshima-walk/EqUb8mRUwAUQpBN.jpg
+image: https://media.trpfrog.net/blog/365599d9cf9372f0.jpg
 style: {"width": "250px"}
 ```
 
@@ -1537,7 +1537,7 @@ tweet: 江ノ島上陸！！(2度目)
 
 <br><br><br>
 
-![](/blog/enoshima-walk/20201230061246?w=1200&h=900 "デデドン")
+![](/blog/1df6ad32568819a9.jpg?w=1200&h=900&th=CwgKDYJKSYRQeJmBWrl4eq80_HeD "デデドン")
 
 **<span style="font-size:2em">バカ！！！！！！！！エスカーやってねえ！！！！！！！！！！！！</span>**
 
@@ -1545,13 +1545,13 @@ tweet: 江ノ島上陸！！(2度目)
 
 **<span style="font-size:1.5em">うぎゃー！階段を駆け上がります！</span>**
 
-![](/blog/enoshima-walk/20201230061026?w=1200&h=900 "江島神社に続く階段、長い")
+![](/blog/06837f5b50dbdbca.jpg?w=1200&h=900&th=GCkKFYRap5iTh4uAdidYeriAeguI "江島神社に続く階段、長い")
 
 ところでこれは**道を間違えています**。こっちルートは無駄に階段を登ることになるため、左に行くのが正しいです。
 
  
 
-![](/blog/enoshima-walk/20201230062722?w=1200&h=891 "青が近道、赤が実際に通ったルート")
+![](/blog/b74985bb55b90530.jpg?w=1200&h=891&th=NekBDYKHcjlA24eNVUm4e2CuNhBY "青が近道、赤が実際に通ったルート")
 
  
 
@@ -1561,13 +1561,13 @@ tweet: 江ノ島上陸！！(2度目)
 
 ちなみに徒歩部とタコさんは**それ以上に**まだ元気です。**くるくる回ったりダッシュしたり**してる。意味がわからない。
 
-![](/blog/enoshima-walk/20201230061711?w=1200&h=900 "中間地点、こっちもイルミネーションしている")
+![](/blog/133cdb29aef3c2c4.jpg?w=1200&h=900&th=ixgGDYJld4aAiGiTh7h3ZmpwkQRH "中間地点、こっちもイルミネーションしている")
 
 なんだかんだ**全員ぐんぐん階段を登って行きます。すごい。**
 
  
 
-![](/blog/enoshima-walk/20201230061829?w=1200&h=900 "10分前に到着！")
+![](/blog/f23e91c971347b89.jpg?w=1200&h=900&th=TQgGDYIAeIdxmZaVfHZ4mBlQyECU "10分前に到着！")
 
 そんなこんなでサムエル・コッキング苑までの**エスカー3本分**を全部脚でかっ飛ばしてギリギリ、というか飛ばしすぎて**10分前**に間に合いました。
 
@@ -1581,17 +1581,17 @@ tweet: 江ノ島上陸！！(2度目)
 
 ということで、無事つきました。あとはもう、イルミネーション見てるだけなので画像だけ貼ります。((書くのをサボるだと？つまみ、男塾観てもっと勉強しろよ))
 
-![](/blog/enoshima-walk/20201230063654?w=1200&h=900 "イルミネーション (1)")
+![](/blog/e54727cc6e1f4ccc.jpg?w=1200&h=900&th=xgYGHYA4iIeDd3eAepeXecmPfRII "イルミネーション (1)")
 
 
-![](/blog/enoshima-walk/20201230063830?w=1200&h=900 "イルミネーション (2)")
+![](/blog/661903abeda885c6.jpg?w=1200&h=900&th=USQKHYJJd3hgiXh5eHd4d4aPlQOW "イルミネーション (2)")
 
 
-![](/blog/enoshima-walk/20201230063911?w=1200&h=900 "小さいシーキャンドル")
+![](/blog/cf0e2403f72bd5e3.jpg?w=1200&h=900&th=RvcFFYIYqYeFeYeAe7ZXeOdun8_I "小さいシーキャンドル")
 
 シーキャンドルに上って**上から**イルミネーションを見ることもできます。
 
-![](/blog/enoshima-walk/20201230064022?w=1200&h=900 "イルミネーション 上から見るか")
+![](/blog/fc1c3efaad388b04.jpg?w=1200&h=900&th=xAcGDYAahndgm4iHiadZdvaYjRBo "イルミネーション 上から見るか")
 
 ```twitter
 1343521222823309313
@@ -1612,7 +1612,7 @@ tweet: イルミのところで写真撮ってください〜って言ってき�
 ```twitter-archived
 id: 1343522037973708800
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/video/upload/v1696611659/blog/enoshima-walk/1343521980725673984.mp4
+image: https://media.trpfrog.net/blog/d98084ecc69ce718.mp4
 ```
 
 ミラーボールがあったので[パーティー会場と間違えた](https://twitter.com/TrpFrog/status/1201812851708444674)人々
@@ -1629,7 +1629,7 @@ image: https://res.cloudinary.com/trpfrog/video/upload/v1696611659/blog/enoshima
 id: 1343530382231146496
 date: 2020-12-28
 tweet: 撤退！
-image: https://res.cloudinary.com/trpfrog/image/upload/v1654778683/blog/enoshima-walk/EqUtwYiUwAACCx7.jpg
+image: https://media.trpfrog.net/blog/96c346b0546dc084.jpg
 ```
  
 
@@ -1665,7 +1665,7 @@ id: 1343549614528446465
 name: ふみ
 userid: fmnpt
 date: 2020-12-28
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696611842/blog/enoshima-walk/EqU_P18U0AAJX97.jpg
+image: https://media.trpfrog.net/blog/18a92b9ffb618fd1.jpg
 ```
 
 
@@ -1678,7 +1678,7 @@ userid: megane_sukore
 color: lightgray
 date: 2020-12-28
 tweet: 餃子定食❗
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696611879/blog/enoshima-walk/EqVJ6MEUYAEvRk1.jpg
+image: https://media.trpfrog.net/blog/af48546b83a840c4.jpg
 ```
 
 ウギャー！
@@ -1690,7 +1690,7 @@ name: きゅ〜
 userid: kyu_099
 date: 2020-12-28
 tweet: 大勝軒<br/>閉まるので来ました
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696611973/blog/enoshima-walk/EqVMV8rUwAEf4an.jpg
+image: https://media.trpfrog.net/blog/8199b8e2383b37d0.jpg
 ```
 
  🥟

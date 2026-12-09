@@ -5,19 +5,19 @@ import { TwitterImage } from '.'
 
 const images = [
   {
-    src: 'https://res.cloudinary.com/trpfrog/blog/omiya-walk/9BC93754-1D27-4B38-B66F-50D4BCB698E8_1_105_c.jpg',
+    src: 'https://media.trpfrog.net/blog/omiya-walk-9BC93754-1D27-4B38-B66F-50D4BCB698E8_1_105_c.jpg',
     alt: '1st image',
   },
   {
-    src: 'https://res.cloudinary.com/trpfrog/blog/omiya-walk/FO-xf2TVUAALKZA.jpg',
+    src: 'https://media.trpfrog.net/blog/omiya-walk-FO-xf2TVUAALKZA.jpg',
     alt: '2nd image',
   },
   {
-    src: 'https://res.cloudinary.com/trpfrog/blog/omiya-walk/IMG_0803.jpg',
+    src: 'https://media.trpfrog.net/blog/omiya-walk-IMG_0803.jpg',
     alt: '3rd image',
   },
   {
-    src: 'https://res.cloudinary.com/trpfrog/blog/omiya-walk/DSC_1264.jpg',
+    src: 'https://media.trpfrog.net/blog/omiya-walk-DSC_1264.jpg',
     alt: '4th image',
   },
 ] as const

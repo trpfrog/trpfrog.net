@@ -1,7 +1,7 @@
 ---
 title: Clover Bridge
 image: 
-  path: works/clover-bridge
+  path: works/clover-bridge.png
   width: 800
   height: 628
 keywords:

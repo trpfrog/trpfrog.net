@@ -1,7 +1,4 @@
 # `vp run secrets:dev` writes .env from this file. Void reads no other dotenv file.
-CLOUDINARY_CLOUD_NAME=op://Development/trpfrog.net/CLOUDINARY_CLOUD_NAME
-CLOUDINARY_API_KEY=op://Development/trpfrog.net/CLOUDINARY_API_KEY
-CLOUDINARY_API_SECRET=op://Development/trpfrog.net/CLOUDINARY_API_SECRET
 DATABASE_URL=op://Development/trpfrog.net/DATABASE_URL
 MICRO_CMS_API_KEY=op://Development/trpfrog.net/MICRO_CMS_API_KEY
 GOOGLE_FONTS_API_KEY=op://Development/trpfrog.net/GOOGLE_FONTS_API_KEY

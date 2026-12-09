@@ -21,7 +21,7 @@ exports[`TwitterArchived > snapshot test 1`] = `
           >
             <div
               class="icon"
-              style="background: url("https://res.cloudinary.com/trpfrog/image/upload/w_50,q_auto/icons_gallery/28") center center;"
+              style="background: url("https://media.trpfrog.net/cdn-cgi/image/width=50,quality=75,fit=scale-down,format=auto/icons_gallery/28.png") center center;"
             />
           </a>
           <div

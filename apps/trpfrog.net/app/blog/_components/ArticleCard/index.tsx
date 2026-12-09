@@ -8,8 +8,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { BlogPost } from '@trpfrog.net/posts'
 
 import { PlainBlock } from '@/components/atoms/PlainBlock'
-import { CldImageWrapper } from '@/components/utils/CldImageWrapper'
-import { getPureCloudinaryPath } from '@/lib/cloudinaryUtils'
+import { MediaImage } from '@/components/utils/MediaImage'
 import { formatDateToDisplay } from '@/lib/date'
 import { gridArea, ArticleCardGrid } from '@blog/_components/ArticleCard/ArticleCardGrid'
 import { ArticleTitle } from '@blog/_components/ArticleCard/ArticleTitle'
@@ -26,7 +25,7 @@ type Props = {
 
 export const ArticleCard = ({ entry, hero = false, style }: Props) => {
   const articlePath = '/blog/' + entry.slug
-  const thumbnail = getPureCloudinaryPath(entry.thumbnail ?? '/TwitterCard')
+  const thumbnail = entry.thumbnail ?? 'TwitterCard.png'
 
   return (
     <Card isHero={hero} style={style}>
@@ -39,7 +38,7 @@ export const ArticleCard = ({ entry, hero = false, style }: Props) => {
               data-hero-article={hero}
               style={{ gridArea: gridArea.thumbnail }}
             >
-              <CldImageWrapper
+              <MediaImage
                 src={thumbnail}
                 alt={'thumbnail of ' + entry.slug}
                 width={hero ? 1000 : 600}

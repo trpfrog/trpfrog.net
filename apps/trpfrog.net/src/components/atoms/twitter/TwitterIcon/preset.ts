@@ -1,6 +1,8 @@
 import * as React from 'react'
 
-const trpfrogUrl = 'https://res.cloudinary.com/trpfrog/image/upload/w_50,q_auto/icons_gallery/28'
+import { mediaImageUrl } from '@trpfrog.net/constants'
+
+export const trpfrogIconUrl = mediaImageUrl('icons_gallery/28.png', { width: 50 })
 
 const palette = {
   azukibarStick: '248, 218, 192',
@@ -10,7 +12,7 @@ const palette = {
 }
 
 export const iconPreset: Record<string, React.CSSProperties['background']> = {
-  trpfrog: `url(${trpfrogUrl})`,
+  trpfrog: `url(${trpfrogIconUrl})`,
   azukibar_d: `
         linear-gradient(
             180deg, 

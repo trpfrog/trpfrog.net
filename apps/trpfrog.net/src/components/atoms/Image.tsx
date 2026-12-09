@@ -6,9 +6,9 @@ import { useState } from 'react'
 import { Toggle } from '@ui-sdk/react/toggle'
 import type { Except } from 'type-fest'
 
-import { CldImageWrapper } from '@/components/utils/CldImageWrapper'
-import { getPureCloudinaryPath } from '@/lib/cloudinaryUtils'
+import { MediaImage } from '@/components/utils/MediaImage'
 import { tv } from '@/lib/tailwind'
+import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
 
 interface ImageProps extends Except<
   React.ComponentPropsWithRef<'img'>,
@@ -18,6 +18,7 @@ interface ImageProps extends Except<
   width: number
   height: number
   withSpoiler?: boolean
+  thumbHash?: string
 }
 
 // 見た目は data-revealed (ぼかし) と、Toggle が付ける data-pressed (ボタン) で切り替える
@@ -73,6 +74,7 @@ export function Image(props: ImageProps) {
     width: originalWidth,
     height: originalHeight,
     withSpoiler,
+    thumbHash,
     ...rest
   } = props
 
@@ -91,24 +93,31 @@ export function Image(props: ImageProps) {
     height = maxHeight
   }
 
-  let srcPath = getPureCloudinaryPath(src).split('?')[0]
-  if (!srcPath.startsWith('/')) srcPath = '/' + srcPath
-  const blurPath = `https://res.cloudinary.com/trpfrog/image/upload/w_10${srcPath}`
+  const [isLoaded, setIsLoaded] = useState(false)
+  // ハイドレーション前に読み込み終えた画像は onLoad が来ない
+  const markLoadedIfComplete = (image: HTMLImageElement | null) => {
+    if (image?.complete && image.naturalWidth > 0) setIsLoaded(true)
+  }
 
   const aspectRatio = `${width}/${height}`
+  // vinext の next/image は loader を渡すと placeholder を無視するので自前で敷く
+  const blurDataURL = isLoaded ? undefined : thumbHashToBlurDataURL(thumbHash)
 
   return (
     <div className={imageStyles.wrapper()} {...rest}>
-      <CldImageWrapper
-        src={srcPath.slice(1)}
+      <MediaImage
+        ref={markLoadedIfComplete}
+        src={src}
         alt={alt ?? ''}
         className={imageStyles.image({ className })}
         width={width}
         height={height}
         quality={50}
-        placeholder="blur"
-        blurDataURL={blurPath}
-        style={{ aspectRatio }}
+        onLoad={() => setIsLoaded(true)}
+        style={{
+          aspectRatio,
+          ...(blurDataURL && { backgroundImage: `url(${blurDataURL})`, backgroundSize: 'cover' }),
+        }}
       />
       {withSpoiler && <ImageSpoiler />}
     </div>

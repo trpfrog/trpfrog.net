@@ -3,7 +3,7 @@ title: オタクのHPが見たすぎる
 date: 2022-03-08
 tags: 技術
 description: GitHub + Vercel を使ったホームページ作り
-thumbnail: https://res.cloudinary.com/trpfrog/blog/make-your-website/hpthumb
+thumbnail: https://media.trpfrog.net/blog/ca3faa559d4cdd68.png
 ---
 
 こんにちは！！！！！つまみです。
@@ -68,7 +68,7 @@ GitHub Pages は**なぜかデプロイされない**<sup>※1</sup>、**リポ�
 https://github.com/signup
 ```
 
-![](/blog/make-your-website/github?w=1080&h=430 "GitHubに登録")
+![](/blog/f67e694ea946131f.png?w=1080&h=430&th=BecBA4ApZcp1mgn3la9qwBk "GitHubに登録")
 
 **登録は適当にやっていただいて**、次にリポジトリを作ります。
 
@@ -76,11 +76,11 @@ https://github.com/signup
 
 ホームページのファイル置き場となるリポジトリを作ります。
 
-![](/blog/make-your-website/new-repo?w=2160&h=1888 "リポジトリの作成")
+![](/blog/e62e93cbc6faa33f.jpg?w=2160&h=1888&th=-AcKBoB3iIdwh4iDeFh4d3iIz6rzxiw "リポジトリの作成")
 
 `New` を押すとリポジトリを作ることができます。
 
-![](/blog/make-your-website/new-repo2?w=2722&h=2396)
+![](/blog/65ef709ac036d350.png?w=2722&h=2396&th=-_eFBIAPl4mAd4EneC0HxaeAgICHBwh4AA)
 
 上のように打って `Create Repository` を押しましょう。**リポジトリ名はなんでも良い**です。僕は `trpfrog.net` にしています。
 
@@ -141,23 +141,23 @@ Mac なら <span class="purple-btn md-btn">Download for macOS</span> みたい�
 
 さて、無事インストールできるとこんな感じの画面が出てくると思います。
 
-![](/blog/make-your-website/trpfrog-net-repo?w=2388&h=1674 "ちょっと違うけど")
+![](/blog/35b7df3dbf803d71.png?w=2388&h=1674&th=-veJBIAPh3eAiHAXSHULU7iAgICICAiIAA "ちょっと違うけど")
 
 実際はチュートリアルが出てくるはずなので違う画面だとは思いますが、雰囲気で乗り切ってください (ひどい)
 
-![](/blog/make-your-website/repo-menu?w=2388&h=1674)
+![](/blog/9c108ddf69cdd118.png?w=2388&h=1674&th=6_eNBIAP33mEiIVYiAkqiKCCgICICAiIAA)
 
 左上をクリックするとこんな感じのメニューが出ます。
 
-![](/blog/make-your-website/clone-a-repo-menu?w=1696&h=716)
+![](/blog/0458dbb5c78a0d3d.png?w=1696&h=716&th=o-cRE4RLQmaAmUiHdoBjBzg)
 
 <span class="gray-btn md-btn"> Add</span> → Clone repository から……
 
-![](/blog/make-your-website/clone-a-repo?w=2388&h=1674)
+![](/blog/e2ce4d70a90d01b3.png?w=2388&h=1674&th=5PeNBIAPLJmGiIBsqH9n-neFgICICAiIAA)
 
 先ほど作成したリポジトリ (先ほどの画像の例ならば `homepage` ) を選びます。ここで **Local Path の部分を覚えておいてください** ((説明に載せた画像の場合は `/Users/trpfrog/Projects/trpfrog.net` ですが、ディレクトリ名にピリオドがつくのはあまり好ましくないので `_` とかにしておくと無難だと思います。))。あとで開きます。覚えたら <span class="blue-btn md-btn">Clone</span> します。
 
-![](/blog/make-your-website/trpfrog-net-repo?w=2388&h=1674)
+![](/blog/35b7df3dbf803d71.png?w=2388&h=1674&th=-veJBIAPh3eAiHAXSHULU7iAgICICAiIAA)
 
 次にサーバーと同期をします。右上の <span class="black-btn md-btn">Fetch origin</span> を押します。
 
@@ -176,7 +176,7 @@ HTMLファイルのファイル名は `index.html` にしておくと例えば `
 `profile` フォルダの中に `index.html` を入れると `https://trpfrog.net/profile/` でアクセスすることができます。 
 ```
 
-![](/blog/make-your-website/commit-window?w=2014&h=1696 "画像だとhtmlファイルではないがこんな感じ")
+![](/blog/12d7d868a1cf4002.png?w=2014&h=1696&th=tdeJFIIPp4pxd3AnCIto-XyJgICICAiIAA "画像だとhtmlファイルではないがこんな感じ")
 
 好きなだけ突っ込んで満足したら**ファイルをアップロードします**。
 
@@ -184,7 +184,7 @@ GitHub Desktop に戻って左下の部分から**コミットメッセージ**(
 
 このままではまだ公開できていません！**最後に右上の** <span class="black-btn md-btn">Push origin</span> **を押します**。これでGitHubに変更が記録されました！
 
-![](/blog/make-your-website/github-uploaded?w=2134&h=2044 "こんなにファイルは多くないだろうけども")
+![](/blog/bc54f3793fe5dbbd.png?w=2134&h=2044&th=-vcJB4CHl3iAeIeBhxd4J3eCQgYml3AE "こんなにファイルは多くないだろうけども")
 
 GitHub のリポジトリに戻ってみましょう。きっと先ほどのファイルがアップロードされたはずです。**これでサイトを公開する準備ができました。**
 
@@ -232,13 +232,13 @@ https://vercel.com/
   - つまみネットも Next.js 製で Vercel でデプロイしている
 ```
 
-![](/blog/make-your-website/vercel-top?w=1073&h=870)
+![](/blog/88fe0c3d1aa3108e.png?w=1073&h=870&th=-wcGBoBqqbRqhpgfilWJODx57ox_r0c)
 
 ログインするとおそらくこんな感じの画面が出るはずです。出なければ **Import Git Repository** の真下の(画像では)TrpFrogとなっている部分をクリックして**それっぽいもの**を選んでください。
 
 できたら自分のウェブサイトのリポジトリ名の隣の <span class="blue-btn md-btn">Import</span> を押してください。
 
-![](/blog/make-your-website/vercel-settings?w=1069&h=870)
+![](/blog/2dfef4c167f642cf.png?w=1069&h=870&th=_PcBDoKFZrcvpJmkaOlWOJx5ml6Q2QU)
 
 Import するとおそらくこの画面が出ます。プロジェクト名を好きなものに設定して <span class="blue-btn md-btn">Deploy</span> を押しましょう。**他の操作はいりません。**
 
@@ -253,7 +253,7 @@ Import するとおそらくこの画面が出ます。プロジェクト名を�
 どちらもそこまで[凝ったこと](https://trpfrog.net/blog/entry/otaku-discord)をしないのであれば使わなくて良いです。
 ```
 
-![](/blog/make-your-website/vercel-built?w=2476&h=1812)
+![](/blog/9557dd6bf7ccd0dc.png?w=2476&h=1812&th=9_eJBIAPsa6sVr4GA_z6oMu_LIl3-DSHAA)
 
 
 うまく Deploy ができれば**サイトが公開されます！** **簡単すぎ！** 他の人とプロジェクト名が被っていなければ https://*プロジェクト名*.vercel.app で公開されると思います。被っている場合は知りません……(被ったことがないので)
@@ -280,7 +280,7 @@ Import するとおそらくこの画面が出ます。プロジェクト名を�
 買うところによっては値段が違うのですが、[Cloudflare Registrar](https://www.cloudflare.com/ja-jp/products/registrar/)
 だとめちゃくちゃ安いです。特に **.com** ドメインは脅威の **985** 円！(2022-02-22 現在)
 
-![](/blog/make-your-website/tamanegiissei?w=780&h=318 "正気？")
+![](/blog/8e0519185dd4ba42.png?w=780&h=318&th=-_cFC4ILi8hph_h0L3j5gpc "正気？")
 
 今日は **[Google Domains](https://domains.google)** でのドメインの買い方について紹介します。
 日本語で使えるし、あの超有名なGoogle先生ですからね。Cloudflare も同じような流れで買えるので値段重視の人はそっちでも良いです。**僕は昨日 Cloudflare で本名ドメインを買いました**、ウフフ <small> ~~就活用捨てアドレスを大量に作るのに使えますね！(カス)~~ </small>
@@ -291,23 +291,23 @@ Import するとおそらくこの画面が出ます。プロジェクト名を�
 
 さて、**[Google Domains](https://domains.google)** にアクセスするとこんな画面が出てくると思います。
 
-![](/blog/make-your-website/gdomains?w=2992&h=1466 "Google Domains")
+![](/blog/9765c7497f9a307f.png?w=2992&h=1466&th=_AcGA4CZxYh2lvhnlddQRw0 "Google Domains")
 
 検索ボックスに買いたいドメインを入れてみましょう！例えば `kasana-chan.なんとか` が欲しいとします。
 `kasana-chan` を入れて検索、「すべての末尾」を押すと……
 
-![](/blog/make-your-website/gdomains-search?w=2996&h=2120)
+![](/blog/ac021b9f6835bd1d.png?w=2996&h=2120&th=_vcBBYCYiXB4ZZZ4dnZ4h0YwEo9c)
 
 いろいろな末尾のドメインが出てきました！**見た目**と**値段**から判断して欲しいドメインを買いましょう！
 
-![](/blog/make-your-website/gdomains-purchase?w=2146&h=2130)
+![](/blog/101e4e4d4def3fef.png?w=2146&h=2130&th=_fcBD4L3mVd9hIaEeLhYZ4d1evwnuI8B)
 
 さて、購入画面に移ります。ここで<b>「プライバシー保護が有効です」にチェックがついていることを確認してください</b>。「WHOIS公開代行」のことです。これにチェックをつけないと**住所を含めた個人情報が公開されてしまいます**。また、この表示がないドメインは恐らく公開代行に対応していないのでやめた方が良いです。
 <small>本名で活動している、住所も明かしている([フリー住所](https://www.uec.ac.jp/campus/welfare/)に住んでいる)場合は良いかもしれませんが……</small>
 
 初めての登録の場合は住所など必要な情報も入力して購入しましょう。購入には Google Pay が使えるはずです。
 
-![](/blog/make-your-website/gdomains-completed?w=2376&h=1562 "購入完了！")
+![](/blog/6cd830e874468a92.png?w=2376&h=1562&th=_vcBBYCgKVKZQbh5t5hXhVAlCr45 "購入完了！")
 
 購入が完了するとこんな画面が出ます。
 
@@ -315,15 +315,15 @@ Import するとおそらくこの画面が出ます。プロジェクト名を�
 
 次に Vercel の方でドメインの設定をします。あとで Google Domains に戻ってくるので、新しいタブかウィンドウで Vercel を開いてください。
 
-![](/blog/make-your-website/vercel-top-2?w=2350&h=1338 "プロジェクトを選んで")
+![](/blog/8bcb37a01d1047d3.png?w=2350&h=1338&th=PQgCBIApqvOzhGqKhiuvm_N5GA "プロジェクトを選んで")
 
-![](/blog/make-your-website/vercel-to-settings?w=2362&h=786 "設定から")
+![](/blog/2c1f34d9d8a48b75.png?w=2362&h=786&th=PQgCAoAFu9uKh3ez18_foEg "設定から")
 
-![](/blog/make-your-website/vercel-domains?w=2192&h=1142 "Domains を選ぶ")
+![](/blog/352d1b45b2f3f19d.png?w=2192&h=1142&th=PQgCBIDgbWJMQdtOhmiWmWCZCA "Domains を選ぶ")
 
 という感じでまずドメインの設定を開きます。次に上の画像の `mywebsite.com` のところに自分のドメインを入力してください。サブドメイン (`walk.trpfrog.net` みたいな) でも良いです。
 
-![](/blog/make-your-website/add-domains?w=990&h=1108)
+![](/blog/7fd3910bc3e189d2.png?w=990&h=1108&th=-fcFBgAHCXeIdyeYd3qHcIkIj-T-SN4)
 
 `trpfrog.net` のようなドメイン (ネイキッドドメイン) を入力すると上のような画面が出ます。
 
@@ -345,11 +345,11 @@ Import するとおそらくこの画面が出ます。プロジェクト名を�
 
 さて、このままだと**なんと Vercel に怒られます**。
 
-![](/blog/make-your-website/vercel-add-cname?w=1588&h=1006 "Invalid Configuration!")
+![](/blog/4e05bd2588d28196.png?w=1588&h=1006&th=_fcBBIBwqphohniXeGb3UrGPWQ "Invalid Configuration!")
 
 これは Google Domains 側での設定をしていないためです。親切にもこの画面にやり方が書いてあるので参考にしながら作業を進めます。
 
-![](/blog/make-your-website/dns-settings?w=2674&h=1712 "Google Domains で DNS の設定")
+![](/blog/b59420e31214fe3c.png?w=2674&h=1712&th=PQgCBIBnWzc6VHa_lKUYZ5AzCA "Google Domains で DNS の設定")
 
 Google Domains に戻ります。次の操作を行いましょう。
 
@@ -362,7 +362,7 @@ Google Domains に戻ります。次の操作を行いましょう。
 
 Vercel に戻りましょう。
 
-![](/blog/make-your-website/dns-completed?w=797&h=301)
+![](/blog/2a622ba1d62b0528.png?w=797&h=301&th=_fcBA4BgupmJd6d5cKsLt7o)
 
 エラーが消えて画像のようになっていれば登録完了です！もし反映されない場合は Refresh をクリックしてみてください。
 
@@ -370,7 +370,7 @@ Vercel に戻りましょう。
 🎉 **これであなたのドメインでサイトにアクセスできるようになりました！** 🎉
 ```
 
-![](/blog/make-your-website/your-domain?w=1016&h=484)
+![](/blog/1e80124f607af489.png?w=1016&h=484&th=Y8kJM4YzZVV8eQeYd4CH-Ic)
 
 自分のドメインで作るホームページはより一層かわいく思えることでしょう。
 

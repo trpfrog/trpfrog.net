@@ -3,7 +3,7 @@ title: uec-fulfilled
 subtitle: 修得単位数が卒業条件を満たしているかを一発で確認するブックマークレット
 id: uec-fulfilled
 image:
-  path: works/uec-fulfilled
+  path: works/uec-fulfilled.png
   width: 1510
   height: 956
 keywords:

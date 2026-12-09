@@ -5,14 +5,14 @@ held: '2023-10-02'
 tags: 'ドライブ, 日記'
 description: 深夜から車で秩父に行って標高1000mから見てきた
 thumbnail: >-
-  https://res.cloudinary.com/trpfrog/image/upload/v1696230222/blog/sea-of-clouds/IMG_9929.jpg
+  https://media.trpfrog.net/blog/bfeb0fee5f213f76.jpg
 ---
 こんにちは、つまみ ([@TrpFrog](https://twitter.com/TrpFrog)) です。
 今日、秩父の方まで車で行って**雲海**を見てきました。僕は免許持ったことなしなので運転していません。
 
 ## 2023年10月1日 (日) 23:55 調布市
 
-![](/blog/sea-of-clouds/65848AB4-2C68-4B80-B207-75A33EC7499C_1_102_o?w=2048&h=1536)
+![](/blog/f550627399736bf9.jpg?w=2048&h=1536&th=iwgGDYKg14jAiZeGeIZmigW2U3EL)
 
 15時〜21時の6時間で仮眠を取り、調布へ向かいました。<br>
 お菓子をいろいろ買って出発します。
@@ -28,17 +28,17 @@ thumbnail: >-
 
 ## 10月2日 (月) 1:05 所沢航空記念公園
 
-![](/blog/sea-of-clouds/991BD534-4B5F-4307-A7B1-4873492D4CCC_1_102_o?w=2048&h=1536)
+![](/blog/d9c0f4df24813c06.jpg?w=2048&h=1536&th=EugNFYBGZ3ePdneCiFiHeXiAhr-o)
 
 時間があったので[**所沢航空記念公園**](https://www.parks.or.jp/tokorozawa-kokuu/)に寄り道しました。
 
-![飛行機の写真](/blog/sea-of-clouds/1FA078AF-0389-4E86-849E-FBA783522404_1_201_a?w=4032&h=3024)
+![飛行機の写真](/blog/478adec886be9a9f.jpg?w=4032&h=3024&th=kfgFHYAcZ3ZuiIdgiJiLl2hwifdI)
 
 飛行機が所々にありました。
 
-![コバトンの写った看板](/blog/sea-of-clouds/1806F9E8-07C5-410F-85BC-86292704EFB2_1_102_o?w=2048&h=1536 "コバトン")
+![コバトンの写った看板](/blog/6539c629a327242c.jpg?w=2048&h=1536&th=S_gJHYAGtkmFiHaEiqVodoeAmfME "コバトン")
 
-![](/blog/sea-of-clouds/498329E2-8EFD-4189-95A7-FD76454009FE_1_102_o?w=2048&h=1536 "右は滑走路")
+![](/blog/9575f012156b2b99.jpg?w=2048&h=1536&th=U_gFFYANhnlmaJiRWSaFZItwx5H_ "右は滑走路")
 
 結構広い公園で楽しそうでした。
 少しまわったら満足したので次に行きます。
@@ -46,14 +46,14 @@ thumbnail: >-
 
 ## 2:55 道の駅 果樹公園あしがくぼ
 
-![](/blog/sea-of-clouds/508A22F1-D632-4291-8356-623AD93D96F4_1_102_o?w=2048&h=1536)
+![](/blog/680c96080340a0b5.jpg?w=2048&h=1536&th=jecJHYQFdnhqh4h3iddZloqQkghJ)
 
 秩父へと続く山道にある道の駅、[**道の駅 果樹公園あしがくぼ**](https://maps.app.goo.gl/ZYruSjG8336yjUi26) に着きました。<br>
 少しトイレ休憩をします。
 
-![トイレに「トイレットペーパー販売中　盗まれるほど人気な当駅のトイレットペーパー！ 1個80円」と書かれた張り紙が貼られている](/blog/sea-of-clouds/664F5ED2-28B1-4776-A598-2E6152F1B2D7_1_201_a?w=2960&h=2220 "道の駅のトイレ 最高の瞬間")
+![トイレに「トイレットペーパー販売中　盗まれるほど人気な当駅のトイレットペーパー！ 1個80円」と書かれた張り紙が貼られている](/blog/a361c12299bdf7f2.jpg?w=2960&h=2220&th=J_gFDYKpSIaAiXeDdWl2V7d7j7z3 "道の駅のトイレ 最高の瞬間")
 
-![看板に「多少 誤差があります。どうぞ ゆ(ここに青い鳥の写真が入る)を」と書かれている](/blog/sea-of-clouds/C07AC7E1-8385-4D41-9EB2-ABF5FAABD0EB_1_201_a?w=2693&h=2020 "穴埋めクイズ")
+![看板に「多少 誤差があります。どうぞ ゆ(ここに青い鳥の写真が入る)を」と書かれている](/blog/03b9c7dbdd00680c.jpg?w=2693&h=2020&th=HSkOHYR3d4ibmneAZ4mWiIrPsPkc "穴埋めクイズ")
 
 ```conversation
 つまみ: **穴埋めクイズ**がありますよ！この鳥の名前分かります？
@@ -63,9 +63,9 @@ thumbnail: >-
 
 実写の写真入れられたら鳥の名前当てクイズだと思うだろ
 
-![障害者専用駐車スペースに「健常者駐車禁止」と大きく赤文字で書かれた看板が置かれている](/blog/sea-of-clouds/1B30E7FC-366E-47BF-8418-DE100087242B_1_102_o?w=1536&h=2048 "語気の強い看板")
+![障害者専用駐車スペースに「健常者駐車禁止」と大きく赤文字で書かれた看板が置かれている](/blog/d25e5edb297ef6fb.jpg?w=1536&h=2048&th=y_cJDQIot4B2aaeImIWYZ_1F9MwD "語気の強い看板")
 
-![](/blog/sea-of-clouds/9F7A550E-E6A4-42CF-A304-CBF5AB973A1E_1_102_o?w=2048&h=1536 "歩道橋")
+![](/blog/563213f0027b68d8.jpg?w=2048&h=1536&th=iBgGFYQHhnqRineBerhmZTaDcEII "歩道橋")
 
 ```conversation
 つまみ: あ！歩道橋があります！
@@ -75,25 +75,25 @@ thumbnail: >-
 つまみ: すみません、助手席で助手をしておらず
 ```
 
-![](/blog/sea-of-clouds/bridge?w=428&h=240 "良い橋 (3倍速)")
+![](/blog/fde30ced29c6bafe.gif?w=428&h=240&th=yucJFIQFiYdymXd5eIj3lIpfqQ "良い橋 (3倍速)")
 
 暗闇の中で光り輝く橋がありました。良かったです。
 
 ## 4:10 秩父湖
 
-![](/blog/sea-of-clouds/18598206-13A6-4FE7-BF33-11644328AC6E_1_102_o?w=2048&h=1536 "秩父湖")
+![](/blog/8bd543b558db1b82.jpg?w=2048&h=1536&th=0PcRHYJXd3h_d4d8iJeIdqdwhQxH "秩父湖")
 
 **秩父湖**に着きました。トイレ休憩などをします。
 
-![](/blog/sea-of-clouds/C5ACA519-9B3B-408F-B7F2-E0AA0EDE893C_1_102_o?w=2048&h=1536 "ダム方面")
+![](/blog/13f6b5aa1f1564c2.jpg?w=2048&h=1536&th=BggGJYQPc5icZWZBh9lXjYl0oFkI "ダム方面")
 
-![](/blog/sea-of-clouds/71FDA4AC-68BE-4AFC-8937-CF52836C62C9_1_102_o?w=2048&h=1536 "流木無料配布")
+![](/blog/6815adf513b706c9.jpg?w=2048&h=1536&th=TAgKDYAMRFRrhZl1h0mZlgt38nd4 "流木無料配布")
 
-![](/blog/sea-of-clouds/88F8DA1E-1213-4010-B424-33779F103054_1_102_o?w=2048&h=1536)
+![](/blog/3b2361639b04c59f.jpg?w=2048&h=1536&th=jfcRHYZIeIePhXd4eFiXh6eQVwqK)
 
 ## 4:50 三峰神社駐車場
 
-![細い人型に見える交通整理用の柵が灯の少ない駐車場の真ん中にポツンと立っている](/blog/sea-of-clouds/B02C40E1-DE66-42D2-A798-D7C347B1DD97_1_102_o?w=2048&h=1536)
+![細い人型に見える交通整理用の柵が灯の少ない駐車場の真ん中にポツンと立っている](/blog/d792192f5c90d4f0.jpg?w=2048&h=1536&th=jPgJHYRzlnaRd3iAeceXmlNyoAeZ)
 
 ```conversation
 つまみ: あそこに細いエイリアンがいますよ
@@ -102,9 +102,9 @@ thumbnail: >-
 りんりん: ？
 ```
 
-![自販機の最下列一列すべてに飲む冷麺 (おいしくないらしい, ごっち談) が並んでいる](/blog/sea-of-clouds/61087926-CA5D-4CB1-9156-91526FD31A8C_1_105_c?w=1024&h=768 "飲む冷麺の群生地")
+![自販機の最下列一列すべてに飲む冷麺 (おいしくないらしい, ごっち談) が並んでいる](/blog/5de0f615d2b502d1.jpg?w=1024&h=768&th=0vcRDYJ4d3d_h3dziEeIeGdQaYr2 "飲む冷麺の群生地")
 
-![階段を登るオタクの画像](/blog/sea-of-clouds/FE6BA6F9-7CA3-4CED-9A56-C3A685807E9E_1_105_c?w=1024&h=768)
+![階段を登るオタクの画像](/blog/74979d4398e673fd.jpg?w=1024&h=768&th=h_cFFYIJkGneQ4eqZ5aYeGgjUAxF)
 
 進みます。
 
@@ -117,30 +117,30 @@ thumbnail: >-
 つまみ: 違うよね
 ```
 
-![](/blog/sea-of-clouds/11BEE1BB-D00C-4489-A2D7-CDFF968AF324_1_105_c?w=1024&h=768)
+![](/blog/7c162175c91eb7e6.jpg?w=1024&h=768&th=S-cFPYReZXr9R5h0d2lzhYBQFwiF)
 
-![](/blog/sea-of-clouds/4678F1F2-1CF5-4EBB-96D8-4E3385E31638_1_105_c?w=1024&h=768)
+![](/blog/f5e2dc18bcd77582.jpg?w=1024&h=768&th=EcYRRYZod3ePh3eFiViIeJeAeAmX)
 
 もう既にモクモクしていて期待が高まります。
 
-![](/blog/sea-of-clouds/E564713F-E30D-40CC-AFFB-43735D20279B_1_105_c?w=1024&h=768)
+![](/blog/c1723d55e1522291.jpg?w=1024&h=768&th=BegFBYAHqGiId3h0iVaniMhloL-H)
 
 そして階段を登ると……
 
 ## 5:15 三峰神社
 
-![](/blog/sea-of-clouds/clouds?w=428&h=240) 
+![](/blog/2210e4651cf6970f.gif?w=428&h=240&th=w_cFBIAJhad5lmhjqpn3g3o_qA) 
 
 ```centering-with-size
 2em
 **雲海がありました！！！！！！**
 ```
 
-![](/blog/sea-of-clouds/IMG_9929?w=2990&h=2242)
+![](/blog/bfeb0fee5f213f76.jpg?w=2990&h=2242&th=FOcZFYRXd3d_d3d5iXeHh8lwmAt4)
 
-![](/blog/sea-of-clouds/IMG_9942?w=4032&h=3024 "？")
+![](/blog/75637e9d37306a10.jpg?w=4032&h=3024&th=V7YRRYpIhnh_iHd0iUdohpeAdQlY "？")
 
-![](/blog/sea-of-clouds/4D386969-499C-431E-AB55-D96789E46A8F_1_105_c?w=1024&h=768 "標高 1076m")
+![](/blog/258be7f450dbc2bb.jpg?w=1024&h=768&th=WggSFYJGd3d_d3eJeZeIeGeqbwTO "標高 1076m")
 
 ```conversation
 ごっち: **ウオー！あったかくなってきました！** (半袖一枚) (外気温 12℃)
@@ -150,31 +150,31 @@ thumbnail: >-
 🔇 ごっち: ミュートしないでね
 ```
 
-![雲海を撮っている人を撮っている人を撮っている人を撮っている人](/blog/sea-of-clouds/C84B93AA-0D08-4DF7-9BA5-5A9CFDE4C1CD_1_201_a?w=4032&h=3024 "もういいから")
+![雲海を撮っている人を撮っている人を撮っている人を撮っている人](/blog/3c114bca15fdf754.jpg?w=4032&h=3024&th=kQgODYBweXdZl3ikdziKlVxPIE2g "もういいから")
 
-![](/blog/sea-of-clouds/dash?w=428&h=240 "もっと良い場所で日の出を見ようと周囲を探索したものの見つからず、慌てて元の場所に戻る人々<br> ***「おい！日の出は待ってくれないぞ！」***")
+![](/blog/5c255d49ddb19603.gif?w=428&h=240&th=0vcJDIAoeHhvl4ZdmGqfp_BDGw "もっと良い場所で日の出を見ようと周囲を探索したものの見つからず、慌てて元の場所に戻る人々<br> ***「おい！日の出は待ってくれないぞ！」***")
 
-![](/blog/sea-of-clouds/849E1619-A0E7-45C2-A849-D48B1FF38323_1_105_c?w=1024&h=768 "日の出")
+![](/blog/49a33c34073674f4.jpg?w=1024&h=768&th=1_cVFYJ3d3hvh4hleFh4h5JhIAom "日の出")
 
 6:00 には日も昇ってきました。
 来たときよりは雲が減ってしまいましたが良い景色でした。来て良かった…………
 
 ## 6:05 参拝して帰る
 
-![](/blog/sea-of-clouds/3BE2B882-4CA2-4F6A-A02D-8ACC238487C6_1_102_o?w=2048&h=1536)
+![](/blog/298bb6bbbf216922.jpg?w=2048&h=1536&th=UOcJFYIHqGlTaZiHhZh4dvh_lp96)
 
 1時間弱見て満足したので、神社に参拝して帰ります。
 写真を撮り忘れてしまいましたが、**人感センサー付きの手水舎**があって良かったです。
 
-![](/blog/sea-of-clouds/9ACFBFDD-F39D-42C9-B027-8B54CB35B7F9_1_102_o?w=2048&h=1536)
+![](/blog/c4505fcc25fb5022.jpg?w=2048&h=1536&th=F-gFDYAUDqBky3Z3omhDd92vXANT)
 
-![](/blog/sea-of-clouds/B84CF6EA-535A-42BE-9ADC-928BBCED64EF_1_102_o?w=2048&h=1536 "手打ちうどんそば")
+![](/blog/478acaaf2bf4af89.jpg?w=2048&h=1536&th=mdgJFYDPiYd5eHeHh4iZiFCO7Aca "手打ちうどんそば")
 
-![](/blog/sea-of-clouds/57D1607C-A08A-47DC-A1BE-10F728935480_1_102_o?w=2048&h=1536 "だいぶ明るくなってきました")
+![](/blog/1bb8591dd239b1d3.jpg?w=2048&h=1536&th=H-gNFYITeodKiIdvh6dniP3cBja4 "だいぶ明るくなってきました")
 
-![](/blog/sea-of-clouds/A6BFED47-9913-4FF1-A77B-5DBD8E407E99_1_102_o?w=2048&h=1536)
+![](/blog/cb3a7ecdce70e2a5.jpg?w=2048&h=1536&th=XLYVTYh3eHh_iHiEeFh4eYeAhgd4)
 
-![](/blog/sea-of-clouds/0BE9F01F-FE7A-4BC5-B256-4CA4FE7249D0_1_201_a?w=3118&h=2338 "雲海の中")
+![](/blog/742494674a2ced81.jpg?w=3118&h=2338&th=H9gJDYICanaZiHaViIaJh993902Y "雲海の中")
 
 ## 10:10 研究室
 

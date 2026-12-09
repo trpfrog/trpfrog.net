@@ -1,12 +1,11 @@
 import { LinkTopCard } from '@app/(home)/_components/TopCard'
 import { cardButtonStyle } from '@app/(home)/_styles/cardButtonStyle'
 
-import { tv } from '@/lib/tailwind'
-import { replaceWithLighterImageFormat } from '@/lib/utils'
+import { mediaImageUrl } from '@trpfrog.net/constants'
 
-const backgroundImage = replaceWithLighterImageFormat(
-  'https://res.cloudinary.com/trpfrog/image/upload/w_600/blog/tokyotower-walking/20210324231643',
-)
+import { tv } from '@/lib/tailwind'
+
+const backgroundImage = mediaImageUrl('blog/99e305391dc28e0f.jpg', { width: 600 })
 
 const styles = tv({
   slots: {

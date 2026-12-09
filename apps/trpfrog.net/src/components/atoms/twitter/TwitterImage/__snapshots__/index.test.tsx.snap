@@ -8,7 +8,7 @@ exports[`TwitterImage > snapshot test 1`] = `
     <img
       alt="1st image"
       class="image"
-      src="https://res.cloudinary.com/trpfrog/blog/omiya-walk/9BC93754-1D27-4B38-B66F-50D4BCB698E8_1_105_c.jpg"
+      src="https://media.trpfrog.net/blog/omiya-walk-9BC93754-1D27-4B38-B66F-50D4BCB698E8_1_105_c.jpg"
     />
   </blockquote>
 </DocumentFragment>

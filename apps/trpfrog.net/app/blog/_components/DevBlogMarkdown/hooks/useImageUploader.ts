@@ -33,29 +33,22 @@ export function useImageUploader(slug: string) {
     throw new Error('Forbidden')
   }
 
-  const uploadImage = useCallback(
-    async (file: File) => {
-      const res = await devBlogServerClient.upload_image.$post({
-        form: {
-          slug: slug.startsWith('_') ? slug.slice(1) : slug,
-          image: file,
-        },
-      })
-      if (res.ok) {
-        const data = await res.json()
-        if ('path' in data) {
-          return data.path
-        }
-      } else {
-        const data = await res.json()
-        const error =
-          'error' in data && typeof data.error === 'string' ? data.error : res.statusText
-        throw new Error('Failed to upload image: ' + error)
+  const uploadImage = useCallback(async (file: File) => {
+    const res = await devBlogServerClient.upload_image.$post({
+      form: { image: file },
+    })
+    if (res.ok) {
+      const data = await res.json()
+      if ('path' in data) {
+        return data.path
       }
-      throw new Error('Failed to upload image: unexpected response')
-    },
-    [slug],
-  )
+    } else {
+      const data = await res.json()
+      const error = 'error' in data && typeof data.error === 'string' ? data.error : res.statusText
+      throw new Error('Failed to upload image: ' + error)
+    }
+    throw new Error('Failed to upload image: unexpected response')
+  }, [])
 
   const generateAltText = useCallback(async (file: File) => {
     const res = await devBlogServerClient.generate_alt_text.$post(

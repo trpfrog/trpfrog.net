@@ -7,12 +7,6 @@ import { CommonEnvSchema } from '@/env/common'
 
 export const ServerEnvSchema = v.object({
   ...CommonEnvSchema.entries,
-  /**
-   * Cloudinary API Keys. Used for uploading images and videos.
-   */
-  CLOUDINARY_API_KEY: v.optional(v.string()),
-  CLOUDINARY_API_SECRET: v.optional(v.string()),
-  CLOUDINARY_CLOUD_NAME: v.optional(v.string(), 'trpfrog'),
 
   DATABASE_URL: v.optional(v.pipe(v.string(), v.url())),
   EDGE_CONFIG: v.optional(v.pipe(v.string(), v.url())),

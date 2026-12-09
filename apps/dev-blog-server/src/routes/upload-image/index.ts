@@ -2,17 +2,26 @@ import { sValidator } from '@hono/standard-validator'
 import { Hono } from 'hono'
 import * as v from 'valibot'
 
-import { uploadToCloudinary } from './upload-to-cloudinary'
+import { formatArticleImageSrc } from '@trpfrog.net/posts'
+
+import { toPublishableImage } from '../../lib/publishable-image'
+import { describeImage, UnsupportedImageFormatError } from './describe-image'
+import { uploadToR2 } from './upload-to-r2'
 
 export const route = new Hono().post(
   '/',
-  sValidator('form', v.object({ image: v.file(), slug: v.string() })),
+  sValidator('form', v.object({ image: v.file() })),
   async c => {
-    const { slug, image } = c.req.valid('form')
+    const { image } = c.req.valid('form')
     try {
-      const { public_id, format, width, height } = await uploadToCloudinary(image, slug)
-      return c.json({ path: `/${public_id}.${format}?w=${width}&h=${height}` }, 200)
+      const body = await toPublishableImage(new Uint8Array(await image.arrayBuffer()))
+      const described = await describeImage(body)
+      await uploadToR2(described.key, body, described.contentType)
+      return c.json({ path: formatArticleImageSrc(described) }, 200)
     } catch (error) {
+      if (error instanceof UnsupportedImageFormatError) {
+        return c.json({ error: error.message }, 400)
+      }
       console.error(error)
       return c.json({ error: 'Internal Server Error' }, 500)
     }

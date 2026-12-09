@@ -16,7 +16,7 @@ description: 夏休みまとめ
 
 社員の人も優しいし、バイト内容もゆるゆるでとっても居心地が良いです。いや、雰囲気はゆるいけどそれなりの責任が伴うお仕事デスノデ……。ジャンルは技術？系です……？よくわからん、パソコンを使っています。**パソコンカタカタオタクにぴったり！** いや、カタカタはあんまりしないかもしれぬ
 
-![meisai](/blog/report-2109/meisai?w=1837&h=1378)
+![meisai](/blog/781d02e4d8ebce75.webp?w=1837&h=1378&th=KBkKHYJfepZoeIh3d2iId9CdC-3J)
 
 給与明細についてた切手
 
@@ -106,7 +106,7 @@ description: 夏休みまとめ
 
 後期も勉強頑張っちゃうぞ！！！
 
-![desk](/blog/report-2109/desk?w=783&h=587)
+![desk](/blog/bda663fa11f02c44.webp?w=783&h=587&th=GSgGHYRnpt2viZqHdzR2mjyRj0AK)
 
 
 

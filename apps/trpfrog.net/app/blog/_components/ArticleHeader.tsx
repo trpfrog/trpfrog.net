@@ -3,6 +3,7 @@ import * as React from 'react'
 import classNames from 'classnames'
 import type { Except } from 'type-fest'
 
+import { mediaImageUrl } from '@trpfrog.net/constants'
 import { BlogPost } from '@trpfrog.net/posts'
 
 import { RichButton } from '@/components/atoms/RichButton'
@@ -47,7 +48,9 @@ function PhotoBgTitleBlock(props: { thumbnail?: string; children?: React.ReactNo
       className="tw:border-4 tw:border-window-color tw:overflow-hidden tw:bg-cover"
       style={{
         padding: '0',
-        backgroundImage: props.thumbnail ? `url(${props.thumbnail})` : undefined,
+        backgroundImage: props.thumbnail
+          ? `url(${mediaImageUrl(props.thumbnail, { width: 1920 })})`
+          : undefined,
       }}
       data-with-thumbnail={!!props.thumbnail}
     >

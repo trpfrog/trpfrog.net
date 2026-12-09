@@ -6,6 +6,7 @@ import { useIconCanvas, useIconMakerController } from '@app/icon-maker/iconMaker
 import { Button } from '@ui-sdk/react/button'
 import { toast } from '@ui-sdk/react/toast'
 
+import { mediaImageUrl } from '@trpfrog.net/constants'
 import { createURL } from '@trpfrog.net/utils'
 
 import { ImagePicker } from '@/components/atoms/form-controls'
@@ -75,7 +76,7 @@ export function IconMakerApp() {
         <p>
           <img
             id="result-image"
-            src="https://res.cloudinary.com/trpfrog/icons_gallery/28"
+            src={mediaImageUrl('icons_gallery/28.png', { width: 500 })}
             alt="初期画像"
             width={500}
             height={500}

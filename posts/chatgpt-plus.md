@@ -4,7 +4,7 @@ date: 2024-06-23
 tags:
   - 日記
 description: API ちまちま叩くよりコスパ悪い気がするけど Plus の方が圧倒的に良かった
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1719063980/blog/chatgpt-plus/6a1ba2ff-e554-414b-82a1-863c8000245b.webp
+thumbnail: https://media.trpfrog.net/blog/07072480aa99360a.webp
 ---
 
 先月 **ChatGPT Plus** を契約しました。研究で自然言語生成をやっているのに今更！？と思われるかもしれませんが、実はこれまでも GPT-4 の **API** を使っていたので、GPT-4 に触れていないわけではありませんでした。(実際、API が従量課金制であるおかげで月 \$3 程度で使えたのでお得ではありました)

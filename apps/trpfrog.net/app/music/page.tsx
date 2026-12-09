@@ -23,7 +23,7 @@ export default function Music() {
           <RichButton href="https://linkco.re/N4Z8hdvX">購入・ストリーミング</RichButton>
         </p>
         <Image
-          src="musicbanner"
+          src="musicbanner.png"
           className="tw:my-4"
           width={500}
           height={100}

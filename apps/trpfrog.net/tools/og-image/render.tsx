@@ -1,6 +1,7 @@
 import { ImageResponse } from 'next/og'
 import { ImageResponseOptions } from 'next/server'
 
+import { isMediaSrc, mediaImageUrl } from '@trpfrog.net/constants'
 import type { BlogPost } from '@trpfrog.net/posts'
 
 import { splitIntoPhrases } from '@/lib/budoux'
@@ -24,14 +25,11 @@ import { ogFonts, ogpImageSize } from './variables'
  * サムネイルを OG 画像の大きさに縮めた JPEG の URL にする。原寸の画像を埋め込むと
  * SVG が数 MB になり、描画が重くなるうえ sharp の XML パーサの上限も超える。
  */
-function toOgThumbnailUrl(thumbnail: string | undefined): string | undefined {
-  if (!thumbnail) return undefined
-  const jpeg = thumbnail.replace(/\.webp$/, '.jpg')
+export function toOgThumbnailUrl(thumbnail: string | undefined): string | undefined {
+  // R2 にない画像は縮められないので使わない
+  if (!thumbnail || !isMediaSrc(thumbnail)) return undefined
   const { width, height } = ogpImageSize
-  return jpeg.replace(
-    'https://res.cloudinary.com/trpfrog/image/upload/',
-    `https://res.cloudinary.com/trpfrog/image/upload/c_fill,w_${width},h_${height}/`,
-  )
+  return mediaImageUrl(thumbnail, { width, height, fit: 'cover', format: 'jpeg' })
 }
 
 export type OgImagePost = Pick<BlogPost, 'title' | 'subtitle' | 'thumbnail' | 'tags' | 'date'>

@@ -3,7 +3,7 @@ title: 調布から彩湖までと決めたのにオタクが勝手に大宮ま�
 date: 2022-04-24
 held: 2022-03-29
 tags: 徒歩, 長編記事
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1650723765/blog/omiya-walk/thumb.webp
+thumbnail: https://media.trpfrog.net/blog/a9237f39d2985dab.webp
 description: オタクもう本当に歩くな
 ---
 
@@ -11,13 +11,13 @@ description: オタクもう本当に歩くな
 
 先日、調布から埼玉の<span style="font-size: 1.5em"><b>彩湖</b></span>まで歩いてきました。
 
-![](/blog/omiya-walk/maps?w=2150&h=2632 "地図")
+![](/blog/4eb617e7a112b6e2.png?w=2150&h=2632&th=9_cBBgC9emn4RJZSf5nFsjS7gNpKBUo "地図")
 
 雑に測って **27km** だったのでだいたい 30km 程度歩けばつきそうです。**長め**ですが歩きましょう。
 
 ## 2022年3月29日 8:30 調布駅
 
-![](/blog/omiya-walk/8D7F0C88-C6BF-46BB-B100-5112BC880485_1_105_c?w=1024&h=768 "調布駅")
+![](/blog/172cbc8c0803086f.jpg?w=1024&h=768&th=XwgKFYKolpaPeImKhrh1g3dgaQak "調布駅")
 
 スタートはみんな大好き調布駅です。今日のメンバーはこんな感じです。
 
@@ -48,46 +48,46 @@ twitter: azukibar_D
 description: ちくわぶの敵
 ```
 
-![](/blog/omiya-walk/163A9F9D-2165-448B-8818-72FBF9F1F3FE_1_105_c?w=1024&h=768 "ログインボーナス")
+![](/blog/90d3f23b0b56e73a.jpg?w=1024&h=768&th=ZOcVDYKHiIh_d4eId2eHeYlwtglm "ログインボーナス")
 
 今日は北側に抜けるので大学の横を通って行きます。
 
-![](/blog/omiya-walk/7B8AE167-E3DB-4BB1-99FD-62E8F23E426E_1_105_c?w=1024&h=768 "曇りすぎ")
+![](/blog/155c0b23cc0fd840.jpg?w=1024&h=768&th=ofcVFYKIeHiPd3d2hpd4d2hgaANG "曇りすぎ")
 
 もう桜のシーズンですね。そろそろ研究室が始まってしまいます、ウワー！
 
-![](/blog/omiya-walk/019E8F7C-12F3-4E69-8421-47790FB83A41_1_105_c?w=1024&h=768)
+![](/blog/12f89e7773ee316b.jpg?w=1024&h=768&th=XggGDYLER1hhq4hwdIh3inqGn2f6)
 
 ということでまずは**深大寺**を目指します。
 
 
 ## 8:50 野川
 
-![](/blog/omiya-walk/548862F6-ADAB-4AB8-9CBB-DA7C756B4F10_1_201_a?w=3396&h=2547 "野川")
+![](/blog/414274fb44380375.jpg?w=3396&h=2547&th=H_gRDYBnh3ifeHh7iIh3d0eA9m_V "野川")
 
 **野川**です。このあたりは桜も咲いているし飛び石もあるし、生き物もいるし、景色も良いのでお散歩におすすめです。今日は素通りしますが……
 
-![](/blog/omiya-walk/EA4F7C2B-14C2-499F-BED9-BC16259F2E7D_1_105_c?w=1024&h=768 "橋専用橋")
+![](/blog/33c9704b1a053717.jpg?w=1024&h=768&th=IfgJBYIOmXZpl4aceNV4d8mT_6XE "橋専用橋")
 
-![](/blog/omiya-walk/86815F0F-78D2-47F5-8C79-D2816F2B2310_1_102_o?w=2048&h=1536 "さかな")
+![](/blog/6f20855febbc445e.jpg?w=2048&h=1536&th=oAgGFYDUNoVVV4aRo3u7r1iMT6_L "さかな")
 
-![](/blog/omiya-walk/EEBB1354-9D6B-4194-AD3D-3E7B503A3190_1_102_o?w=2048&h=1536 "トビー・C")
+![](/blog/e321c4df4cbbe27f.jpg?w=2048&h=1536&th=IPgFDYCJdniKh4hpl_eVfQowtWBE "トビー・C")
 
 **飛び石**がありました！渡りましょう！
 
-![](/blog/omiya-walk/EBC1BF9B-DFCD-417D-90F1-1816DF874F47_1_201_a?w=4032&h=3024 "？")
+![](/blog/4de58c4f1d1e89f8.jpg?w=4032&h=3024&th=XggGDYDffINRZ4frWfiJjnOcsNrv "？")
 
-![](/blog/omiya-walk/CEF276D6-A36B-4E21-8287-8CD03F661B13_1_102_o?w=1536&h=2048)
+![](/blog/160522d70756ba39.jpg?w=1536&h=2048&th=IAgKDQJ1hn9muHfHiGeXl4pQwwcm)
 
 進みます。
 
-![](/blog/omiya-walk/16E001ED-E630-4B89-AB64-54EE5EEB0770_1_102_o?w=2048&h=1536 "激坂")
+![](/blog/c705dcf7962516b6.jpg?w=2048&h=1536&th=YAgKDYAvp2m-ZYhehtaHiedJkGX6 "激坂")
 
 めちゃくちゃ傾斜のキツい坂がありました。
 
-![](/blog/omiya-walk/2E52F731-0893-40BB-BC83-77D561AA45F3_1_201_a?w=4032&h=3024 "あずきバーもう走るな")
+![](/blog/2665752e5fd8aa74.jpg?w=4032&h=3024&th=YAgKDYI_lWrFZ5l5d4hniPR7pAyJ "あずきバーもう走るな")
 
-![](/blog/omiya-walk/4E332C91-791E-4B79-B13A-200C7A10F373_1_201_a?w=4032&h=3024 "行き止まり？")
+![](/blog/4ce834ad4bb92a1f.jpg?w=4032&h=3024&th=IQgKBYBkqYhgl4p4icl1ep-sigsk "行き止まり？")
 
 ```conversation
 わし: こっち行けば深大寺出られそうですね
@@ -95,80 +95,80 @@ description: ちくわぶの敵
 わし: いや！左に何かありませんか？
 ```
 
-![](/blog/omiya-walk/IMG_8591?w=791&h=593)
+![](/blog/65d2063f329fea03.jpg?w=791&h=593&th=GggKDYB4WHmAhoeHhml5eR-6q2B2)
 
-![](/blog/omiya-walk/7CDCC6BA-8247-48DE-9128-8BBD672BD9E0_1_102_o?w=2048&h=1536)
+![](/blog/21f2e4e7699d2bf5.jpg?w=2048&h=1536&th=oAgGDYANZXmSqmearJp4d_JKbQqY)
 
 すごく細い道でした。
 
-![](/blog/omiya-walk/9D4B595A-7066-4FB2-BD28-6F2603DD4D06_1_102_o?w=2048&h=1536)
+![](/blog/c11df083eb8774d4.jpg?w=2048&h=1536&th=XwgOFYJXd4mOh5afdodnlapwgwl5)
 
 この道を抜けるとすぐに深大寺前の交差点が現れました。
 
-![](/blog/omiya-walk/DC4D241A-70B2-491B-9606-E07502357D27_1_102_o?w=2048&h=1536 "100円の水と150円の水")
+![](/blog/5abe473436e8d185.jpg?w=2048&h=1536&th=nAgGJYRkdFmJdIpgm7VrhVePM_a2 "100円の水と150円の水")
 
 ## 9:10 深大寺
 
-![](/blog/omiya-walk/4919967F-AA2D-46A7-B41C-E44F8AA951B5_1_102_o?w=2048&h=1536 "深大寺")
+![](/blog/99851cefe9a0d007.jpg?w=2048&h=1536&th=YAgODYI3mHlGl4lvd5dXd7mgQQsY "深大寺")
 
 **深大寺**です。そういえば入ったことないな〜ととりあえず入ってみましたが、**お寺の参拝方法が分からないのですぐに撤退しました**。お前はなんのために光る板を持っているんですか？
 
-![](/blog/omiya-walk/79622F2A-41C3-4EF3-A414-4628E2AF7DC8_1_102_o?w=2048&h=1536)
+![](/blog/d25ed9a57b607f4e.jpg?w=2048&h=1536&th=XQgKDYIZu3iAqHp-l2hlh8FIkAho)
 
 朝も早く、お店はやっていないので先に進みます。
 
-![](/blog/omiya-walk/431ECB35-38AE-434B-8325-EA23F1DAF1C2_1_102_o?w=2048&h=1536 "@fmnpt")
+![](/blog/4538f94d23e0fbf6.jpg?w=2048&h=1536&th=WggKFYJXp4lqeJhfeGh4qGqAlgWZ "@fmnpt")
 
-![](/blog/omiya-walk/ACE152E2-0284-4A21-A52A-BE571D9279D8_1_102_o?w=2048&h=1536)
+![](/blog/a5e18aeebd0ce5be.jpg?w=2048&h=1536&th=WwgGDYRfm4egy4aueaWXhJdghwiY)
 
 進みます。
 
-![](/blog/omiya-walk/29BF8BF4-7EFA-4287-AC72-5EB0518FCF7E_1_201_a?w=4032&h=2467)
+![](/blog/5d3d9209e24c6d72.jpg?w=4032&h=2467&th=3_cNFIIjmolvh4iKaYeZoKcLqg)
 
 調布市総合体育館の裏の公園？に来ました。右の道に進めば良いのですが、楽しそうなので**丘を登ってみます**。
 
-![](/blog/omiya-walk/B7951932-3701-44F5-8FE8-3FC17F8FDF3C_1_102_o?w=2048&h=1536)
+![](/blog/f7ba1dbf442b72ab.jpg?w=2048&h=1536&th=JPgVLYR4h4d_h3eHd2iIeHhwiAeI)
 
 うわ！**急に走り出す変な人がいた**のであずきバーさんかと思いましたが**もっちゃんでした**。
 もしかして工研人って急に走り出す性質があります？
 
-![](/blog/omiya-walk/811243C6-CC2C-490A-915F-5ADB4151CE31_1_102_o?w=2048&h=1536)
+![](/blog/565b571c430a9ee6.jpg?w=2048&h=1536&th=3wgKJYJXiId_eYeNh-iIfc1QUwqL)
 
 丘のてっぺんには向こう側への下り階段がありました。
 
 下ります。
 
-![](/blog/omiya-walk/65B785C7-7324-4E76-BF80-423B4FEF0725_1_102_o?w=2048&h=1536 "角度によってはうんこに見えそう")
+![](/blog/9dadb4009bb4920f.jpg?w=2048&h=1536&th=ZAgKFYKoaYdqm3d_ibeYhXaVYDBo "角度によってはうんこに見えそう")
 
-![](/blog/omiya-walk/083A4A27-A5A1-45A3-82D6-09AB570070BA_1_102_o?w=2048&h=1536 "そうだね")
+![](/blog/03fe898c567d8552.jpg?w=2048&h=1536&th=o-cVDYJld3iPiHiIiGiIeMtwyAup "そうだね")
 
 歩道橋は面白いので渡ることになっています。
 
-![](/blog/omiya-walk/34D82A32-ECDC-433F-88BA-D3C8617CDEAC_1_201_a?w=4032&h=3024)
+![](/blog/83d99d3f6c0f60d4.jpg?w=4032&h=3024&th=4_cNFYJzqJl_h5mdiHaIhptg1Ql1)
 
 進みます。今日は曇っていて全体的に写真が暗く、すみません。
 
-![](/blog/omiya-walk/56FB17D1-1284-468F-B19A-E89AC683A3BD_1_201_a?w=4032&h=3024 "JAXA 調布航空宇宙センター")
+![](/blog/edde08298c67df64.jpg?w=4032&h=3024&th=qecJFYKXeHhvmIiMdoh6iGqAlQZp "JAXA 調布航空宇宙センター")
 
 [**JAXA 調布航空宇宙センター**](https://www.jaxa.jp/about/centers/cac/index_j.html) がありました。JAXAの本社らしいです。**え！？** 本拠地は筑波だと思い込んでいました。筑波ではないにしろ、**まさか調布とは……**(調布をなんだと思っているんですか？)
 
-![](/blog/omiya-walk/CCD81695-80C7-4AC0-8C64-83C11623B793_1_201_a?w=2486&h=1864 "BRANCH 調布 (全然まともな写真がなかった)")
+![](/blog/8b8883f02f96a858.jpg?w=2486&h=1864&th=IwgODYCbV4ifh4Zvlnh1hjqD0DgI "BRANCH 調布 (全然まともな写真がなかった)")
 
 少し進むと4月下旬オープン予定の[**BRANCH調布**](https://www.branch-sc.com/chofu/)がありました。大きめの商業施設っぽいです。**建物の形が面白そう**なのでオープンしたら行ってみたいですね。ちょっと大学から遠くて行きにくいけど……
 
 **オタクは git の branch の話を始めてしまいました**。`git switch` の紹介をされました。ありがとうございます。何の話？
 
-![](/blog/omiya-walk/257AFD8A-0F74-4433-A3DC-53188028F3BD_1_201_a?w=3106&h=2329 "校舎とグラウンドを繋いだ学生専用の歩道橋")
+![](/blog/cfb420de32dab8fb.jpg?w=3106&h=2329&th=IPgNDYB6d3mPd4d6d4dneJuw8gSr "校舎とグラウンドを繋いだ学生専用の歩道橋")
 
 進みます。
 
-![](/blog/omiya-walk/518E18E0-E3DC-4EEA-901C-F99542F39450_1_102_o?w=2048&h=1536)
+![](/blog/a114f19a4d7bff20.jpg?w=2048&h=1536&th=IggGDYK703GfmGZ9eMqJmfWJdn94)
 
 ```conversation
 ふみ: ヤクザ いやよ
 ```
 
-![](/blog/omiya-walk/EBA5735C-9BD2-4FD5-BA40-934E2EF879BE_1_201_a?w=4032&h=3024 "動く中央線")
+![](/blog/5682f0a0a92d38cb.jpg?w=4032&h=3024&th=YAgGDYIOiKg1eqZ1Z6t3fIDFC3ip "動く中央線")
 
 **動く中央線**がありました。**何これ！？**
 
@@ -176,27 +176,27 @@ description: ちくわぶの敵
 
 中央線の標識はこういう時に使えるんですね！ゲームか？**最悪すぎ**、三鷹通りは走りません。
 
-![](/blog/omiya-walk/8D4C1550-4F94-4514-A600-D010FB9E058E_1_201_a?w=4032&h=3024 "歩道橋")
+![](/blog/e990d7a31f8be6dd.jpg?w=4032&h=3024&th=4_cJDYJ0iolvuneNd4hnmEmSgEQJ "歩道橋")
 
-![](/blog/omiya-walk/4DB8E8A4-15A6-47C6-BD87-214A23604112_1_105_c?w=1024&h=768 "歩道橋の根っこ")
+![](/blog/02dd1941f67b1be3.jpg?w=1024&h=768&th=I_gNDYJql5avd2mLd8h3dWiQkQQ4 "歩道橋の根っこ")
 
 上にも下にも伸びている歩道橋がありました。
 
-![](/blog/omiya-walk/D2B72026-B522-4E5E-90AB-1839F8E80AFE_1_105_c?w=1024&h=768 "堀合地下道")
+![](/blog/8caf2ba7ff8721d2.jpg?w=1024&h=768&th=JPgNFYJriHifiHdsd5h2ZmRwQwZX "堀合地下道")
 
 ## 10:25 三鷹跨線人道橋
 
-![](/blog/omiya-walk/E9CC50C0-6B1B-48E0-85C8-E1D106ABED9C_1_201_a?w=4032&h=3024)
+![](/blog/643e4f580c3db055.jpg?w=4032&h=3024&th=5PcRFYJ5eHiPdod4l2iHd5aAeAio)
 
 **三鷹跨線人道橋** に来ました。もっちゃんが<b>「ここ！そろそろ通れなくなっちゃうらしいんですよ！」</b>と言っていたので来てみました。
 
-![](/blog/omiya-walk/9E3DE36A-30A0-41EB-A0B6-98035F6C66F4_1_201_a?w=4032&h=3024 "三鷹跨線人道橋")
+![](/blog/af24a022c0aca32d.jpg?w=4032&h=3024&th=ZAgOFYJ5l4efhmeLhpd4h2hwlwd3 "三鷹跨線人道橋")
 
 うお〜〜〜！**良い雰囲気！**
 
-![](/blog/omiya-walk/706793E1-4B2F-458E-9E7C-FC01C623D6F7_1_105_c?w=1024&h=768 "線路の上を通っています")
+![](/blog/c11ebd576fda3c2a.jpg?w=1024&h=768&th=5fcRHYR3d4d_d3eJeGiIhnmAhwd4 "線路の上を通っています")
 
-![](/blog/omiya-walk/B09AC312-F439-4D04-B693-E0703488AE69_1_105_c?w=1024&h=768 "一番こっち側は最近ペンキ塗られたっぽい？")
+![](/blog/4fd2b10b42afe6c2.jpg?w=1024&h=768&th=5NcNFYKHd4ePh3iLiIh4d2iAhRT4 "一番こっち側は最近ペンキ塗られたっぽい？")
 
 ```conversation
 わし: え？ここ本当に撤去されるの？もったいないな〜
@@ -208,24 +208,24 @@ description: ちくわぶの敵
 
 そろそろ渡れなくなるはずですが、撤去時期は未定らしいです((https://www.tokyo-np.co.jp/article/159581))。
 
-![](/blog/omiya-walk/724FDDA8-30FB-430B-808C-919CB8B25BF0_1_105_c?w=1024&h=768 "渡れてよかった……")
+![](/blog/f53323abc9f09ea9.jpg?w=1024&h=768&th=oucRFYJmh3h_iHeah1iIZ3lwlgZo "渡れてよかった……")
 
-![](/blog/omiya-walk/8C06E0B5-84E8-4D50-9D3F-7DF3E1FC5BB5_1_105_c?w=1024&h=768)
+![](/blog/9e7e261bddbf0129.jpg?w=1024&h=768&th=GggKDYAwh7x8l5iGeIh3hoeAmQRU)
 
 進みます。
 
-![](/blog/omiya-walk/8F12952B-7EEA-4E86-8E07-EA69B6EB5E91_1_201_a?w=3627&h=2720)
+![](/blog/7227ee0d7ce24b9c.jpg?w=3627&h=2720&th=3xgKHYKHZXd5d4efh1d5ZXeAaAfH)
 
 **お城**がありました。
 
-![](/blog/omiya-walk/FO-xf2TVUAALKZA?w=2048&h=1536 "？")
+![](/blog/e139c3be89196183.jpg?w=2048&h=1536&th=XggOFYKnaHd_mIecl3h5ZoeAVwWW "？")
 
 ```conversation
 鬼: 柵の中入って[アレ](https://twitter.com/ebioishii_u/status/1336534534674735105)やりたいな……
 人: ダメだよ
 ```
 
-![](/blog/omiya-walk/4B687510-73C8-4494-BD5C-3EC02211DF44_1_105_c?w=1024&h=768 "激安自販機")
+![](/blog/965f4337b69d1857.jpg?w=1024&h=768&th=YPgJDYI4ibhPenhriLZZd4utrwZo "激安自販機")
 
 激安自動販売機がありました。
 
@@ -239,47 +239,47 @@ description: ちくわぶの敵
 
 進みます。
 
-![](/blog/omiya-walk/985CD92E-B6BD-4550-A2D9-0F44A3856E25_1_201_a?w=3012&h=2259)
+![](/blog/f710621256060f3f.jpg?w=3012&h=2259&th=pPcNDYJleYiPeHeLdyh2dneAhwdo)
 
 奥に**階段**があります。行ってみましょう！
 
-![](/blog/omiya-walk/FEF22120-884F-4192-AC8B-B5990EB4D359_1_105_c?w=1024&h=768)
+![](/blog/5d305ab8ab8a0e12.jpg?w=1024&h=768&th=IvgJFYIEtGlamodehrdnd4aQhglq)
 
-![](/blog/omiya-walk/52011240-2DF8-4598-8B7D-C171AD28CDE5_1_105_c?w=1024&h=768)
+![](/blog/5d318a1031e54c1a.jpg?w=1024&h=768&th=oucRFYJUh3ePeHeZeGeIeIiAmAiI)
 
-![](/blog/omiya-walk/30AD67CB-B456-4CDE-9B5D-E93EDA423125_1_105_c?w=1024&h=768 "終わり")
+![](/blog/d422fc229fae4477.jpg?w=1024&h=768&th=IQgOFYJ_d3iedXh7iJd2aGhgcwdG "終わり")
 
 **え？** 階段と道があっただけでした。**これは何？**
 
-![](/blog/omiya-walk/603ED94A-4C00-4DCC-A77A-6AFCC35DBBBE_1_201_a?w=4032&h=3024 "なんでこっち見るんです？")
+![](/blog/ec2addb51fec655a.jpg?w=4032&h=3024&th=IvgFDYJvYRnyrFgZychVhb2gxQg5 "なんでこっち見るんです？")
 
-![](/blog/omiya-walk/F87BA20B-5552-45F8-9217-E2AC346BB731_1_105_c?w=1024&h=768)
+![](/blog/e1affea267da42a9.jpg?w=1024&h=768&th=ofcRFYJ4h4efhoeYh4h4hXxwtQdn)
 
 進みます。
 
-![](/blog/omiya-walk/E24DC8F7-A012-4F14-9199-98406E36FDF9_1_201_a?w=4032&h=3024)
+![](/blog/13ed938257004188.jpg?w=4032&h=3024&th=pPcJDYJWiIhtd4iPiLd5hKyA0wsK)
 
 このあたりから**西東京市**に入ります。写真の左の建物 (西東京市 東伏見コミュニティセンター) に書いてありますね。
 
-![](/blog/omiya-walk/C421296E-0D46-425B-AF3C-3B95B8CB4EAE_1_105_c?w=1024&h=768 "更新橋")
+![](/blog/4328a7f91f516782.jpg?w=1024&h=768&th=4vcNFYJ0Z3d_d4dqh2h5d4qAhlkM "更新橋")
 
-![](/blog/omiya-walk/73E74B6F-CD58-4E28-BA42-0C9E8C714D0C_1_105_c?w=1024&h=768 "千川上水")
+![](/blog/e38c93d61274f9d5.jpg?w=1024&h=768&th=XwgKDYD6nEaNmmiteFh4dldwhoLg "千川上水")
 
-![](/blog/omiya-walk/1E746DF8-2472-4338-9FD2-979E8F9CCBB2_1_102_a?w=2048&h=1536)
+![](/blog/2ec977900420b0f0.jpg?w=2048&h=1536&th=YRgKFYJ7VagfaHNqZoa2dqmguQm4)
 
 進みます。
 
-![](/blog/omiya-walk/FEBC4613-18C0-470D-89AA-C20C150B0118_1_105_c?w=1024&h=768)
+![](/blog/511f5c2a6632d800.jpg?w=1024&h=768&th=4_cJFYKXpzp_h4jOhmeLZ3uAlwd4)
 
 この階段を登っていくと……
 
-![](/blog/omiya-walk/A8377A9F-9873-402C-9DFC-5953857E7BEE_1_105_c?w=1024&h=768)
+![](/blog/e373d987f953b1f6.jpg?w=1024&h=768&th=YwgOJYQAdIlqZod-eHd3hpmQdwaZ)
 
 **都立東伏見公園**につきます！
 
 ## 11:30 都立東伏見公園
 
-![](/blog/omiya-walk/C50CFBEC-3BFF-4BCD-B0EB-E227BA3D1169_1_105_c?w=1024&h=768 "都立東伏見公園")
+![](/blog/f1d38abcbece68ab.jpg?w=1024&h=768&th=JvgNLYZ5h4dvh4eKeXdodYeAlwiG "都立東伏見公園")
 
 **東伏見公園**につきました。ここには**長い滑り台**があるらしいです。楽しみですね！
 
@@ -288,29 +288,29 @@ description: ちくわぶの敵
 あずきバー: その真似本当に最悪だからやめろ
 ```
 
-![](/blog/omiya-walk/1CF07F0C-6B9A-4E6A-B054-38B3CA7486D2_1_105_c?w=1024&h=768 "ぐるぐる")
+![](/blog/e99151f0bfcf0997.jpg?w=1024&h=768&th=YQgKHYTZh1eLhndvhOiYi-pwmQ2n "ぐるぐる")
 
 **盤面をぐるぐるさせてボールを丸いところに入れるおもちゃ？遊具？** がありました。
 
 僕・ふみさん・あずきバーさんでやって僕だけ成功できました！わーい！わいわい (玉を転がすのは [iPhone の玉転がしゲーム](http://www.labyrinth2.com/index.html)で鍛えられているため、得意)
 
-![](/blog/omiya-walk/89D3CC78-6A11-42E8-923D-CD65FD85063E_1_201_a?w=3024&h=4032 "オタク体操祭り")
+![](/blog/8026963dfab86ce4.jpg?w=3024&h=4032&th=JQgKLQTFaI53-HiYaHSml6eAhwl4 "オタク体操祭り")
 
-![](/blog/omiya-walk/245C7F38-C260-4444-93AC-E6B9B6C6D4DE_1_201_a?w=4032&h=3024 "滑り台")
+![](/blog/6cd373bfe8af3699.jpg?w=4032&h=3024&th=JPgRLYZ4d3h_d4eKiHh4dXhwdgd4 "滑り台")
 
 **滑り台**がありました！
 
-![](/blog/omiya-walk/433557B6-7BC6-4EAD-954B-FB8BECC232DF_1_201_a?w=3262&h=2446)
+![](/blog/03b338cba20619bd.jpg?w=3262&h=2446&th=I_gRLYR3h4h_d4h5iGiIiIiAiAho)
 
 **長い！**
 
 滑りたかったですが、滑り台を滑るのは**ガキ様**の特権であると言われています。大人が滑ると怒られるのでやめてください。
 
-![](/blog/omiya-walk/0383316E-49D8-4620-B87E-156724B80156_1_201_a?w=4032&h=3024)
+![](/blog/cb7d623f8c353d45.jpg?w=4032&h=3024&th=5OcRJYR4d4h_h3h7h3eIhphweAe4)
 
 奥に**テラス**？のようなものがあります。行ってみましょう！
 
-![](/blog/omiya-walk/56F8880B-B6DB-4DBC-AEBE-634608BB5B2E_1_105_c?w=1024&h=768)
+![](/blog/ffaf835798ccb730.jpg?w=1024&h=768&th=IggKFYSUd3ieh3iPiKeniIiAaAqp)
 
 電車を見ることができました。電車の見える公園、いいですね！
 
@@ -336,7 +336,7 @@ description: ちくわぶの敵
 
 **お得情報**でした！オタクも招待しておきましょう！
 
-![](/blog/omiya-walk/BC81E6CB-D1E6-48BF-8AC7-881563649FA9_1_105_c?w=603&h=1304)
+![](/blog/3bafd055b78f2f8b.jpg?w=603&h=1304&th=TOcFAwAZj5V3Y3KFlnBpCZg)
 
 <div style="font-size: 1.5em">
 
@@ -344,7 +344,7 @@ description: ちくわぶの敵
 
 </div>
 
-![](/blog/omiya-walk/1A5F30B6-B90F-43D1-9AB6-0E1284A50B36_1_201_a?w=4032&h=3024)
+![](/blog/300db7a9d3aee336.jpg?w=4032&h=3024&th=5vcNFYJ3eIePeHd9iHh4h3iAhgdo)
 
 進みます。
 
@@ -355,7 +355,7 @@ description: ちくわぶの敵
 <!-- page break --->
 
 
-![](/blog/omiya-walk/92301404-16FD-4F2D-8E7D-9A84A5211219_1_105_c?w=1024&h=768)
+![](/blog/275b080c91b30eee.jpg?w=1024&h=768&th=ovcNDYJWZ2iPd3eLiGeHh6qApgtn)
 
 ということでそろそろお腹も空いたので、お昼ごはんを探しにいきましょう。
 
@@ -379,9 +379,9 @@ description: ちくわぶの敵
 もっちゃん: お！！！！**こっちから行けそう**ですね！行ってみましょう！
 ```
 
-![](/blog/omiya-walk/6760A9F7-8AB2-4FDE-906A-FEE2DC2F0223_1_201_a?w=3667&h=2750)
+![](/blog/e6bf6c0de3c85c69.jpg?w=3667&h=2750&th=o_cNDYJUdnd_d3eLiHeJdruQswtp)
 
-![](/blog/omiya-walk/C1526E3F-1E8D-4CAD-97BA-187A0FB75A1D_1_201_a?w=4032&h=3024)
+![](/blog/d99ccf7bbd96128c.jpg?w=4032&h=3024&th=Y9cRFYKIhnd_d3h6eGiHhrig_Vi1)
 
 ```centering
 <div style="font-size: 1.5em">
@@ -397,7 +397,7 @@ description: ちくわぶの敵
 
 歩くのに飽きたため、行き止まりを喜ぶ余裕がなくなってきています。
 
-![](/blog/omiya-walk/7400705F-105A-44AA-854C-4864890A2B4C_1_105_c?w=1024&h=768)
+![](/blog/1ce85d8864988c20.jpg?w=1024&h=768&th=YPgFDYL2mqw7Wllht2aEVfKCdy9I)
 
 **窓割れボロボロ酒自販機**がありました。**良い**
 
@@ -413,19 +413,19 @@ description: ちくわぶの敵
 あずきバー: はい
 ```
 
-![](/blog/omiya-walk/386388B7-8ADC-4BC8-A416-EA13AF1B6F85_1_105_c?w=1024&h=768 "甘酒購入男 (azukibar_D)")
+![](/blog/cc0ec8ca641d8aa0.jpg?w=1024&h=768&th=XggGDYKTdqVkqIZPe9QndWCYDsam "甘酒購入男 (azukibar_D)")
 
-![](/blog/omiya-walk/4DDF52E0-9803-4906-8B87-1927EEB74886_1_201_a?w=2732&h=2049)
+![](/blog/4de1788fa96242e3.jpg?w=2732&h=2049&th=IwgODYKKrlZfl3d4aYeXh5-R-Slp)
 
 先に進みます。
 
-![](/blog/omiya-walk/D58DF2BA-620F-4BF6-B144-2A466B3620B9_1_105_c?w=1024&h=768 "目をつぶって歩きたいし、真ん中で踊りたい")
+![](/blog/766475beead419d9.jpg?w=1024&h=768&th=HggGDYCZhohbdYivduiIfXWRAAc1 "目をつぶって歩きたいし、真ん中で踊りたい")
 
-![](/blog/omiya-walk/65D40D57-9EB0-4B05-8CE5-AADDD6A20479_1_105_c?w=768&h=1024 "良い看板")
+![](/blog/7f195180db72df51.jpg?w=768&h=1024&th=nAgKFQIJijtniYeHiHmWh29g-BYk "良い看板")
 
-![](/blog/omiya-walk/8FC00BB7-4D6D-4E78-8C54-7B3125DDC7DA_1_105_c?w=1024&h=768 "自由席")
+![](/blog/0d2c738267575b5a.jpg?w=1024&h=768&th=3wgGFYLrd3VwdIqIeER2qgl_xPq2 "自由席")
 
-![](/blog/omiya-walk/6126BBA6-B48A-41BD-9C71-1CA50149B150_1_105_c?w=1024&h=768 "進みます")
+![](/blog/4fbff20a26941630.jpg?w=1024&h=768&th=4ecRDYJmd3d_h3eah3eIeOtgc49I "進みます")
 
 ```conversation
 オタク: あ！そういえば今日は**研究室のゼミがあります**！
@@ -440,9 +440,9 @@ description: ちくわぶの敵
 
 ゼミの日に徒歩会やるな
 
-![](/blog/omiya-walk/0DD18F11-C072-441B-8001-E6B45D737F49_1_105_c?w=1024&h=768 "行き止まり同好会")
+![](/blog/01eb784c45657402.jpg?w=1024&h=768&th=4ecJDYJUiHdvd4ePdqh6mftyNP99 "行き止まり同好会")
 
-![](/blog/omiya-walk/DE08A25D-E5E2-4C76-B4C7-3D69E5A320F7_1_105_c?w=1024&h=768)
+![](/blog/f4c3463c1ddc14a6.jpg?w=1024&h=768&th=4PcRDYBnmHafh4eJhnaHh6dgRQqF)
 
 ```conversation
 もっちゃん: サトちゃんムーバーがありますね！？
@@ -450,15 +450,15 @@ description: ちくわぶの敵
 わし: 😢
 ```
 
-![](/blog/omiya-walk/B435A52E-5043-455F-B8D0-C2EE262F8BDD_1_105_c?w=1024&h=768)
+![](/blog/1d03a9cab473d67a.jpg?w=1024&h=768&th=IQgKDYK4nWevqHeNaTaHhwJzB2Bl)
 
 そろそろ**大泉学園駅**です。
 
-![](/blog/omiya-walk/69D3F2B8-9113-43E3-A267-7378A9C5387C_1_105_c?w=1024&h=768 "良い道")
+![](/blog/e16df36672d1d233.jpg?w=1024&h=768&th=YAgKDYKId4mfd5d9eKiIifF6Y78o "良い道")
 
-![](/blog/omiya-walk/4A1955E0-7B6B-437A-AA53-770EF4694E65_1_105_c?w=1024&h=768 "ぐるぐる")
+![](/blog/2bf644e8879b483f.jpg?w=1024&h=768&th=4PcNDYJHh3Z_d3d9d1eHdqiQYQsI "ぐるぐる")
 
-![](/blog/omiya-walk/D3E90691-B9B7-41AA-9CDF-FCD195288313_1_105_c?w=1024&h=768 "GAIAがあるってことは調布に戻ってきたってこと？")
+![](/blog/5799c5c454235793.jpg?w=1024&h=768&th=pecRDYJ2eHePd3eHd3d4eHtw5BgF "GAIAがあるってことは調布に戻ってきたってこと？")
 
 ```centering
 <span style="font-size:5em; line-height: 1">
@@ -470,21 +470,21 @@ description: ちくわぶの敵
 
 すみません、1kgの脂肪が好きすぎてデカい声を出してしまいました。
 
-![](/blog/omiya-walk/047CDD26-C97C-4E96-BF48-E1AA0A928D62_1_201_a?w=3952&h=2964 "大泉アニメゲート")
+![](/blog/0a62c7186a781bc7.jpg?w=3952&h=2964&th=IQgKDYJov3fkWohtiKtmp1tAogdm "大泉アニメゲート")
 
 **大泉アニメゲート**です。日本アニメ発祥の地らしいです。
 
-![](/blog/omiya-walk/DSC_1264?w=2494&h=1403 "？")
+![](/blog/37de8660fdfb4708.jpg?w=2494&h=1403&th=ZhgKDID4toiKdHSWlqcvffTiBg "？")
 
 ## 13:30 コメダ珈琲店 大泉学園店
 
 お昼です。
 
-![](/blog/omiya-walk/F1C3632E-CCAE-4623-8D30-4523C22E1E4A_1_105_c?w=1024&h=768 "カツパン")
+![](/blog/fdb9d1328fca0fb4.jpg?w=1024&h=768&th=3kkGJYbsqVY0eHmpoHXFlyifdvJp "カツパン")
 
 **デカすぎると死ぬ**ので3等分にして**一切れだけ**もらいました。はい、中央環状線の反省を生かしています。
 
-![](/blog/omiya-walk/F69C543F-046F-4654-8114-389F11089121_1_105_c?w=768&h=1024 "小豆小町アイス 葵")
+![](/blog/204e4d02638e95d0.jpg?w=768&h=1024&th=G1oKLQTHVpBVh1dmiaZHqKhghgh3 "小豆小町アイス 葵")
 
 コーヒー + あずき の小豆小町の葵も頼みました。良かったです。
 
@@ -510,7 +510,7 @@ description: ちくわぶの敵
 もっちゃん: **？？？？？？？**
 ```
 
-![](/blog/omiya-walk/71C842B4-8BE1-4CE4-9F17-26DD9A2883F4_1_105_c?w=1024&h=768)
+![](/blog/b2f99e2f3b1b05bd.jpg?w=1024&h=768&th=YBgGFYIOYXVFU4aMcsl3XHaApAln)
 
 **ぐあーーーーー** 進みます。
 
@@ -521,37 +521,37 @@ description: ちくわぶの敵
 
 普通に歩きすぎて飽きてきました。
 
-![](/blog/omiya-walk/602DB57E-6142-44A5-BEFF-71007854009B_1_105_c?w=1024&h=768 "地獄から歩いて来た男、スパイダーマ！")
+![](/blog/835e0112f0b4a30a.jpg?w=1024&h=768&th=YAgKDYLbaXe1m2VvmlWXi2CgWQqp "地獄から歩いて来た男、スパイダーマ！")
 
 東映のなんとかセンターがありました。
 
-![](/blog/omiya-walk/3880729A-362F-44EF-869A-F0E31316E1EF_1_201_a?w=4032&h=3024)
+![](/blog/18775739dc667d75.jpg?w=4032&h=3024&th=pecNFYJsd3ePh4dph1iIiYWQhgeJ)
 
 え！？これは！？
 
 ```horizontal-images
-![](/blog/omiya-walk/A35C7D7C-7A91-446A-BEA3-3CF7B11CA289_1_201_a?w=3822&h=2866)
-![](/blog/omiya-walk/DF2AC8F5-099C-4099-AC03-FC684284D8D6_1_201_a?w=3235&h=2426)
+![](/blog/2ea4994191569f3f.jpg?w=3822&h=2866&th=4_cRFYR6d4iPhnh5h2iVe3ZweQaX)
+![](/blog/3212f23834fc678b.jpg?w=3235&h=2426&th=o-cVHYR1d4efd4iIh4eHlXlwlwaG)
 ムキムキパイプ
 ```
 
 **なんだこの建物！？** 気になるので入ってみましょう！
 
-![](/blog/omiya-walk/16209768-73F3-416F-A2CB-C8013E20971A_1_105_c?w=1024&h=768 "カレー")
+![](/blog/07b71a56867644c8.jpg?w=1024&h=768&th=XvgNBYCgu3icdmakeGiIiBd4r9CU "カレー")
 
 **エスカレーターが入っている筒**でした。おもしろ構造だ……
 
-![](/blog/omiya-walk/15302DC8-A895-484A-95E9-8D06440642D6_1_201_a?w=4032&h=3024)
+![](/blog/6c983ecd07064e9a.jpg?w=4032&h=3024&th=oBgKDYKLlGl_lXWoRxi2do8T-Ali)
 
 中は結構スカスカで悲しくなってしまいました。
 
 特に何もなかったので出ます。
 
-![](/blog/omiya-walk/D2BBFB80-7AD9-475F-9082-7E5451F5534E_1_105_c?w=1024&h=768)
+![](/blog/e45ba7f9407ed07d.jpg?w=1024&h=768&th=HwgODYIfp4auhnd6mHaGebBEdgao)
 
 進みます。ちょっと**股関節が痛くなってきました**。
 
-![](/blog/omiya-walk/20E3D553-D6CF-4D43-9435-1BAD72FC9901_1_201_a?w=4032&h=3024)
+![](/blog/0413ac5b541d4493.jpg?w=4032&h=3024&th=Y_gNFYKVmWaPdoh4h3iHiPSBBbZM)
 
 ```conversation
 ？？？: こっちから行けそうですよ！
@@ -559,19 +559,19 @@ description: ちくわぶの敵
 ？？？: いや〜行けるでしょ〜
 ```
 
-![](/blog/omiya-walk/FED3FD34-FBE7-4016-B1EC-A502A1A0CB21_1_201_a?w=3723&h=2792)
+![](/blog/8cd5ce706ba1fd7c.jpg?w=3723&h=2792&th=p-cRDYKIiHh_d3eGeIeIeGeAeQap)
 
 そうなんだ
 
-![](/blog/omiya-walk/02556525-0800-4442-BB21-7832F86F6949_1_201_a?w=3422&h=2566)
+![](/blog/3ef4cdec71d9b90b.jpg?w=3422&h=2566&th=YAgKBYAmY5ibmYmPZ6dml_WTIj0K)
 
 進みます。
 
-![](/blog/omiya-walk/8D80611F-63D6-40A7-ACA4-C2907C79811A_1_105_c?w=1024&h=768 "「きゅ〜ハウスのドアにもこれ貼りませんか？」")
+![](/blog/e7231bcad4f5886b.jpg?w=1024&h=768&th=ohgKDYJGz4Obeaa5dnlZZ60D90qA "「きゅ〜ハウスのドアにもこれ貼りませんか？」")
 
 ## 15:15 大泉JCT (東京外郭環状道路)
 
-![](/blog/omiya-walk/B2961CBB-0C4C-4691-9CE2-E92D428214E1_1_105_c?w=1024&h=768)
+![](/blog/6e4867df6c85b158.jpg?w=1024&h=768&th=JQgOBYCciGefdXmJdXeXhtCEP3_H)
 
 ```centering
 <span style="font-size:1.5em;">
@@ -590,11 +590,11 @@ https://trpfrog.net/blog/entry/c2walker
 
 ということで思わぬ形で外環徒歩会(一部)が始まってしまいました……。
 
-![](/blog/omiya-walk/7F8CE213-3937-49C7-9D87-63BA351CAB48_1_105_c?w=1024&h=768 "行き止まり同好会")
+![](/blog/a94b6365f373816c.jpg?w=1024&h=768&th=IvgFDYKdhVfbiIjvkqlWKTuQ0wVM "行き止まり同好会")
 
-![](/blog/omiya-walk/4D29CCDD-6B4D-45D5-BC46-E49C88FCCCB3_1_201_a?w=3703&h=2777 "横方向の傾斜がすごくない？")
+![](/blog/800f4e5c520be5ff.jpg?w=3703&h=2777&th=oRgGDYI7ZJeVW3q4TQdIhKlhkAJV "横方向の傾斜がすごくない？")
 
-![](/blog/omiya-walk/C5D3B1BC-CE48-451B-89FA-1ED79418E2A2_1_201_a?w=3966&h=2974 "ウアーッ空間がねじれる")
+![](/blog/7dd034874408f804.jpg?w=3966&h=2974&th=oBgGDYJjgXmkW0dgF0ZYmGdgVgN3 "ウアーッ空間がねじれる")
 
 ```next-page
 虚無！外環徒歩会
@@ -604,73 +604,73 @@ https://trpfrog.net/blog/entry/c2walker
 
 ## 15:20 外環道に沿って歩く
 
-![](/blog/omiya-walk/610D7D74-4CEC-48D2-932B-973F1E6C03A5_1_105_c?w=1024&h=768 "15:23")
+![](/blog/90e225e6de4955da.jpg?w=1024&h=768&th=oQgOFYIKd3hfdoadmZeoZ8CCUQW2 "15:23")
 
 進みます。
 
-![](/blog/omiya-walk/29932908-6860-4440-830F-79F3A2D98057_1_105_c?w=1024&h=768 "15:28")
+![](/blog/870233e510c7256f.jpg?w=1024&h=768&th=JAgKDYCfqYdthWo8qLiVdmCDJQSo "15:28")
 
 進んで、
 
-![](/blog/omiya-walk/49691994-723B-4952-B793-BB93A7EBC741_1_105_c?w=1024&h=768 "15:35")
+![](/blog/c04e636ee521d2fa.jpg?w=1024&h=768&th=YhgOFYRDamZul3ifV4dphnqQhgeo "15:35")
 
 進んで、
 
-![](/blog/omiya-walk/79570BA7-A9F6-45C5-9D25-D361B48509AD_1_105_c?w=1024&h=768 "15:41")
+![](/blog/2923ef1145068ba5.jpg?w=1024&h=768&th=YAgKDYA_iHevhXiNiId4ZoOAFgWy "15:41")
 
 もうやめない？
 
-![](/blog/omiya-walk/6365B7AA-C2AC-426A-8AFF-C35B24F0E346_1_105_c?w=1024&h=768 "ほうき掛けにされている木")
+![](/blog/7a31ee9abdc0561e.jpg?w=1024&h=768&th=oAgGDYDCnVKuynbCdghncntgvAl3 "ほうき掛けにされている木")
 
-![](/blog/omiya-walk/26E6745A-8DED-417B-9CEE-8DFD85B08380_1_105_c?w=1024&h=768 "15:43")
+![](/blog/b5f09958ee349155.jpg?w=1024&h=768&th=YQgKFYJkgIhtSJath1Z6lJaQtQS0 "15:43")
 
 もうやめてえな、**この道何もなすぎる**
 
-![](/blog/omiya-walk/8838A0FD-DD57-4810-9B7B-37446C2D9D0D_1_105_c?w=1024&h=768 "コーディング技術認定店")
+![](/blog/d3f0cd757c04f201.jpg?w=1024&h=768&th=XAgKDYBDmojPdpmeeLiGh9ZvRJcJ "コーディング技術認定店")
 
-![](/blog/omiya-walk/A048BE74-5318-4F17-AF3A-1A2602328A0A_1_105_c?w=1024&h=768 "15:51")
+![](/blog/77f548c5ed27c64c.jpg?w=1024&h=768&th=nggODYIlpnlmdYl_eKiHhf-xZwe1 "15:51")
 
 もう帰っていい？**足が痛くなってきており…………**
 
-![](/blog/omiya-walk/080EEFCD-8C18-4341-9B8A-63DF03C518A1_1_105_c?w=1024&h=768 "15:57")
+![](/blog/6e0b494e10436d0f.jpg?w=1024&h=768&th=YggOFYJpmIefd3h8eGh2hatQZgt1 "15:57")
 
 何もないねー
 
-![](/blog/omiya-walk/E95A43A1-8CFB-4B8B-9221-91A3162806BD_1_105_c?w=1024&h=768 "15:58")
+![](/blog/cccdb5a27a88206b.jpg?w=1024&h=768&th=YAgKFYJfZ1mviJacdmd2hZVgiAaF "15:58")
 
 あー**歩道橋**はありました。
 
-![](/blog/omiya-walk/959D1F6D-B302-4680-9249-F73011F76325_1_105_c?w=1024&h=768 "16:02")
+![](/blog/c9ae59ee97bccdb1.jpg?w=1024&h=768&th=oBgKFYIJaHXOdVduhnd2d5SAZwiI "16:02")
 
 進みます
 
-![](/blog/omiya-walk/6EE12A0C-EBC6-4924-B2B8-0515EA5F3B1F_1_105_c?w=1024&h=768 "横断するなよ、横断するなよ")
+![](/blog/0f7609cc0a1b727c.jpg?w=1024&h=768&th=2wgKFYKmhnhQeYeIeNd3hrDFBjtY "横断するなよ、横断するなよ")
 
-![](/blog/omiya-walk/E5562C05-B730-4B1F-94B0-CFFE038B0314_1_105_c?w=1024&h=768 "公園")
+![](/blog/5caa13b31efd2e56.jpg?w=1024&h=768&th=4xgSHYR2d3ePiHeMiJiHdXaQZQZo "公園")
 
 んえ〜 **面白いものが何もなくて暴れそう**です……
 
-![](/blog/omiya-walk/element-118?w=1024&h=768 "118 オガネソン Og")
+![](/blog/c423741c47c8ef70.jpg?w=1024&h=768&th=YggGBYCHt2h_h4d1epVniT2Z4IMJ "118 オガネソン Og")
 
 <span style="font-size: 1.5em"><b>お！？</b> なんですかこれは</span> 
 
-![](/blog/omiya-walk/element-117?w=1024&h=768 "117 テネシン Ts")
+![](/blog/6ec275ccaa12ce4d.jpg?w=1024&h=768&th=YggGBYB3p2dvd4d1epVniR6J8JMo "117 テネシン Ts")
 
 <span style="font-size: 1.5em">ほう</span>
 
-![](/blog/omiya-walk/element-116?w=1024&h=768 "116 リバモリウム Lv")
+![](/blog/8eecd23a7f2ecb67.jpg?w=1024&h=768&th=IAgGDYAsung_aXmSjIOHiguI0YAo "116 リバモリウム Lv")
 
 等間隔で元素記号のプレートが置いてあります。**面白いですね！**
 
-![](/blog/omiya-walk/element-115?w=1024&h=768 "115 モスコビウム Mc")
+![](/blog/c740dfb28eadb29d.jpg?w=1024&h=768&th=IQgCDYBG5WheeIeAjpN3igqIsXA4 "115 モスコビウム Mc")
 
 ところでなんで置いてあるんですかね
 
-![](/blog/omiya-walk/element-114?w=1024&h=768 "114 フレロビウム Fl")
+![](/blog/0e37a1bb6b43f741.jpg?w=1024&h=768&th=HwgGDYAEyHdqd4iAjoR3iQh3cHAI "114 フレロビウム Fl")
 
 フルート
 
-![](/blog/omiya-walk/element-113?w=1024&h=768 "113 ニホニウム Nh")
+![](/blog/a5c2740930936ba1.jpg?w=1024&h=768&th=YAgGDYAEy3d5hoaBfKRniQmGkGAI "113 ニホニウム Nh")
 
 **ニホニウム！**
 
@@ -678,164 +678,164 @@ https://trpfrog.net/blog/entry/c2walker
 
 ## 16:10 理化学研究所 
 
-![](/blog/omiya-walk/78290F13-B11F-40C5-AD84-246CDF743E6A_1_105_c?w=1024&h=768 "理化学研究所")
+![](/blog/ce3794b1ef72bde6.jpg?w=1024&h=768&th=nAgKDYKLmHd5iIePiIeXeOLA5PjF "理化学研究所")
 
 なるほどー！**理化学研究所**があるから元素記号プレートがあったんですね！
 
-![](/blog/omiya-walk/IMG_0803?w=1201&h=931 "ニホニウムプレート")
+![](/blog/4bd7626f15a80e42.jpg?w=1201&h=931&th=3QgGFYKRf3W7ymXNqQZVdoynMEB4 "ニホニウムプレート")
 
 ```conversation
 わし: おー！もしかしてこのプレート、ニホニウムでできてたりします❓
 ふみ: 半減期をご存知ですか？
 ```
 
-![](/blog/omiya-walk/element-112?w=1024&h=768 "112 コペルニシウム Cn")
+![](/blog/73e899ef8090624e.jpg?w=1024&h=768&th=XwgCDYBfqmfVsYbBmWJ5igyX4GAJ "112 コペルニシウム Cn")
 
 進みます。
 
-![](/blog/omiya-walk/element-111?w=1024&h=768 "111 レントゲニウム Rg")
+![](/blog/c4400f8020561c64.jpg?w=1024&h=768&th=YAgGDYAZxXlteYeAnqN4iwt4sYAX "111 レントゲニウム Rg")
 
 フォーじゃない方
 
-![](/blog/omiya-walk/element-110?w=1024&h=768 "110 ダームスタチウム Ds")
+![](/blog/22974c521ba457d4.jpg?w=1024&h=768&th=YAgGDYAqtnl-eHhwnXSXiQqJoYAY "110 ダームスタチウム Ds")
 
 ディープステート！？
 
-![](/blog/omiya-walk/element-109?w=1024&h=768 "109 マイトネリウム Mt")
+![](/blog/f2f820809cf9cfc7.jpg?w=1024&h=768&th=YAgGDYA5x3hreHeAjZR3egp3kHAI "109 マイトネリウム Mt")
 
 山
 
-![](/blog/omiya-walk/element-108?w=1024&h=768 "108 ハッシウム Hs")
+![](/blog/424a427262954062.jpg?w=1024&h=768&th=XwgGDYAquYlqindwjrRneQp3kHAH "108 ハッシウム Hs")
 
 \#kawaii_onnanoko_hshs_sitai
 
-![](/blog/omiya-walk/element-107?w=1024&h=768 "107 ボーリウム Bh")
+![](/blog/2773bd3a6adee953.jpg?w=1024&h=768&th=YAgCBYBM12lvd4lyrUO3iwyKoKAn "107 ボーリウム Bh")
 
 ところでこれどこまで続いてるんですかね
 
-![](/blog/omiya-walk/element-106?w=1024&h=768 "106 シーボーギウム Sg")
+![](/blog/670a51b1e4f507ed.jpg?w=1024&h=768&th=XwgGDYAryHd6iXeAf4N3egqIoYAn "106 シーボーギウム Sg")
 
 この写真撮るの地味に大変ですね
 
-![](/blog/omiya-walk/element-105?w=1024&h=768 "105 ドブニウム Db")
+![](/blog/343283b06809341b.jpg?w=1024&h=768&th=YAgCDYA7yXd4eYeBf7NXegp3kWAI "105 ドブニウム Db")
 
 データベース
 
-![](/blog/omiya-walk/element-104?w=1024&h=768 "104 ラザホージウム Rf")
+![](/blog/e5b8ff0b274dd938.jpg?w=1024&h=768&th=YQgCDYANqmh5eXeDbrRniQp2sXAn "104 ラザホージウム Rf")
 
 らざほー
 
-![](/blog/omiya-walk/element-103?w=1024&h=768 "103 ローレンシウム Lr")
+![](/blog/c7372778e775dee4.jpg?w=1024&h=768&th=YQgCDYBOvVdpiYeCb6NnewuHwXAo "103 ローレンシウム Lr")
 
 ところで
 
-![](/blog/omiya-walk/element-102?w=1024&h=768 "102 ノーベリウム No")
+![](/blog/6118b6d855ca87a7.jpg?w=1024&h=768&th=YAgGDYBfqWeJd4d1eoZ3eQqIoXAY "102 ノーベリウム No")
 
 写真を撮っていたら
 
-![](/blog/omiya-walk/element-101?w=1024&h=768 "101 メンデレビウム Md")
+![](/blog/883a5051c5aff5dd.jpg?w=1024&h=768&th=YAgGDYA_uWl5h4dyfHSHigp4kYAY "101 メンデレビウム Md")
 
 Markdown
 
-![](/blog/omiya-walk/element-100?w=1024&h=768 "100 フェルミウム Fm")
+![](/blog/fbb4f83d3eef01a4.jpg?w=1024&h=768&th=YQgGBYA_qGmId3dzi4V4igl4kIAH "100 フェルミウム Fm")
 
 ふみさん以外
 
-![](/blog/omiya-walk/element-99?w=1024&h=768 "99 アインスタイニウム Es")
+![](/blog/72cb6230ddfece0f.jpg?w=1024&h=768&th=YggGBYB8qGh_d4dyi5V3iSuG0GII "99 アインスタイニウム Es")
 
 みんな先に行ってしまいました。
 
-![](/blog/omiya-walk/B8748595-4F49-45B6-8349-ACABB5983660_1_105_c?w=1024&h=768)
+![](/blog/d5ba11fd28728435.jpg?w=1024&h=768&th=XBgGDYBKdoS9fGVfk0VFd3ZgmQSn)
 
 **歩道橋は待っててくれました。**
 
-![](/blog/omiya-walk/E64C3BB6-1B97-4330-9093-9DB5411D5431_1_201_a?w=4032&h=3024)
+![](/blog/38a921434abb9cd0.jpg?w=4032&h=3024&th=YQgKDYBKh3hoiodvi8eZezmAliBY)
 
-![](/blog/omiya-walk/D2429D34-6BCC-4B63-BB50-426439C2B1E3_1_105_c?w=768&h=1024)
+![](/blog/32a5bf0390203f2a.jpg?w=768&h=1024&th=3-cJDQQJloJmWYd3h3h5eLd_ef2n)
 
 ニホニウム通りらしいです。
 
-![](/blog/omiya-walk/element-98?w=1024&h=768 "98 カリホルニウム Cf")
+![](/blog/f9bec320a3b89559.jpg?w=1024&h=768&th=YQgGBYAOmFimhohzi2SYigiJoZAo "98 カリホルニウム Cf")
 
 続き撮っていきます。
 
-![](/blog/omiya-walk/element-97?w=1024&h=768 "97 バークリウム Bk")
+![](/blog/1dbb8ddb0eb54ba1.jpg?w=1024&h=768&th=YQgGBYBPuWmHhoh0m1WXiSt54KEI "97 バークリウム Bk")
 
 罵倒元素
 
-![](/blog/omiya-walk/element-96?w=1024&h=768 "96 キュリウム Cm")
+![](/blog/e864f941ee09331c.jpg?w=1024&h=768&th=IggGBYA_eYlsiHd3mYd4iQx34YAn "96 キュリウム Cm")
 
 ずっとカメラを下に向けて
 
-![](/blog/omiya-walk/element-95?w=1024&h=768 "95 アメリシウム Am")
+![](/blog/db7bb7cfd1cc1839.jpg?w=1024&h=768&th=IggGBYAvemp4d4h2iXaIiQl4wZAo "95 アメリシウム Am")
 
 変な体勢で歩いています。
 
-![](/blog/omiya-walk/element-94?w=1024&h=768 "94 プルトニウム Pu")
+![](/blog/c0d1dd064cf8d9d0.jpg?w=1024&h=768&th=YQgGBYA_mmmFh4iFimWHeQmJoJAY "94 プルトニウム Pu")
 
 ぷぷぷ
 
-![](/blog/omiya-walk/element-93?w=1024&h=768 "93 ネプツニウム Np")
+![](/blog/03b79c139625938a.jpg?w=1024&h=768&th=YQgGDYA2qmeqh3iAbZV4egaJgIAn "93 ネプツニウム Np")
 
 なめこポイント
 
-![](/blog/omiya-walk/element-92?w=1024&h=768 "92 ウラン U")
+![](/blog/dac875f4f8cb5f10.jpg?w=1024&h=768&th=YAgGDYAvyHiXh4dzm3R4ihmHoIAI "92 ウラン U")
 
 音叉っぽいU
 
-![](/blog/omiya-walk/element-91?w=1024&h=768 "91 プロトアクチニウム Pa")
+![](/blog/f46863b2ffed630a.jpg?w=1024&h=768&th=IAgGDYAvqXeWh4eEi4V3iQeHgIAY "91 プロトアクチニウム Pa")
 
 ( ᐛ👐)
 
-![](/blog/omiya-walk/element-90?w=1024&h=768 "90 トリウム Th")
+![](/blog/f3ec505b3a5e10fe.jpg?w=1024&h=768&th=IAgGDYBflXmWh3d0qoZ4iSeHgIAI "90 トリウム Th")
 
 そういえば
 
-![](/blog/omiya-walk/element-89?w=1024&h=768 "89 アクチニウム Ac")
+![](/blog/b5dc9b39c3c1f39e.jpg?w=1024&h=768&th=IAgGBYAP1nakhoaAfYNYihaGkHAY "89 アクチニウム Ac")
 
 今になっても
 
-![](/blog/omiya-walk/element-88?w=1024&h=768 "88 ラジウム Ra")
+![](/blog/ec887cf1ecfbb54b.jpg?w=1024&h=768&th=IAgGDYA_p3eIhod1ioZ4iRaHkIAI "88 ラジウム Ra")
 
 記号だけ見て
 
-![](/blog/omiya-walk/element-87?w=1024&h=768 "87 フランシウム Fr")
+![](/blog/810de0883d477c2f.jpg?w=1024&h=768&th=YAgGBYA_i3aGh4iFaod3eQSHUHAI "87 フランシウム Fr")
 
 元素の名前を
 
-![](/blog/omiya-walk/element-86?w=1024&h=768 "86 ラドン Rn")
+![](/blog/037b97bc34ed8614.jpg?w=1024&h=768&th=IQgGBYAfx3alhoeBnHN4ixeIkJAI "86 ラドン Rn")
 
 わりと当てることができて
 
-![](/blog/omiya-walk/element-85?w=1024&h=768 "85 アスタチン At")
+![](/blog/e726f43bb89c238b.jpg?w=1024&h=768&th=YggCBYBb4ZagmFeDmbZJhQdxgEAn "85 アスタチン At")
 
 驚いています。
 
-![](/blog/omiya-walk/element-84?w=1024&h=768 "84 ポロニウム Po")
+![](/blog/59b5d16ebc3e8aee.jpg?w=1024&h=768&th=IQgGBYA_mHiHiHeGiZZoiAmFsWAo "84 ポロニウム Po")
 
 小学生の頃は暇だったので
 
-![](/blog/omiya-walk/element-83?w=1024&h=768 "83 ビスマス Bi")
+![](/blog/7914ead34a1789df.jpg?w=1024&h=768&th=IQgGBYAflnmVh3eDm5ZZiAqGwnAp "83 ビスマス Bi")
 
 周期表を暗記して
 
-![](/blog/omiya-walk/element-82?w=1024&h=768 "82 鉛 Pb")
+![](/blog/0baa6fde00136679.jpg?w=1024&h=768&th=YQgCBYA5p2aWeHiQbVS4eQiJkZAo "82 鉛 Pb")
 
 毎日ソラで白紙に書いていました。
 
-![](/blog/omiya-walk/element-81?w=1024&h=768 "81 タリウム Tl")
+![](/blog/55b132c1405f1c7d.jpg?w=1024&h=768&th=YggGBYAvuWa0aImFW6ZoigeGkGAo "81 タリウム Tl")
 
 変ですね
 
-![](/blog/omiya-walk/element-80?w=1024&h=768 "80 水銀 Hg")
+![](/blog/10c39a0eb5ddcfa6.jpg?w=1024&h=768&th=YggCBYAl-IvhrqmTnqV5eSuo0HEJ "80 水銀 Hg")
 
 神
 
-![](/blog/omiya-walk/3A474A13-8DA5-4D93-9C20-1C64C70499B4_1_201_a?w=4032&h=3024)
+![](/blog/791a9f098bf8e275.jpg?w=4032&h=3024&th=ZfgNFYJld4ePiYiKd4d4hzmQoEIJ)
 
 お、歩道橋が出てきました。
 
-![](/blog/omiya-walk/DA17161F-645D-4713-A3E7-4D9B586ED66E_1_105_c?w=1024&h=768)
+![](/blog/3c0706c12784ebbe.jpg?w=1024&h=768&th=YAgKDYIfpmfuaHqudIhodHBCNSsH)
 
 進みます。
 
@@ -845,175 +845,175 @@ Markdown
 
 <!-- page break --->
 
-![](/blog/omiya-walk/element-79?w=1024&h=768 "79 金 Au")
+![](/blog/3c54284b00b05e60.jpg?w=1024&h=768&th=YggCBYASxmePiGdjjsR2ehV3UIEH "79 金 Au")
 
 GOLD
 
-![](/blog/omiya-walk/element-78?w=1024&h=768 "78 白金 Pt")
+![](/blog/522af2d8c7560f1b.jpg?w=1024&h=768&th=IQgGBYBPqGh8iIZ3iaVIeAqD0UAY "78 白金 Pt")
 
 白金をハッキング
 
-![](/blog/omiya-walk/element-77?w=1024&h=768 "77 イリジウム Ir")
+![](/blog/f68e3e9582643cca.jpg?w=1024&h=768&th=YAgGBYCvbBhneYZ3epZnh3iEkEYI "77 イリジウム Ir")
 
 神絵師
 
-![](/blog/omiya-walk/element-76?w=1024&h=768 "76 オスミウム Os")
+![](/blog/a87276ed89d68e71.jpg?w=1024&h=768&th=YQgCBYBdj1dBioaCbnOYfEt5oJQH "76 オスミウム Os")
 
 オス
 
-![](/blog/omiya-walk/element-75?w=1024&h=768 "75 レニウム Re")
+![](/blog/e3787eb29cec72ee.jpg?w=1024&h=768&th=HwgGDYAHV-d5eIlyi4mXcwl3kXAX "75 レニウム Re")
 
 [@Rhenium_umum](https://twitter.com/Rhenium_umum)
 
-![](/blog/omiya-walk/element-74?w=1024&h=768 "74 タングステン W")
+![](/blog/4ef9700ca289b400.jpg?w=1024&h=768&th=YAgGDYA_eHh2h4d1mYZoiDx1wFMH "74 タングステン W")
 
 ところで
 
-![](/blog/omiya-walk/element-73?w=1024&h=768 "73 タンタル Ta")
+![](/blog/a99348dc7c06b0e8.jpg?w=1024&h=768&th=YhgGDYIUV7Zxroemj2Rnp394-rim "73 タンタル Ta")
 
 文字が読めるような向きで
 
-![](/blog/omiya-walk/element-72?w=1024&h=768 "72 ハフニウム Hf")
+![](/blog/79b21490fbee8f37.jpg?w=1024&h=768&th=YxgGBYIPd3g9aoeSmYd2iYYIClmk "72 ハフニウム Hf")
 
 写真を載せてきましたが
 
-![](/blog/omiya-walk/element-71?w=1024&h=768 "71 ルテチウム Lu")
+![](/blog/c0d72823f7837450.jpg?w=1024&h=768&th=ohgGDYJ3YIrVXYdweJlomrT3JZt_ "71 ルテチウム Lu")
 
 本当は進行方向から見て
 
-![](/blog/omiya-walk/element-70?w=1024&h=768 "70 イッテルビウム Yb")
+![](/blog/25ab136138258ed0.jpg?w=1024&h=768&th=YxgGDYRfOdiNZ4h3dnqXYI8nt1lQ "70 イッテルビウム Yb")
 
 ねぎ (Y) が 👍 (b) している元素記号
 
-![](/blog/omiya-walk/element-69?w=1024&h=768 "69 ツリウム Tm")
+![](/blog/663af6c879dd69d4.jpg?w=1024&h=768&th=ohgGDYJPWalrh3iGmKaGhZ96-aqn "69 ツリウム Tm")
 
 逆さまです。
 
-![](/blog/omiya-walk/element-68?w=1024&h=768 "68 エルビウム Er")
+![](/blog/7a8a697271ce23bb.jpg?w=1024&h=768&th=YwgGBYQleMkgqYqn3HvJhZ8E_6iW "68 エルビウム Er")
 
 わざわざ後ろ向きに
 
-![](/blog/omiya-walk/element-67?w=1024&h=768 "67 ホルミウム Ho")
+![](/blog/2c704391cefbcff8.jpg?w=1024&h=768&th=YxgGDYQvSXiIa3qHiEiIhmBDCUaE "67 ホルミウム Ho")
 
 歩いているのですね。
 
-![](/blog/omiya-walk/element-66?w=1024&h=768 "66 ジスプロシウム Dy")
+![](/blog/97d1a2ad98ea5d15.jpg?w=1024&h=768&th=oygGDYJPmbXLg4dDy7WWd-_J_H_8 "66 ジスプロシウム Dy")
 
 そんなことはないが……
 
-![](/blog/omiya-walk/element-65?w=1024&h=768 "65 テルビウム Tb")
+![](/blog/8f3ee9c438d8f114.jpg?w=1024&h=768&th=ohgGDYQ_VudfhpdkbHp3gq96-omY "65 テルビウム Tb")
 
 トロンボーン
 
-![](/blog/omiya-walk/element-64?w=1024&h=768 "64 ガドリニウム Gd")
+![](/blog/4186b930e6e02478.jpg?w=1024&h=768&th=YhgGBYJPhYeJpYZGjpV3d78IX0ew "64 ガドリニウム Gd")
 
 Goodlinium
 
-![](/blog/omiya-walk/element-63?w=1024&h=768 "63 ユウロピウム Eu")
+![](/blog/4c4a2764bb671fd4.jpg?w=1024&h=768&th=YxgGFYQIdIZ7eIdTrWh3dZ94-FuH "63 ユウロピウム Eu")
 
 えう〜
 
-![](/blog/omiya-walk/element-62?w=1024&h=768 "62 サマリウム Sm")
+![](/blog/a63a751f2ac4c5fe.jpg?w=1024&h=768&th=ohgGDYIOmKhuaYeCaneHZXYICUaR "62 サマリウム Sm")
 
 Summerium
 
-![](/blog/omiya-walk/element-61?w=1024&h=768 "61 プロメチウム Pm")
+![](/blog/c9fc28e6aa33aa17.jpg?w=1024&h=768&th=ohgGFYQMd5ddeYdye2h4hp93-EmI "61 プロメチウム Pm")
 
 そろそろ飽きてきた頃
 
-![](/blog/omiya-walk/element-60?w=1024&h=768 "60 ネオジム Nd")
+![](/blog/fb072efe06faae3b.jpg?w=1024&h=768&th=YxgCDYI9cqi6o2iAbkeHdV4Ia0Wg "60 ネオジム Nd")
 
 だとは思いますが
 
-![](/blog/omiya-walk/element-59?w=1024&h=768 "59 プラセオジム Pr")
+![](/blog/2e7ea4e0d232d24e.jpg?w=1024&h=768&th=ohgGDYQKeKg7eHeFe3h4hX9n-Fd5 "59 プラセオジム Pr")
 
 ここでちょうどあと半分なので
 
-![](/blog/omiya-walk/element-58?w=1024&h=768 "58 セリウム Ce")
+![](/blog/e83a7b82ec7d1bcc.jpg?w=1024&h=768&th=oxgGBYIviKd8iYdxaohodo8aGCaA "58 セリウム Ce")
 
 あとちょっとだけ
 
-![](/blog/omiya-walk/element-57?w=1024&h=768 "57 ランタン La")
+![](/blog/e46f657ef9749a91.jpg?w=1024&h=768&th=ohgGDYQNZmROmZdjjIppdZ94-El5 "57 ランタン La")
 
 耐えてほしいな
 
-![](/blog/omiya-walk/element-56?w=1024&h=768 "56 バリウム Ba")
+![](/blog/27d4aaf3da8ed3b3.jpg?w=1024&h=768&th=YwgGDYJ_ZWeahohjrIZ4dY9ImUWQ "56 バリウム Ba")
 
 バリウム バリバリ
 
-![](/blog/omiya-walk/1773D1C4-ABCC-4F32-8F18-7C55ADCD8D63_1_105_c?w=1024&h=768)
+![](/blog/ad5ef7dc95395760.jpg?w=1024&h=768&th=ZAgSFYB5hod_eIh6eFeId2SQZgp4)
 
 ふー ひと休み
 
-![](/blog/omiya-walk/element-55?w=1024&h=768 "55 セシウム Cs")
+![](/blog/1ae565d859a1ed5f.jpg?w=1024&h=768&th=ohgGBYINiXeEiYqGm4iId5AWCbpz "55 セシウム Cs")
 
 怪しいお米！？
 
-![](/blog/omiya-walk/element-54?w=1024&h=768 "54 キセノン Xe")
+![](/blog/1a56318357e13d48.jpg?w=1024&h=768&th=ohgGDYI_lVemdndU2ZZ4Vb_Y-IqL "54 キセノン Xe")
 
 かっこいい元素記号ランキング１位
 
-![](/blog/omiya-walk/element-53?w=1024&h=768 "53 ヨウ素 I")
+![](/blog/e48f7b27558370de.jpg?w=1024&h=768&th=YxgGBYIPZ3hZZ3dzmIZ2dsClBFp7 "53 ヨウ素 I")
 
 棒
 
-![](/blog/omiya-walk/element-52?w=1024&h=768 "52 テルル Te")
+![](/blog/8280031b2fe33f44.jpg?w=1024&h=768&th=ohgGDYIPZpiYnJeEbFR2mcDqCcqN "52 テルル Te")
 
 テルル ←かわいい
 
-![](/blog/omiya-walk/03985192-E901-4CB8-BF4E-076B1989C795_1_105_c?w=1024&h=768)
+![](/blog/101020ba47ba45fc.jpg?w=1024&h=768&th=IwgKDYJUlWh_Z4iuZ1eGhquAhw34)
 
 **リン！？**
 
-![](/blog/omiya-walk/element-51?w=1024&h=768 "51 アンチモン Sb")
+![](/blog/99a61212a5b105d1.jpg?w=1024&h=768&th=YxgGDYIPaJV5eJd3eXh4d_pQ6Q6R "51 アンチモン Sb")
 
 アンチのドラえもん、アンチモン
 
-![](/blog/omiya-walk/element-50?w=1024&h=768 "50 スズ Sn")
+![](/blog/55e504d15082c101.jpg?w=1024&h=768&th=YxgGDYIIaohlmYmnq3eXh6lz_6q3 "50 スズ Sn")
 
 🔔
 
-![](/blog/omiya-walk/element-49?w=1024&h=768 "49 インジウム In")
+![](/blog/817bd5f8ecb1d286.jpg?w=1024&h=768&th=ohgGDYJPali3Z4dmeIl5d735yYuf "49 インジウム In")
 
 そういえば研究室から
 
-![](/blog/omiya-walk/element-48?w=1024&h=768 "48 カドミウム Cd")
+![](/blog/1cff8af54633bc65.jpg?w=1024&h=768&th=ohgGDYINmKnpaXdxWUeXl6_N9edn "48 カドミウム Cd")
 
 「春休みは特に課題はありませんが、
 
-![](/blog/omiya-walk/element-47?w=1024&h=768 "47 銀 Ag")
+![](/blog/dddcffffcf2f265f.jpg?w=1024&h=768&th=YhgGBYIbeZdwhIiUl2iJl3fAlWlf "47 銀 Ag")
 
 気になる分野などは各自で
 
-![](/blog/omiya-walk/element-46?w=1024&h=768 "46 パラジウム Pd")
+![](/blog/8d2f2f5cf799e056.jpg?w=1024&h=768&th=oxgGDYQDZLuknpi3XSSFlLC3CpqL "46 パラジウム Pd")
 
 文献を探して読んでください」
 
-![](/blog/omiya-walk/element-45?w=1024&h=768 "45 ロジウム Rh")
+![](/blog/7967f86e7846fd81.jpg?w=1024&h=768&th=pCgGDYQfa4hbaoikhniHdq9l-TqW "45 ロジウム Rh")
 
 的なメールが届きましたが
 
-![](/blog/omiya-walk/element-44?w=1024&h=768 "44 ルテニウム Ru")
+![](/blog/b054f2e881ee7909.jpg?w=1024&h=768&th=IAgGDYAWemn8poSjuWdWWQiocpAa "44 ルテニウム Ru")
 
 何もしておらずヤバいです。
 
-![](/blog/omiya-walk/element-43?w=1024&h=768 "43 テクネチウム Tc")
+![](/blog/e9f9776fa6e55433.jpg?w=1024&h=768&th=XwgGBYBAZGTMq4mWamZ3eQSaQpAZ "43 テクネチウム Tc")
 
 手 クネクネ チーム
 
-![](/blog/omiya-walk/element-42?w=1024&h=768 "42 モリブデン Mo")
+![](/blog/7e52d6c20163669b.jpg?w=1024&h=768&th=XwgGDYCV7Gi-R2VQm6iaZyebkLEI "42 モリブデン Mo")
 
 でも
 
-![](/blog/omiya-walk/element-41?w=1024&h=768 "41 ニオブ Nb")
+![](/blog/366db3f82a6fcdac.jpg?w=1024&h=768&th=HwgGDYAwdHa8momHamZ2iQWaUqAp "41 ニオブ Nb")
 
 イクわぶの方がヤバいよ
 
-![](/blog/omiya-walk/56FCB904-1BB7-4E62-B37C-66CD5A68B5E7_1_105_c?w=1024&h=768 "ニホニウム")
+![](/blog/e27c76930a9d31ec.jpg?w=1024&h=768&th=oAgGFYJHqmeLl4hqptmoj4iIQBB4 "ニホニウム")
 
 なんかありました
 
-![](/blog/omiya-walk/FPAApS8VIAAYj61?w=1536&h=2048)
+![](/blog/45f2934a15b06fc4.jpg?w=1536&h=2048&th=YwgKFQJWeo9253jmhoyZZ4aGcFUJ)
 
 ```twitter-archived
 id: 1508706602685149185
@@ -1024,107 +1024,107 @@ date: 2022-03-29
 tweet: 鬼ホニウム
 ```
 
-![](/blog/omiya-walk/element-40?w=1024&h=768 "40 ジルコニウム Zr")
+![](/blog/f654457ecdc2f903.jpg?w=1024&h=768&th=XwgGBYBRqYa_mmhASKW7VgWcYMAJ "40 ジルコニウム Zr")
 
 ジルコサッカー
 
-![](/blog/omiya-walk/element-39?w=1024&h=768 "39 イットリウム Y")
+![](/blog/bf64ac69c81c5d01.jpg?w=1024&h=768&th=JAgGBYAKqah7iHiQfZZohgl3oXAY "39 イットリウム Y")
 
 [@negiissei](https://twitter.com/negiissei)
 
-![](/blog/omiya-walk/element-38?w=1024&h=768 "38 ストロンチウム Sr")
+![](/blog/48dc5e121b5fe8f2.jpg?w=1024&h=768&th=IAgGBYAnqJePmHhgbJWZZwiKgbAY "38 ストロンチウム Sr")
 
 `<strong>ストロンチウム</strong>`
 
-![](/blog/omiya-walk/element-37?w=1024&h=768 "37 ルビジウム Rb")
+![](/blog/86f33aaa4206568f.jpg?w=1024&h=768&th=IAgGBYAIiXjLuIeBeYRomgiZkrAZ "37 ルビジウム Rb")
 
 書くことがなくなってきた
 
-![](/blog/omiya-walk/element-36?w=1024&h=768 "36 クリプトン Kr")
+![](/blog/1a3bfb3e17a7b099.jpg?w=1024&h=768&th=JQgGBYDcc4mseXmpYV-ZlGlpkIcG "36 クリプトン Kr")
 
 あと3つ元素番号が大きければ……
 
-![](/blog/omiya-walk/element-35?w=1024&h=768 "35 臭素 Br")
+![](/blog/52030c7c15d8630a.jpg?w=1024&h=768&th=JggGBYCoKXqfhnhcdGq3ZgRTUQIl "35 臭素 Br")
 
 んえー
 
-![](/blog/omiya-walk/element-34?w=1024&h=768 "34 セレン Se")
+![](/blog/4ed44d51a31fa563.jpg?w=1024&h=768&th=IwgCBYCXWVzsdmR7kM2pcg6m8HIq "34 セレン Se")
 
 これなんの記事だっけ
 
-![](/blog/omiya-walk/element-33?w=1024&h=768 "33 ヒ素 As")
+![](/blog/fe0df99b9b62ec06.jpg?w=1024&h=768&th=IggGBYBQNnnXuZh2c3iJmAWqULAL "33 ヒ素 As")
 
 そういえば
 
-![](/blog/omiya-walk/element-32?w=1024&h=768 "32 ゲルマニウム Ge")
+![](/blog/cd245ebd7eabec70.jpg?w=1024&h=768&th=IwgGBYBfLHhNW2qag3l5WA-H84A4 "32 ゲルマニウム Ge")
 
 外環道から
 
-![](/blog/omiya-walk/element-31?w=1024&h=768 "31 ガリウム Ga")
+![](/blog/eeaf09890d129a2b.jpg?w=1024&h=768&th=IggGBYAfLlzEoqZtdavEWQmKpLBJ "31 ガリウム Ga")
 
 外れてしまいました
 
-![](/blog/omiya-walk/element-30?w=1024&h=768 "30 亜鉛 Zn")
+![](/blog/022f7f7e38441b3f.jpg?w=1024&h=768&th=JAgGBYCeGnl1ppeIgIp4lyt4wIMI "30 亜鉛 Zn")
 
 近くに和光市駅があるらしいので
 
-![](/blog/omiya-walk/element-29?w=1024&h=768 "29 銅 Cu")
+![](/blog/aaf294ec1319d6c9.jpg?w=1024&h=768&th=IggGBYB_O2q3paaapHiJZhyVwFAJ "29 銅 Cu")
 
 もしかしたら駅まで
 
-![](/blog/omiya-walk/element-28?w=1024&h=768 "28 ニッケル Ni")
+![](/blog/64c85628fd5c5cd7.jpg?w=1024&h=768&th=JAgGBYA_1Zd6mJZ0jIV4igx5gnII "28 ニッケル Ni")
 
 このプレートは
 
-![](/blog/omiya-walk/element-27?w=1024&h=768 "27 コバルト Co")
+![](/blog/d41ae7098b8bcf63.jpg?w=1024&h=768&th=JAgGBYB_HXmXhoeLdWmHdgqHwZAI "27 コバルト Co")
 
 続いているのかも
 
-![](/blog/omiya-walk/element-26?w=1024&h=768 "26 鉄 Fe")
+![](/blog/0e99d2325435625c.jpg?w=1024&h=768&th=YggGBYBvTIeWloeKdZl3dgqZsJAZ "26 鉄 Fe")
 
 しれません。
 
-![](/blog/omiya-walk/element-25?w=1024&h=768 "25 マンガン Mn")
+![](/blog/6b9dcbf6f995cae3.jpg?w=1024&h=768&th=YggCBYCPHYqnlaaLZGqIdiaJYLII "25 マンガン Mn")
 
 ガンマン
 
-![](/blog/omiya-walk/element-24?w=1024&h=768 "24 クロム Cr")
+![](/blog/9d2ebeccf421ab4f.jpg?w=1024&h=768&th=YggGBYBoH2uXlZaMVZqmdgeHlKBJ "24 クロム Cr")
 
 メモリバカ食いくん
 
-![](/blog/omiya-walk/element-23?w=1024&h=768 "23 バナジウム V")
+![](/blog/d78e23c4135fc5e1.jpg?w=1024&h=768&th=YwgCBYCfP3d4d5iOZEmIlBqZkKIJ "23 バナジウム V")
 
 バナナ
 
-![](/blog/omiya-walk/element-22?w=1024&h=768 "22 チタン Ti")
+![](/blog/6f106091cfa1cbb3.jpg?w=1024&h=768&th=IggGBYAfH1qUpbV-ZZilWA6K9NJZ "22 チタン Ti")
 
 この人チタンです！
 
-![](/blog/omiya-walk/element-21?w=1024&h=768 "21 スカンジウム Sc")
+![](/blog/179d1312e96de702.jpg?w=1024&h=768&th=YAgGBYBPTVimpaWbZIeHWA2V4ZAa "21 スカンジウム Sc")
 
 スカンジウムは好かん😡
 
-![](/blog/omiya-walk/element-20?w=1024&h=768 "20 カルシウム Ca")
+![](/blog/1589c964ee5a7721.jpg?w=1024&h=768&th=HwgCBYAvLWvZwrOklcikWhyD0EEI "20 カルシウム Ca")
 
 カルシウムがあると助かるシウム
 
-![](/blog/omiya-walk/element-19?w=1024&h=768 "19 カリウム K")
+![](/blog/4b058853feffa1a5.jpg?w=1024&h=768&th=IggGBYBPP3jysqSpklaIeA6W8nAp "19 カリウム K")
 
 カリーウム🍛
 
-![](/blog/omiya-walk/element-18?w=1024&h=768 "18 アルゴン Ar")
+![](/blog/cffe1679d4a0b1c7.jpg?w=1024&h=768&th=IwgGBYAdP2fXo5aYhXemaguEtFBI "18 アルゴン Ar")
 
 アルゴンがあるゴン
 
-![](/blog/omiya-walk/element-17?w=1024&h=768 "17 塩素 Cl")
+![](/blog/ff56d8e5bc70ae77.jpg?w=1024&h=768&th=IggGBYA_LFfEpKWohWaWah-U81RI "17 塩素 Cl")
 
 クラリネット
 
-![](/blog/omiya-walk/element-16?w=1024&h=768 "16 硫黄 S")
+![](/blog/b3f64a5d85d3156e.jpg?w=1024&h=768&th=IQgGBYAjVYjPmnhXdLiJhye_lfVq "16 硫黄 S")
 
 異様な硫黄
 
-![](/blog/omiya-walk/element-15?w=1024&h=768 "15 リン P")
+![](/blog/4016cb97bb456cd3.jpg?w=1024&h=768&th=IAgKBYBAhonNineImGhmdyDNGPSM "15 リン P")
 
 ```ignore-read-count
 
@@ -1143,65 +1143,65 @@ tweet: 鬼ホニウム
 
 ```
 
-![](/blog/omiya-walk/element-14?w=1024&h=768 "14 ケイ素 Si")
+![](/blog/9372af63d0ddd73c.jpg?w=1024&h=768&th=YQgGBYCUjXu_R2VVtqqIdou_wvla "14 ケイ素 Si")
 
 ケイ素を消そう
 
-![](/blog/omiya-walk/element-13?w=1024&h=768 "13 アルミニウム Al")
+![](/blog/05b33720ddfbc557.jpg?w=1024&h=768&th=IggGBYC1yFwRSryAZWiGdyZRUBBK "13 アルミニウム Al")
 
 <div style="line-height: 1; font-size: 2em; text-align: center">
 🍊<br>🥫
 </div>
 
-![](/blog/omiya-walk/element-12?w=1024&h=768 "12 マグネシウム Mg")
+![](/blog/30f1d1ddad86ff33.jpg?w=1024&h=768&th=ZwgCBYCgbHe-Zph4iJh3irU_Ou6g "12 マグネシウム Mg")
 
 お、駅が見えてきました
 
-![](/blog/omiya-walk/element-11?w=1024&h=768 "11 ナトリウム Na")
+![](/blog/2b77d8d00e896d5d.jpg?w=1024&h=768&th=JQgGBYBwJDaYiKiaqChUqXVgjln1 "11 ナトリウム Na")
 
 理化学研究所の周りは
 
-![](/blog/omiya-walk/element-10?w=1024&h=768 "10 ネオン Ne")
+![](/blog/cd75a4f366181b26.jpg?w=1024&h=768&th=JAgGBYCzmIivZ1VXlpmJd3l7kGoI "10 ネオン Ne")
 
 誰も歩いていませんでしたが
 
-![](/blog/omiya-walk/element-9?w=1024&h=768 "9 フッ素 F")
+![](/blog/4ecb5c5ca17fad47.jpg?w=1024&h=768&th=JQgGBYCQdVhsZVVndVaHeQVvd_KH "9 フッ素 F")
 
 もう駅も近く
 
-![](/blog/omiya-walk/element-8?w=1024&h=768 "8 酸素 O")
+![](/blog/2609a5f20bd8ca38.jpg?w=1024&h=768&th=IggGBYCBlar_nFc1ZIaqiGi_cfUp "8 酸素 O")
 
 人が増えてきて
 
-![](/blog/omiya-walk/element-7?w=1024&h=768 "7 窒素 N")
+![](/blog/4fa422c6be2ca87c.jpg?w=1024&h=768&th=IwgGBYCDdIfPjIhFVIa7dyf7VYeP "7 窒素 N")
 
 若干写真を撮るのが
 
-![](/blog/omiya-walk/element-6?w=1024&h=768 "6 炭素 C")
+![](/blog/dc7d61a91c70d9dc.jpg?w=1024&h=768&th=JQgGBYB_Wnl6eHhqZ3mIh0-K4_dq "6 炭素 C")
 
 恥ずかしくなってきました
 
-![](/blog/omiya-walk/element-5?w=1024&h=768 "5 ホウ素 B")
+![](/blog/a6d85f0e1fa061ba.jpg?w=1024&h=768&th=ZQgGBYBvW3mXlYZ6iJiVaX9m8mU2 "5 ホウ素 B")
 
 ということで今日は
 
-![](/blog/omiya-walk/element-4?w=1024&h=768 "4 ベリリウム Be")
+![](/blog/9df696ebe856e560.jpg?w=1024&h=768&th=JQgGBYBfS1qXlZaIh3eIhy-I84Q6 "4 ベリリウム Be")
 
 和光市にある
 
-![](/blog/omiya-walk/element-3?w=1024&h=768 "3 リチウム Li")
+![](/blog/c73d6d468119e7aa.jpg?w=1024&h=768&th=ZggGBYBvW2qWhpeKdniWd39a8rsm "3 リチウム Li")
 
 118元素のプレートを
 
-![](/blog/omiya-walk/element-2?w=1024&h=768 "2 ヘリウム He")
+![](/blog/30999ebb57d5a233.jpg?w=1024&h=768&th=JQgGBYBfWnmYlZZqZ5iUeU9_0Pkk "2 ヘリウム He")
 
 全部紹介しました。
 
-![](/blog/omiya-walk/element-1?w=1024&h=768 "1 水素 H")
+![](/blog/435a432a79f0289b.jpg?w=1024&h=768&th=ZggGBYB_amiIdnd5d3iHeG929Jho "1 水素 H")
 
 いかがでしたか？
 
-![](/blog/omiya-walk/FPADDh0UYAIznA-?w=2048&h=1536)
+![](/blog/a98eecb08ccac4c6.jpg?w=2048&h=1536&th=GfgJDYJDmWl_Z4eUa2h3db5n_1m3)
 
 今日はこの辺で失礼します。さようなら
 
@@ -1217,13 +1217,13 @@ tweet: 鬼ホニウム
 
 **先日の東京タワーの痛みが再発して最悪になっています。**
 
-![](/blog/omiya-walk/02264C4F-2447-458C-A591-F4632B7D67C5_1_105_c?w=1024&h=768)
+![](/blog/ed127e681aad1f54.jpg?w=1024&h=768&th=ZAgSDYJ3d3d_h3eKiFiHdnWgBj1f)
 
 進みます。あと**4km**くらいです。まあ許せる
 
-![](/blog/omiya-walk/D210980B-A2A6-4011-8A03-F07F9E14BCC8_1_105_c?w=1024&h=768 "デカい下り坂")
+![](/blog/15f8828b83d9c307.jpg?w=1024&h=768&th=oBgKDYA7hGieVYiPiKiahrqQwg1I "デカい下り坂")
 
-![](/blog/omiya-walk/81BA06CE-A862-4265-8E06-358EBB3F2FD3_1_105_c?w=1024&h=768 "デカい上り坂")
+![](/blog/2fc7b35f134eb98e.jpg?w=1024&h=768&th=nxgKDYA822qOtot_l7eHhcWAlg5V "デカい上り坂")
 
 ```centering
 *prrrrrrrrrrrrr...*
@@ -1247,7 +1247,7 @@ tweet: 鬼ホニウム
 
 ### きゅ〜/もっちゃん/あずきバー side
 
-![](/blog/omiya-walk/5E38B555-3B75-4AD3-AE17-1D3F59F0CD31?w=1620&h=1215)
+![](/blog/f5178f787d48c664.jpg?w=1620&h=1215&th=3ygOHYiGeHePiXdqiKiYh2mBYAZo)
 
 ```centering
 <div style="font-size: 2em">
@@ -1263,15 +1263,15 @@ tweet: 鬼ホニウム
 
 ということで何度かアップダウンをします。
 
-![](/blog/omiya-walk/B5C583C6-2470-451F-AE78-418A426AEE37_1_105_c?w=1024&h=768)
+![](/blog/f75edadab5141f78.jpg?w=1024&h=768&th=oQgODYBbiHivloialYeHZ4lQxQWW)
 
-![](/blog/omiya-walk/84428CCE-2409-4741-A6A1-FA192B14E07D_1_105_c?w=1024&h=768)
+![](/blog/ac535f0ae992297f.jpg?w=1024&h=768&th=YggODYBjZplfZod5dnh3h8-x9Uxa)
 
 そして何度かアップダウンすると……
 
-![](/blog/omiya-walk/E4B6112F-A160-4038-A912-8D02C3DD7548_1_105_c?w=1024&h=768 "右の白い四角いパイプには掘った土砂とかが流れるベルトコンベアがあるらしい")
+![](/blog/17f5402002a29a0c.jpg?w=1024&h=768&th=oggODYJvhoi5doh6lYh2eYcBzQik "右の白い四角いパイプには掘った土砂とかが流れるベルトコンベアがあるらしい")
 
-![](/blog/omiya-walk/0A3F83CF-3354-4CD4-AF8C-E85686F3B3F8_1_105_c?w=1024&h=768 "幸魂大橋")
+![](/blog/3fa024cbc8374df5.jpg?w=1024&h=768&th=KAgSDYB4eHd_h4iFd4d4eXlgeQW4 "幸魂大橋")
 
 **橋につきました！** ラストスパート！
 
@@ -1281,7 +1281,7 @@ tweet: 鬼ホニウム
 
 ん？
 
-![](/blog/omiya-walk/2DF9C67C-81A6-46EA-A07A-1F4C64BC98C2_1_105_c?w=1024&h=768)
+![](/blog/c140110e8a37232a.jpg?w=1024&h=768&th=JwgWDYKJd4d_h3iHiGd3iXlwZwWZ)
 
 ```centering
 <div style="font-size: 3em">
@@ -1299,13 +1299,13 @@ tweet: 鬼ホニウム
 
 <br>
 
-![](/blog/omiya-walk/15E5CAA0-0C63-46ED-A96D-271CE157660E_1_105_c?w=1024&h=768)
+![](/blog/d6c3ac8ec58006be.jpg?w=1024&h=768&th=pggSFYKHiIePd4d4iFh4h0eAYwQp)
 
 川沿いにはゴルフ場がありました。
 
 ## 17:15 彩湖
 
-![](/blog/omiya-walk/08577AD5-D222-4F24-BB3B-94C1DC38FFEF_1_105_c?w=1024&h=768 "彩湖")
+![](/blog/7305a97f6ffd49e4.jpg?w=1024&h=768&th=ZggSFYJ4h3h_eIiJh1h2iKtwiAy6 "彩湖")
 
 <div style="font-size: 1.5em">
 
@@ -1313,13 +1313,13 @@ tweet: 鬼ホニウム
 
 </div>
 
-![](/blog/omiya-walk/7DEA9DE7-19DB-45B5-8D24-0ECC597FED51_1_105_c?w=1024&h=768)
+![](/blog/39f5cb5102257952.jpg?w=1024&h=768&th=pRgODYKIeYePd4h6h5h3hhpgpzBW)
 
 こんな感じです。**湖というより、デカい川だなあ** 
 
 一応**貯水池**らしいです。
 
-![](/blog/omiya-walk/E465E547-4CF7-477C-8C91-90660B5961EA_1_201_a?w=4032&h=3024 "魚釣りはだめらしい")
+![](/blog/a310108d398acea3.jpg?w=4032&h=3024&th=ZggODYJod4d_eIh2iMd5dolwuwfW "魚釣りはだめらしい")
 
 ところで、オタクが消滅しました。**待っててくれるはずだったのでは！？** 位置情報を確認しましょう！
 
@@ -1332,21 +1332,21 @@ tweet: 鬼ホニウム
 わし: はい、私も足が痛いので急ぎません
 ```
 
-![](/blog/omiya-walk/616443D4-4DF1-4B04-AD3E-172DA999862A_1_105_c?w=1024&h=768)
+![](/blog/32cd0300c466f413.jpg?w=1024&h=768&th=JQgWDYB4h3iPeHd2d2iIiIpgiAl3)
 
 ゆっくり進みます。
 
-![](/blog/omiya-walk/CBFF1A77-5864-47CF-BD2D-2F0707B27AAB_1_105_c?w=1024&h=768)
+![](/blog/e39fcd6e22449473.jpg?w=1024&h=768&th=ZQgSFYKHd4iPiId4d2h4d4WgWQia)
 
-![](/blog/omiya-walk/9BB597E1-CE9A-4AA8-BAD2-BF142F874091_1_105_c?w=1024&h=768 "デカい三角錐")
+![](/blog/9f4d4769e57d2a50.jpg?w=1024&h=768&th=owgSFYKJhohvh4eMd2eIdZWQkQWI "デカい三角錐")
 
 しばらく歩くと……
 
-![](/blog/omiya-walk/E02105B8-0C45-44A5-84DB-F351BC5DE7BC_1_105_c?w=1024&h=768 "歩道橋")
+![](/blog/c369da8e858ba378.jpg?w=1024&h=768&th=HggODYC3OIWfenaHZ2loeUdwtwJY "歩道橋")
 
 これは**美女木JCT名物のデカい歩道橋！？** わくわくしますね！
 
-![](/blog/omiya-walk/504E2187-5186-46B7-A2E9-9ACE2857F70D_1_105_c?w=1024&h=768)
+![](/blog/8fb35eb998adf17d.jpg?w=1024&h=768&th=VxgGDYIKukZIfLZziAR2a1mDj1P2)
 
 <div style="font-size: 1.5em">
 
@@ -1358,9 +1358,9 @@ tweet: 鬼ホニウム
 
 ## 17:40 美女木JCT
 
-![](/blog/omiya-walk/FDBB8C59-BE7F-4FF6-AEE3-979A9EB3B311_1_105_c?w=1024&h=768)
+![](/blog/7abefc735651e887.jpg?w=1024&h=768&th=IAgKFYJ0dodOdoefiJdoi4iVkGgJ)
 
-![](/blog/omiya-walk/A757DFE1-CAC5-4396-8B3B-03B6974207E8_1_105_c?w=1024&h=768 "美女木JCT")
+![](/blog/fadddaacbb88d9d4.jpg?w=1024&h=768&th=IAgOFYSJpYefhoeMhZiYd2ZQcwZ2 "美女木JCT")
 
 美女木JCTです。**歩道橋がデカい！**<br>
 **正直もう疲れ切っていてそんなテンションではありませんが……**
@@ -1371,7 +1371,7 @@ tweet: 鬼ホニウム
 
 ところで**わしらの先を歩いていたオタクはこのあたりに居たはず**…… 位置を確認してみましょう！
 
-![](/blog/omiya-walk/mapjct?w=1158&h=1070)
+![](/blog/007ec607c4fbbaea.png?w=1158&h=1070&th=-fcBBoJQSKbOSJdUeTdnd4eHB8cI4E4)
 
 <span style="font-size:1.3em">うーん、こいつら<b>もっと近い駅があるのに武蔵浦和まで行こうとしてる？</b></span>
 
@@ -1389,11 +1389,11 @@ tweet: 鬼ホニウム
 ふみ: **アホ**<br>今日はもう帰ります。
 ```
 
-![](/blog/omiya-walk/ED641579-395B-4D17-B4A0-F314829419A2_1_105_c?w=1024&h=768 "帰宅オタク")
+![](/blog/b8b2c68ccddc3124.jpg?w=1024&h=768&th=3fcNLYR5Z3iPhohriId3hZaQhgkn "帰宅オタク")
 
 ふみさんはバカタレに愛想を尽かして帰ってしまいました😢
 
-![](/blog/omiya-walk/3BBE9A87-5477-46E2-B36F-3526E9F855F0_1_105_c?w=1024&h=768)
+![](/blog/e3b4ddb5adf11558.jpg?w=1024&h=768&th=n-cNHYRVh5lfdoiKeHiIhpuApghp)
 
 進みます。
 
@@ -1407,16 +1407,16 @@ tweet: 鬼ホニウム
 
 あ〜〜〜〜〜〜体力がもたないし、**普通に痛い**
 
-![](/blog/omiya-walk/F22DD528-B0C4-4744-8F5F-9E561E41223B_1_105_c?w=1024&h=768)
+![](/blog/2d6260966da07d58.jpg?w=1024&h=768&th=3NYJFYJAl3grhYl7iKeIdK-z9Do7)
 
 うあ〜〜〜
 
-![](/blog/omiya-walk/DAF1FB0C-2DEE-4C15-B760-1BD7F8E90996_1_201_a?w=828&h=1062)
+![](/blog/8f39860457f855d1.jpg?w=828&h=1062&th=-vcBDQL356BYp4qVvWIpp6SKb6n4)
 
 あと15分、あと15分
 
 
-![](/blog/omiya-walk/62CE63FC-254C-4A09-94F3-FBB41B3D5DFA_1_105_c?w=1024&h=768)
+![](/blog/6f47fef38d8d714a.jpg?w=1024&h=768&th=ntYJDYBvh3iXh4dqiKeGd5B4BZc2)
 
 **走る！走る！走る！**
 
@@ -1432,7 +1432,7 @@ tweet: 鬼ホニウム
 
 ### きゅ〜/もっちゃん/あずきバー side
 
-![](/blog/omiya-walk/IMG_3448?w=948&h=1264)
+![](/blog/21ff366c4d39dde0.jpg?w=948&h=1264&th=2RgKHQIJd8SJN4lFZWZ4hwqF52CZ)
 
 ```centering
 <div style="font-size: 1.5em">
@@ -1447,29 +1447,29 @@ tweet: 鬼ホニウム
 
 ### つまみ side
 
-![](/blog/omiya-walk/53B58403-8356-41C2-A7C5-719A0BD70293_1_105_c?w=1024&h=768)
+![](/blog/02a1ab5847cfcc8d.jpg?w=1024&h=768&th=HecFDYK90IWVKopaeKdYiMBbB5pm)
 
 ハア、ハア、ハア、ハア、ハア、ハア、ハア、ハア、ハア、ハア、ハア、
 
-![](/blog/omiya-walk/E265727C-37D7-4770-9C46-402D9830325E_1_201_a?w=2166&h=1624 "美少女キャラクターのいる作業場(？)")
+![](/blog/ebd3d93250f80179.jpg?w=2166&h=1624&th=GucJFYKamGafhniXeKhoiTNAUgY0 "美少女キャラクターのいる作業場(？)")
 
-![](/blog/omiya-walk/6B9DD22A-6A48-48C5-A7F2-AC12BAF3604D_1_105_c?w=1024&h=768 "屋上にミニ階段")
+![](/blog/922fecec16d3d5f3.jpg?w=1024&h=768&th=GecJLYRZiFnvhWmId1iGeYRQOAmE "屋上にミニ階段")
 
-![](/blog/omiya-walk/FE1F4F51-76BA-414D-92E5-4D00628C909F_1_201_a?w=4032&h=3024)
+![](/blog/109ec3c74d19628f.jpg?w=4032&h=3024&th=VfgFNYhA6ZVWllpeaKeodruQdgh6)
 
 いそいで、いそいで
 
-![](/blog/omiya-walk/AED89D91-0933-435B-8DCE-DA055C1BD139_1_105_c?w=1024&h=768)
+![](/blog/ad8ec33aa46a55ea.jpg?w=1024&h=768&th=2PcJNYhbh2d_iHZ6d5h1iIaAcwYn)
 
 もう、無です。帰ることしか考えていません。**あ**、でも1人なので音楽を聴く不正 **(？？？)** をしています。**1人でバカ痛い脚引きずって無音で歩くのメンタル壊れるだろ**
 
-![](/blog/omiya-walk/9F68435D-FEE0-4DCB-B522-886656B1CD50_1_105_c?w=1024&h=768)
+![](/blog/4b3855daf26cdbf3.jpg?w=1024&h=768&th=GAgKHYIKWHiEZneIp5h3h5NQdQlV)
 
 そしてこの階段を上れば……
 
 ## 18:15 武蔵浦和駅
 
-![](/blog/omiya-walk/0B6E380D-4500-42EC-B388-F4D080CAE96A_1_105_c?w=1024&h=768 "武蔵浦和駅")
+![](/blog/b61bfbb2e65770a5.jpg?w=1024&h=768&th=2wgKDYZ2iHdwdoiHd0iIZ-aPoPxH "武蔵浦和駅")
 
 **武蔵浦和駅** につきました！！！！！やった！！！！**帰れる！！！！！**
 
@@ -1511,7 +1511,7 @@ tweet: 鬼ホニウム
 
 **バカがよ……**
 
-![](/blog/omiya-walk/4D4AE4AC-DE9B-41DD-9239-05AFE0D73348_1_105_c?w=768&h=1024)
+![](/blog/086894aeaaba2188.jpg?w=768&h=1024&th=nigGFQLzZZm0GKi2VoOZh_xU3h-D)
 
 **バカ 3 vs 正常 1** では勝てないので**歩くことになってしまいました……**。**本当に、もうやめようね！**
 徒歩はカス、歩くやつはネアンデルタール人
@@ -1548,29 +1548,29 @@ tweet: 鬼ホニウム
 
 そんなわけで本当にキレながらエネルギー(ゼリー飲料)を補給します。**今まともな食事したら吐く**
 
-![](/blog/omiya-walk/map8km?w=768&h=1352)
+![](/blog/f1db6716ee869bc4.png?w=768&h=1352&th=OAgCDALVmIT6S4YYpOhciKCCCA)
 
 ルートはこんな感じです。**あと8kmも歩けないが……**
 
-![](/blog/omiya-walk/F70DC603-08E7-499B-86D2-FD4EB7CBB2AE_1_201_a?w=3039&h=2279)
+![](/blog/181698b2b58723e4.jpg?w=3039&h=2279&th=VggGDYISAkCZuJtGNjd4y-efdfl3)
 
 **不本意ながら**進みます。
 
-![](/blog/omiya-walk/B20DF5C9-2E34-42BF-850F-6648DEC494B4_1_105_c?w=1024&h=768)
+![](/blog/4a4f00d93be44b5e.jpg?w=1024&h=768&th=VAgGDYLurTbzi4lCYKaYmb9Muvd2)
 
 まあ、キレそうでしたが1人で歩くよりかはマシかもしれません。
 
-![](/blog/omiya-walk/CF4B61A0-D9C4-4607-835B-AC4C7B94A8A8_1_105_c?w=1024&h=768 "夜桜")
+![](/blog/606a8f580d54eb17.jpg?w=1024&h=768&th=UQgGBYAIlniHeYh0iYaIh4-CiWCp "夜桜")
 
 中央環状線のラストはどう乗り切ったんですかね、あれ もう厳しいのですが
 
-![](/blog/omiya-walk/6AA68466-A7A6-4CD0-8943-EA64AF5EDE9E_1_105_c?w=1024&h=768 "埼玉県庁 の標識")
+![](/blog/00dd03e75c715fdf.jpg?w=1024&h=768&th=URgGDYJ_zak2VnVQeGiXjt0w8xwj "埼玉県庁 の標識")
 
-![](/blog/omiya-walk/BCA7D6F5-55AB-4833-A45B-09BFA48EF8ED_1_201_a?w=4032&h=3024 "ガソリンスタンドはトイレを貸してくれるらしい ありがとうございます")
+![](/blog/dc44f0b1e6c19419.jpg?w=4032&h=3024&th=WRgGDYIomXnQWWXwJlWYYwiK9cLb "ガソリンスタンドはトイレを貸してくれるらしい ありがとうございます")
 
 きゅ〜さんがエネルギー欲しさにガソリンを飲み始めてしまいました。
 
-![](/blog/omiya-walk/A0AD203B-5199-4E26-9C8D-10C6CD043815_1_105_c?w=1024&h=768)
+![](/blog/214c0d01c46f98f7.jpg?w=1024&h=768&th=VDgODYRGeIeAeXh5eHd3h5SAbAa5)
 
 歩道橋、そうかーそういうのもありますね
 
@@ -1579,13 +1579,13 @@ tweet: 鬼ホニウム
 
 となると歩道橋が多そうです。
 
-![](/blog/omiya-walk/399482EE-4C87-4EB8-A773-73A1C116A8E9_1_105_c?w=1024&h=768 "ぐるぐる")
+![](/blog/9640fba0836dfd1d.jpg?w=1024&h=768&th=jugJFYIIeIV9dHh4dniHiAp-iArV "ぐるぐる")
 
 **螺旋階段**の歩道橋！？！？！？！？
 
 おもしろポイント、ありがとうございます。
 
-![](/blog/omiya-walk/90A023DA-FC53-4A8A-98E7-16AD814E97D2_1_201_a?w=4032&h=3024)
+![](/blog/5756ad82f93f74c7.jpg?w=4032&h=3024&th=kxgGDYIEp5tTyWaCeaiIl_OIBO-l)
 
 ぐあーーーー階段のダメージがでかいです。**やっぱりこれ東京タワーの後遺症だろ** (歩いてダメージを受ける部分と階段昇降でダメージを受ける部分は違う)
 
@@ -1596,7 +1596,7 @@ tweet: 鬼ホニウム
 
 \*歩道橋のタイプ ... 歩道橋のこっち側の階段が進行方向に対して順方向か逆方向か、それとも螺旋階段か折れ曲がってるやつか、あっち側の階段がどんな向きなのか で決まる歩道橋のタイプ。逆方向・逆方向が最悪のタイプで、**逆歩道橋**と勝手に呼んでいます。
 
-![](/blog/omiya-walk/69AD89CA-EE50-4490-9635-B303B1942E62_1_105_c?w=1024&h=768 "**逆歩道橋の例**<br>右側の歩道を写真奥向きに歩いているとき、これは逆歩道橋になります<br>この写真では直前の横断歩道を渡ることにより「逆歩道橋キャンセル」を試みています")
+![](/blog/a21a28c3f69c28de.jpg?w=1024&h=768&th=XucJJYZgh4h9dnh6eIeIlbyw0wtL "**逆歩道橋の例**<br>右側の歩道を写真奥向きに歩いているとき、これは逆歩道橋になります<br>この写真では直前の横断歩道を渡ることにより「逆歩道橋キャンセル」を試みています")
 
 ということで歩道橋のタイプを当ててみます。(今は左側の歩道)
 
@@ -1606,14 +1606,14 @@ tweet: 鬼ホニウム
 わし: 最悪を考えて逆歩道橋かな？
 ```
 
-![](/blog/omiya-walk/IMG_9640?w=4032&h=3024)
+![](/blog/4fc56cbc5ad8fcf2.jpg?w=4032&h=3024&th=nQgKHYTqPKV_ZohUdnhndkCLKs34)
 
 
 ```conversation
 あずきバー: いや〜このパターン、あると思います
 ```
 
-![](/blog/omiya-walk/IMG_9620?w=4032&h=3024)
+![](/blog/4c768b52e69a1f00.jpg?w=4032&h=3024&th=nQgKHYTpPKZ_dYhVdXh3dTCLOs73)
 
 ```conversation
 わし: あ〜狭い道だとよく見る気がする、ありそ〜〜〜〜
@@ -1623,9 +1623,9 @@ tweet: 鬼ホニウム
 
 <br><br><br>
 
-![](/blog/omiya-walk/5529DB2F-7CD4-4298-8EA0-E4CA067817C1_1_105_c?w=1024&h=768 "正解")
+![](/blog/052ffda662533240.jpg?w=1024&h=768&th=kRgGLYZdh5fUq43fiYJWWWWASQWZ "正解")
 
-![](/blog/omiya-walk/IMG_9760?w=4032&h=3024)
+![](/blog/7f1ae974d5ed9ed2.jpg?w=4032&h=3024&th=nQgKHYb7NphblodUhXd5ijCcWPyX)
 
 ```conversation
 わし: クソ〜これだったか〜〜〜〜
@@ -1638,22 +1638,22 @@ tweet: 鬼ホニウム
 
 <br>
 
-![](/blog/omiya-walk/4F2BB5A1-8E64-4E20-A1C8-B04C1D1C9F66_1_105_c?w=1024&h=768)
+![](/blog/52533d4cfddad990.jpg?w=1024&h=768&th=kxgGDYL0h3ajl3iRZpeWiMUvKvmj)
 
 進みます。
 
-![](/blog/omiya-walk/24249C1B-9457-423F-A285-2C634A3F5413_1_105_c?w=1024&h=768 "http://royalhost:3000/blog/entry/omiya-walk?page=6")
+![](/blog/862f5d55fe33119e.jpg?w=1024&h=768&th=TwgGDYA2tlaQiYZ5h4eHd2ZFD_yW "http://royalhost:3000/blog/entry/omiya-walk?page=6")
 
-![](/blog/omiya-walk/2CCB8FCE-269D-41A9-93FD-5880651BE21B_1_105_c?w=1024&h=768)
+![](/blog/61012c5576926377.jpg?w=1024&h=768&th=lBgKFYCfmnegeZhnhmeZeM9Vu4mf)
 
 ```conversation
 あずきバー: <ruby>平和<rp>(</rp><rt>ピンフ</rt><rp>)</rp></ruby>通り
 わし: なんですか？それ
 ```
 
-![](/blog/omiya-walk/024804B3-0CDB-48A7-8160-B960E749D74B_1_105_c?w=1024&h=768 "テリー伊藤")
+![](/blog/2aaaf111084a752c.jpg?w=1024&h=768&th=kwgOLYQ5d3eAiIiGiYeXijlgmjj3 "テリー伊藤")
 
-![](/blog/omiya-walk/D0ED1F06-5039-417E-8C8F-3D424B753B73_1_105_c?w=1024&h=768)
+![](/blog/6a6e21391408fdf4.jpg?w=1024&h=768&th=VQgGDYABWYdleIZ2idZnefsvm_jE)
 
 進みます。
 
@@ -1665,13 +1665,13 @@ tweet: 鬼ホニウム
 あずきバー: 次こそこれが来ます！
 ```
 
-![](/blog/omiya-walk/IMG_9620?w=4032&h=3024)
+![](/blog/4c768b52e69a1f00.jpg?w=4032&h=3024&th=nQgKHYTpPKZ_dYhVdXh3dTCLOs73)
 
 ```conversation
 わし: 次はこれ来そうだな〜
 ```
 
-![](/blog/omiya-walk/tornado?w=320&h=240)
+![](/blog/bb96c8d0f59f7f90.gif?w=320&h=240&th=YPgJHYb5OJhthHhWhGh4h1CcSP-o)
 
 ```conversation
 あずきバー: なんですか？それ
@@ -1683,9 +1683,9 @@ tweet: 鬼ホニウム
 <br><br><br>
 
 
-![](/blog/omiya-walk/CC6F8C75-5584-4C79-994A-25A9E7873609_1_105_c?w=1024&h=768 "正解")
+![](/blog/769f1d024f85f32a.jpg?w=1024&h=768&th=1CgGPYgEZXaZZnV6dqeJh4eAdQhY "正解")
 
-![](/blog/omiya-walk/IMG_9620?w=4032&h=3024)
+![](/blog/4c768b52e69a1f00.jpg?w=4032&h=3024&th=nQgKHYTpPKZ_dYhVdXh3dTCLOs73)
 
 ```conversation
 あずきバー: やりました！
@@ -1697,8 +1697,8 @@ tweet: 鬼ホニウム
 <summary>とりあえず撮ったけど使わなかった画像供養</summary>
 
 ```horizontal-images
-![](/blog/omiya-walk/IMG_9626?w=4032&h=3024)
-![](/blog/omiya-walk/IMG_9649?w=4032&h=3024)
+![](/blog/508a8270a74156cf.jpg?w=4032&h=3024&th=nAgKFYLYOqZ_dYh2h2h3ZDCMSe_X)
+![](/blog/8acb55f4de07b7f8.jpg?w=4032&h=3024&th=nQgOFYT5K5ZriHdkhmeHhjCLSvvI)
 ```
 
 </details>
@@ -1709,24 +1709,24 @@ tweet: 鬼ホニウム
 
 <br>
 
-![](/blog/omiya-walk/5A010DD1-32DC-4202-B912-CB52188E0AEF_1_105_c?w=1024&h=768)
+![](/blog/d4a6f5c8b10c4755.jpg?w=1024&h=768&th=UggKFYIgaYWYZoeIhniHmH9bwvkm)
 
 進みます。
 
-![](/blog/omiya-walk/3762800F-6A5E-4C95-87FB-5AEADE6EB0D7_1_105_c?w=1024&h=768 "きゅ〜「細切れセブンイレブン」")
+![](/blog/88b41fb7727fa15b.jpg?w=1024&h=768&th=kggKDYRVWXZ4h3hwiah4hpCxdgtL "きゅ〜「細切れセブンイレブン」")
 
-![](/blog/omiya-walk/AA8207CE-2841-4AA8-92BB-49A6855316C0_1_105_c?w=1024&h=768)
+![](/blog/4f561b44678a7165.jpg?w=1024&h=768&th=kVkGFYSseIdQZXfFqclWeISAMQcY)
 
 ```conversation
 もっちゃん: **歩行訓練**！？！？！？！？
 歩き方が変なオタク: 歩き方が変なオタクは行った方が良い
 ```
 
-![](/blog/omiya-walk/EBD9331F-E347-4871-85C5-9EBBD86B4BBB_1_105_c?w=1024&h=768 "高い建物が増えてきた気がする")
+![](/blog/e4ff4d8d7caa3d33.jpg?w=1024&h=768&th=URgGJYY7WJidhnhvhYiHl4VwWwi3 "高い建物が増えてきた気がする")
 
-![](/blog/omiya-walk/A3A0167D-510C-48C1-9422-3463785AA9A2_1_105_c?w=1024&h=768 "トンネル")
+![](/blog/6d3327da29de26e7.jpg?w=1024&h=768&th=TQgGDYIFt1aJeGiQfGaIefOUWm9o "トンネル")
 
-![](/blog/omiya-walk/75F4A079-FA42-4EC7-A408-E3619EB08374_1_105_c?w=1024&h=768 "しまむらの群れ")
+![](/blog/97f068df51b833ce.jpg?w=1024&h=768&th=VQgKBYCLd3ivdneUh4eHiPV2vK_X "しまむらの群れ")
 
 後ろにあるのがしまむらの本社らしいです。
 
@@ -1741,7 +1741,7 @@ tweet: 鬼ホニウム
 
 それは、行くだろ
 
-![](/blog/omiya-walk/48126D1F-357E-49C9-A57A-EFF92A61A3D7_1_105_c?w=1024&h=768 "[GAP男](https://twitter.com/ebioishii_u)！？")
+![](/blog/0cfbed9395476ef5.jpg?w=1024&h=768&th=FwgKDYJgpIgyiVl6i5Zmh39w2gaX "[GAP男](https://twitter.com/ebioishii_u)！？")
 
 ということで寄り道をします。今は**足の痛みより聖地が重要**です。
 
@@ -1749,7 +1749,7 @@ tweet: 鬼ホニウム
 
 ということで着きました。
 
-![](/blog/omiya-walk/8991B5B8-63EE-4FFB-A597-DDDF94F39211_1_105_c?w=768&h=1024 "「今日もお疲れ様でした」")
+![](/blog/2724b8e31c2bd443.jpg?w=768&h=1024&th=lggODQKHeH94l2eXaHZol1mTr_mX "「今日もお疲れ様でした」")
 
 みんな大満足です。
 
@@ -1758,17 +1758,17 @@ tweet: 鬼ホニウム
 オタク: 行くぞ！
 ```
 
-![](/blog/omiya-walk/B5DFC534-996F-4F63-A720-2C2E5EFD54FC_1_105_c?w=1024&h=768 "ライトアップ夜桜")
+![](/blog/e936a00e85aa2b29.jpg?w=1024&h=768&th=lBgGDYJsZYKemVZQeIaah3Z_k_ZI "ライトアップ夜桜")
 
 ### 聖地2
 
-![](/blog/omiya-walk/523F4BC5-6937-4698-8872-86A1224047DA_1_105_c?w=1024&h=768)
+![](/blog/8f2c48212c97f6a9.jpg?w=1024&h=768&th=zygKDYJJdnePd3h5iHiHdgltcva2)
 
 うおおおおおおおおおおおおおおおおおおお
 
 ```horizontal-images
-![](/blog/omiya-walk/730302CC-CA65-45CD-903D-23D359F6E24F_1_105_c?w=768&h=1024)
-![](/blog/omiya-walk/E17FF324-125D-450E-86C0-C9B5B03D1703_1_201_a?w=3024&h=4032)
+![](/blog/3702fefdf3569d16.jpg?w=768&h=1024&th=GhkKDQR_hkuFqIiHh3t0WPdk_MZE)
+![](/blog/8ff57d799f634dba.jpg?w=3024&h=4032&th=GQkOFQSZeI93h3VoiIeXd8Swr_TH)
 <div style="line-height:1">おはようございます<br><br>今日も良い日に</div>
 ```
 
@@ -1781,24 +1781,24 @@ tweet: 鬼ホニウム
 オタク: え、怖……
 ```
 
-![](/blog/omiya-walk/C83B1F7F-D07A-46C7-B6CC-313B6E4082C1_1_201_a?w=4032&h=3024)
+![](/blog/018dea3f56f93f4e.jpg?w=4032&h=3024&th=jhgGLYYMdGdgiGeKh3h5RXhwmgi4)
 
 進みます……ア！！！！**歩道橋！？**
 
-![](/blog/omiya-walk/5B9D9F89-0D58-4F2B-9AF4-72FCC8DFCE29_1_105_c?w=1024&h=768 "上ります")
+![](/blog/a6883ae1d0228347.jpg?w=1024&h=768&th=UBgGDYLDwJcrY5ZhmEmIq6EFK2qQ "上ります")
 
-![](/blog/omiya-walk/46D20AA3-5C4B-40A0-BC43-97CEEB8449C1_1_201_a?w=3691&h=2768 "下ります")
+![](/blog/0cd953d4ebc7fd61.jpg?w=3691&h=2768&th=kBgGDYJ_eVV-eHmSiqmGXFduUOUD "下ります")
 
 **足が限界すぎて上り下りにめちゃくちゃ時間を使いました。**
 
 進みます。残り**2km**くらいです。ようやく……！
 
-![](/blog/omiya-walk/0FD8B12D-D679-4AAE-8CFA-67D88E65045E_1_201_a?w=3352&h=2514 "氷川神社一の鳥居 (参道の入口)")
+![](/blog/52071a111873b06e.jpg?w=3352&h=2514&th=khgGFYSVJ1tQd4aqdrlapqpgtwuH "氷川神社一の鳥居 (参道の入口)")
 
 **氷川神社の参道**らしいです。面白そうなので**また今度電車で来たい**ですね！
 大宮駅から離れすぎるので今日は流石に無視します。
 
-![](/blog/omiya-walk/49C0DE5C-6F1F-48CD-97E9-41BE84453A8B_1_105_c?w=1024&h=768 "桜")
+![](/blog/5e54b4d2b0965773.jpg?w=1024&h=768&th=EPgJFYQ_h3dQeodml3d3d35g9gZm "桜")
 
 ```conversation
 きゅ〜: 参道行きたいな〜
@@ -1833,7 +1833,7 @@ tweet: 鬼ホニウム
 <br><br><br>
 
 
-![](/blog/omiya-walk/sandomap?w=768&h=917)
+![](/blog/7e369af08945f47b.png?w=768&h=917&th=OPgBBgL4pX1ZZ5lrRYNpZseXCmOkNQk)
 
 
 <br><br><br>
@@ -1897,7 +1897,7 @@ tweet: 鬼ホニウム
 
 読者の皆さんは「やってないのは君だけですよ」みたいな圧力はかけない/かからないようにしてくださいね。身体を大切にしてください。**カスの集団だから許されていますが**こういうのは本当によくないです。やめましょう。**こんなのが学友会公認団体になろうと企んでたってマジ？**
 
-![](/blog/omiya-walk/162C8C74-9202-44D1-849C-1C5C906AB010_1_105_c?w=768&h=1024)
+![](/blog/c77b69096c9ca238.jpg?w=768&h=1024&th=khgGFQKcuf5YhzpZG21uF_d2do9I)
 
 ということで歩いていきます。まあ参道なので、**キレながら歩いたら罰が当たりそう**です。落ち着いて歩きましょう。落ち着いて……落ち着いて……
 
@@ -1907,7 +1907,7 @@ tweet: 鬼ホニウム
 
 もうオタク歩くな、アホ、アホアホアホアホアホアホアホ
 
-![](/blog/omiya-walk/A0703694-C866-4C8D-9457-E84D58F86E40_1_105_c?w=1024&h=768)
+![](/blog/0d3e7958d167529e.jpg?w=1024&h=768&th=khgGFYI4pmcwfHmvljhYaLVwiAe1)
 
 ```conversation
 あずきバー: ねえ！つまみさん！今どんな気持ち！？
@@ -1916,13 +1916,13 @@ tweet: 鬼ホニウム
 わし: **歩く奴はネアンデルタール人、カス、ろくでなし**
 ```
 
-![](/blog/omiya-walk/C571B0BD-F454-4140-B0EF-CC34E2F87E31_1_105_c?w=1024&h=768)
+![](/blog/765630bcdc73f05b.jpg?w=1024&h=768&th=FfkFFYInmHejioaPZZeXlohwt9v7)
 
 参道、記事を書いている今見るとまあまあ面白いですが、足が痛すぎるときに見ても何も面白くありません。**すべて地獄で、すべてカス**です。**隣を歩いているオタクも敵にしか見えません**。
 
 **どうして俺はこんなやつらと歩いているんだ？？？？？？？？**
 
-![](/blog/omiya-walk/22604784-6904-4AA3-B15C-001D4A1329D5_1_105_c?w=1024&h=768)
+![](/blog/f780ebe2e0812db5.jpg?w=1024&h=768&th=1CgSDYJmiGd_h3iHl2h2eFBoAnVW)
 
 ```centering
 <div style="font-size: 2em">
@@ -1951,7 +1951,7 @@ tweet: 鬼ホニウム
 わし: *狂ううまお、狂うまお*
 ```
 
-![](/blog/omiya-walk/30902874-C570-40E5-947E-6734D3BF948A_1_105_c?w=1024&h=768)
+![](/blog/9ae3f1aa99063a91.jpg?w=1024&h=768&th=UwgGFYRGYnVgZHaelWeIaXWQCCbK)
 
 
 
@@ -1961,9 +1961,9 @@ tweet: 鬼ホニウム
 あずきバー: ギャハハ
 ```
 
-![](/blog/omiya-walk/C7737F6C-DD43-4485-844E-28284C20146F_1_201_a?w=3024&h=3024 "エネルギー補給")
+![](/blog/1d84b648a0d27bfe.jpg?w=3024&h=3024&th=GykGHwRnSXlLZXmAi9t4pmhzhnAWBCMA "エネルギー補給")
 
-![](/blog/omiya-walk/DSC_1499?w=5504&h=3096)
+![](/blog/0e33223c8749d4b0.jpg?w=5504&h=3096&th=jfgJFIBWdXmfZ3eyaZg6lYB49w)
 
 <div style="font-size: 2em">
 
@@ -1971,7 +1971,7 @@ tweet: 鬼ホニウム
 
 </div>
 
-![](/blog/omiya-walk/5D5DFD81-5F9A-4193-B803-5A64C3605D56_1_105_c?w=1024&h=768)
+![](/blog/ffef79e3f41410f4.jpg?w=1024&h=768&th=lPgFDYQpmJhQaIh_eXZHRaiAZPiI)
 
 <div style="font-size: 8em">
 
@@ -1981,7 +1981,7 @@ tweet: 鬼ホニウム
 
 
 
-![](/blog/omiya-walk/3923DC5F-25E6-41D8-909B-ADF2372DDFE3_1_105_c?w=1024&h=768 "氷川神社二の鳥居")
+![](/blog/656e5b526a509524.jpg?w=1024&h=768&th=kBgGNYacZmWliXifhTeWd4iArAfp "氷川神社二の鳥居")
 
 ```conversation
 わし: やった〜〜〜！やっと終わったよ〜！
@@ -1991,13 +1991,13 @@ tweet: 鬼ホニウム
 わし: 😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡
 ```
 
-![](/blog/omiya-walk/A4F4EAFA-70D3-4845-BD5E-6C2F22BEF4A8_1_105_c?w=1024&h=768 "おもしろ標識")
+![](/blog/ee38d2d23a517c6c.jpg?w=1024&h=768&th=DykKFYQFd5WMpGl5eGeXeaSgbAjr "おもしろ標識")
 
 そしてついに……
 
 ## 21:20 氷川神社三の鳥居
 
-![](/blog/omiya-walk/4B6FC814-3088-4A05-A4D4-1F00F86F7ABF_1_105_c?w=1024&h=768 "氷川神社三の鳥居")
+![](/blog/cbb0b3939e9ccfea.jpg?w=1024&h=768&th=UhgKHYYG6ZdygXhbdYaYj5WQSQmK "氷川神社三の鳥居")
 
 **怒りのあまり途中の写真を撮っていませんでしたが** 
 
@@ -2016,32 +2016,32 @@ tweet: 鬼ホニウム
 ```
 
 
-![](/blog/omiya-walk/A3AB14A0-7744-4C88-A29A-AFAF3DC62C6E_1_105_c?w=1024&h=768 "集合写真")
+![](/blog/84a26b219c3c5546.jpg?w=1024&h=768&th=TRgGFYJs2Hhyo3d2ZwiEqZRwKAlZ "集合写真")
 
 ```horizontal-images
-![](/blog/omiya-walk/DA956D65-58A0-4EF9-A2C4-AA05870CB860_1_105_c?w=1024&h=768)
-![](https://res.cloudinary.com/trpfrog/image/upload/v1650709666/blog/omiya-walk/9BC93754-1D27-4B38-B66F-50D4BCB698E8_1_105_c.jpg
+![](/blog/99975877d98fdd2b.jpg?w=1024&h=768&th=ThgGFYJsx5lho3mYdweEiKNgCAtJ)
+![](https://media.trpfrog.net/blog/592ec98aa84527fb.jpg
 差分
 ```
 
 ということで
 
-![](/blog/omiya-walk/39769F11-4B58-41AD-AA3A-994D169830F9_1_105_c?w=1024&h=768)
+![](/blog/c051232b60d867cc.jpg?w=1024&h=768&th=0fkNRYRml3eAaXh6d5h4hneAifhm)
 
 帰ります。
 
-![](/blog/omiya-walk/C603C3C2-F0A9-44EF-830C-DAA39F6488AB_1_105_c?w=1024&h=768 "bilibili")
+![](/blog/6d44c56dddeba51c.jpg?w=1024&h=768&th=wvcFBYAIxmlzm2aHeZZYePOZfL-o "bilibili")
 
 ```conversation
 あずきバー: なんだかんだここまで歩いて来れたんですね笑 **なんで来たんですか？**
 わし: 👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊💢👊
 ```
 
-![](/blog/omiya-walk/1DE2CF5F-1416-49CD-882E-33C89B195138_1_105_c?w=1024&h=768 "きぬた歯科 ではない")
+![](/blog/908dfbb3b9edfe51.jpg?w=1024&h=768&th=T-cFDYJhu9Sga5d8hmlXivtpqi-3 "きぬた歯科 ではない")
 
-![](/blog/omiya-walk/8F78399F-3176-467C-AD20-97D1AAB4360F_1_105_c?w=1024&h=768 "N高校")
+![](/blog/7d959b704ec48a74.jpg?w=1024&h=768&th=UQgODYKQaIeUiIiGeIiHiLOSIF0I "N高校")
 
-![](/blog/omiya-walk/0FBB152F-6C9D-4D00-B9F1-0AE6A4CCECAE_1_105_c?w=1024&h=768)
+![](/blog/97673d60dba0d89e.jpg?w=1024&h=768&th=WCgGFYK3IHa9bIa3eoa6qLdgwjwJ)
 
 駅までの辛抱……
 
@@ -2052,7 +2052,7 @@ tweet: 鬼ホニウム
 
 ## 21:43 大宮駅
 
-![](/blog/omiya-walk/D0EAEEC8-EC92-4980-9D44-0BE350AD1111_1_105_c?w=1024&h=768 "大宮駅")
+![](/blog/c074f85236d82671.jpg?w=1024&h=768&th=UwgOFYSNmIeQeYdYh3d3h49W-4q2 "大宮駅")
 
 ということで本当に今日はもう帰ります。お疲れ様でした。もう歩きたくないです。あともう**今何か食べたら吐きそう**
 
@@ -2060,15 +2060,15 @@ tweet: 鬼ホニウム
 
 ### きゅ〜/もっちゃん/あずきバー side
 
-![](/blog/omiya-walk/IMG_20220329_215231?w=1620&h=1215)
+![](/blog/7dfcfd58f648f4d7.jpg?w=1620&h=1215&th=GVoGFYRSyYgmgIbUMUeVmZUwpgmk)
 
 ---
 
 ### つまみ side
 
-![](/blog/omiya-walk/266D7AFD-12A4-4E8E-AF62-008C88F3A7DD_1_105_c?w=1024&h=768 "コバトン")
+![](/blog/6ffae798468fdda8.jpg?w=1024&h=768&th=ZAgKFYKK97uaSWiYZriDlhZ3kIMD "コバトン")
 
-![](/blog/omiya-walk/A4929744-EE1F-44A2-8912-3BC9BC43E786?w=1024&h=767 "どこかで見たような……")
+![](/blog/f32342914a74e9be.jpg?w=1024&h=767&th=aAgGFYIwOLoJnZeQhJp1isaQWh_K "どこかで見たような……")
 
 <details>
 <summary>既視感の正体</summary>
@@ -2079,7 +2079,7 @@ name: あずきバー
 userid: azukibar_D
 date: 2020-09-03
 tweet: UEC19のキャラに似たのがいたのでつい
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696692231/blog/omiya-walk/Eg97mN1U4AURaVu.jpg
+image: https://media.trpfrog.net/blog/38c7ada02a4f0e57.jpg
 ```
 
 ```twitter-archived
@@ -2089,12 +2089,12 @@ userid: nnaacc5_uec
 date: 2022-03-22
 color: lightpink
 tweet: 股濡れてそう
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696692235/blog/omiya-walk/FOdSRYHakAEv6Tu.jpg
+image: https://media.trpfrog.net/blog/601f439a52009a7e.jpg
 ```
 
 </details>
 
-![](/blog/omiya-walk/067B47E4-898F-4AF1-A83F-4D5E8F0D3D01_1_105_c?w=1024&h=768 "尿マン")
+![](/blog/c8331d797b6d9788.jpg?w=1024&h=768&th=YwgKDYJWhoaGlYeQioiXirx_fd32 "尿マン")
 
 新宿周りで帰ってきました。大宮 → 稲田堤 → 調布 より 大宮 → 新宿 → 調布 の方が安いのバグだろ
 
@@ -2106,7 +2106,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696692235/blog/omiya-wa
 
 ということで今日の記録です。
 
-![](/blog/omiya-walk/C28E25B1-FE37-4FA7-9D27-2639E0E0BF45_1_105_c?w=768&h=1024 "記録")
+![](/blog/ba9be792b674dbc3.jpg?w=768&h=1024&th=WggKDQLEdaeGBziDiFuY1slpQIwH "記録")
 
 ```result-box
 時間: 約12時間

@@ -1,5 +1,7 @@
 import { ArrayValues } from 'type-fest'
 
+import { mediaUrl } from '@trpfrog.net/constants'
+
 export const balloonColors = ['blue', 'green', 'orange'] as const
 export type BalloonColor = ArrayValues<typeof balloonColors>
 
@@ -28,8 +30,7 @@ export const confettiColors: Record<BalloonColor, string[]> = {
   ],
 }
 
-export const balloonSoundUrl =
-  'https://res.cloudinary.com/trpfrog/video/upload/v1652447772/balloon/break-immeditary.mp3'
+export const balloonSoundUrl = mediaUrl('balloon/break-immeditary.mp3')
 
 export const normalBalloonImagePaths = balloonColors.map(
   color => `/images/balloon/${color}/normal.png` as const,

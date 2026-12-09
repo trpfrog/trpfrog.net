@@ -4,6 +4,8 @@ import * as React from 'react'
 import { faCamera } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
+import { parseArticleImageSrc } from '@trpfrog.net/posts'
+
 import { Image } from '@/components/atoms/Image'
 import { VideoPlayer } from '@/components/molecules/VideoPlayer'
 
@@ -59,9 +61,9 @@ export async function RichImage({
     throw new Error('Video with spoiler is not supported.')
   }
 
-  const searchParams = new URLSearchParams(src.split('?')[1])
-  width ??= parseInt(searchParams.get('w') ?? '', 10) || 1000
-  height ??= parseInt(searchParams.get('h') ?? '', 10) || 750
+  const image = parseArticleImageSrc(src)
+  width ??= image.width ?? 1000
+  height ??= image.height ?? 750
 
   return (
     <>
@@ -70,7 +72,14 @@ export async function RichImage({
         {isVideo ? (
           <VideoPlayer src={src} label={alt || caption || '動画'} className={styles.video} />
         ) : (
-          <Image src={src} alt={alt} width={width} height={height} withSpoiler={spoiler} />
+          <Image
+            src={image.key}
+            alt={alt}
+            width={width}
+            height={height}
+            withSpoiler={spoiler}
+            thumbHash={image.thumbHash}
+          />
         )}
         {caption && (
           <ImageCaption>

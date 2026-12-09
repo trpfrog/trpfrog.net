@@ -8,7 +8,7 @@ tags:
   - 旅行
   - 長編記事
 description: '徒歩は怒りと共に #ファスト合宿'
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1702824337/blog/sugadaira-travel/thumbnail.jpg
+thumbnail: https://media.trpfrog.net/blog/a5955824377c35c3.jpg
 
 ---
 ```centering
@@ -59,7 +59,7 @@ UEC23 **(院)** です。フレッシュ！
 https://www.uec.ac.jp/campus/welfare/sugadaira/
 ```
 
-![](/blog/sugadaira-travel/sugadaira-map.jpg?w=1928&h=1139 "ここ、めちゃ遠いので車が必須")
+![](/blog/038a0512759e6c78.jpg?w=1928&h=1139&th=sdgFFIKAeYaWh6eDZ3ZvTAloKQ "ここ、めちゃ遠いので車が必須")
 
 ここでのポイントなのが、サークル・研究室単位での利用に限っておらず**電通大生なら誰でも使える**という点です。つまり**旅行に使うことができます**。しかも恐ろしいのがその利用料金です。
 
@@ -166,7 +166,7 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2023-10-14
 tweet: ・そもそもファストフードバカメニュー同好会とは？<br/><b>大食いメニューを食べる活動をする非公認サークル</b>です #ファスト合宿
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8W5zZGaAAAtAwX.jpg
+image: https://media.trpfrog.net/blog/697e386272db20a0.jpg
 ```
 
 ちなみに私はファストフードのバカメニューを食べたことないですし、大食いできる胃袋も持っていません。
@@ -208,17 +208,17 @@ tweet: <b>普段から頑張って活動している会員達の慰安のため�
 
 ## Day 1: 2023年10月14日 6:30 聖蹟桜ヶ丘駅
 
-![歩道橋を上るオタク一行の写真](/blog/sugadaira-travel/1676787D-5620-4C99-95DC-051FD366CFDF_1_201_a?w=4032&h=3024 "旅の始まりは歩道橋から")
+![歩道橋を上るオタク一行の写真](/blog/761902998ba1959a.jpg?w=4032&h=3024&th=3ucFHYQczIq_eHZdeFV3d7BgMgs3 "旅の始まりは歩道橋から")
 
 2023年10月14日、タイムズカーシェアでデカい車を借りるため、**聖蹟桜ヶ丘駅**へやってきました。普段なら寝ている時間に外で活動しているのは、なんとなく特別感があって良いですね。<s>いつもは11時くらいまで寝ているため……</s>
 
 ちなみにこの歩道橋はめちゃくちゃ遠回りで、**近くにあった横断歩道を渡った方が圧倒的に早い**です。なんでわざわざ歩道橋を渡るんでしょうね。
 
-![我々の進んだルートが遠回りであることを記した聖蹟桜ヶ丘の地図](/blog/sugadaira-travel/IMG_0178?w=1433&h=904 "赤が実際のルート、黄色は通るべきだったルート")
+![我々の進んだルートが遠回りであることを記した聖蹟桜ヶ丘の地図](/blog/18275e358ab586ff.jpg?w=1433&h=904&th=OwgCDIL3iqmLiJl6VMULk6VwWQ "赤が実際のルート、黄色は通るべきだったルート")
 
 誰も地図を見ておらず、興味だけでルートを決定しているためこうなるらしいです。**今日はドライブだって言ってるだろ！**
 
-![体の薄さの2倍の厚さの青いリュックサックを背負った筆者を横から撮影した写真](/blog/sugadaira-travel/PXL_20231013_212603178?w=725&h=544 "taken-by: りんりん")
+![体の薄さの2倍の厚さの青いリュックサックを背負った筆者を横から撮影した写真](/blog/84af06e73f426422.jpg?w=725&h=544&th=pQgKDYL5YoWhSIlrp6aGhuyguB-J "taken-by: りんりん")
 
 ```conversation
 りんりん: うわー！つまみさんのデカリュック！**これ体の倍くらいの厚みありません？？？** わーーー！！！！分厚すぎ！！！！めちゃくちゃ良い
@@ -229,14 +229,14 @@ tweet: <b>普段から頑張って活動している会員達の慰安のため�
 
 このリュック、かなり物が入るので高校時代は愛用していたのですが、少し物を入れるだけで前後にありえん伸び方をするのでクビにしました。クビにしたらオタクに怒られました。
 
-![gottiさんが近道を指差し、アタリさんが通り抜け不可の看板を見つめている写真](/blog/sugadaira-travel/0C0FB58F-A579-43D6-AE60-96E961958D85_1_201_a?w=4032&h=3024)
+![gottiさんが近道を指差し、アタリさんが通り抜け不可の看板を見つめている写真](/blog/bfe3aeb3d445fe8a.jpg?w=4032&h=3024&th=HvgJDYL5aWZ9O0maWJdVenB3EFYG)
 
 ```conversation
 gotti: あ！これってもしかして近道ですか？
 淵野アタリ: クソ〜**通り抜け不可って書いてある**………
 ```
 
-![緩やかなS字カーブの写真](/blog/sugadaira-travel/5FA97D90-3DC9-4BF8-96D6-FCE2C168580A_1_201_a?w=4032&h=3024)
+![緩やかなS字カーブの写真](/blog/8af9d65eae4eef04.jpg?w=4032&h=3024&th=H_gJFYIEh1huhIh-mKh4lKRKAIsi)
 
 ぐねぐねした道がありました。こういう道、良いですよね
 
@@ -249,38 +249,38 @@ gotti: あ！これってもしかして近道ですか？
 
 ## 6:45 出発
 
-![カーシェアで借りた車の車内の様子。筆者は2列目右側に座っており、左にはアタリさん、助手席にはあずきバーさん、運転席にはgottiさんが座っている](/blog/sugadaira-travel/9187C3BA-5471-4610-AAC6-CDEAD3D332D9_1_201_a?w=4032&h=3024 "Ride on......")
+![カーシェアで借りた車の車内の様子。筆者は2列目右側に座っており、左にはアタリさん、助手席にはあずきバーさん、運転席にはgottiさんが座っている](/blog/9de019dfa857843c.jpg?w=4032&h=3024&th=GfgNFYKGd2d_hoeEeGeHiZeflflp "Ride on......")
 
 車に乗り込みました。まずは群馬の**こんにゃくパーク**を目指して走っていきます。
 
-![車内から撮影したビッグモーターの写真](/blog/sugadaira-travel/EF337E77-19A1-4CC0-90E2-47A6C67EC73B_1_201_a?w=4032&h=3024 "草枯れとるねえ〜(満面の笑み)")
+![車内から撮影したビッグモーターの写真](/blog/05a7987f05f93c2f.jpg?w=4032&h=3024&th=HPgFDYBNcZ3PuFk4i4Z4iLqPyO9Y "草枯れとるねえ〜(満面の笑み)")
 
 テンションの高さは先ほどと変わらず、隣に座っていたアタリさんとオーバーにワイワイやっていました。**あまりにうるさいので、りんりんくんが終始キレていました。**
 
-![横田基地の看板の写真](/blog/sugadaira-travel/PXL_20231013_222355553-MP?w=4032&h=3024 "横田基地 taken-by: あずきバー")
+![横田基地の看板の写真](/blog/8f2a872f7192cac7.jpg?w=4032&h=3024&th=YucRHYaGmYiPd3iKd3eHd5iAkwgo "横田基地 taken-by: あずきバー")
 
-![車内から撮影した歩道橋の写真](/blog/sugadaira-travel/BDAC7CCA-7E45-422E-8751-F714120D4836_1_201_a?w=3359&h=2519 "米軍基地間を繋ぐ歩道橋")
+![車内から撮影した歩道橋の写真](/blog/8319ba0649f8e9f3.jpg?w=3359&h=2519&th=1vcJBYBMSodkeohgafpIhpoDjmr1 "米軍基地間を繋ぐ歩道橋")
 
 ```conversation
 あずきバー: あの歩道橋、米軍基地から米軍基地にかかってるので**日本人は使えない歩道橋**ですね
 アタリ: **米軍は日本国民に歩道橋を解放しろ！**
 ```
 
-![Amazonロゴの入った建物の写真](/blog/sugadaira-travel/8E6CA4F3-3B1B-46E9-8C31-8CC8E341E125_1_102_o?w=2048&h=1536 "Amazon など")
+![Amazonロゴの入った建物の写真](/blog/890aeef7a7bfb970.jpg?w=2048&h=1536&th=3ucNDYBYeHd_h3d5h2iIhSA7CVOT "Amazon など")
 
 ## 8:10 高坂SA
 
-![NEXCO 東日本 高坂 TAKASAKA と書かれた高坂SAの看板の写真](/blog/sugadaira-travel/316815D8-826C-42E3-8AEB-49763E6E4969_1_201_a?w=4032&h=3024)
+![NEXCO 東日本 高坂 TAKASAKA と書かれた高坂SAの看板の写真](/blog/4e18d60cbd54e7cf.jpg?w=4032&h=3024&th=o-cNFYKXiIh_hoi5iJeIZYyAuQbY)
 
 高坂麗奈です。**<ruby>高坂<rp>(</rp><rt>たかさか</rt><rp>)</rp></ruby>SA** に来ました。こうさかではないです。
 
-![高坂SAの風景](/blog/sugadaira-travel/4C71006D-FD74-425F-BF12-EEC145161AFD_1_201_a?w=4032&h=3024)
+![高坂SAの風景](/blog/9bf9a07c4021bbd4.jpg?w=4032&h=3024&th=4_cRFYJoiHdveId3eFiHiWNwKgW5)
 
-![サービスエリアの給水機の写真](/blog/sugadaira-travel/45D797EA-3A48-4C9A-9BEF-46EB76EA9BCA_1_105_c?w=1024&h=768 "お茶が出る")
+![サービスエリアの給水機の写真](/blog/318055923ff87f91.jpg?w=1024&h=768&th=ZAgKDYJ2CXVcaHhrdGiGaEZijyb2 "お茶が出る")
 
 無料で飲めるお茶を飲もうとしたのですが、かなり熱く**SAにいる間ずっと持ち歩く羽目になりました**。熱いお茶には気をつけましょう。
 
-![4台の自販機の裏に大きなウルトラマンのパネルが置かれている様子を撮影した写真](/blog/sugadaira-travel/92C9C1C9-E877-4804-9F4D-1CADD09B594B_1_102_o?w=2048&h=1536)
+![4台の自販機の裏に大きなウルトラマンのパネルが置かれている様子を撮影した写真](/blog/3be79f93fd7bdf66.jpg?w=2048&h=1536&th=3vcNDYJ4eIefd4d6d6eHdm6pv2L6)
 
 買うとウルトラマンの音が鳴る自販機もありました。
 
@@ -290,7 +290,7 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2023-10-13
 tweet: SAで朝ご飯です、朝から家系！？ #ファスト合宿
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8W200IbgAAM--8.jpg
+image: https://media.trpfrog.net/blog/1b2c1252d6efa750.jpg
 ```
 
 アタリさんは朝ごはんを食べていました。**朝から家系！？**
@@ -305,11 +305,11 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8W200IbgAAM--8.
 
 ## 9:05 群馬突入
 
-![FM群馬 86.3 MHz と書かれた看板を車内から撮影したもの](/blog/sugadaira-travel/95F84399-F593-4D1D-8B39-8375665DB9DC_1_102_o?w=2048&h=1536 "群馬県")
+![FM群馬 86.3 MHz と書かれた看板を車内から撮影したもの](/blog/b2524fff370ab160.jpg?w=2048&h=1536&th=GvgNDYJcppRhiJZgiYeXepZ3b5n3 "群馬県")
 
 **群馬県**に入りました。本当は県境の標識を撮りたかったのですが間に合わず
 
-![車内から撮影した田園風景の写真](/blog/sugadaira-travel/ABE703B8-749A-48CC-B59A-4087213F562B_1_102_o?w=2048&h=1536)
+![車内から撮影した田園風景の写真](/blog/c2761694adf4fd15.jpg?w=2048&h=1536&th=H-gRHYJnd3d5d3d0dwiHhGiQgwfJ)
 
 田園風景が広がっております。
 
@@ -330,17 +330,17 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 **なんでだよ** ([散歩・徒歩・苦行 Advent Calendar 2023](https://adventar.org/calendars/8696) 23日目参照)
 
-![寝ている淵野アタリの横でピースして自撮りをしている筆者の写真](/blog/sugadaira-travel/A00742CC-157A-43F0-B219-9692B0278DE7_1_201_a?w=4032&h=3024)
+![寝ている淵野アタリの横でピースして自撮りをしている筆者の写真](/blog/b9f31a4c90071c00.jpg?w=4032&h=3024&th=HwgKDYJ9h8lPbIWot1d3d41f9IMW)
 
 出発から2時間近く経っているためか、**朝に散々車内で暴れまくってりんりんくんをキレさせていた**アタリさんも寝てしまいました。僕はまだ元気なので引き続きりんりんくんをキレさせています。
 
-![廃業して軽トラ置き場になっているガソリンスタンドの写真](/blog/sugadaira-travel/D298BE8C-E660-4545-A951-420CC21476F8_1_102_o?w=2048&h=1536 "廃ガソリンスタンド")
+![廃業して軽トラ置き場になっているガソリンスタンドの写真](/blog/02a4b835aee33c58.jpg?w=2048&h=1536&th=n9cNHYSMd3hvh3d3h4eHd4VgZQdn "廃ガソリンスタンド")
 
-![非認知能力を高めよう！とA4コピー用に1文字ずつ書かれた張り紙が塾の窓に貼られている](/blog/sugadaira-travel/PXL_20231014_002105398?w=1080&h=810 "良い標語 taken-by: りんりん")
+![非認知能力を高めよう！とA4コピー用に1文字ずつ書かれた張り紙が塾の窓に貼られている](/blog/6eb217d04d605cb7.jpg?w=1080&h=810&th=JQgGDYJpd3eSh4h_eOeXjohwghYH "良い標語 taken-by: りんりん")
 
-![田んぼに大きな車道の橋がかかっていて、橋の中央から歩行者用の階段が出ている](/blog/sugadaira-travel/E81A2E64-35F9-4D7C-8135-92DBD95530DA_1_102_o?w=2048&h=1536 "歩道橋っぽいもの (下は線路が走っているらしい)")
+![田んぼに大きな車道の橋がかかっていて、橋の中央から歩行者用の階段が出ている](/blog/5e3393f21c28ddde.jpg?w=2048&h=1536&th=5dcRPYZ3d4iPiHiJh1iHdoeAiQeY "歩道橋っぽいもの (下は線路が走っているらしい)")
 
-![IDKと書いてある看板の写真](/blog/sugadaira-travel/B14F6B79-9F67-4F96-96ED-24DE0B335AC8_1_102_o?w=2048&h=1536 "支配層")
+![IDKと書いてある看板の写真](/blog/5dba84266999820f.jpg?w=2048&h=1536&th=59cVJYSJl4h_iHdliHiJeZSQhwi3 "支配層")
 
 車に乗っていると面白い物を撮るのが難しいです。
 せっかく見つけてもすぐ流れていってしまうので、毎秒悔しくなっています。
@@ -348,7 +348,7 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 あともう少しでこんにゃくパークに着きます。
 
-![狭い道の写真](/blog/sugadaira-travel/4CA83D9F-CB5C-4EFE-B9B2-E25A73421B54_1_201_a?w=3032&h=2274)
+![狭い道の写真](/blog/69603ba7cb146ae2.jpg?w=3032&h=2274&th=3vcNDYKZW2l-iXZgiqeYWJuW8Dka)
 
 ```conversation
 アタリ: あ！！！**ここの道歩いたことあるんですけど**、道がめちゃめちゃ狭くて最悪でした
@@ -361,34 +361,34 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 ## 9:30 こんにゃくパーク
 
-![こんにゃくパークの建物を撮影した写真。左手には南国風の木が数本と大きなウサギのキャラクターがいる。中央には大きく「無料バイキング」と書かれた看板が建物が貼られている。左手には観覧車が置いてある](/blog/sugadaira-travel/27D1D1C3-6929-4E3A-894B-CBAACCD2CA91_1_105_c?w=1024&h=768 "こんにゃくパーク")
+![こんにゃくパークの建物を撮影した写真。左手には南国風の木が数本と大きなウサギのキャラクターがいる。中央には大きく「無料バイキング」と書かれた看板が建物が貼られている。左手には観覧車が置いてある](/blog/a7593af346939897.jpg?w=1024&h=768&th=n_cJJYZ4d4h_eIeTiSeIdYhwlghG "こんにゃくパーク")
 
 **こんにゃくパーク**につきました。**広い！！！！！！！！！！！！！！！！** 
 
 **デカデカと書かれている「無料バイキング」の文字**が良い味を出しています。待って、**なんで観覧車があるの？**
 
-![こんにゃくパークの門の写真。カラフルな積み木を組み合わせたような見た目で、ウサギのイラストがたくさん描かれている。門はアーチ状になっており、上には「こんにゃくパーク」と描かれている](/blog/sugadaira-travel/PXL_20231014_003605153?w=4032&h=3024 "入口の門 taken-by: あずきバー")
+![こんにゃくパークの門の写真。カラフルな積み木を組み合わせたような見た目で、ウサギのイラストがたくさん描かれている。門はアーチ状になっており、上には「こんにゃくパーク」と描かれている](/blog/788be6895973e9cc.jpg?w=4032&h=3024&th=oPcNHYSYiHifeIeId0h4hniQhweI "入口の門 taken-by: あずきバー")
 
-![先ほどの写真のウサギ側を写したもの](/blog/sugadaira-travel/F3B05A29-0A98-400E-A736-52300E61377D_1_105_c?w=1024&h=768)
+![先ほどの写真のウサギ側を写したもの](/blog/23321fbef36c34d0.jpg?w=1024&h=768&th=3wcGNYhSRJg-WHiVhwl4uYhwiAiH)
 
 電通大の入口もそうですけど、ヤシの木 (？) が生えているだけで南国感が急に出てくるのズルアイテムですよね。北海道をヤシの木で埋め尽くしたい……
 
 デカいうさちゃんの横を通って、もう少し奥へ進んでみます。
 
-![ボールプールからボールを掬うショベルカーの遊具、そのほか簡易的なゲーム機の置かれた遊園地みたいな場所の写真](/blog/sugadaira-travel/2545FE34-19E4-4956-914E-D85F1BBC8700_1_105_c?w=1024&h=768)
+![ボールプールからボールを掬うショベルカーの遊具、そのほか簡易的なゲーム機の置かれた遊園地みたいな場所の写真](/blog/a8db946c3a778fc0.jpg?w=1024&h=768&th=oPcNPYh3iHh_eHdoiCh3eHdwdQdX)
 
 遊園地のゲームコーナーみたいな場所が出てきました。
 こんにゃく全然関係ない遊具がたくさんあります。
 
-![オーシャンブルー風呂と書かれた看板の周りに足湯がある](/blog/sugadaira-travel/E8FBAF56-BDF7-48FD-AE17-1D246BF91CBE_1_105_c?w=1024&h=768)
+![オーシャンブルー風呂と書かれた看板の周りに足湯がある](/blog/de3bc189e25ec481.jpg?w=1024&h=768&th=WggSDYKph3eQioiXiJiZepdSUHkG)
 
 <span style="font-size: 1.5em">**足湯**………？？？？？？</span> 足湯が出てきました。こんにゃくパークとは？
 
-![サンセットリゾート風呂の写真。こちらも足湯で、前の足湯より若干落ち着いた印象がある](/blog/sugadaira-travel/699AF0FB-B63D-440D-8E19-D1541C8B6973_1_105_c?w=1024&h=768 "足湯2")
+![サンセットリゾート風呂の写真。こちらも足湯で、前の足湯より若干落ち着いた印象がある](/blog/1333fb0acd8b6c29.jpg?w=1024&h=768&th=XQgOHYSYiHiMeHd_h7dniJiAlgmI "足湯2")
 
 ？？？？？？？ 
 
-![足洗い場の写真](/blog/sugadaira-travel/PXL_20231014_003843007?w=708&h=944 "洗い場完備 taken-by: あずきバー")
+![足洗い場の写真](/blog/1d84da6c8ab4cea2.jpg?w=708&h=944&th=XBgOBQJ7Z5B3d3ZYloh3eHMwdAkX "洗い場完備 taken-by: あずきバー")
 
 洗い場も付いています。徹底していますね。**ここなんの施設だっけ………**
 
@@ -396,12 +396,12 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 中に入りましょう。
 
-![張り紙の写真。貼り紙には「ご案内 1. 無料バイキングをご利用しないお客様 2. お買い物工場見学のお客様 3.体験コースをご予約のお客様 4. 富岡製糸場チケットをご購入するお客様 向かって左側出口からお入りください」と書かれている](/blog/sugadaira-travel/PXL_20231014_003925680-MP?w=708&h=944 "ほぼ全員では？ taken-by: あずきバー")
+![張り紙の写真。貼り紙には「ご案内 1. 無料バイキングをご利用しないお客様 2. お買い物工場見学のお客様 3.体験コースをご予約のお客様 4. 富岡製糸場チケットをご購入するお客様 向かって左側出口からお入りください」と書かれている](/blog/6ef9d6d6add46194.jpg?w=708&h=944&th=XRgGDQBDGF1oB5mYWWaJR6966pAo "ほぼ全員では？ taken-by: あずきバー")
 
 こんにゃくパークでは次の目的地**富岡製糸場**のチケットも売っています。
 まずはチケットが欲しいので、貼り紙に従って**出口から入場**します。**出口とは**
 
-![我々6人のチケットを代理で買ってくれるあずきバーさんの写真](/blog/sugadaira-travel/5300E7E2-5B99-494F-97F7-9518FD1FCB6C_1_201_a?w=3531&h=2648 "あずきバーさんチケット奢ってくれてありがとう😭")
+![我々6人のチケットを代理で買ってくれるあずきバーさんの写真](/blog/eefcc942ee32a851.jpg?w=3531&h=2648&th=oxgGFYTtSmo7kJqqiKeWkvtvcesG "あずきバーさんチケット奢ってくれてありがとう😭")
 
 ```conversation
 あずきバー: 大学生 6 枚でお願いします。
@@ -418,46 +418,46 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 ### 9:45 工場見学
 
-![工場見学ルートと書かれたゲートの写真](/blog/sugadaira-travel/1E2B7CC0-33CD-44DE-9CF0-A13A4183CC61_1_201_a?w=2990&h=2242)
+![工場見学ルートと書かれたゲートの写真](/blog/32a367429fb34474.jpg?w=2990&h=2242&th=ICkODYJwe4WJaXeodaiHmJCo88OZ)
 
 実はここ こんにゃくパークではこんにゃくの**工場見学**ができます。こんにゃくパークですからね。やっとこんにゃくらしさが出てきました。見ていきましょう！
 
 
-![](/blog/sugadaira-travel/6AD2DC9B-7C5A-44A6-BA5E-7BB98FBA99F3_1_105_c?w=1024&h=768)
+![](/blog/e07b6385b924b40d.jpg?w=1024&h=768&th=IQgKBYDndWePeXZ5dqd4iJCHWqv3)
 
-![](/blog/sugadaira-travel/CD69527B-9B4E-4AE2-A4CF-2035398023F4_1_105_c?w=1024&h=768)
+![](/blog/3c95606e555b2a73.jpg?w=1024&h=768&th=X_gNDYKHeJiPeHmMhodnePGS9ebi)
 
 工場っぽいです(語彙力皆無)。
 工場といえばもう少しギチギチに機械が配置されているイメージがあったので「だだっ広い空間に機械を配置するスタイルなんだあ……」いう謎の気付きがありました。
 
 上の写真には写っていませんが、ちらほら作業員の方が働いています。**今日は土曜日のはずでは……** 見学用に平日に休みを儲けているのか、交代制で毎日稼働しているのか……
 
-![](/blog/sugadaira-travel/E3ECCA09-D7F8-4DC6-9AC0-1A4CF788546D_1_105_c?w=1024&h=768)
+![](/blog/0f35b419839b105d.jpg?w=1024&h=768&th=3DgGFYaXuImfhodqaOhofI1A-ga2)
 
 > **ラッキーサタデー**<br>
 > 通常製造ラインお休みのところ本日稼働しています
 
 <b style="font-size:1.5rem">休日出勤だった………</b>
 
-![工場の写真](/blog/sugadaira-travel/FA3B1C0A-A956-4999-A77D-88DFEFD1CF60_1_105_c?w=1024&h=768 "こんにゃくを袋に入れているところ")
+![工場の写真](/blog/2154430ba7a40217.jpg?w=1024&h=768&th=HwgKDYKqqXePeXeMhrhmi35gugeX "こんにゃくを袋に入れているところ")
 
-![「バイキングで大人気！タコさんこんにゃくの唐揚げ」の張り紙](/blog/sugadaira-travel/DC0B37EC-D116-4593-B158-598F74ED74F6_1_105_c?w=1024&h=768)
+![「バイキングで大人気！タコさんこんにゃくの唐揚げ」の張り紙](/blog/ab6e004befefe2b4.jpg?w=1024&h=768&th=3McFNY5GeYaEd4hweleYhhp1oEIH)
 
 当たり前のように書いてるけど**タコさんこんにゃくって何…………**
 
-![広いスペースにたくさんベンチが置かれている](/blog/sugadaira-travel/FDE8904D-AC7D-49CD-885A-0576B0FD2BAF_1_105_c?w=1024&h=768 "クソデカ休憩スペース")
+![広いスペースにたくさんベンチが置かれている](/blog/b2d26d0fbf4a24d9.jpg?w=1024&h=768&th=3xgKHYSIWYl7d2ifeYeZaElwWgKK "クソデカ休憩スペース")
 
 無駄に広い休憩スペースがありました。
 一応土曜日のはずですが、全然人がいないので心配になります。
 まだ午前中だから人がいないだけかもしれないですが
 
-![「生芋こんにゃくと豆乳の濃厚ソフトクリーム」の張り紙](/blog/sugadaira-travel/11DE6393-ECC4-400E-9A80-72B85C00DB7C_1_201_a?w=3370&h=2528)
+![「生芋こんにゃくと豆乳の濃厚ソフトクリーム」の張り紙](/blog/b6bbf1f0ef5892c5.jpg?w=3370&h=2528&th=3SUBJZR_WG13iHaHh2p6dylqkFMH)
 
 > 今までに無かった、生芋こんにゃくのソフトクリーム！！
 
 **そら無いだろ**
 
-![こんにゃくパーク無料 Wi-Fi エリアの張り紙。SSIDとパスワードが貼られている](/blog/sugadaira-travel/3CDB29ED-8FAA-42BA-870C-E5D90FF0B02C_1_201_a?w=2860&h=2145)
+![こんにゃくパーク無料 Wi-Fi エリアの張り紙。SSIDとパスワードが貼られている](/blog/8ee4ac3e7441069a.jpg?w=2860&h=2145&th=G-wGLYSAiHaGh4eId4d3htSGf3z2)
 
 <b style="font-size:1.5rem">なんで無料 Wi-Fi があるんだよ</b>
 
@@ -472,7 +472,7 @@ WCBceBvp-YE
 
 ### 10:10 こんにゃくバイキング
 
-![こんにゃくバイキングの皿の写真](/blog/sugadaira-travel/F7360F9B-1AF1-4F1C-B519-03815BD9532E_1_105_c?w=1024&h=768 "全部こんにゃく")
+![こんにゃくバイキングの皿の写真](/blog/455cc9d854fe195f.jpg?w=1024&h=768&th=nxgGFYKi33mXtolUlrRqcS-JkaBV "全部こんにゃく")
 
 **こんにゃくバイキング**にやってきました。**無料**です。
 こんにゃくでできた料理がたくさん並んでいるので勝手に取って食べます。
@@ -497,18 +497,18 @@ name: あずきバー
 userid: azukibar_D
 date: 2023-10-14
 tweet: 何故か無料のこんにゃくバイキングを食べている<br> #ファスト合宿
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8XOK8PaYAAEfTu.jpg
+image: https://media.trpfrog.net/blog/b10c0aeb5486dd2a.jpg
 ```
 
-![こんにゃくゼリーを詰めているあずきバーさん、gottiさん、りんりんさんの写真](/blog/sugadaira-travel/PXL_20231014_013551463?w=1080&h=810 "こんにゃくゼリー詰め放題をやる人々 taken-by: ポ")
+![こんにゃくゼリーを詰めているあずきバーさん、gottiさん、りんりんさんの写真](/blog/403194a4841e8a73.jpg?w=1080&h=810&th=3jgKFYR_paaLeXd6eJeIec1Q9QtV "こんにゃくゼリー詰め放題をやる人々 taken-by: ポ")
 
 お土産を買って帰ります。
 
-![車のフロントガラスの部分に「ファストフードバカメニュー同好会様御一行」と書かれた紙が置かれている](/blog/sugadaira-travel/F8XHCxdbkAAvILB?w=680&h=510 "ファストフードバカメニュー同好会様御一行 taken-by: あずきバー")
+![車のフロントガラスの部分に「ファストフードバカメニュー同好会様御一行」と書かれた紙が置かれている](/blog/8f6dd06a2474cffd.jpg?w=680&h=510&th=4PcNBYBYiIevd4iFeod2iP9d2Duw "ファストフードバカメニュー同好会様御一行 taken-by: あずきバー")
 
 戻ってくると「**ファストフードバカメニュー同好会様御一行**」と書かれた車がありました。まあ合宿ですからね
 
-![車内を撮影した写真](/blog/sugadaira-travel/F0DF4842-637F-4320-B4EC-73A59EBD5D7F_1_201_a?w=4032&h=3024)
+![車内を撮影した写真](/blog/cb9aa2b5baefa39d.jpg?w=4032&h=3024&th=FfgJBYBHjIuPaIeCWodoaL-NpFj3)
 
 次の目的地を目指します。
 
@@ -520,73 +520,73 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8XOK8PaYAAEfTu.
 
 ## 11:00 (Day 1) 道の駅 甘楽
 
-![道の駅 甘楽の外観。若干和風な焦茶色の建物で「道の駅 甘楽」と書かれている](/blog/sugadaira-travel/PXL_20231014_025123685?w=1080&h=810 "道の駅 甘楽 taken-by: りんりん")
+![道の駅 甘楽の外観。若干和風な焦茶色の建物で「道の駅 甘楽」と書かれている](/blog/fee411f7790ff365.jpg?w=1080&h=810&th=XfcJJYSpqId7eXdvd3ZoeHZgVQdH "道の駅 甘楽 taken-by: りんりん")
 
 こんにゃくパークから 1 km とちょっと離れたところに **道の駅 <ruby>甘楽<rp>(</rp><rt>かんら</rt><rp>)</rp></ruby>** があります。特に目的があって寄ったわけでは無いですが、とりあえず見てみます。
 
-![古民家のような場所の写真](/blog/sugadaira-travel/469DB60A-5764-4F23-B953-E43DC8CA3954_1_102_o?w=2048&h=1536 "古民家のような場所があった")
+![古民家のような場所の写真](/blog/a854050e38f043e0.jpg?w=2048&h=1536&th=mBgKDYKZeWqQaGlmh4eHmYysv_fp "古民家のような場所があった")
 
 ### 座繰り体験
 
-![アタリさんが座繰り機を回している写真](/blog/sugadaira-travel/F9C16BE5-4190-4534-9022-A07A9503FD2A_1_201_a?w=2969&h=2227 "座繰り機")
+![アタリさんが座繰り機を回している写真](/blog/04cc42408349f082.jpg?w=2969&h=2227&th=nigGFYTWSGYLRWo7lGpnksWfAY1d "座繰り機")
 
 蚕の繭から糸を取る機械、**座繰り機**の体験コーナー(コーナー？)がありました。
 職員の方の説明を受けながら、糸を取る体験をします。
 
 近くに富岡製糸場があるように、この辺りは蚕で有名だそうです。私も小学校の社会科でやった記憶があります。何も覚えていませんが……
 
-![](/blog/sugadaira-travel/38BAE697-E9BE-4709-83A5-1C19233BC746_1_201_a?w=4032&h=3024 "別アングル")
+![](/blog/e09ea6994ef58e50.jpg?w=4032&h=3024&th=lxgKDYK6iZWQWamauEioib8X_Uqh "別アングル")
 
-<video src="https://res.cloudinary.com/trpfrog/video/upload/v1699016898/blog/sugadaira-travel/IMG_0221_480p.mp4" controls></video>
+<video src="https://media.trpfrog.net/blog/67063e92736fa067.mp4" controls></video>
 
 ハンドルを回すと糸を引っ張っている **"腕" が左右に動いてくれて**、布ができます。
 	
-![](/blog/sugadaira-travel/PXL_20231014_021141162?w=1080&h=810 "中央にあるのが腕の部分 taken-by: りんりん")
+![](/blog/9ba7de2ec6018e23.jpg?w=1080&h=810&th=2BgKHYQDqnppl4e5dmhohwSTVkB6 "中央にあるのが腕の部分 taken-by: りんりん")
 
 腕がどのように左右に動いているかというと、箱に秘密があります。
 
-![](/blog/sugadaira-travel/AC0CE58E-BAA6-4030-976F-40F1CA97B80C_1_201_a?w=3381&h=2536)
+![](/blog/1ab68399d909c9e2.jpg?w=3381&h=2536&th=HDkKLYrPp6doZJaKgqanh0CpA2ds)
 
 腕の根っこの部分に**ぐねぐねしたレール**が付いていて、これに沿って動いています。おもしろからくりだ
 
-![黄色いシルクの布を持っている画像](/blog/sugadaira-travel/672F6574-4349-45A7-A547-3B412FFF6572_1_201_a?w=4032&h=3024)
+![黄色いシルクの布を持っている画像](/blog/741e4652b2ff9c0e.jpg?w=4032&h=3024&th=GzkKJYQJeJdJWIdmWImYageIc1BH)
 
 最終的にこんな感じの布になります。つやつやしていて美しいです。
 
 ### 繭を使ったストラップ作り
 
-![](/blog/sugadaira-travel/EE2B4F10-8019-4E3F-96DA-9FE9007FC490_1_201_a?w=3172&h=2379)
+![](/blog/f907dc494632e2a8.jpg?w=3172&h=2379&th=JvgJDYKIRZiWVImQaCiZlSd_dvN3)
 
 **蚕の繭を使ったストラップ作り**も体験させていただきました。**無料でほいほいやらせるコンテンツ量ではない**
 
-<img alt="繭の上部をカッターで切って中のさなぎを覗いた写真" src="/blog/sugadaira-travel/PXL_20231014_021433864-MP.jpg" title="さなぎが入っている taken-by: あずきバー" data-spoiler/>
+<img alt="繭の上部をカッターで切って中のさなぎを覗いた写真" src="/blog/a50c055fcefc9a40.jpg" title="さなぎが入っている taken-by: あずきバー" data-spoiler/>
 
 蚕の中には**さなぎがいる**ので、切り込みを入れてこれを取り出します。
 
-<img alt="実際に自分で切って取り出した写真" src="/blog/sugadaira-travel/D78F6175-43EA-4BDC-926A-8E5206CE1713_1_201_a.jpg" title="取り出した" data-spoiler/>
+<img alt="実際に自分で切って取り出した写真" src="/blog/b4cea6bd1d67e4d6.jpg" title="取り出した" data-spoiler/>
 
 取り出せました。この切り込みの形には意味があって……
 
-![](/blog/sugadaira-travel/DFA13ED4-538F-4324-8130-77A17F6FFB7D_1_201_a?w=4032&h=3024 "ぐんまちゃん (になりたかったもの)")
+![](/blog/34a68b1a615c7a96.jpg?w=4032&h=3024&th=G_kNFYh3iHl0iIlwd4l4h66AVqBX "ぐんまちゃん (になりたかったもの)")
 
 帯状のものを畳むと**ぐんまちゃんらしきもの**ができます。**誰だお前！？** 絵心なし (切り込みの形はたてがみを表現するものでした)
 
 かなり軽い気持ちで寄ってみたらいろいろな体験ができて良かったです。ありがとうございました。
 
-![](/blog/sugadaira-travel/7F87130D-C0A9-414B-B19A-62DDFB7E396B_1_105_c?w=1024&h=768 "お土産コーナーでオタクが買ってくれたまんじゅう")
+![](/blog/ed63a5a663db0dc0.jpg?w=1024&h=768&th=XwgGDYKdS0zATTtCmhW2iBTASQSb "お土産コーナーでオタクが買ってくれたまんじゅう")
 
-![運転をする筆者の写真](/blog/sugadaira-travel/PXL_20231014_025508212?w=3024&h=2378 "taken-by: りんりん")
+![運転をする筆者の写真](/blog/fe99862876791554.jpg?w=3024&h=2378&th=GAgKDoJ_dnqfi4VmhZZmqniaUJkIRjs "taken-by: りんりん")
 
 次は私が運転します。**「#MK8D」とツイートすべくオタクが必死に写真を取っています**。やめろ！
 
-![ファスト合宿の共有アルバムの写真。私の運転している写真が10枚くらいある](/blog/sugadaira-travel/fast-album-driving?w=2600&h=1336 "#ファスト合宿のアルバム")
+![ファスト合宿の共有アルバムの写真。私の運転している写真が10枚くらいある](/blog/ddc9bff5ca4f37ab.jpg?w=2600&h=1336&th=5PcNDICYiIh_d3d7d4lEcEEDNw "#ファスト合宿のアルバム")
 
 ```centering-with-size-bold
 1.5em
 撮りすぎだろ
 ```
 
-![](/blog/sugadaira-travel/PXL_20231014_030108653?w=320&h=180 "taken-by: ポ")
+![](/blog/a868ff3bf9411b83.gif?w=320&h=180&th=H_gNLIJ6d3d_d4iKh4WGgIUJZg "taken-by: ポ")
 
 **富岡製糸場**へと向かいます。
 
@@ -594,13 +594,13 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8XOK8PaYAAEfTu.
 
 ## 12:10 市営宮本町駐車場
 
-![](/blog/sugadaira-travel/E8BA9CA2-27C3-4CD7-8657-E8C9C9902006_1_105_c?w=1024&h=768 "絹糸のランプがそこら中にある")
+![](/blog/60dd201b271fe50a.jpg?w=1024&h=768&th=XwgKDYJjdZhKhHiKefd5i0kQpgOT "絹糸のランプがそこら中にある")
 
 なんとか無事、何事もなく駐車場まで辿り着きました。
 
 駐車場の近くには**絹糸で作られたランプシェード** (？) がたくさん置いてあり、富岡製糸場の近くだなあという感じがします。
 
-![](/blog/sugadaira-travel/7ADD00D7-78A0-41F0-81E9-6E3708DA7CEC_1_201_a?w=3761&h=2821)
+![](/blog/d6271eba2c19a453.jpg?w=3761&h=2821&th=nucRDYJKhph_eIh4h1iYin7AuQms)
 
 途中、めちゃくちゃ激しい呼び込みをしている店があったのですが、**歌舞伎町付近でキャッチを無視するのと同じノリで**無視したら驚かれました。歌舞伎町のキャッチと同じ扱いしてスマン
 
@@ -616,19 +616,19 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 
 5分ほど歩くと**富岡製糸場**に着きました。
 
-![世界遺産 国宝 重要文化財 史跡 旧富岡製糸場 と書かれた看板](/blog/sugadaira-travel/PXL_20231014_031745107?w=720&h=960 "富岡製糸場 taken-by: あずきバー")
+![世界遺産 国宝 重要文化財 史跡 旧富岡製糸場 と書かれた看板](/blog/1e86df6cc826846e.jpg?w=720&h=960&th=GhgKFQRvhql3t4qHiHdoduCCBxxr "富岡製糸場 taken-by: あずきバー")
 
-![](/blog/sugadaira-travel/8A51CE4A-56D7-4181-9917-F4F22EE3D6D3_1_105_c?w=1024&h=768)
+![](/blog/455ab50547f68f9a.jpg?w=1024&h=768&th=3PcJDYIQmHpbZZhtaHeJhtfgcQha)
 
 確か小学生時代に校外学習で来たはずなのですが、何一つ覚えておらず老化を感じています。本当は校外学習で来ていないのかもしれない、きっとそうなんだ……
 
 ### 資料館
 
-![](/blog/sugadaira-travel/00CACD7E-5A17-42F8-9702-859BD1A5606B_1_105_c?w=1024&h=768)
+![](/blog/99024d6508ba7b0d.jpg?w=1024&h=768&th=nwgKDYD_ioSdlnd2mMeYp3a_JKA3)
 
 資料館に行きます。
 
-![](/blog/sugadaira-travel/9C49DF06-9B5B-4E29-9556-F39BB78D85D4_1_105_c?w=1024&h=768)
+![](/blog/6e846b7d3e327c30.jpg?w=1024&h=768&th=ZQgKDYLXWpaPeHZ1iJhoio-I-lnp)
 
 ```conversation
 つまみ: チーズ巻き機⁉️
@@ -636,23 +636,23 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 つまみ: いいえ……😅
 ```
 
-![](/blog/sugadaira-travel/DB0D95FF-CB5D-4B03-ADB8-4709CC4A82AE_1_105_c?w=1024&h=768 "総合案内所として使われる応接室")
+![](/blog/5043df61a5703ad9.jpg?w=1024&h=768&th=oBgKDYL5kmeLd3dnl4eJeRl_ufOl "総合案内所として使われる応接室")
 
-![](/blog/sugadaira-travel/045FE88D-8CFE-49F7-B484-FBFB88506706_1_105_c?w=1024&h=768)
+![](/blog/cd1dc1dac20766fe.jpg?w=1024&h=768&th=IfgJHYTsfoXQmld7doamd0B2CGSH)
 
-<video src="https://res.cloudinary.com/trpfrog/video/upload/v1699023422/blog/sugadaira-travel/IMG_0249.mp4" controls></video>
+<video src="https://media.trpfrog.net/blog/c01153c714b26dc3.mp4" controls></video>
 
 夜に富岡製糸場の敷地内でライブイベントがやるらしく、リハーサルをやっていました。**クラブ並みに低音が効いている**
 
-![敷地内に生い茂る桑の写真](/blog/sugadaira-travel/79AF0C7F-7D3C-4076-9C60-DDF7A3CFDA07_1_105_c?w=1024&h=768 "蚕は桑の葉を食べるので桑が植っている")
+![敷地内に生い茂る桑の写真](/blog/872b5a4906ad4954.jpg?w=1024&h=768&th=3OgRHYKKiHavh3eJd5d3eGZocPvZ "蚕は桑の葉を食べるので桑が植っている")
 
 ### ブリュナエンジン
 
-![ブリュナエンジンの解説が長文で綴られている](/blog/sugadaira-travel/21E20EA8-9F42-441A-94D2-DE52B43FD593_1_105_c?w=1024&h=768)
+![ブリュナエンジンの解説が長文で綴られている](/blog/e8dada9bd8f76112.jpg?w=1024&h=768&th=4fcNBYBGiIdqeHdgeYiHeN93_lz4)
 
 ブリュナエンジンと呼ばれるエンジンの展示がありました。
 
-![ブリュナエンジンの写真](/blog/sugadaira-travel/IMG_0265?w=640&h=360 "中央で回転しているさくらんぼみたいなやつは**ガバナ**というものらしい")
+![ブリュナエンジンの写真](/blog/aa2db1858a38c3e9.gif?w=640&h=360&th=WggKDILGWZt_hXZmhoePpasEdA "中央で回転しているさくらんぼみたいなやつは**ガバナ**というものらしい")
 
 教科書に出てくるやつらしく、りんりんくんがめちゃくちゃテンション上がってて良かったです。
 
@@ -665,74 +665,74 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 
 倉庫らしき場所に入っていきます。
 
-![おそらく荷物を積む用のエレベータ](/blog/sugadaira-travel/F1A19EBA-887D-45CD-83BF-95CA4A84A943_1_105_c?w=1024&h=768 "人は絶対に乗るな 工場長")
+![おそらく荷物を積む用のエレベータ](/blog/b348bc7a9c807079.jpg?w=1024&h=768&th=mBgGDYJ8elmbhmqAhlephgSVqUH1 "人は絶対に乗るな 工場長")
 
-![倉庫を復元したもの。薄暗い](/blog/sugadaira-travel/3EA660BC-A7F8-47AC-9992-2BCA312A9BCC_1_105_c?w=1024&h=768 "倉庫っぽい")
+![倉庫を復元したもの。薄暗い](/blog/b6cdbf8b1c403928.jpg?w=1024&h=768&th=CwgKDYBvl3d3ZodjeKaJeSdmoEQF "倉庫っぽい")
 
-![](/blog/sugadaira-travel/935BA6FD-AAF6-4DB2-A11A-37B99E123D4B_1_105_c?w=1024&h=768 "エレベータはここに続いている")
+![](/blog/dee6a6513ea410ff.jpg?w=1024&h=768&th=1BgOFYIGmXdziYiFeWeIdzhwmQmJ "エレベータはここに続いている")
 
 ### 社宅
 
-![](/blog/sugadaira-travel/76A50A17-FD4A-4380-A71F-F9E83BB48E21_1_201_a?w=4032&h=3024)
+![](/blog/758e2e8a4948ebf9.jpg?w=4032&h=3024&th=necJNYaZeYnLeWhvdkaWkYiQlghp)
 
 社宅も見ました。
 
-<img src="/blog/sugadaira-travel/E6D444D9-0638-4EBC-8D3C-47578024E780_1_201_a.jpg" title="人工飼料を食べる蚕" data-spoiler>
+<img src="/blog/af3d822691a5178b.jpg" title="人工飼料を食べる蚕" data-spoiler>
 
 蚕が展示されていました。久しぶりに見ましたがかわいいですね。
 
-![インキュベーターの画像。冷蔵庫のような見た目で、庫内は23度から29度に保たれておりカイコの飼育に利用している](/blog/sugadaira-travel/307C6C79-9185-4418-8623-3B83F8CDE3B4_1_105_c?w=1024&h=768 "民家らしからぬ機械")
+![インキュベーターの画像。冷蔵庫のような見た目で、庫内は23度から29度に保たれておりカイコの飼育に利用している](/blog/48d779a7039fb817.jpg?w=1024&h=768&th=XwgGDYJkRmUbTmdGSzgvuD4wyQWT "民家らしからぬ機械")
 
 ```horizontal-images
-![](/blog/sugadaira-travel/0F08C62F-A966-4C98-976E-DA15B94F71A9_1_105_c?w=1024&h=768)
-![](/blog/sugadaira-travel/51FDAA12-E508-429E-B5E6-FC5D9193C086_1_105_c?w=1024&h=768)
+![](/blog/d095b2332135cfe3.jpg?w=1024&h=768&th=4igODYLPRYmFlnl3lVl6hyK6D7Dp)
+![](/blog/952ba2c5cac8d0cb.jpg?w=1024&h=768&th=mhgKFYKUdnmkiniwp1eXWz9V-lKk)
 ```
 
-![](/blog/sugadaira-travel/9AD21691-3541-4330-A354-F11D7288FE62_1_201_a?w=4032&h=3024 "入口が低いので気をつけないと頭をぶつける")
+![](/blog/808175eb955269cf.jpg?w=4032&h=3024&th=YRgKDYLJeYmAdGhmiNiKk5CpCbZ6 "入口が低いので気をつけないと頭をぶつける")
 
-![](/blog/sugadaira-travel/F50489E1-89B1-4D8F-BCCA-3B08895D2B86_1_201_a?w=2886&h=2164)
+![](/blog/8c00f7546418bd2f.jpg?w=2886&h=2164&th=mucNHYQFaIdthpWGiad3ePuCfT_H)
 
 まだまだ行きます。**この施設、デカすぎる**
 
 ### 繰糸所
 
-![](/blog/sugadaira-travel/7F390648-4355-483C-B4D4-798D073625F3_1_105_c?w=1024&h=768)
+![](/blog/9c199032ecdb14f7.jpg?w=1024&h=768&th=WwgKDYJ3eHePh4iYeYh4d5-L_ar4)
 
 蚕の繭から絹糸を取り出す設備らしいです。**広い！**
 
-![](/blog/sugadaira-travel/8AC78B05-8F77-4D3F-9C72-D9F746B66256_1_105_c?w=1024&h=768)
+![](/blog/fc26cc0043cac0ee.jpg?w=1024&h=768&th=V_gFDYSmiHlcmXh_iZeHdG5gpQYo)
 
 ラップみたいなのが剥がれている方を拡大するとこんな感じ
 
 
-![一面に滑り台にあるようなローラーが敷かれている部屋の写真](/blog/sugadaira-travel/16B9EE7E-3E3A-4112-A149-26A084B8DC48_1_105_c?w=1024&h=768 "荷物が運びやすくなっている")
+![一面に滑り台にあるようなローラーが敷かれている部屋の写真](/blog/734568ab57b3c4ab.jpg?w=1024&h=768&th=nSgKBYKtZ3hfh3d2h5h5dfN2WRv4 "荷物が運びやすくなっている")
 
 ### 寄宿舎
 
-![](/blog/sugadaira-travel/68B1837A-0281-4959-AC7B-E1BB257B4163_1_105_c?w=1024&h=768 "学校っぽい")
+![](/blog/05f38e73c2622972.jpg?w=1024&h=768&th=YAgGDYL0lGe1OIhEhciYZguLvmDm "学校っぽい")
 
 ### 首長館・診療所
 
-![](/blog/sugadaira-travel/PXL_20231014_042853003-MP?w=720&h=540 "首長館 taken-by: あずきバー")
+![](/blog/679930bc90b71a8f.jpg?w=720&h=540&th=ovcFLYZkZ4dsiXiPh4d4lHdwdgdn "首長館 taken-by: あずきバー")
 
 富岡製糸場の設立に関わったフランス人指導者ポール・ブリュナとその家族が住んでいたとされるお屋敷です。大きい
 
 どことなく体育館っぽい外見な気がしなくもないですが、中は体育館じゃないと思います。(どういう感想？)
 
-![](/blog/sugadaira-travel/9FAE2109-C0E8-47DE-9EA3-6151218433B0?w=4032&h=3024 "診療所付近")
+![](/blog/f25ad34b51deb85e.jpg?w=4032&h=3024&th=IPgNHYJpd3hfiIdshqiWeGVQageS "診療所付近")
 
 ```conversation
 gotti: ジャンプして写り込んで撮影を妨害します！ピース！ピース！
 筆者: (消しゴムマジックで消す)
 ```
 
-![木製の電柱が2本立っている](/blog/sugadaira-travel/9F77E53B-F867-486D-B102-825E028E1288_1_105_c?w=1024&h=768 "古い電柱")
+![木製の電柱が2本立っている](/blog/e67b1d1c14f86579.jpg?w=1024&h=768&th=4tYNFYKKVma_mYhohnh2mG9s9tNV "古い電柱")
 
 ということで90分程度かけてようやく全部見終わりました。**入場料250円のボリュームではない**
 
 車に戻ります。
 
-![カニのキャラクターの描かれたヘアサロンの看板と、まちなか周遊バスの写真。バスは小さく車一台分程度しかなく、窓のついていないカートのような外観をしている](/blog/sugadaira-travel/B9EBE4AA-7A05-4E7F-B243-78A69451DE1A_1_201_a?w=3127&h=2345 "かにとバス")
+![カニのキャラクターの描かれたヘアサロンの看板と、まちなか周遊バスの写真。バスは小さく車一台分程度しかなく、窓のついていないカートのような外観をしている](/blog/ed2bc81bc63df23e.jpg?w=3127&h=2345&th=IggKFYJniZaPZXeEmZiHmFlQpQSF "かにとバス")
 
 90分以上歩いたので、若干足が疲れてきました。
 
@@ -742,13 +742,13 @@ gotti: ジャンプして写り込んで撮影を妨害します！ピース！�
 : やめとくか〜……
 ```
 
-![「狭〜い県道 道の幅がたった1.65mしかない路地。実は、群馬県の土地です。明治中頃にはすでに県道としての記録があり、依頼まちの生活の道として変わらずに利用されています。」と書かれた張り紙の貼られている路地の写真](/blog/sugadaira-travel/E95FD34D-872D-48A6-883E-B4B4B191D54B_1_105_c?w=1024&h=768 "狭い県道")
+![「狭〜い県道 道の幅がたった1.65mしかない路地。実は、群馬県の土地です。明治中頃にはすでに県道としての記録があり、依頼まちの生活の道として変わらずに利用されています。」と書かれた張り紙の貼られている路地の写真](/blog/6973fd729a210128.jpg?w=1024&h=768&th=H_gJBYCj-75KZ4qIVXaIhwanG_TO "狭い県道")
 
 駐車場に着くと、**後ろから先ほどのバスがやってきて笑顔になりました**。
 
-![「ワンピーススクラッチ」の張り紙の写真](/blog/sugadaira-travel/PXL_20231014_043907677?w=692&h=923 "ワンピーススクラッチ⁉️ taken-by: りんりん")
+![「ワンピーススクラッチ」の張り紙の写真](/blog/fa7b2214e96d498d.jpg?w=692&h=923&th=HAgKDQIPpReYR5R3h3V7iE9QmgW2 "ワンピーススクラッチ⁉️ taken-by: りんりん")
 
-![](/blog/sugadaira-travel/PXL_20231014_051820751?w=4032&h=3024 "taken-by: ポ")
+![](/blog/322ef23a1fecc726.jpg?w=4032&h=3024&th=3ucJNYZ2h3iPeIiMh2h4cniAhAdo "taken-by: ポ")
 
 車に乗り込み、次の目的地へ向かいます。
 
@@ -762,15 +762,15 @@ gotti: ジャンプして写り込んで撮影を妨害します！ピース！�
 
 ## 14:30 (Day 1) おぎのや 横川店
 
-![](/blog/sugadaira-travel/PXL_20231014_052848720?w=4032&h=3024 "taken-by: あずきバー")
+![](/blog/465adfb2a9400404.jpg?w=4032&h=3024&th=YBgODYJ0dZlvhnenhoiYe1AaQfgQ "taken-by: あずきバー")
 
 慣れないタイプのサイドブレーキ (レバーじゃなくてボタンみたいになってるやつ) にあたふたして**駐車場の精算機から脱出できなかったり**、狭すぎる道にキレ散らかしたり、山道で**後ろの車から煽られたり**といろいろありましたが、なんとか次の目的地**峠の釜めし本舗おぎのや横川店**につきました。
 
-![](/blog/sugadaira-travel/PXL_20231014_053009261?w=3024&h=4032 "にしこくん taken-by: ポ")
+![](/blog/83b6f6508025a4ec.jpg?w=3024&h=4032&th=3SgGDQKNd6CFWbsImGWKhwaiZjBq "にしこくん taken-by: ポ")
 
 店内に入ると**釜めしの顔はめパネル**があり、あずきバーさんがウキウキ吸い込まれていきました。釜めしの顔はめパネルってなんだよ
 
-![](/blog/sugadaira-travel/42AA8AA6-2196-4768-9A75-0A899BF538F9_1_201_a?w=4032&h=3024)
+![](/blog/cf0685db08e86ab7.jpg?w=4032&h=3024&th=nkkGFYK6xmp_Zphuh4ikeXp2MGoH)
 
 私は**峠の釜めしとなめこ汁**のセットを頼みました。おまけ程度に頼んだはずのなめこ汁が予想以上に美味しくてびっくりしました。<span style="display: none">やっぱりアメリカはすごい！</span>なめこ汁本当に良かったです。
 
@@ -791,7 +791,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 <span style="font-size: 1.3em">**杏子デザート枠だったのかよ**</span>
 
-![](/blog/sugadaira-travel/286C0B6E-1356-414F-8259-B8CFF53B526F_1_105_c?w=1024&h=768 "金の釜")
+![](/blog/4924b00f3af35203.jpg?w=1024&h=768&th=nSgGFYQvZpaIq2edeHZmmhVvU_Z3 "金の釜")
 
 釜めしの釜は持ち帰って良いそうです。私は中学時代、**死ぬほど持ち帰りたかった**のですが、学校行事で行っているという都合上持ち帰ることができず、とても悔しい思いをしたことがあります。
 
@@ -813,70 +813,70 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 ## 15:10 碓氷峠鉄道文化むら
 
-![](/blog/sugadaira-travel/B128B122-A80D-4CCF-AC2D-7A98F488AC1D_1_105_c?w=1024&h=768 "碓氷峠鉄道文化むら")
+![](/blog/8dee33a8be28292f.jpg?w=1024&h=768&th=4fcJJYZtd3d9iHefijiHcoiAhweI "碓氷峠鉄道文化むら")
 
 車で走ること **1 分**、**<ruby>碓氷<rp>(</rp><rt>うすい</rt><rp>)</rp></ruby>峠鉄道文化むら** にやってきました。おぎのやのほぼ真向かいにあります。
 
-![](/blog/sugadaira-travel/CA348E7F-DA57-4853-A4C0-E4A402E85F38_1_105_c?w=1024&h=768)
+![](/blog/0e47f38814219bf0.jpg?w=1024&h=768&th=necNJYRoiImfeHh2iYdmdniAgwhY)
 
 入園すると運転中に一瞬だけ見えた珍しい形の電車が置いてありました。
 
 もう一度ゆっくり見られるとは思わなかったので<b>「あ！！！！！！さっきの変な電車！！！！！！」</b>とデカい声を出してはしゃいでしまいました。**成人男性がデカい声出してはしゃぐな**
 
-![](/blog/sugadaira-travel/F8C0E02E-DEA0-435F-B3D8-66EE63A27C7D_1_201_a?w=4032&h=3024 "修学旅行の貸切新幹線くらいでしか撮れなさそうな写真")
+![](/blog/1660a778fba61537.jpg?w=4032&h=3024&th=IAgGDYCIpmy_ZkhHckmjl_qWOW9Y "修学旅行の貸切新幹線くらいでしか撮れなさそうな写真")
 
 ここで展示されている電車の一部は、実際に中に入って席に座ることができます。
 
 今日は人がほとんどいなかったですし、せっかくなので**オタク集合写真**を撮りました。
 いやもちろん人が来たら申し訳ないので、そりゃあ**ｼｭﾊﾞﾊﾞ**と目にも止まらぬ速さで……
 
-![](/blog/sugadaira-travel/B128B122-A80D-4CCF-AC2D-7A98F488AC1D_1_105_c?w=1024&h=768 "鉄道展示館の方に行く (写真再掲)")
+![](/blog/8dee33a8be28292f.jpg?w=1024&h=768&th=4fcJJYZtd3d9iHefijiHcoiAhweI "鉄道展示館の方に行く (写真再掲)")
 
 奥の車庫のようなところ、**鉄道展示館**に行ってみます。
 
-![](/blog/sugadaira-travel/E694CC3F-E4C7-446C-BC07-A79C400C16F2_1_201_a?w=4032&h=3024 "かわいい")
+![](/blog/e2b84243c56c33ae.jpg?w=4032&h=3024&th=XggGFYIwZlR-hodWl4dnZsV_bJ-K "かわいい")
 
 この施設のオリジナルキャラクターの等身大？パネルがありました。
 かなりキャラデザが刺さっています。良かったです。**グッズ絶対欲しい**
 
-![](/blog/sugadaira-travel/AF54954D-3663-4498-8DF1-3515356C30E4_1_201_a?w=3821&h=2866 "嬉しそう")
+![](/blog/d5de0e055ae8ea75.jpg?w=3821&h=2866&th=XggKDYCZZ5aPhYhpeZh4duZPCu1A "嬉しそう")
 
 **ちなみにこのオタクは2人のアクスタを買って破産します。**
 
 
 ```horizontal-images
-![](/blog/sugadaira-travel/PXL_20231014_062259548?w=3024&h=4032 "taken-by: りんりん")
-![](/blog/sugadaira-travel/PXL_20231014_062326288?w=3024&h=4032 "taken-by: りんりん")
+![](/blog/71cb26657b6f2448.jpg?w=3024&h=4032&th=FggOBQCvh3aIiIiIeHiHeN341v95 "taken-by: りんりん")
+![](/blog/21fa139bc8e82c40.jpg?w=3024&h=4032&th=1ucJDQKpiX93V4ZHhmZ4qVaY_1bY "taken-by: りんりん")
 その他展示車両の内部
 ```
 
 ### 鉄道資料館屋上
 
-![](/blog/sugadaira-travel/60294DB0-EE54-4A37-87E1-DD118EAC0596_1_105_c.jpg?w=1024&h=768 "屋上からの景色 (鉄道展示館側)")
+![](/blog/ac8c033b0f3cf131.jpg?w=1024&h=768&th=nOcRHYSHd3ivh3eYeGiWhpmglwia "屋上からの景色 (鉄道展示館側)")
 
 近くにあった鉄道資料館には屋上があったので上ってきました。**屋上があったら上りたくなるよね……**
 
-![](/blog/sugadaira-travel/7BED534A-F936-4559-B3E9-8DCB766F4B34_1_105_c.jpg?w=1024&h=768 "屋上からの景色 (入口側)")
+![](/blog/a19de0949ba275bb.jpg?w=1024&h=768&th=W_gJJYRWWHlfaHh5iNd5i3qIoDcH "屋上からの景色 (入口側)")
 
 日が暮れそうなので屋上はこのへんで撤退します。
 
 ### 屋外展示場
 
-![](/blog/sugadaira-travel/CA693D00-4383-4421-96E8-C00D8F926833_1_105_c.jpg?w=1024&h=768)
+![](/blog/6d7684be153bdd84.jpg?w=1024&h=768&th=WvgNFYKAiZg4mIdZiKd3mH3agAkr)
 
 この奥に進むと屋外展示場があり、たくさんの車両が展示されています。
 
 ```horizontal-images
-![](/blog/sugadaira-travel/7765DE08-B385-42EE-911F-E2D3B97D0DC9_1_105_c.jpg?w=1024&h=768)
-![](/blog/sugadaira-travel/2580E2F3-96A2-4D87-A88E-935F5EB80AC2_1_105_c.jpg?w=1024&h=768)
+![](/blog/b05bcc36233d616a.jpg?w=1024&h=768&th=WwgKPYaMiHdvmHdreIZmWVdQggQG)
+![](/blog/5cc6c78dd3e01016.jpg?w=1024&h=768&th=4BcKHYa2d5mfaXegWJhol1EwBRZD)
 ```
 
 ```horizontal-images
-![](/blog/sugadaira-travel/02750464-19D4-4792-A147-983490E5BE07_1_105_c.jpg?w=1024&h=768)
-![](/blog/sugadaira-travel/9A72A8DE-0F8F-4374-B76B-147035B521BE_1_105_c.jpg?w=1024&h=768)
+![](/blog/b6516b4a1b77825a.jpg?w=1024&h=768&th=3_cJHYSsdniNZ4dvZliFW3YwZQRV)
+![](/blog/90621a5ee1da0c7b.jpg?w=1024&h=768&th=XAgGNYhqbIb_kniMh7ahU6VwhQhF)
 ```
 
-![車1台よりも小さいくらいの電車の写真](/blog/sugadaira-travel/DE4C4171-FC36-4D2E-9BB5-C16E1931DB85_1_105_c.jpg?w=1024&h=768 "おもちゃっぽい車両")
+![車1台よりも小さいくらいの電車の写真](/blog/ad6162255cbdfea0.jpg?w=1024&h=768&th=nAgGDYB0Vql1h2eAiZl3aMZtnx75 "おもちゃっぽい車両")
 
 ```conversation
 つまみ: 小さい電車だ！古い**遊具**的なやつなんかなあ
@@ -884,41 +884,41 @@ gotti: なめこ汁めちゃめちゃ美味しい
 つまみ: なるほど？
 ```
 
-![先ほどの車両の中に入った画像](/blog/sugadaira-travel/6A73FB43-E39D-45AE-B2D2-1E8CD7D37215_1_105_c.jpg?w=1024&h=768 "中に入ってみた")
+![先ほどの車両の中に入った画像](/blog/77ee3a3057274ef9.jpg?w=1024&h=768&th=3vcFFYKQhuVvg2jVREN1YEt_6MCz "中に入ってみた")
 
 ```conversation
 つまみ: そうかも、「JR東日本 高崎支社 **総合訓練センター**」って書いてある
 ```
 
-![](/blog/sugadaira-travel/6B0855F2-393A-46D2-B2A7-EBE9FF177284_1_201_a.jpg?w=4032&h=3024 "食堂")
+![](/blog/bd121400999b56bb.jpg?w=4032&h=3024&th=IwgGDYJP2XmjdoqLifZqqOufR2v4 "食堂")
 
-![](/blog/sugadaira-travel/4E65B90E-CC55-486A-B75D-7AB8EDEA476E_1_201_a.jpg?w=4032&h=3024)
+![](/blog/d7f7ca841bec5175.jpg?w=4032&h=3024&th=nOcJFYJXtXhfd4iFhIiHafuywi9b)
 
 ### 蒸気機関車 あぷとくん
 
 
-![蒸気機関車のあぷとくんの写真](/blog/sugadaira-travel/PXL_20231014_065304552.jpg?w=4032&h=3024 "あぷとくん taken-by: ポ")
+![蒸気機関車のあぷとくんの写真](/blog/537a1f73aaea5db9.jpg?w=4032&h=3024&th=FwgKBYKPdoe3eHeEiEiGaLWQwVr8 "あぷとくん taken-by: ポ")
 
 園内全体をぐるっと一周する蒸気機関車、**あぷとくん**に乗ります。
 
-![あぷとくんの側面からの写真](/blog/sugadaira-travel/646230DC-3848-4132-B515-6579E2555E40_1_201_a.jpg?w=3396&h=2547 "乗り込む")
+![あぷとくんの側面からの写真](/blog/77a113931e1a06d8.jpg?w=3396&h=2547&th=l_gRFYSViIlweXiGh3dneERzAIbp "乗り込む")
 
-![](/blog/sugadaira-travel/226C9AEF-51F6-4100-9F61-1C7A51A9F118_1_105_c.jpg?w=1024&h=768 "大人一人500円")
+![](/blog/c566804a3f7f9b3e.jpg?w=1024&h=768&th=GhkGDYQBfG0oh3yAe1dkkroE2QuG "大人一人500円")
 
-![](/blog/sugadaira-travel/2DE6D819-765C-4E81-8D64-2C06CE9C49DE_1_201_a.jpg?w=3795&h=2846)
+![](/blog/859162a4b39f56aa.jpg?w=3795&h=2846&th=2CgKDYK6iKpmeHmQhod1d31Dr0j1)
 
 車内の様子はこんな感じです。
 あぷとくんは3両編成の蒸気機関車で、我々は2両目に乗りました。
 
-<video src="https://res.cloudinary.com/trpfrog/video/upload/v1699716913/blog/sugadaira-travel/aptkun_-_SD_480p.mov" controls title="突然暴れ出してスマホを落とす男"></video>
+<video src="https://media.trpfrog.net/blog/a7712af035b58ed7.mov" controls title="突然暴れ出してスマホを落とす男"></video>
 
-![](/blog/sugadaira-travel/D952E7EE-E18A-4993-A3D0-37C1D9C03432_1_201_a.jpg?w=3933&h=2950 "あぷとくんの車窓から")
+![](/blog/1255b997c3313112.jpg?w=3933&h=2950&th=HggOHYQveIaIh3eId6eIiINiABgG "あぷとくんの車窓から")
 
-![](/blog/sugadaira-travel/4A90C2B6-8135-4CF2-90C8-155AEC12C30E_1_105_c.jpg?w=1024&h=768 "入口付近")
+![](/blog/845eb3587bc31ec5.jpg?w=1024&h=768&th=XggKDYQtWlmdd3Z9p_h6mYFwBT1n "入口付近")
 
 園内を一周するので入口の真上も走ります。
 
-![](/blog/sugadaira-travel/PXL_20231014_070514157.jpg?w=4032&h=3024 "隣接する本物(？)の線路 taken-by: りんりん")
+![](/blog/86ca94a2aa1b765c.jpg?w=4032&h=3024&th=VxgKHYgyZ3VfhXd5iHeXdrug8UtY "隣接する本物(？)の線路 taken-by: りんりん")
 
 この線路、ホームページを見てみるとどうやら「**[EF63運転体験コース](https://www.usuitouge.com/bunkamura/trial/)**」というもののようです。
 
@@ -928,7 +928,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 **すごい**
 
-![](/blog/sugadaira-travel/5BD5E605-0472-4E14-85F6-0E64A5BA13A4_1_201_a.jpg?w=2614&h=1960 "右端の車両が多分それ")
+![](/blog/45b42649bbc49791.jpg?w=2614&h=1960&th=XvgJHYJPiGdZh3hUmWiod2tfymZQ "右端の車両が多分それ")
 
 3万円の学科実技講習 (1日) を受けると体験できるようです。**ガチだ……**
 
@@ -951,19 +951,19 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 ### ミニSL 
 
-![](/blog/sugadaira-travel/4487EABD-E1EE-4A03-8E45-973DAC0DD82E_1_105_c.jpg?w=1024&h=768 "ミニSL")
+![](/blog/4f8feea5d5341955.jpg?w=1024&h=768&th=WwgKDYK6p3lvhneKeKZ4hgtUziP0 "ミニSL")
 
 次は**ミニSL** (300円) に乗ります。乗ると言っても当然SLの模型の上に乗るわけではなく
 
-![](/blog/sugadaira-travel/minisl.gif?w=320&h=179 "こんな感じで動く")
+![](/blog/7708fd68d3fe9ef8.gif?w=320&h=179&th=YBgGDIIqjAHghUKVWzZZ9vkNnQ "こんな感じで動く")
 
 こんな感じで牽引されている車両の上に乗ります。
 
-<video src="https://res.cloudinary.com/trpfrog/video/upload/v1699725202/blog/sugadaira-travel/IMG_0377.mov" title="石炭を入れて動かす" controls></video>
+<video src="https://media.trpfrog.net/blog/d3e4e8bb1c1b457d.mov" title="石炭を入れて動かす" controls></video>
 
 この小さなSLが運転士さん + **オタク6人 (地獄絵図)** を連れて走ります。**すごい馬力……**
 
-![ミニSLに「日本工業大学付属 東京工業高等学校 H8年5月製造」と書いてある](/blog/sugadaira-travel/PXL_20231014_072209863.jpg?w=4032&h=3024 "taken-by: りんりん")
+![ミニSLに「日本工業大学付属 東京工業高等学校 H8年5月製造」と書いてある](/blog/9e9e5d161915b6b6.jpg?w=4032&h=3024&th=FggKDYKQpYZkaXmMd4d4ZzpAygPU "taken-by: りんりん")
 	
 ```conversation
 りんりん: え！？！？これもしかして<b>学生が作ったんですか！？！？！？！？</b>
@@ -971,7 +971,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 りんりん: **え！？！？！？！？！？**
 ```
 
-![ミニSLの紹介のパネル。次のように書いてある: ミニSL（5インチゲージ）9600形蒸気機関車 製作：日本工業大学付属東京工業高校機械科 生徒実習作品 本機は、旧国鉄蒸気機関車9600形（愛称：キューロク）をモデルに、およそ1／10の縮尺で設計され、「ものづくり教室」を基本とする日本工業大学付属東京工業高等学校機械科の実習教材として、生徒さんにより製作されたものです。](/blog/sugadaira-travel/PXL_20231014_071358580.jpg?w=1906&h=1795 "taken-by: りんりん")
+![ミニSLの紹介のパネル。次のように書いてある: ミニSL（5インチゲージ）9600形蒸気機関車 製作：日本工業大学付属東京工業高校機械科 生徒実習作品 本機は、旧国鉄蒸気機関車9600形（愛称：キューロク）をモデルに、およそ1／10の縮尺で設計され、「ものづくり教室」を基本とする日本工業大学付属東京工業高等学校機械科の実習教材として、生徒さんにより製作されたものです。](/blog/64ed905e341e7acd.jpg?w=1906&h=1795&th=JwgGF4KPa4h6eYh3hpd2eHd2x3B3DYgH "taken-by: りんりん")
 
 ```conversation
 りんりん: **ええ〜〜〜〜！？！？！？！？！？！？**
@@ -979,14 +979,14 @@ gotti: なめこ汁めちゃめちゃ美味しい
 りんりん: **ちょっと負けてられねえ………**
 ```
 
-![](/blog/sugadaira-travel/5EC18F90-6390-452A-9AD1-A056E9ACFD52_1_201_a.jpg?w=2996&h=2247 "運転席")
+![](/blog/033d2d5e71dbed5c.jpg?w=2996&h=2247&th=VwgKDYC315p-padHhwWXlHANUfpF "運転席")
 
 ミニSLに乗った感想ですが、**想像より速度が出ていて**面白かったです。
 「危ないから運転中スマホは使わないでね」と言われていたのですが、確かに危ないと思います。
 
 あと**小さなSLにオタクが6人乗っている図、絶対変だったので写真撮りたかった……**(撮れなかった)
 
-![](/blog/sugadaira-travel/FAFC3251-BCA1-41DA-9ADC-E179E9873700_1_105_c.jpg?w=1024&h=768 "公式キャラクターのマンホールと、奥にミニSLの線路")
+![](/blog/9562567d4d4d3c49.jpg?w=1024&h=768&th=XAgGDYKFl2dQaHiSiIeJe6Zwdglm "公式キャラクターのマンホールと、奥にミニSLの線路")
 
 このマンホール、全オタクが撮影していて良かったです。撮るよね
 
@@ -994,31 +994,31 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 ### 鉄道展示館 (ED42形館)
 
-![](/blog/sugadaira-travel/0D28138A-36FE-4670-A71A-1273D1833176_1_105_c.jpg?w=1024&h=768 "鉄道展示館の裏側")
+![](/blog/124a20d54b24c750.jpg?w=1024&h=768&th=H_gJDYJfiXe7hohkiNiHiEEBcgZG "鉄道展示館の裏側")
 
 さて、入口から見えた鉄道展示館には**裏側**にも展示物があります。**そんな隠し要素のような……** (ちなみに正面から入ることもできるようです)
 
-![](/blog/sugadaira-travel/A8B9C78A-F486-4F02-8CF1-EC133E0B19B6_1_201_a.jpg?w=4032&h=3024)
+![](/blog/0d10f20b1b59525f.jpg?w=4032&h=3024&th=nhgOFYKWlYZldnd_lYd2nM-D9Wto)
 
 **国産アプト式鉄道**の展示がありました。
 
 アプト式鉄道は線路と車両の両方に**歯車**がついていて、この**歯車を利用して急斜面を登れる**ようになっている鉄道です。写真の手前側に写っている歯車がそれですね。
 
-![](/blog/sugadaira-travel/C2A32F93-0AD7-4D75-A1E7-C71582F9595E_1_201_a.jpg?w=4032&h=3024)
+![](/blog/1505ed2f91f8c0b6.jpg?w=4032&h=3024&th=WRgKDYKwh4aXiYiOlneGd2iXv_fq)
 
 下に潜って車両側のギアも見れます。
 
-![](/blog/sugadaira-travel/PXL_20231014_072903552.jpg?w=4032&h=3024 "車両側の歯車 taken-by: りんりん")
+![](/blog/b2248120728f4f72.jpg?w=4032&h=3024&th=EfgJDYCFmYhAiImWhrdpWlaAebCb "車両側の歯車 taken-by: りんりん")
 
-![](/blog/sugadaira-travel/PXL_20231014_072754052.jpg?w=4032&h=3024 "taken-by: りんりん")
+![](/blog/d20e524a84b7b85b.jpg?w=4032&h=3024&th=lwgKFYL3qdWNhneOh5aImIM_XvrF "taken-by: りんりん")
 
-![](/blog/sugadaira-travel/45DA93B6-EC8A-45B1-B9EB-329F35734444_1_105_c.jpg?w=1024&h=768 "liminal space")
+![](/blog/eeaf0cde21a6d8ae.jpg?w=1024&h=768&th=G0kOLYyomHmUiHeQd2h4fFhweASX "liminal space")
 
-![](/blog/sugadaira-travel/B9E503A8-C746-43DD-9140-2CF5647B0AF6_1_201_a.jpg?w=4032&h=3024 "信号機に魂を吸い取られている男")
+![](/blog/334e25202a1e592a.jpg?w=4032&h=3024&th=oRgKDYIxh6KaeGZGufuGdqhv8exG "信号機に魂を吸い取られている男")
 
 怖いので外に出ます。
 
-![](/blog/sugadaira-travel/E313FDEA-67FD-4FB9-B815-0F8C48A87EF9_1_105_c.jpg?w=1024&h=768 "鯉がいる")
+![](/blog/f82f3eeefc83aeb1.jpg?w=1024&h=768&th=2ggGFYB3hpjKd5lPlymIrkuPchn5 "鯉がいる")
 
 > 鯉のエサ<br>
 > 土日限定　各10個<br>
@@ -1027,7 +1027,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 **この施設、課金要素が多いな……**
 
-![柵の中に牛のパネルが置かれている写真](/blog/sugadaira-travel/CD7C84E3-76CA-4A70-8570-8339AA54DA06_1_105_c.jpg?w=1024&h=768 "牛がいる")
+![柵の中に牛のパネルが置かれている写真](/blog/3f4a36a79dcd25ec.jpg?w=1024&h=768&th=nvgFDYBye3llmIZul_ZnZ5mfAQuD "牛がいる")
 
 ### 手漕ぎトロッコ
 
@@ -1046,12 +1046,12 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2023-10-14
 tweet: 手漕ぎトロッコで爆走する同好会員 #ファスト合宿
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8Y81zaacAA3k5w.jpg?w=240&h=320
+image: https://media.trpfrog.net/blog/238e7edda34d0797.jpg?w=240&h=320
 ```
 
 ### 撤退
 
-![](/blog/sugadaira-travel/PXL_20231014_075343978.jpg?w=4032&h=3024 "taken-by: ポ")
+![](/blog/fd0d848e68c0afaa.jpg?w=4032&h=3024&th=nvcNDYJ6h4iPd4dpiGeGha_i8wqO "taken-by: ポ")
 
 ということで**碓氷峠鉄道文化むら**でした。**デカすぎる……💚**
 
@@ -1063,7 +1063,7 @@ date: 2023-10-14
 tweet: <b>行く施設全てで期待の倍を出してこられている</b>ので受容体がおかしくなってる #ファスト合宿
 ```
 
-![](/blog/sugadaira-travel/784A258B-9921-4EB5-A13A-E3CCAC8D0FB2_1_105_c.jpg?w=1024&h=768 "お土産")
+![](/blog/58e2dc25b5e3832b.jpg?w=1024&h=768&th=nBcGFYLi4Vp1kERChXU4lPVcSPaS "お土産")
 
 閉園間際にクリアファイルと缶バッジを買って帰りました。この**キャラデザ、好きだ……**(オタク)<br>
 りんりんくんは**アクスタ×2**を買って破産していました。**課金要素の大きい怖い施設だ………**
@@ -1077,7 +1077,7 @@ tweet: <b>行く施設全てで期待の倍を出してこられている</b>の
 
 というか、**キャラクターもここの子ですね？**
 
-![](/blog/sugadaira-travel/discord-train.png?w=1276&h=1558)
+![](/blog/46c9d26545a7006e.png?w=1276&h=1558&th=0PcFBgBvU2Z2iTiVmplniIiIvVFgNgY)
 
 
 ```next-page
@@ -1088,32 +1088,32 @@ tweet: <b>行く施設全てで期待の倍を出してこられている</b>の
 
 ## 17:10 (Day 1) めがね橋 碓氷第三橋梁
 
-![](/blog/sugadaira-travel/A367BC66-89D7-4331-9AEF-F6EF6219FA84_1_105_c.jpg?w=1024&h=768)
+![](/blog/77745e03e74a1b15.jpg?w=1024&h=768&th=F-gJHYA3indgiHiviJd3h3Z_pi8t)
 
 日が沈む前に今日最後の観光ポイント、**めがね橋 (碓氷第三橋梁)** を目指します。駐車場からめがね橋は少し離れています。(300mくらい)
 
-![](/blog/sugadaira-travel/FCD47B5B-22CE-445F-AF96-A3D9D653CAD4_1_105_c.jpg?w=1024&h=768)
+![](/blog/a4ebd2842373002c.jpg?w=1024&h=768&th=VvgJDYJAfGghh4hvephohYF_ZAXI)
 
-![](/blog/sugadaira-travel/PXL_20231014_081605182.jpg?w=4032&h=3024 "taken-by: あずきバー")
+![](/blog/18a36e4421cd46bf.jpg?w=4032&h=3024&th=HPgJFYA7aJdedod_h6h1iJWQlQon "taken-by: あずきバー")
 
 **大きい！**
 
 橋の上にも上ってみましょう。
 
-![「この遊歩道「アプトの道」で自転車に乗ることは禁止されています」と書かれた張り紙。また、自転車のイラストのバツ印の書かれたマークが6つ並んでいる](/blog/sugadaira-travel/2900F5F3-6055-48AE-91A9-6CE140719D52_1_105_c.jpg?w=1024&h=768 "自転車禁止 ×6")
+![「この遊歩道「アプトの道」で自転車に乗ることは禁止されています」と書かれた張り紙。また、自転車のイラストのバツ印の書かれたマークが6つ並んでいる](/blog/c84afd09c83e4ce0.jpg?w=1024&h=768&th=TAgKDYAHlpeKdHmGeHiHiIWQvfcG "自転車禁止 ×6")
 
 ```conversation
 りんりん: つまみさん自転車だからここ登れなくないですか？ <small>(※自転車自認)</small>
 つまみ: **くやし〜〜〜〜〜**
 ```
 
-![](/blog/sugadaira-travel/B4082D47-EB83-4658-ACD4-779C10773ECF_1_105_c.jpg?w=1024&h=768)
+![](/blog/00f72b445c4336c1.jpg?w=1024&h=768&th=UfgFDYBgqnWIVZc2d4eoeECqrwIm)
 
 上に登るとこんな感じです。**高い**
 
-![](/blog/sugadaira-travel/PXL_20231014_082006562.jpg?w=4032&h=3024 "橋からの景色 taken-by: ポ")
+![](/blog/6c6cab95e1f061b4.jpg?w=4032&h=3024&th=nPcVHYJod4iPd3eKiHiHh4eAhgpX "橋からの景色 taken-by: ポ")
 
-![](/blog/sugadaira-travel/CAD0606D-A5ED-4AC2-9558-D7E8D2D734B1_1_105_c.jpg?w=1024&h=768 "トンネル")
+![](/blog/511ccd5a4273bd75.jpg?w=1024&h=768&th=U_gFDYJ1eXhzaIVucEl1eElwZXAZ "トンネル")
 
 **良い雰囲気のトンネル**がありました。
 
@@ -1126,9 +1126,9 @@ tweet: <b>行く施設全てで期待の倍を出してこられている</b>の
 淵野アタリ: そうですね (？)、**行きましょう！** 
 ```
 
-![](/blog/sugadaira-travel/PXL_20231014_081820279.jpg?w=4032&h=3024 "taken-by: あずきバー")
+![](/blog/d2c5a6b2975db68a.jpg?w=4032&h=3024&th=DPgNDYJod3hwiXiLh2iHiPaVrfZH "taken-by: あずきバー")
 
-![](/blog/sugadaira-travel/7E7DD4F2-32B5-4311-B1C0-D54B639ABB91_1_105_c.jpg?w=1024&h=768)
+![](/blog/cd70877bfcfb1d9f.jpg?w=1024&h=768&th=UwgKDYA4SWuAfJViprhGhSOgONH4)
 
 奥へ進みます。
 
@@ -1141,11 +1141,11 @@ GNsN3sxFdcA
 
 駐車場までのおよそ500m、走って追いかけます。
 
-![](/blog/sugadaira-travel/after-tunnel.gif?w=428&h=240 "「「ウワーーーッ！！！」」 taken-by: あずきバー")
+![](/blog/65fb90559f19f173.gif?w=428&h=240&th=xvcFDIBzhniAeniJlnmkf4j4iA "「「ウワーーーッ！！！」」 taken-by: あずきバー")
 
 無事オタクたちの元へ戻ってくることができました。
 
-![](/blog/sugadaira-travel/8930D1C2-A571-45CD-8A1C-3F8125095C15_1_105_c.jpg?w=1024&h=768 "宿へ向かう……")
+![](/blog/a53fcdbc6f203571.jpg?w=1024&h=768&th=BggKFYBXpnaUhpdzavhYdplScBUI "宿へ向かう……")
 
 あたりはすっかりと暗くなり、**18時**をまわろうとしています。このまま今夜お世話になる宿、**電気通信大学 菅平セミナーハウス**へ向かいます。
 
@@ -1153,15 +1153,15 @@ GNsN3sxFdcA
 セミナーハウスの管理人さんに (ポさんが) 電話で土下座してチェックイン時刻を遅らせていただき、安全に急ぎます。
 
 
-![](/blog/sugadaira-travel/Screenshot_2023-11-12_1-50-54?w=3464&h=1992)
+![](/blog/edc623550806c1ca.png?w=3464&h=1992&th=-OcBDIKlZVWwjHd1eYlan2kLTA)
 
 この日は旧道が通行止めだったので、遠回りして新道の方から軽井沢方面へ抜けます。
 
-![](/blog/sugadaira-travel/CF05C4AE-132E-4BE7-9C27-DBF2796B368F.jpg?w=1024&h=768 "くねくね……")
+![](/blog/f2979326674d0cc3.jpg?w=1024&h=768&th=BQgGDYIIt5iKiHhwnWV3eomPnfPZ "くねくね……")
 
 道中、セミナーハウスでやる花火を買おうと思いホームセンターに寄ったのですが、流石に時期が時期 (10月中旬) だからか売っていませんでした。しくしく
 
-![](/blog/sugadaira-travel/2E998799-9CA5-4ACB-9830-D274C7582CBD_1_105_c.jpg?w=1024&h=768)
+![](/blog/d1867e0f98155faa.jpg?w=1024&h=768&th=DvgRFYQ2eGaIh3iQeZiGeX-cm5v4)
 
 くねくねし続けると……
 
@@ -1169,19 +1169,19 @@ GNsN3sxFdcA
 
 ## 20:00 電気通信大学 菅平セミナーハウス
 
-![](/blog/sugadaira-travel/53C62A0E-9F21-45B9-A6DB-4F69934E07EC_1_105_c.jpg?w=1024&h=768 "星のささやき 宇宙からのメッセージ")
+![](/blog/bd5da5bfe489053d.jpg?w=1024&h=768&th=BPgFBYAmlghZiaVAnrR2fFt5YJAe "星のささやき 宇宙からのメッセージ")
 
 **電気通信大学 菅平セミナーハウス**に着きました。写真にも書いてあるとおり、**菅平宇宙電波観測所**という研究施設でもあります。
 
-![](/blog/sugadaira-travel/30927FF0-AA7C-46DD-B98A-1CCBFBB4A051_1_105_c.jpg?w=1024&h=768 "研究棟")
+![](/blog/c82e00f85adb1f03.jpg?w=1024&h=768&th=R_gFDYImdphwmniSecdodjVwkv3Y "研究棟")
 
 入って右手に**研究棟**があります。こちらは申請がないと使えないので、今回は**立入禁止**です。
 
-![](/blog/sugadaira-travel/266D23EF-63AA-4275-95A5-2D1698711B4E_1_201_a.jpg?w=3923&h=2942 "宿泊棟")
+![](/blog/66f2dc0395b195c2.jpg?w=3923&h=2942&th=BPgFDYAmqHZ2eYeQe6ZoekZ1oJr4 "宿泊棟")
 
 ということで我々はこちらの**宿泊棟**に泊まります。
 
-![](/blog/sugadaira-travel/B9B9B6F1-004E-4B37-A6C7-9FAF6412AC82_1_201_a.jpg?w=3910&h=2932)
+![](/blog/f447bb820a842e12.jpg?w=3910&h=2932&th=TvgJBYIEmGlth3mTfXWnawd8ZPVG)
 
 ```conversation
 管理人さん: <span style="opacity: 0.5">(gottiと私を見て困った素振りをし始める)</span>
@@ -1193,14 +1193,14 @@ gotti: **男性です……**
 
 ### 2F 寝室 (8人部屋)
 
-![宿泊する部屋の写真 (8人部屋)。中央には机とテレビが置いてあり、部屋の両サイドには緑色の鉄パイプで組まれた簡易的な二段ベッドが合計4つ置かれている。](/blog/sugadaira-travel/82BED76E-67A2-455D-8EC5-6B19C7211D60_1_105_c.jpg?w=1024&h=768 "寝泊まりする部屋")
+![宿泊する部屋の写真 (8人部屋)。中央には机とテレビが置いてあり、部屋の両サイドには緑色の鉄パイプで組まれた簡易的な二段ベッドが合計4つ置かれている。](/blog/a82339bdab2e7088.jpg?w=1024&h=768&th=HRkGFYSZiHmPh2d9dqpoXJV2cKBH "寝泊まりする部屋")
 
 我々の泊まる部屋は2階にあります。
 室内には二段ベッドが4つと机、テレビがあります。
 
 一応机はありますが**6人が同時に座るのはしんどそう**なので、ご飯は1Fの**食堂**で食べることにします。
 
-![](/blog/sugadaira-travel/87791E29-2E63-4F20-AA09-B6202F1716F6_1_105_c.jpg?w=1024&h=768)
+![](/blog/4219bd3a3116fa42.jpg?w=1024&h=768&th=YQgKDYD8tIZxdplzdzeZh3-pygjs)
 
 > 客室荒らし、車上狙いが多発しているそうです。現金・貴重品は薬室や車に置いたままにしないで下さい。
 
@@ -1208,7 +1208,7 @@ gotti: **男性です……**
 
 ### 1F 食堂
 
-![](/blog/sugadaira-travel/7E8A8068-8EBD-456C-A40D-A64B02BEBED2_1_201_a.jpg?w=4032&h=3024 "食堂")
+![](/blog/544cde1b7f149196.jpg?w=4032&h=3024&th=IikGFYKhhQd-Y2Z9qkR2WOdzfz33 "食堂")
 
 **食堂**にやってきました。
 
@@ -1216,16 +1216,16 @@ gotti: **男性です……**
 
 その代わりに菅平にある唯一のコンビニ、**セブンイレブン菅平高原店**で買ってきたものを各々食べます。
 
-![セブンイレブン菅平高原店の張り紙の写真。笑 〜信頼できる仲間と笑顔で夏合宿〜 と書かれている。](/blog/sugadaira-travel/D47A8A24-905B-4C84-A26B-0E40A1EC8480_1_105_c.jpg?w=1024&h=768 "セブンイレブン菅平高原店<br>合宿で来る学生が客層の多くを占めるためか張り紙が運動部すぎる")
+![セブンイレブン菅平高原店の張り紙の写真。笑 〜信頼できる仲間と笑顔で夏合宿〜 と書かれている。](/blog/1adb8424c4c97601.jpg?w=1024&h=768&th=3RkGRYY5aZhWeIdFdwiHh1lkUAap "セブンイレブン菅平高原店<br>合宿で来る学生が客層の多くを占めるためか張り紙が運動部すぎる")
 
 でもやっぱりコンビニも **2km 先と遠い**ですし、そもそもコンビニも高いので**夕食オプションは付ければよかった**かなあとなっています。
 
-![](/blog/sugadaira-travel/7E553B1A-E74E-4333-982A-678CE0E0BBD5_1_105_c.jpg?w=1024&h=768 "食堂の電子レンジ。はるか昔、筆者宅にあったのと同じやつでテンション上がった")
+![](/blog/7dcac05ba7643563.jpg?w=1024&h=768&th=4hgODYLKeHZvhodph3iIhWWwTAfL "食堂の電子レンジ。はるか昔、筆者宅にあったのと同じやつでテンション上がった")
 
 一応**電子レンジも置いてある**ので、コンビニで冷凍食品やらチルド麺やらを買ってくるのはアリだと思います。
 とはいえ1台しかないことは留意した方が良いです。**めちゃくちゃ混雑します**。
 
-![](/blog/sugadaira-travel/A88EB50A-C8D6-444E-AE24-9C910AA2EEDD_1_105_c.jpg?w=1024&h=768)
+![](/blog/b1575c7b29b31df5.jpg?w=1024&h=768&th=pggKDYLMpqageHh6lRaWdgdbuICV)
 
 ラーメンを買ったのですが、温めるのに7分半かかるので後回しにして先に餃子をいただきます。
 
@@ -1234,7 +1234,7 @@ gotti: **男性です……**
 つまみ: え！？これ**肉入ってなくない！？**
 ```
 
-![](/blog/sugadaira-travel/A88EB50A-C8D6-444E-AE24-9C910AA2EEDD_1_201_a.jpg?w=1453&h=817)
+![](/blog/e5fdbc2d9d315139.jpg?w=1453&h=817&th=ICkGFISoJT31l7Xa2ANPuvaDSg)
 
 > この商品は発芽豆由来のうま味を活かし、食感にこだわった植物肉を使用しています。
 
@@ -1250,14 +1250,14 @@ gotti: **男性です……**
 id: 1408953754473287682
 date: 2021-06-27
 tweet: バーキン来た❗️肉食うぜ❗️
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/E42b9fjVUAQX3U0.jpg?w=1200&h=900
+image: https://media.trpfrog.net/blog/04dbffd9fbc866b4.jpg?w=1200&h=900
 ```
 	
 ```twitter-archived
 id: 1408954041749577731
 date: 2021-06-27
 tweet: <b>え？</b>
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/E42cOynVEAM4Rf-.jpg?w=282&h=262
+image: https://media.trpfrog.net/blog/7c1981c6029ee811.jpg?w=282&h=262
 ```
 	
 ```twitter-archived
@@ -1277,11 +1277,11 @@ tweet: バカ
 </details>
 
 
-![](/blog/sugadaira-travel/DC770654-2E4B-459F-97C0-376E8D7A2A01_1_201_a.jpg?w=3807&h=2855 "夕食 (2)")
+![](/blog/6be9c42ee39511b8.jpg?w=3807&h=2855&th=5AgGFYL66qSlg1t4eGaGiAyF8zOL "夕食 (2)")
 
 それではみそラーメン、失礼します……。
 
-<img src="/blog/sugadaira-travel/FF8B010A-1112-43B0-86DD-EDD1B0FD0CA2_1_201_a.jpg?w=2881&h=2161" data-spoiler title="汁物を捨てられる (西食と同じシステム)" alt="バケツにザルがかかっている">
+<img src="/blog/0dc47feaf222b85f.jpg?w=2881&h=2161" data-spoiler title="汁物を捨てられる (西食と同じシステム)" alt="バケツにザルがかかっている">
 
 食堂には汁物を捨てられる場所があるので、スープ全部飲みたくない人はここに捨てられます。ありがたい……
 
@@ -1289,11 +1289,11 @@ tweet: バカ
 
 ### B1F 浴室
 
-![](/blog/sugadaira-travel/09B7F1FC-CD6E-4772-BA9E-F0FF26175196_1_105_c.jpg?w=1024&h=768)
+![](/blog/968c32f6021ae23e.jpg?w=1024&h=768&th=4RgGDYAD-syVV2ZpqFWIabxX4I8E)
 
 **浴室**にやってきました。
 
-![](/blog/sugadaira-travel/IMG_0179.jpg?w=1621&h=1094)
+![](/blog/924528956d6f5071.jpg?w=1621&h=1094&th=uPgBBYDR6rp2d4ePmPZYjl9zJRb1)
 
 (別に良かったんだろうけど) 流石に中の写真を撮るのは憚られたので図で説明すると、こんな感じです。
 
@@ -1315,7 +1315,7 @@ tweet: バカ
 
 ### 2F 洗面所
 
-![](/blog/sugadaira-travel/2AF31D83-F9A8-477A-B853-B9E84C40CCAA_1_105_c.jpg?w=1024&h=768 "洗面所 (写真は翌朝撮影したもの)")
+![](/blog/0aa8cb3a5cebea5f.jpg?w=1024&h=768&th=mxgKDYBoMGZaiYiEmFiGdzpQCFd1 "洗面所 (写真は翌朝撮影したもの)")
 
 **ドライヤー**は洗面所に置いてあります。あとゴミ箱とか汁物を捨てるバケツも置いてありました、確か
 
@@ -1331,27 +1331,27 @@ Day 2
 
 ## Day 2 10月15日 7:00 電気通信大学 菅平セミナーハウス
 
-![](/blog/sugadaira-travel/AD0AB062-514B-48F4-A11A-3503F003F8B3_1_201_a.jpg?w=4032&h=3024 "目覚まし_nil_a_")
+![](/blog/d986173d2c1582e4.jpg?w=4032&h=3024&th=mwgKDYSri6V1e3hwRXl2ir1n0EgG "目覚まし_nil_a_")
 
 おはようございます。昨晩は寝る前に部屋で**誰かがク☆MADを流したりと最悪でしたが**、なんとか寝れました。
 
-![](/blog/sugadaira-travel/8BA03990-94EA-4F2E-9F6F-80D89929A5FD_1_105_c.jpg?w=1024&h=768 "朝のセミナーハウス")
+![](/blog/474613b62f7ba9ce.jpg?w=1024&h=768&th=nQgKDYJICWtrhph1h1qIeKGAVAlo "朝のセミナーハウス")
 
-![](/blog/sugadaira-travel/2C49D1A5-3EF7-4064-9B12-78BD5BC75CD9_1_105_c.jpg?w=1024&h=768)
+![](/blog/1469d8caef1f5edb.jpg?w=1024&h=768&th=m_gRHYAUeIlvhZh4iXiIiJeQtw2t)
 
 遠くの方には雲海が見えました。雲がわ〜〜〜っと流れていてすごかったです。
 りんご時計情報では**高度 1237m** だそうですので、かなり高いですね。
 
 ## 7:30 1F 食堂
 
-![](/blog/sugadaira-travel/B37ECB9D-C436-47FA-A040-96373B481AAE_1_201_a.jpg?w=4032&h=3024 "朝食")
+![](/blog/7c5e76f18854a914.jpg?w=4032&h=3024&th=pAgGDYDdmXkJp5ezaOZ1k5rnIEhf "朝食")
 
 オプションの朝食サービスです。**めちゃくちゃ多い**
 
 普段朝ごはんは食パン1枚とか、茶碗1杯のご飯とか、**ひどい時はコーヒー1杯**なので面食らっています。
 もともと高地トレーニングのためにやってくる運動部向けの量だと思うので、本当、全然食えんヒョロガリ集団でごめんなさい……となっています。
 
-![](/blog/sugadaira-travel/AA260D4F-8C35-47F2-A599-EFE148F5E170_1_105_c.jpg?w=1024&h=768)
+![](/blog/20cb7b3d4f314c4a.jpg?w=1024&h=768&th=ZAgKDYIwe3Zyt3h6eLeGZ4-L-Nt4)
 
 **ご飯と味噌汁はセルフサービス**でおかわりもできます。**おかわり！？！？** そんなに食えんて、ごめんなさい、ごめんなさい……
 
@@ -1362,15 +1362,15 @@ Day 2
 
 宿を出て、2日目を始めましょう！
 
-![](/blog/sugadaira-travel/9288A5FE-799A-4EC6-978A-DACFF58C2E43_1_105_c.jpg?w=1024&h=768 "宇宙電波観測所")
+![](/blog/c72ce64a4264794b.jpg?w=1024&h=768&th=G_gVDYAGeZh7dYd6eHeHeepgdk95 "宇宙電波観測所")
 
 昨日は暗くてよく見えませんでしたが、菅平セミナーハウスの入口には**宇宙電波観測所**があります。*星のささやき 宇宙からのメッセージ……*
 
-![](/blog/sugadaira-travel/IMG_1DFD434C7848-1.jpg?w=1667&h=1720 "横手山への道のり")
+![](/blog/78aa46e0f450032c.jpg?w=1667&h=1720&th=cckFFwSOd4e_hnhphlhVmHeHCAdkjp8I "横手山への道のり")
 
 今日はまず**標高2307m 横手山**を目指します。
 
-![](/blog/sugadaira-travel/541CBCF1-ECDE-4647-BE71-D37FA407528D_1_201_a.jpg?w=4032&h=2268)
+![](/blog/95dd3d2d127c2df1.jpg?w=4032&h=2268&th=FggOBIAFVqmLiXeUfHpVf4b42g)
 
 ```centering-with-size-bold
 1.2em
@@ -1378,7 +1378,7 @@ Day 2
 ```
 
 
-![](/blog/sugadaira-travel/DF0D3AE8-9C6A-41A1-900D-D2093F90693F_1_201_a.jpg?w=4032&h=3024)
+![](/blog/6efbd3e66daef5c5.jpg?w=4032&h=3024&th=YvgVDYJaeHiPh4d3iHiHiEkwiAWZ)
 
 ```centering-with-size-bold
 1.5em
@@ -1387,21 +1387,21 @@ Day 2
 
 安全運転で行きましょう。僕はここ運転したくないですね……
 
-![](/blog/sugadaira-travel/D7413D55-3279-40F1-9615-B6BEA98F7806_1_105_c.jpg?w=1024&h=768)
+![](/blog/b52ebb624f0d644f.jpg?w=1024&h=768&th=JfgNFYJYiHh_h4eIeFiIiJpQVQeo)
 
 だいぶ下まで降りてくるとすぐ視界が晴れました。雲の中を通っていたようですね。
 
-![](/blog/sugadaira-travel/5D20D058-05F2-4256-9F60-B0DE9D5D46C9_1_105_c.jpg?w=1024&h=768 "コリジョンコース現象の起こりそうな場所")
+![](/blog/3b8a0e42cbb2b7d0.jpg?w=1024&h=768&th=pPgVJYJ4eHd_d4eGh2h4iHhwqgWm "コリジョンコース現象の起こりそうな場所")
 
 進みます。
 
 ## 10:00 道の駅 北信州やまのうち
 
-![](/blog/sugadaira-travel/2462B195-8683-4F01-BC3A-D0055AF19167_1_201_a.jpg?w=2538&h=1904 "道の駅 北信州やまのうち")
+![](/blog/348e103fbde88152.jpg?w=2538&h=1904&th=IvgRBYB3d3iPd4iIh1eIhnWQVQfZ "道の駅 北信州やまのうち")
 
 **道の駅 北信州やまのうち** に着きました。ここで一度休憩をしておきます。
 
-![](/blog/sugadaira-travel/EF37B2D8-17B2-46B2-A150-7D52974A1A00_1_201_a.jpg?w=3198&h=2398 "猿不在 No Monkey")
+![](/blog/3086d19f68e137de.jpg?w=3198&h=2398&th=3igKDYKLplePh4aEh6Vnh6QGP3tw "猿不在 No Monkey")
 
 普段通りなら**温泉に出勤する猿**の様子を見ることができたようです。**温泉に出勤してえ……**
 
@@ -1413,7 +1413,7 @@ https://jigokudani-yaenkoen.co.jp/
 
 僕は行かなかったのですが、ここから少し歩いたところにフルーツなどの直売所があったそうです。
 
-![](/blog/sugadaira-travel/PXL_20231015_010708750.jpg?w=720&h=540 "直売所 taken-by: りんりん")
+![](/blog/d9b7fa823ed0111e.jpg?w=720&h=540&th=J_gVFYB2hoiPh4eHiHh3eKlwfD36 "直売所 taken-by: りんりん")
 
 ```twitter-archived
 id: 1713363797975675295
@@ -1421,7 +1421,7 @@ name: りんりん
 userid: lnln_ch
 date: 2023-10-15
 tweet: 安すぎるだろ
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/PXL_20231015_011840670.jpg?w=3024&h=4032
+image: https://media.trpfrog.net/blog/7dbeaff5c5213411.jpg?w=3024&h=4032
 ```
 
 **700円のシャインマスカット**です。すごい
@@ -1429,15 +1429,15 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/PXL_20231015_011
 何粒か分けてもらいましたが、めちゃくちゃ甘くて美味しいですね。こんな糖度のものが生えているのか……
 と改めて思いました。これ全部食べたら血糖値スパイクで爆睡しそう、3、4粒でめちゃくちゃ満足しました……(筆者は1年前**シャインマスカット食べ放題で一房食べて死んだことがある**)
 
-![](/blog/sugadaira-travel/PXL_20231015_013112240.jpg?w=4032&h=3024 "霧が出てきた taken-by: りんりん")
+![](/blog/6b8093d73a803e60.jpg?w=4032&h=3024&th=IggSDYBCiHdvd4eZd3eIeI-lxQmp "霧が出てきた taken-by: りんりん")
 
 引き続き横手山の方へ向かいます。山を降りてきたとき同様、また霧が出てきました。
 
-![](/blog/sugadaira-travel/EFC2EB28-086C-4CBB-BCDE-28AE4DEBEFC0_1_201_a.jpg?w=3321&h=1868 "徐々に怪しくなってきた")
+![](/blog/5248c86652b5b7a6.jpg?w=3321&h=1868&th=5ucVBIKKh3dviHiEeIllgEgHuA "徐々に怪しくなってきた")
 
 待って、**霧出てきすぎでは？**
 
-![](/blog/sugadaira-travel/9DA62A5C-B8E2-456E-9204-CAFFB2C9FDCE_1_105_c.jpg?w=1024&h=768 "駐車場らしき場所 (カメラ写りが悪いとかではなく本当に見えない)")
+![](/blog/ab92f191c5737714.jpg?w=1024&h=768&th=KfgNBYB4eIiPiIh2eIh3iGlwaEQH "駐車場らしき場所 (カメラ写りが悪いとかではなく本当に見えない)")
 
 ```centering-with-size-bold
 2em
@@ -1446,24 +1446,24 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/PXL_20231015_011
 
 駐車場に入ったら事故りそうだし、**降りても轢かれそう**だしで怖すぎる
 
-![](/blog/sugadaira-travel/34B40A12-3DD3-4F91-BF98-93C47409514B_1_201_a.jpg?w=4032&h=3024)
+![](/blog/ed2fb3b06b04920e.jpg?w=4032&h=3024&th=GPgRBYBrWndgenmCd5hHePxICMqv)
 
 もうしばらく走ると霧も徐々に晴れてきて (晴れているか？)、
 
-![](/blog/sugadaira-travel/1E3F11C9-43E2-4A11-806F-65EF2A731155_1_105_c.jpg?w=1024&h=768 "志賀高原")
+![](/blog/32e20bffe3f52422.jpg?w=1024&h=768&th=4PcNDYA4SVlrhodgiFiIhIiQiiv5 "志賀高原")
 
 段々と晴れてきて………**(晴れているか？)**
 
 ## 11:00 横手山ドライブイン
 
-![](/blog/sugadaira-travel/B903E119-1669-4F50-89E9-AE2BCA9CEE4D_1_105_c.jpg?w=1024&h=768 "横手山ドライブイン")
+![](/blog/79bfab3289128db8.jpg?w=1024&h=768&th=I_gRDYKkhniPhnebhpeYhjpgvQJ3 "横手山ドライブイン")
 
 日本一高いところにあるドライブイン、**横手山ドライブイン**に着きました。
 
 標高**2100m**だそうです。高い〜〜〜、
 現在外気温は **8 度**です。**これが10月の気温！？** 山の上ですからね。
 
-![](/blog/sugadaira-travel/279601D8-B91D-4A9F-B377-131B24725CF4_1_201_a.jpg?w=4032&h=3024)
+![](/blog/ab1fad69d1e21363.jpg?w=4032&h=3024&th=3vcRDYIMeZetlneoeXh3d-VgVg6F)
 
 雨も傘がいるくらいには降っています。
 
@@ -1482,7 +1482,7 @@ name: あずきバー
 userid: azukibar_D
 date: 2023-10-15
 tweet: おい！買いたすぎるだろ<br> #ファスト合宿
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8c0ydyaUAAVVUr.jpg?w=680&h=510
+image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 ```
 
 ```conversation
@@ -1492,7 +1492,7 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8c0ydyaUAAVVUr.
 あずきバー: **くやし〜〜〜😭😭😭😭😭**
 ```
 
-![](/blog/sugadaira-travel/icecream.gif?w=4032&h=3024 "熊笹ソフト")
+![](/blog/cacb5d80d1058fba.gif?w=4032&h=3024&th=IvgRFYJ0qoiPiIiYZ3d4iFpgqQOI "熊笹ソフト")
 
 ドライブインでは**熊笹ソフト**が売っていたので食べてみます。笹味、どんな味なんだ……
 
@@ -1507,9 +1507,9 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8c0ydyaUAAVVUr.
 
 味は**抹茶**みたいな感じでした。抹茶よりもう少し青々としていた気がする……わからない、美味しいです。
 
-![](/blog/sugadaira-travel/FFB5E1B0-3C7C-4679-B06B-8AC15DD90BF4_1_201_a.jpg?w=4032&h=3024 "パソコンの壁紙とかでしか見ないような景色")
+![](/blog/ef53a29508b8ba9d.jpg?w=4032&h=3024&th=ZfgRNYR3eHiPiHeIeHd4hoeAaAeo "パソコンの壁紙とかでしか見ないような景色")
 
-![](/blog/sugadaira-travel/566D3754-3B59-419B-9024-D520BEC40699_1_201_a.jpg?w=3482&h=2612)
+![](/blog/4e881180cf373d2a.jpg?w=3482&h=2612&th=pecRDYJ4d4d_d4dneGiHh4aQZwmI)
 
 若干雨足が強まってきて悔しいですが、傘をさして**スカイレーター乗り場**に向かいたいと思います。
 
@@ -1517,57 +1517,57 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8c0ydyaUAAVVUr.
 
 ### スカイレーター
 
-![スカイレーターのチケット売り場の写真。写真ではgottiさんの傘に侵入する淵野アタリさんが写っている](/blog/sugadaira-travel/14127280-EA18-4066-B6AC-228C262DAE5D_1_105_c.jpg?w=1024&h=768 "自分の傘出すのをサボって gotti の傘に侵入する淵野アタリ")
+![スカイレーターのチケット売り場の写真。写真ではgottiさんの傘に侵入する淵野アタリさんが写っている](/blog/7a2f6b5635e49e0e.jpg?w=1024&h=768&th=HggODYKfdJediHiKl5hpiTBGGAOH "自分の傘出すのをサボって gotti の傘に侵入する淵野アタリ")
 
 **スカイレーター乗り場**にきました。
 
 横手山の山頂へはこの「スカイレーター」と「スカイリフト」を乗り継ぐことで辿り着けます。
 
-![](/blog/sugadaira-travel/PXL_20231015_022113923.jpg?w=3024&h=4032 "スカイレーター taken-by: りんりん")
+![](/blog/cf57d7fa5df66849.jpg?w=3024&h=4032&th=HfgJDQLJafRpx6mpqLK4yepPmK-l "スカイレーター taken-by: りんりん")
 
 スカイレーターは動く歩道、というより**ベルトコンベア**みたいな乗り物です。もうちょっと名前的にエスカレーターっぽいものを想像してたのですが違いました。
 
-![](/blog/sugadaira-travel/D4B12C83-063C-4B68-8F53-D3CB3E4F5FDE_1_201_a.jpg?w=3024&h=3024 "レインコートをもらった")
+![](/blog/e65dd0e78900d5d2.jpg?w=3024&h=3024&th=IwgKFwIJV5Zpd3h1eZiHOKd3xk-V71EF "レインコートをもらった")
 
 なんとチケット売り場でポケットレインコートをいただきました。**ありがたすぎ！！！**
 傘をささずに済みました、**感謝……**
 
-![](/blog/sugadaira-travel/E4EE17B8-E7B6-4811-817F-5B046CB725CF_1_201_a.jpg?w=4032&h=3024 "スカイレーターに乗った")
+![](/blog/c85852b161fe08b8.jpg?w=4032&h=3024&th=oecNHYRciHm_hWh5hod1aPk8gM8V "スカイレーターに乗った")
 
 ということで、係員さんの指示するタイミングで乗り込みます。というか**運ばれていきます**。
 
-![](/blog/sugadaira-travel/D65DA057-A6AF-429C-8C10-06380A854A50_1_201_a.jpg?w=4032&h=3024 "スカイレーターからの景色")
+![](/blog/4a6bb0ebb8883068.jpg?w=4032&h=3024&th=5OcVFYKIiIh_d3eGiFiIeCPQSUBc "スカイレーターからの景色")
 
 **高い〜〜〜**
 
-![](/blog/sugadaira-travel/ADD94BF5-FA23-4CB3-9ED9-0B5E69754CAB_1_201_a.jpg?w=4032&h=3024 "高い〜〜〜")
+![](/blog/23ebe21974b9cc39.jpg?w=4032&h=3024&th=4-cNFYJEdXdvd3epeFeJd-mws28Z "高い〜〜〜")
 
 ここでも十分に高い気もしますが、もっともっと上へ運ばれていきます。
 
-![](/blog/sugadaira-travel/6F96EA3D-3DF8-4B42-BE76-8C484CF4D7AF_1_105_c.jpg?w=1024&h=768 "移動昆虫館")
+![](/blog/8dd60110ac3ecdad.jpg?w=1024&h=768&th=IPgNDYB5aGh6aXh5ePlomJtQ5waH "移動昆虫館")
 
 スカイレーターの上につくと**移動昆虫館**がありました。**なぜ**
 
 オタクがこんな場所に行くと無限に時間を溶かすことが知られているので、無視します。
 
-![](/blog/sugadaira-travel/horseRider.gif?w=428&h=240 "淵野アタリ騎手")
+![](/blog/9ec5c4613409fb7c.gif?w=428&h=240&th=4PgFHIBkmYgvpJkLlz29gDRBTw "淵野アタリ騎手")
 
 馬に乗ってる人がいました。
 
-![](/blog/sugadaira-travel/203F9C92-41F2-47F3-98C6-C70A3604761C_1_105_c.jpg?w=1024&h=768 "かなり高い")
+![](/blog/d54f5f67ea883f1e.jpg?w=1024&h=768&th=4OcZFYKIeHePeIh1d2iIiHiAjAbI "かなり高い")
 
 ### スカイリフト
 
-![](/blog/sugadaira-travel/60CA7184-01B3-4BDB-B9EF-BDA967088A7F_1_105_c.jpg?w=1024&h=768 "リフトに乗る")
+![](/blog/0011d49592beecb2.jpg?w=1024&h=768&th=YPgNJYKHh4d_h4iOiKd4hnWghAhI "リフトに乗る")
 
 次はリフトに乗って山頂を目指します。
 
-![](/blog/sugadaira-travel/A1D2D192-FA84-4C32-AD10-4C340F27001D_1_105_c.jpg?w=1024&h=768)
+![](/blog/f753ba9e57ce3b26.jpg?w=1024&h=768&th=3vgNLYILiYdohXiPh7Z5Z4lw1gim)
 
 スマホ落とすのが怖過ぎてこれしか撮ってません。
 これ落としたらどうなるんだろう……
 
-![](/blog/sugadaira-travel/073FC416-D71B-4798-82CD-59B97FD498ED_1_105_c.jpg?w=1024&h=768)
+![](/blog/be0e233c384732c2.jpg?w=1024&h=768&th=GQgGDYL80zs4dYhiqWd2q89K97ul)
 
 山頂は **5.9度** です。**めちゃ寒い**、冬？
 
@@ -1580,24 +1580,24 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8c0ydyaUAAVVUr.
 
 ## 11:45 横手山
 
-![](/blog/sugadaira-travel/A93228C4-7459-409A-BB72-FFD6A5974D9C_1_201_a.jpg?w=4032&h=3024)
+![](/blog/35cb4284bd2b27ab.jpg?w=4032&h=3024&th=oecVDYKYhnd_h4eGh2iIh2eAeAaH)
 
 標高 2307m、**横手山**山頂に着きました。あずきバーさんが自撮りをしていますね。
 
-![](/blog/sugadaira-travel/43BC227C-AA8E-404F-9738-202FCEA625D4_1_105_c.jpg?w=1024&h=768)
+![](/blog/1c08742a520914c9.jpg?w=1024&h=768&th=n-cVFYKJiId_d3d0d1eIeGeAjAbY)
 
 オオオ、高い、車で通ってきた道が全部見えます。
 
 
-![](/blog/sugadaira-travel/CAF0A372-A0CF-49D1-85CC-04FF54D25912_1_201_a.jpg?w=4032&h=3024 "学校によく置いてあるやつ")
+![](/blog/fb3f258fdda18442.jpg?w=4032&h=3024&th=G-gJBYRDeJdPZ5d5SWp5iCQFBcWb "学校によく置いてあるやつ")
 
-![](/blog/sugadaira-travel/E6894C1E-E893-4279-A95D-A9409B15FD73_1_201_a.jpg?w=3626&h=2719 "山頂のパン屋の送迎車、ゴツい")
+![](/blog/1689c31b58e917dc.jpg?w=3626&h=2719&th=4vcRDYKYeHh_doiKeGiIeGuT0AkZ "山頂のパン屋の送迎車、ゴツい")
 
 山頂にはパン屋さんがあるのですが、そこの送迎用の車がありました。めちゃくちゃゴツい、もしかして**雪がガンガン降ってても登れるようになっていますか？**
 
 ちなみにパン屋さんは送迎してもらった人だけ利用できるので、リフトで来た我々は行っていません。
 
-![地面に矢印とともに「四十八池 6k」と書かれている](/blog/sugadaira-travel/07118AF1-CD2F-4BE7-9DC5-2FD35CA00BCB_1_105_c.jpg?w=1024&h=768)
+![地面に矢印とともに「四十八池 6k」と書かれている](/blog/734d84e1fe99e00f.jpg?w=1024&h=768&th=XAgOFYIJiYd6hXeNh8aJh-licA4E)
 
 ```conversation
 つまみ: お！あっちに池があるらしいですよ、行きませんか？
@@ -1605,43 +1605,43 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8c0ydyaUAAVVUr.
 つまみ: ひどい！なんでそんな……**6km先！？** 行けるわけないだろ！今日はもう帰ります。
 ```
 
-![](/blog/sugadaira-travel/C6815297-3B22-46A0-84E3-C8AAEC982607_1_201_a.jpg?w=1876&h=1407)
+![](/blog/ec902a1d4dccbb34.jpg?w=1876&h=1407&th=4vcNDYKfdZh7h4mJeJeJhwNlAUNW)
 
 ```conversation
 淵野アタリ: 激シブ峠！？
 ```
 
 ![横手山の解説の札。次のように書いてある: 横手山 （2304.9m）
-長野県と群馬の県境になっており岩菅山や笠ヶ岳などと共に旧志賀湖の壁をなしていた古い火山です。志賀高原では2番目に高く、シャクナゲやハイマツも生えていますが、……シラビ…はきびしい気象に伸び………観光庁・長野 (一部読み取れず)](/blog/sugadaira-travel/BC4ACA5B-19DC-476E-88E9-C0DB09233CDD_1_105_c.jpg?w=1024&h=768)
+長野県と群馬の県境になっており岩菅山や笠ヶ岳などと共に旧志賀湖の壁をなしていた古い火山です。志賀高原では2番目に高く、シャクナゲやハイマツも生えていますが、……シラビ…はきびしい気象に伸び………観光庁・長野 (一部読み取れず)](/blog/fa2e7dd10ab10eed.jpg?w=1024&h=768)
 
 横手山の説明文がありました。長野県と群馬県の県境らしいです。
 
-![](/blog/sugadaira-travel/PXL_20231015_025855024.jpg?w=4032&h=3024 "展望台")
+![](/blog/aaf588244efec5a2.jpg?w=4032&h=3024&th=YQgWHYJ2iIiPiHeKeGd3dolwaAaY "展望台")
 
 このセクション冒頭の展望台の反対側にもう一つ展望台がありました。
 
-![](/blog/sugadaira-travel/962842B3-34F6-4830-A4CF-759C5DBEEEFE_1_201_a.jpg?w=4032&h=3024 "今まで登ってきた道、ドライブインも見える")
+![](/blog/8f358a54466ba6ff.jpg?w=4032&h=3024&th=5OcZJYJ3eHd_d3d1eHh3iHhwigeI "今まで登ってきた道、ドライブインも見える")
 
 リフトがない分こっちの方がよく見えますね。
 
-![](/blog/sugadaira-travel/01F206E4-69F0-4B0E-B04A-0DFBE114049A_1_201_a.jpg?w=4032&h=3024 "左側はもうちょっとモクモクしている")
+![](/blog/a315501d720e1349.jpg?w=4032&h=3024&th=5ecVHYKHiHePh4d0eIeHeHmAqwa4 "左側はもうちょっとモクモクしている")
 
 相変わらず霧の人がモクモクしています。手前の建物は熊笹ソフトを食べたドライブインです。
 
-![](/blog/sugadaira-travel/2CFBA197-BF1E-4A55-B8A7-C1801E6F98F9_1_201_a.jpg?w=4032&h=3024 "降ります")
+![](/blog/7aa20bc806d15dc4.jpg?w=4032&h=3024&th=4ecVJYJ5h3d_iId4d2eIh4aAdwZ3 "降ります")
 
 ということで満足したので降ります。**下りのリフトめちゃ景色良い〜〜〜**
 
-![](/blog/sugadaira-travel/9F97B9E4-8DA1-4BD0-8C5D-7FCB89479268_1_105_c.jpg?w=1024&h=768)
+![](/blog/48c4ebcdad585a60.jpg?w=1024&h=768&th=3-cJDYCaqFe9dnrwRMc7eoy88KWJ)
 
 次の目的地、**毛無峠**へと向かいます。
 
-![](/blog/sugadaira-travel/kenashimap.jpg?w=1589&h=1091 "毛無峠への道のり")
+![](/blog/6480336f611e9bd6.jpg?w=1589&h=1091&th=MckBBYCKidbcaFafd7WIimgwYZUE "毛無峠への道のり")
 
 
 ## 12:35 渋峠ホテル
 
-![](/blog/sugadaira-travel/51DEE129-EAB7-4A3B-9326-F25C4DAE80B2_1_105_c.jpg?w=1024&h=768 "渋峠ホテル")
+![](/blog/8c32a0a5a5d195c8.jpg?w=1024&h=768&th=JQgSDYKXiIh_h4d4dod4h0mAo0QI "渋峠ホテル")
 
 **渋峠**にやってきました。標高2000m超えてますけど、こんなところに**ホテル**とかあるんですね……
 
@@ -1649,18 +1649,18 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8c0ydyaUAAVVUr.
 淵野アタリ: 激渋峠！？！？
 ```
 
-![](/blog/sugadaira-travel/A4731A18-7146-4CD5-8501-A6D1748D21C0_1_105_c.jpg?w=1024&h=768 "視界△")
+![](/blog/52879557b334aedb.jpg?w=1024&h=768&th=p-cRDYJ5iYifd4hmeIeHiJlQeQiF "視界△")
 
 視界は相変わらず悪いです。
 
-![](/blog/sugadaira-travel/AA7D72E9-7E9C-4FB0-8C65-564126B1C7C2_1_105_c.jpg?w=1024&h=768)
+![](/blog/3300d15de0165cee.jpg?w=1024&h=768&th=oecNFYJSqIp_h4iGd2eHmqxwyQqI)
 
 横手山の山頂にも書いてあったように、ここが**長野県と群馬県の県境**になっているようです。
 
-![](/blog/sugadaira-travel/PXL_20231015_033757145.jpg?w=4624&h=3472 "教科書で見たことある気圧計 taken-by: gotti")
+![](/blog/80c0a49d2c541ebb.jpg?w=4624&h=3472&th=XAgODYJ4VHZ_iXebhoeIhgcxtRBG "教科書で見たことある気圧計 taken-by: gotti")
 
 
-![](/blog/sugadaira-travel/PXL_20231015_034106481.jpg?w=3024&h=4032 "日本国道最高地点到達証明書 taken-by: りんりん")
+![](/blog/a6ea9634a3022d1b.jpg?w=3024&h=4032&th=6PcNDQJHWIB4iIeId3MnSHNwUwlJ "日本国道最高地点到達証明書 taken-by: りんりん")
 
 
 この近くに**日本国道最高地点**があるらしく、ホテルの中では**日本国道最高地点到達証明書**が販売されていました。これは買うしかないでしょう……
@@ -1675,25 +1675,25 @@ https://prtimes.jp/main/html/rd/p/000006669.000014827.html
 
 この写真の最高地点到達証明の石碑はというと……
 
-![](/blog/sugadaira-travel/PXL_20231015_034745995.jpg?w=720&h=960 "日本国道最高地点 標高2,172m taken-by: あずきバー")
+![](/blog/1d3cd797aab11044.jpg?w=720&h=960&th=4_cNDQCgaH-YmHjIaomHZ41Hn4n4 "日本国道最高地点 標高2,172m taken-by: あずきバー")
 
 渋峠ホテルから少し離れたところにあります。ここが正真正銘、国道の最高地点 **標高 2,172m** です。
 
-![](/blog/sugadaira-travel/60D00975-15BA-49D5-8A08-844CCDBA9198_1_105_c.jpg?w=1024&h=768 "登山ルート？")
+![](/blog/0d62ca6d55253912.jpg?w=1024&h=768&th=oggSHYJ4iHiPd3eJeLh4eHdwkwg3 "登山ルート？")
 
 国道の最高地点のまわりの風景はこんな感じです。
 
-![](/blog/sugadaira-travel/E925D73F-3A23-4E5A-BBC4-BBDFE536D44F_1_105_c.jpg?w=1024&h=768)
+![](/blog/2c34b652c0f32f37.jpg?w=1024&h=768&th=4tcRFYJnd3ePeIineHeGeJpwlwmX)
 
 車に乗って毛無峠へ向かいます。
 
-![](/blog/sugadaira-travel/F64E22A4-F898-44BF-AEAB-0B92D56035E2_1_201_a.jpg?w=4032&h=3024 "オオオ………")
+![](/blog/4b3ad88a42f8a6e5.jpg?w=4032&h=3024&th=ovgNLYJ1d4duh3ePeHeZhYmAt1YJ "オオオ………")
 
 **ぐねぐねの道の見える場所**にやってきました。すごい景色だったのでデカい声を出して駐車場 (らしき場所)　に車を停めてもらいました。肉眼で見ると**本当にここ走るの！？** という迫力があります。ありました。
 
 僕たち以外にも車を停めて写真を撮っている人がいたので *「やっぱここ写真撮りたくなるよね〜」* とウンウン頷いていました。(誰？)
 
-![](/blog/sugadaira-travel/IMG_0591.jpg?w=2305&h=1729)
+![](/blog/cf20bf963769c424.jpg?w=2305&h=1729&th=3wgKJYKGd3ddiId_h7d4mYmAlgdq)
 
 ということで、こんな感じで進んでいきます。
 
@@ -1701,21 +1701,21 @@ https://prtimes.jp/main/html/rd/p/000006669.000014827.html
 	・<br>・<br>・
 </div>
 
-![](/blog/sugadaira-travel/0A22D982-44E7-42D5-A882-62B85B29B1E1_1_201_a.jpg?w=3309&h=1861)
+![](/blog/6d7d6583166ad2a6.jpg?w=3309&h=1861&th=HggSDIA9a5ePhYd1eYm_ieJfNw)
 
 ```centering-with-size-bold
 2em
 霧
 ```
 
-![](/blog/sugadaira-travel/244E6D97-46A8-4618-A760-682BA4EA55C3_1_201_a.jpg?w=3760&h=2115)
+![](/blog/ed38d52602c70aa2.jpg?w=3760&h=2115&th=HPgVBIBbaniPhYdmeIe-vwN2yQ)
 
 ```centering-with-size-bold
 4em
 霧
 ```
 
-![](/blog/sugadaira-travel/29045036-80C0-4585-9C8D-82458AEFBE1A_1_105_c.jpg?w=1182&h=666)
+![](/blog/45c88abb1be1013c.jpg?w=1182&h=666&th=IvgVBIBrWGh_l4d0eYjxbTAKNw)
 
 ```centering-with-size-bold
 8em
@@ -1736,7 +1736,7 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 ## 13:35 毛無峠
 
-![](/blog/sugadaira-travel/C82BAD28-A2BE-44A3-916A-919E0124A574_1_105_c.jpg?w=1024&h=768)
+![](/blog/6da89a08b7ea7fd4.jpg?w=1024&h=768&th=ZQgSHYR4h3iPh4d2d3eIiHeAewi4)
 
 **毛無峠**に着きました。
 
@@ -1745,13 +1745,13 @@ gotti: オイ〜〜**対向車来たんだけど**
 ちなみに、本当に天候が最悪で、**かなり強い風が吹いていて激寒い**です。**霧雨**もパラついています。
 目もまともに開けられない、というか**開けても何も見えません**、**視界終わってる**
 
-![](/blog/sugadaira-travel/9877A730-276D-451B-A586-E970A4384869_1_105_c.jpg?w=1024&h=768)
+![](/blog/18e0c5395217bfd5.jpg?w=1024&h=768&th=6PcRHYR4eIiPd3h2iHd4eHdwegen)
 
 一応ここには**あるもの**を探しに来たのですが、**視界が無すぎて全く見えません**。
 
 外で探すと**遭難者が出そう**なレベルなので、数十m範囲を車に乗って探します。**車最高！！**
 
-![](/blog/sugadaira-travel/3A5CCC6C-F084-4A55-A95E-FC2ED1AB8A2C_1_105_c.jpg?w=1024&h=768 "群馬県 この先危険につき関係者以外立入禁止")
+![](/blog/e6598c57eb371a67.jpg?w=1024&h=768&th=pggSLYh4eHd_d4iGeGh3iIlwmwen "群馬県 この先危険につき関係者以外立入禁止")
 
 <div style="font-size: 2em">
 
@@ -1764,7 +1764,7 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 インターネットミームになってる画像、やっぱり実物を一度は見てみたいですよね。**今インターネットの世界にいます**、インターネット最高！
 
-![](/blog/sugadaira-travel/PXL_20231015_043817621.jpg?w=720&h=540 "taken-by: あずきバー")
+![](/blog/20857269a55a6a48.jpg?w=720&h=540&th=IwgWFYKYiHd_h4h4d3doiJdweQmX "taken-by: あずきバー")
 
 一緒に写真も撮ってもらいました。今群馬県で一番危険な鬼になっています。
 
@@ -1774,20 +1774,20 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 ## 13:42 草津温泉へ向かう
 
-![](/blog/sugadaira-travel/9D75560B-3C81-4EC0-9790-AE7439E0BDBE_1_105_c.jpg?w=1024&h=768)
+![](/blog/c59e2e16c68f800a.jpg?w=1024&h=768&th=ZdgVJYJ4d3iPeHd3eGeIh4aAaQh4)
 
 次の目的地、**草津温泉**を目指します。極寒・強風でドロドロになった我々にはぴったりな目的地ですね！ちなみに、毛無峠の土が粘土っぽかったせいで**車内もドロドロ**になっていて本当に終わりです。**大洗車祭りをして返却することが確定しました。**
 
-![](/blog/sugadaira-travel/CC8B222B-AA61-4FF0-93FC-3EE784C28481_1_105_c.jpg?w=1024&h=768 "虹が見えた")
+![](/blog/603729d6e3a86afc.jpg?w=1024&h=768&th=I-gNLYRod3hviHdliVeHiIdQeQiW "虹が見えた")
 
 しばらく走ると**虹**が見えました。そういえばさっきは雨が降っていましたからね。
 良い景色と虹、ありがたい……。
 
-![](/blog/sugadaira-travel/9A6F9982-9358-4B70-B82F-56CBEA5418A5_1_105_c.jpg?w=1024&h=768 "火山性ガスの出ている地帯")
+![](/blog/3eac433a3d638309.jpg?w=1024&h=768&th=3OcNFYSYiId_eHd4iGiXdbdwgwlI "火山性ガスの出ている地帯")
 
 ここは火山なので、火山性ガスがモクモクと出ている場所があります。<b>「死ぬから停車するな！」</b>的な看板も立っていて良かったです。停車すると死ぬ火山ガスが出ているはずにも関わらず、このすぐ近くには**建設中のリフト**があって「？？？」になりました。
 
-![](/blog/sugadaira-travel/0155D581-D797-4F1E-A680-6158B08A908A_1_105_c.jpg?w=1024&h=768 "やがて温泉街な雰囲気になっていき……")
+![](/blog/0acb66bd77dda999.jpg?w=1024&h=768&th=3vcJHYJ7OXbPe4eHeCh2jGmQmge6 "やがて温泉街な雰囲気になっていき……")
 
 ```next-page
 草津温泉
@@ -1798,65 +1798,65 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 ## 15:00 (Day 2) 草津温泉 湯畑
 
-![](/blog/sugadaira-travel/D99F8AEA-B30E-424A-8FC0-E66694DC91C3_1_201_a.jpg?w=4032&h=3024)
+![](/blog/8dbeb7dbef9bbf06.jpg?w=4032&h=3024&th=WvgJDYJvp2b-ineDemaoWJ4IxUkG)
 
 **草津温泉 湯畑**に来ました。**うおー！温泉！** 私は初めて草津に来たので、インターネットで散々見た湯畑が目の前にあることに興奮を隠しきれません。この人さっきからインターネットの話ばっかりしてない？
 
-![](/blog/sugadaira-travel/27902FEF-42D7-437E-AB00-FE2E561CE140_1_105_c.jpg?w=1024&h=768 "ステンレスが錆びている")
+![](/blog/4e034b95a24a959a.jpg?w=1024&h=768&th=WwgSDYAJV4h9h4Z3iZh4iAh5eXDm "ステンレスが錆びている")
 
 草津温泉は**強い酸性**の温泉だそうで、**ステンレス**の蛇口も錆びていました。
 
-![](/blog/sugadaira-travel/1C9FE06D-D448-4EA2-84E2-00CD11C34EDA_1_201_a.jpg?w=4032&h=3024 "湯畑")
+![](/blog/15b613c6e009d168.jpg?w=4032&h=3024&th=ItgNJYRXd3hTh4eciPiIh4iQlHsK "湯畑")
 
-![](/blog/sugadaira-travel/A4A53550-D40C-4C73-A054-6A2AD0D07265_1_201_a.jpg?w=3653&h=2740)
+![](/blog/ffa8a8435e8c3d06.jpg?w=3653&h=2740&th=HvgFDYLJZXQNZ3olZyuJOGbPd_V9)
 
 ```conversation
 つまみ: これコロナウイルス不活化するらしいですよ
 淵野アタリ: ウオー！！**殺菌！殺菌！殺菌！**
 ```
 
-![](/blog/sugadaira-travel/PXL_20231015_060056173.jpg?w=4032&h=3024 "パパラッチに殺菌の様子を撮影されていました taken-by: あずきバー")
+![](/blog/3040083ba8260071.jpg?w=4032&h=3024&th=HwgKDYBopZpciIePd0Z4VCeAlghY "パパラッチに殺菌の様子を撮影されていました taken-by: あずきバー")
 
-![](/blog/sugadaira-travel/42C94C5A-04C6-4DEC-9D41-2C87F87D79B7_1_105_c.jpg?w=1024&h=768 "taken-by: 淵野アタリ か gotti")
+![](/blog/c11bffe991204ac9.jpg?w=1024&h=768&th=pecJFYR2mJdPeXeKhnd3d6dwQFcK "taken-by: 淵野アタリ か gotti")
 
 せっかくなので記念撮影しました。なんか観光客にジロジロ見られている気がしましたが、気にしないことにします。顔で差別するな！
 
-![](/blog/sugadaira-travel/554188A5-E36A-4B3C-8F89-DDF14FA65685_1_201_a.jpg?w=3126&h=2344 "座標のズレを指摘する面倒なオタク")
+![](/blog/6bfdd12683ff8f1c.jpg?w=3126&h=2344&th=GfgNBYD2enhmaYiZhYeHiFcwzARx "座標のズレを指摘する面倒なオタク")
 
-![](/blog/sugadaira-travel/PXL_20231015_060139173.jpg?w=4032&h=3024 "もくもく taken-by: あずきバー")
+![](/blog/41b971512db8802f.jpg?w=4032&h=3024&th=2vcNDYJrd3evd4d3iKeHioyw0Qgc "もくもく taken-by: あずきバー")
 
 ```horizontal-images
-![](/blog/sugadaira-travel/A22B7713-0A2D-4F01-99BD-8909BF9AF3A9_1_201_a.jpg?w=4032&h=3024)
-![](/blog/sugadaira-travel/5EB92C38-2EBA-4EBF-B3B6-E30B037AD4CC_1_201_a.jpg?w=4032&h=3024)
+![](/blog/ee941800fcd6ac1f.jpg?w=4032&h=3024&th=JAgKBYIqOHkzdoqQmGu3dwp2syEI)
+![](/blog/988d450ebd3ab340.jpg?w=4032&h=3024&th=nigKFYQtanVQrKeRa3ipiVFAIgIj)
 温泉まんじゅう
 ```
 
 せっかく温泉街に来たのでいろいろ食べます。食べ歩きは楽しいですからね。
 
-![](/blog/sugadaira-travel/0534A8CF-3EF3-47DD-B456-2720A1CC27CF_1_201_a.jpg?w=4032&h=3024 "温泉たまご")
+![](/blog/6160aa99918378d2.jpg?w=4032&h=3024&th=oxgKDYKHiHdCdodwhliZmkCTJwVZ "温泉たまご")
 
 温泉たまごもありました。温泉っぽい！
 
 カップに卵を割り入れ、付属のつゆをかけていただきます。
 こういうの食べたことないんですけど、**殻つき**で売ってるんですね。
 
-![](/blog/sugadaira-travel/D87B3E9D-2AD2-4C88-8003-F149A0A40DAF_1_105_c.jpg?w=1024&h=768 "良い張り紙")
+![](/blog/2dd03ba648f60857.jpg?w=1024&h=768&th=nxgKDYICiIhKcqWJa2h4eLRiQC0H "良い張り紙")
 
 食べ歩きっぽいやつは満足したので温泉に向かいます。
 
 ```horizontal-images
-![](/blog/sugadaira-travel/7D6802CF-44E2-4A5A-B70D-59026BB2A63E_1_201_a.jpg?w=3407&h=2555)
-![](/blog/sugadaira-travel/74192471-CDC7-4295-8534-32D8D2F4AE8F_1_105_c.jpg?w=1024&h=768)
+![](/blog/915fe93ea68ebfe7.jpg?w=3407&h=2555&th=WggKDYAJOHh8l5d5h3mmaTn-Z_dv)
+![](/blog/b8cca246f9ad8b4f.jpg?w=1024&h=768&th=3hgGFYIaw3ompeY16PZodU2g0xUL)
 *裏草津*
 ```
 
 進みます。
 
-![](/blog/sugadaira-travel/5DDC990D-6B26-4414-A28F-54809BFDEB41_1_105_c.jpg?w=1024&h=768 "顔湯")
+![](/blog/187621f2c0144332.jpg?w=1024&h=768&th=ohgKHYSJkkdilneQhll3mAeFhWBo "顔湯")
 
 **顔湯**がありました。顔湯ってなんだよ
 
-![](/blog/sugadaira-travel/F4F1A464-9418-4E39-BDDA-B1735449674D_1_201_a.jpg?w=4032&h=3024 "顔湯の中")
+![](/blog/866c631fa316e47f.jpg?w=4032&h=3024&th=JggSBYL4aGeJd4eMdIh3iHLdYIA5 "顔湯の中")
 
 どうやら中にお湯が流れていて、この湯気を浴びるものみたいです。無料の謎温泉面白いですね、足湯・手湯・顔湯以外にもあるんですかね。
 
@@ -1882,9 +1882,9 @@ https://onsen.community2.fmworld.net/articles/1878/
 **素人の乞食記事じゃないのかよ**
 
 ```horizontal-images
-![](/blog/sugadaira-travel/E8326F21-313F-4E86-BA6E-D2AEEF5CB14F_1_105_c.jpg?w=1024&h=768)
+![](/blog/cae8943ed10a3130.jpg?w=1024&h=768&th=G_gJJYQEqnWah2eLdViHh8mAow4p)
 
-![](/blog/sugadaira-travel/31DF62D5-525A-4F5A-BF68-80BC0A0EE52D_1_201_a.jpg?w=2628&h=1971)
+![](/blog/e4c3c48d5da7c949.jpg?w=2628&h=1971&th=2_cJJYRUh4l6h3aPdneZeWmUgCcH)
 ```
 
 せっかく草津に来たので、我々は淵野アタリおすすめの**有料の温泉**に入ることにします。
@@ -1893,13 +1893,13 @@ https://onsen.community2.fmworld.net/articles/1878/
 
 ## 15:35 大滝乃湯
 
-![](/blog/sugadaira-travel/PXL_20231015_063216105.jpg?w=4032&h=3024 "taken-by: あずきバー")
+![](/blog/175b20c41fab8d60.jpg?w=4032&h=3024&th=G_gNHYRzaIhkmId_iGd4ho_ExQdp "taken-by: あずきバー")
 
 **大滝乃湯**に来ました。
 
 朝食とシャインマスカットを食べて以来**何も食べていない**ので、先にご飯をいただこうと思います。
 
-![](/blog/sugadaira-travel/D3C9B504-A2EE-4018-A2D5-616B8D999F00_1_201_a.jpg?w=2098&h=1574)
+![](/blog/0c6b194968c91dae.jpg?w=2098&h=1574&th=YxgKDYIvKUi1aIlnmYh3dlAqZyC0)
 
 **ひもかわうどん**は単純に食べたことなくて気になりますが、†ファストフードバカメニュー同好会†としては**とんかつラーメン**も捨てがたいです。悩ましい……
 
@@ -1923,13 +1923,13 @@ gotti: つけひもかわうどんで
 つまみ: 逆張りオタク生きづらくない？
 ```
 
-![](/blog/sugadaira-travel/46B7B452-CB20-4423-9D9E-83A00625CC1D_1_201_a.jpg?w=3896&h=2922 "上州もち豚の \"つけ\" ひもかわうどん")
+![](/blog/1bfcc47cb2f0a130.jpg?w=3896&h=2922 "上州もち豚の \"つけ\" ひもかわうどん")
 
 来ました、**つけひもかわうどん**です。うどんうどんうどんうどん
 
 ひもかわうどんは**もちもち**していて、つけ汁は**具が全部美味しくて**最高でした。めちゃくちゃ美味しかったです。一見、見た目少なそうに見えるんですけど、うどんが**もちもちもちもちもち**という感じでかなりお腹にたまります。**大満足です。**
 
-![](/blog/sugadaira-travel/PXL_20231015_065538455.jpg?w=4032&h=3024 "上州地鶏スープのとんかつラーメン taken-by: りんりん")
+![](/blog/4541102ab8031d40.jpg?w=4032&h=3024&th=XDkOFYKYh4efdoeFdneHdZq2sAsq "上州地鶏スープのとんかつラーメン taken-by: りんりん")
 
 こちらは**とんかつラーメン**です。群馬の地鶏のスープと、書いてなかったけど多分良いとんかつの乗ったラーメン、普通に美味しそうに見えますけどどうなんでしょう。
 
@@ -1946,7 +1946,7 @@ gotti: つけひもかわうどんで
 
 温泉に入ります。当然、温泉にカメラを持ち込むことはできないので、代わりに淵野アタリさんの写真を貼っておきます。
 
-![](/blog/sugadaira-travel/EXenkBGVcAAqRqc.jpg?w=2048&h=1010 "温泉のイメージ図 (2020年5月8日 オンライン授業ガイダンスZoomより) taken-by: たなか")
+![](/blog/8c1089d2bb9c5ae9.jpg?w=2048&h=1010&th=mxgOE4JQOahUl3iXCqSnMHc "温泉のイメージ図 (2020年5月8日 オンライン授業ガイダンスZoomより) taken-by: たなか")
 
 <div style="text-align: center">
 🐤・・・♨️・・・🐤
@@ -1960,11 +1960,11 @@ https://onsen-kusatsu.com/ohtakinoyu/hot-spring/
 
 **合わせ湯**という決められた順番で浴槽を回っていくやつが面白かったです。徐々に温度が上がっていくので身体を慣らしながら巡っていくのですが、最後のお湯がありえん熱くて10秒も入れませんでした。どれだけ慣らしても無理だろ！と**アチアチ**騒いでいました。静かに入ってね。バカタレアチアチ風呂
 
-![](/blog/sugadaira-travel/3834DEFC-6937-480A-AE4C-1E61523CE09E_1_201_a.jpg?w=3653&h=2740)
+![](/blog/5226f47aca50e113.jpg?w=3653&h=2740&th=ISkKDYJ7aGnQlGmZioi2mI-Q-Qqo)
 
 風呂上がりはコーヒー牛乳と相場が決まっています。最高！**生きてる〜〜〜**
 
-![](/blog/sugadaira-travel/F4FCDFBA-9783-409B-88A4-58DD6F2BFA1B_1_105_c.jpg?w=1024&h=768)
+![](/blog/16898c518a2a8a83.jpg?w=1024&h=768&th=zPcFHYQHo4iPdXdimFiGacmQoQwZ)
 
 <p style="font-family: serif">
 夜の帳が下り、星空が煌々と輝いている。湯から上がり、温もりを帯びた身体を優しく包み込むのは、そよぐように吹く夜風だ。私は足を進める、ふたたび湯畑の方向に向かって。歩むたびに湯の芳香がほのかによみがえり、肌を擽る風が心地よい。静かなる夜の律動に身を任せるが如く、ゆったり歩みを進める私。そうして湯畑へと戻りつつあるこの時、穏やかな安堵感がふんわりと胸を満たしていく。
@@ -1978,38 +1978,38 @@ GPT-4 Turbo: 自作発言やめてください
 
 ## 17:45 草津温泉 湯畑 (夜)
 
-![](/blog/sugadaira-travel/C04C0A93-64C1-4201-A6D6-BA07038FE46D_1_201_a.jpg?w=3133&h=2350)
-![](/blog/sugadaira-travel/CF6A6B8D-55CF-492F-92F4-DFFCAF321643_1_105_c.jpg?w=1024&h=768)
+![](/blog/410bb5d1d53fd234.jpg?w=3133&h=2350&th=GhgSLYJoeIeAmXiEh3h3h7iApXsG)
+![](/blog/0ae54f0e193e45c2.jpg?w=1024&h=768&th=1gYOLYBWd3eHiIeAeHh3l4BA7AU9)
 
 **湯畑**に戻ってきました。
 昼間の湯畑とは一変して、立ち昇る湯気とライトアップで幻想的な雰囲気になっています。
 
-![](/blog/sugadaira-travel/PXL_20231015_083906424.jpg?w=4624&h=3472 "taken-by: gotti")
+![](/blog/e7b747a87970782d.jpg?w=4624&h=3472&th=FQgKFYKZdpovdoeFl2hpZrcWMHYG "taken-by: gotti")
 
 どこを撮っても絵になるのズルいですよね。
 
-![](/blog/sugadaira-travel/F9AFA3BA-43C1-4B20-B4A9-57DF93C0BDBC_1_201_a.jpg?w=4032&h=3024 "揚げまんじゅう")
+![](/blog/c0f1d91a2c8c3d59.jpg?w=4032&h=3024&th=nhgKHYQviYNzeoiKilmohRYwVQBT "揚げまんじゅう")
 
 と思っていると今度は別の意味でズルいものが現れて、お金を取られてしまいました。
 **揚げまんじゅう**です。
 まんじゅうを揚げたら**美味しいカロリー爆弾**になるに決まってますからね。やめてね。美味しかったです。
 
-![](/blog/sugadaira-travel/0D3151D2-DA94-4726-B1AF-3775A1A76597_1_201_a.jpg?w=3715&h=2786)
+![](/blog/d50a7f53cadcb0be.jpg?w=3715&h=2786&th=UAgGFYKXhrmQdEejmbdocvSERE9Z)
 
 まだ時間があるので**西の河原公園**に向かいます。
 
 
 ## 18:20 西の河原公園
 
-![](/blog/sugadaira-travel/D944B4FB-4353-497D-9FCA-B9C6E09C7335_1_105_c.jpg?w=1024&h=768)
+![](/blog/d0e55ffc23db51ea.jpg?w=1024&h=768&th=TwgGFYKIaGhDmmZQifSHiruR0C4I)
 
 湯畑から少し歩くと**西の河原公園**に着きます。
 
-![](/blog/sugadaira-travel/IMG_0718.gif?w=480&h=270 "温泉の川")
+![](/blog/f3d0c692bb8b1098.gif?w=480&h=270&th=UggODII5h3hQiIiJiIhGEIkCpA "温泉の川")
 
 公園には川が流れているのですが、**湯気がもくもくと**出ています。これも温泉なのか……！？
 
-![](/blog/sugadaira-travel/91D5CD0A-3CA2-42DD-9A86-BBBFA91E2CE7_1_105_c.jpg?w=1024&h=768)
+![](/blog/af4303246022087d.jpg?w=1024&h=768&th=jkgSHYyIiHhwd4iHeZd3h4hweAmn)
 
 **これもお湯！？**
 
@@ -2017,13 +2017,13 @@ GPT-4 Turbo: 自作発言やめてください
 
 流れる水がすべて温泉のお湯であるというの、蛇口ひねったらオレンジジュースが出てくるみたいなものを感じてワクワクします。ちょっと違うかもしれん
 
-![](/blog/sugadaira-travel/3F0C3137-D6E7-4ABA-8866-F77205122B49_1_105_c.jpg?w=1024&h=768)
+![](/blog/27a1dfd5436c7fc1.jpg?w=1024&h=768&th=yAcKDYIXiIh2iHeAi6doePeGl0YH)
 
 この公園も**どこ撮っても非日常**という感じで楽しいです。**異界すぎる**
 
-![](/blog/sugadaira-travel/72BF9FDF-E3CA-4E2A-9838-1C99581D68D6_1_105_c.jpg?w=1024&h=768)
+![](/blog/de70f88515ac4380.jpg?w=1024&h=768&th=SAgKDYJqeXZ0eIhgebhniVhyYDQI)
 
-![](/blog/sugadaira-travel/2ED28107-AACD-4EBF-9CE5-38D6C38F9E0C_1_105_c.jpg?w=1024&h=768 "公園に生えている足湯")
+![](/blog/0070acc45667646c.jpg?w=1024&h=768&th=UAgSFYJniHiAiIiIeXd2iGeAaQlb "公園に生えている足湯")
 
 ```twitter-archived
 id: 1713540256866427094
@@ -2031,12 +2031,12 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2023-10-15
 tweet: 草津温泉 <br> #ファスト合宿
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8e3yF2akAAAxKE.jpg?w=240&h=320
+image: https://media.trpfrog.net/blog/91c77f983cdebb99.jpg?w=240&h=320
 ```
 
 すごく良いところでした。**めちゃめちゃ良かったです**。
 
-![](/blog/sugadaira-travel/2D581BB6-1E9F-464D-96DC-7A8EC74B0142_1_201_a.jpg?w=2289&h=1288)
+![](/blog/48619827b4040f88.jpg?w=2289&h=1288&th=EfgJDIBeRkSMqXlgqouZaWBt9w)
 
 今日一度も運転していないので、帰りは運転しようかな♪と思ったら**駐車場脱出が下手すぎてりんりんくんにマジで嫌がられたので** gotti さんに運転を任せてそのまま帰ります。
 
@@ -2066,7 +2066,7 @@ gotti: 出ました、つまみさん交代しましょうか？
 
 ## 20:45 菅平セミナーハウス
 
-![](/blog/sugadaira-travel/D7F35572-5C4F-41B8-B7C5-76526147637D_1_105_c.jpg?w=1024&h=768 "豚ラーメン")
+![](/blog/b8f0444e88e4c8ae.jpg?w=1024&h=768&th=YggGDYD6lJWacmqJeFaWdwuD0RAI "豚ラーメン")
 
 菅平に帰ってきました。これは菅平のセブンイレブンで買った豚ラーメンです。
 セブンイレブンで温めたので、帰りの車内がにんにくになりました。
@@ -2088,11 +2088,11 @@ gotti: 出ました、つまみさん交代しましょうか？
 
 とはいえ、温めに7分くらいかかるので、**電子レンジが一台しかないセミナーハウス**で取り合いにならず良かった、という考えもあります。たぶん最適解でした。**そういうことにしておきます。**
 
-![](/blog/sugadaira-travel/2B35808C-195C-48E9-9912-B1BC3C0EE3AD_1_105_c.jpg?w=1024&h=768 "豚ラーメン乾杯 (with 淵野アタリ + あずきバー)")
+![](/blog/2f631ba7c1cdea15.jpg?w=1024&h=768&th=HCkGFYKZlojUhJehlweYkleVoDUI "豚ラーメン乾杯 (with 淵野アタリ + あずきバー)")
 
 それではいただきます。ちなみに3つも買ったので、**菅平のセブンイレブンの豚ラーメン在庫を全部枯らしてしまいました**。ガハハ
 
-![](/blog/sugadaira-travel/909209D3-9265-4ADC-A98D-36DDE7FA8EBC_1_201_a.jpg?w=3278&h=2458)
+![](/blog/f5bf0457777c42b4.jpg?w=3278&h=2458&th=3BkGDYQ2eUf3V4S6ujc4aBTgQQlX)
 
 夕飯の後は、**りんごジュース飲み比べ会**をしました。
 朝に訪れた道の駅で売っていた、**それぞれ使っているりんごの違うりんごジュース6本セット**をあずきバーさんが買ってくれたので、みんなで飲み比べします。種類ごとに特徴が違うのがはっきり分かって面白かったです。
@@ -2107,7 +2107,7 @@ gotti: 出ました、つまみさん交代しましょうか？
 
 そうかも
 
-![](/blog/sugadaira-travel/1BBF8356-BB8A-427A-82CF-3E6A24C97C4D_1_105_c.jpg?w=1024&h=768 "菅平の夜空 (iPhone 14 Pro ナイトモード30秒)")
+![](/blog/d96bf21838a9e558.jpg?w=1024&h=768&th=A_gFBYAHmHh5h4eDend4hwZ7cn_Y "菅平の夜空 (iPhone 14 Pro ナイトモード30秒)")
 
 「そういえば東京とは違って明かりが少ないはずだから星がよく見えるのでは？」と外に出てみると、**たくさんの星が見えました**。
 
@@ -2126,7 +2126,7 @@ tweet: アンドロメダ映ってる？
 
 天文部、ありがとう……
 
-![](/blog/sugadaira-travel/PXL_20231015_132938706.jpg?w=3024&h=2220 "ファストフードバカメニュー同好会 熱烈歓迎男 taken-by: あずきバー")
+![](/blog/ff3957f6a70f6c2a.jpg?w=3024&h=2220&th=WQgGDYKfJL29uGqIdheGdvSZW4_H "ファストフードバカメニュー同好会 熱烈歓迎男 taken-by: あずきバー")
 
 満足したので今日はもう寝たいと思います。
 
@@ -2163,11 +2163,11 @@ tweet: ファストフードバカメニュー同好会㊙内部告発<br/>消�
 
 おはようございます。3日目の朝を始めましょう。
 
-![](/blog/sugadaira-travel/6F08C4D7-DF60-4859-AE53-996E2FEC57D2_1_201_a.jpg?w=3633&h=2725 "朝食")
+![](/blog/bec4aed21445ecd4.jpg?w=3633&h=2725&th=4wgKDYDLp5hfeGeEerdkplrAIgh9 "朝食")
 
 今日の朝食はこれでした。味噌汁も具が変わっていました。
 
-![](/blog/sugadaira-travel/PXL_20231015_235528870.jpg?w=4032&h=3024)
+![](/blog/abfea1ba99eb61fb.jpg?w=4032&h=3024&th=3sYJNYh0h3dvh3hmeFh4WIdwdgd3)
 
 セミナーハウスとはお別れします。
 3日間ありがとうございました。
@@ -2175,45 +2175,45 @@ tweet: ファストフードバカメニュー同好会㊙内部告発<br/>消�
 それでは次の目的地、**上田城跡公園**を目指します。
 今日は私が運転してりんりんくんをビビらせています。
 
-![](/blog/sugadaira-travel/IMG_07550DAED8BC-1.jpg?w=1668&h=1784 "車での道のり")
+![](/blog/2e139db2aa2c5ab9.jpg?w=1668&h=1784&th=b7kFFwI5qWdAinadiWd1uXiJWPw7OTAM "車での道のり")
 
 ## 10:00 上田城跡公園
 
-![](/blog/sugadaira-travel/4C7FAEBB-4BEF-49E9-97B6-291B10875ABF_1_105_c.jpg?w=1024&h=768)
+![](/blog/5caaaae404dbfff9.jpg?w=1024&h=768&th=XscNZYp7hnaGh3hfiHeHZoZgVQhG)
 
 **上田城跡公園**です。ちゃんと駐車までやりました。本当です。
 
-![](/blog/sugadaira-travel/84F0338C-E7D7-4C30-B051-27BAD2CBDBC0_1_105_c.jpg?w=1024&h=768)
+![](/blog/3aa4011744afb30f.jpg?w=1024&h=768&th=WvgFJYZQOncCe3l9mWpHhjzgxgVq)
 
 何があるのか分かりませんが、とりあえず中をお散歩します。
 
-![](/blog/sugadaira-travel/EB37D478-23E4-4C25-A8EC-C5DABF766E0A_1_105_c.jpg?w=1024&h=768 "階段")
+![](/blog/c571aa0255f51fbe.jpg?w=1024&h=768&th=3AgODYJneIdwh3eEeKiJephmgAcH "階段")
 
 ## 10:15 上田城櫓
 
-![](/blog/sugadaira-travel/C28616F2-8444-4F05-B1AF-A62CD610A049_1_105_c.jpg?w=1024&h=768)
+![](/blog/9e66952a039d389c.jpg?w=1024&h=768&th=necFHYTHeXJimyo3mfhJWmC7Coab)
 
 <ruby>櫓<rp>(</rp><rt>やぐら</rt><rp>)</rp></ruby>の見学ができるようです。行ってみましょう！
 
-![](/blog/sugadaira-travel/8DCE2CBC-E196-4FD4-AD8F-4A08293A7B46_1_201_a.jpg?w=3992&h=2994)
+![](/blog/532143afcb6ecd9e.jpg?w=3992&h=2994&th=HdcNPYaKiIefd3eYiFiJiYmAmgip)
 
 櫓に上ると周辺一帯が見渡せました。空気が透き通っている
 
-![](/blog/sugadaira-travel/710C9ADB-161C-45D2-AF50-951D49BB5B89_1_105_c.jpg?w=1024&h=768)
+![](/blog/16f575404499871e.jpg?w=1024&h=768&th=nAgGDYKUblZ_iYqMiIlWib9Z9Fs1)
 
 櫓なので、狙撃用の穴があったりします。
 
-![縦に長い長方形の隙間である、矢狭間の写真](/blog/sugadaira-travel/C1092919-3AF1-4DE6-8484-F1EC9D1287A7_1_201_a.jpg?w=4032&h=3024)
+![縦に長い長方形の隙間である、矢狭間の写真](/blog/e41bb9b5d477cd46.jpg?w=4032&h=3024&th=F_gJDYJkmpiPh4iBaYdmhxVgnwDW)
 
 "矢狭間" の中を覗くと……
 
-![矢狭間を覗いた写真、公園の入り口が見える](/blog/sugadaira-travel/7104F5BD-811A-4865-BF73-EBFF93F3F3C2_1_201_a.jpg?w=3752&h=2814)
+![矢狭間を覗いた写真、公園の入り口が見える](/blog/2aaa338bca4aef3b.jpg?w=3752&h=2814&th=WTkOHYYCt4l7eHeIh4d4ePB1Q293)
 
 ちょうど公園に入ってくる人を狙い撃つことができます。
 
-![](/blog/sugadaira-travel/46546C30-F86F-49A6-B824-EBC28CC3A284_1_105_c.jpg?w=1024&h=768 "SASUKE 1st Stage")
+![](/blog/02c450c56829c5be.jpg?w=1024&h=768&th=3vcFFYJ5eZhGdYcHlyd5hl__-fWd "SASUKE 1st Stage")
 
-![](/blog/sugadaira-travel/DB8027DB-CC7F-4B1D-A05C-627ACA87CD37_1_105_c.jpg?w=1024&h=768 "石落とし場")
+![](/blog/d996b810fd09543e.jpg?w=1024&h=768&th=YNYJHYKqc2qvSomKZ1mJe3VVQCQC "石落とし場")
 
 石を落とす場所もありました。矢と違って効果範囲が狭すぎて微妙そうですが、効果あるんでしょうか……(別にこの下に入口があるわけでもなさそう)
 
@@ -2227,14 +2227,14 @@ https://www.chunichi.co.jp/article/479752
 
 調べてみるとどうやら**鉄砲用**のようです。下の方も死角にならずに済むという、なるほどなあ
 
-![](/blog/sugadaira-travel/PXL_20231016_012641792.jpg?w=3024&h=2987 "外の人を狙撃している gotti さん taken-by: りんりん")
+![](/blog/5c04ceb58e33cf66.jpg?w=3024&h=2987&th=VBgKD4KAxmk9h3mRioiXloiVdfqGv1kL "外の人を狙撃している gotti さん taken-by: りんりん")
 
 こちらは**火縄銃**で外の人を撃ちまくっている gotti さんです。
 ご丁寧に羽織る衣装も用意されていました。
 
 さて、櫓を降りて周辺をお散歩します。
 
-![](/blog/sugadaira-travel/778A025C-1FF4-43A0-9E58-65D9AE3DC337_1_105_c.jpg?w=1024&h=768)
+![](/blog/98ab56b8f3b682ec.jpg?w=1024&h=768&th=W_gNFYJ5h5ZfZXeZiLh3hzhukHYG)
 
 不思議な手水がありました。
 
@@ -2247,7 +2247,7 @@ https://www.chunichi.co.jp/article/479752
 > **果物・植物**<br>
 > 風船唐綿
 
-![](/blog/sugadaira-travel/6D692374-11A9-42FF-9B90-7D028D85131D_1_105_c.jpg?w=1024&h=768)
+![](/blog/c0bd12ea1b7a4d75.jpg?w=1024&h=768&th=G-cNTYqEiFepiIiPhkeneHaAYwcn)
 
 あの正面の窓から観光客が銃を乱射してくるので気をつけましょう。
 オタクは**わざわざこの前で待ち構えて撃たれリアクションを取ろうとしていました**。
@@ -2256,19 +2256,19 @@ https://www.chunichi.co.jp/article/479752
 オタク: いま銃持ってる人なかなか撃ってくれねえな……  ←やかましい
 ```
 
-![](/blog/sugadaira-travel/6DF7B67C-744D-4C8E-8419-88D607539B2E_1_201_a.jpg?w=2968&h=2226)
+![](/blog/7e3d3d52bc301e45.jpg?w=2968&h=2226&th=n5UJbYxYhnePiodzmDh4i4eAeQmn)
 
 もうちょっとお散歩してからちょっと上田駅に寄ります。
 
-![](/blog/sugadaira-travel/IMG_FBD2213977EA-1.jpg?w=1525&h=1235)
+![](/blog/9fd28a7b3e2da776.jpg?w=1525&h=1235&th=eAgCDoLjjXYx-ncjl1t2pqmWRK8CVgc)
 
 ## 10:55 上田駅
 
-![](/blog/sugadaira-travel/8EFED632-CBAE-44E2-B5D0-1783621B8445_1_201_a.jpg?w=4032&h=3024)
+![](/blog/f1a1775242834602.jpg?w=4032&h=3024&th=HQgOJYR5Z5d_d4l5iGeHdquAtQs3)
 
 上田駅に来ました。ここで一旦あずきバーさんとはお別れです。研究室のゼミがあるらしいです。
 
-![](/blog/sugadaira-travel/PXL_20231016_020026228.jpg?w=4032&h=3024 "taken-by: あずきバー")
+![](/blog/fd6baaa282a97dcc.jpg?w=4032&h=3024&th=GPgFDYSpmWZmaIZgiCipkpWQVG_p "taken-by: あずきバー")
 
 ```twitter-archived
 id: 1713740820216750211
@@ -2280,15 +2280,15 @@ tweet: <b>新幹線乗った</b>
 
 ## 11:05 再び上田城へ
 
-![](/blog/sugadaira-travel/A5657923-C4E5-4391-946C-5167418B854E_1_105_c.jpg?w=1024&h=768)
+![](/blog/0f924245ac85cd95.jpg?w=1024&h=768&th=2tYJLYaG2a94mniAZqZ2iL6w-Qys)
 
 ということで、我々はまた上田城に戻ります。
 
-![](/blog/sugadaira-travel/IMG_24D42A7110ED-1.jpg?w=1319&h=1175)
+![](/blog/6954b9bb8acfa6ba.jpg?w=1319&h=1175&th=eAgCDoKUtmkgx2kUhpZluki3lc8BRRY)
 
 そのまま車で戻れば良かったものを、なぜか**高くて城から遠い駅前駐車場に停めてしまった**ので (富豪徒歩部)、上田城まで少し歩きます。
 
-![](/blog/sugadaira-travel/358126B5-1B75-44C0-B852-2FC4288119A5_1_105_c.jpg?w=1024&h=768)
+![](/blog/862ee4633629677f.jpg?w=1024&h=768&th=IPgJFYJzsbYAZZiJq5d5Rg6F6UCJ)
 
 ````ignore-read-count
 ```conversation
@@ -2300,7 +2300,7 @@ tweet: <b>新幹線乗った</b>
 ```
 ````
 
-![](/blog/sugadaira-travel/79BAB91B-DDE7-4E8F-A684-7611A36CC1BE_1_201_a.jpg?w=2632&h=1974 "教会")
+![](/blog/22c362a5b45ee9ea.jpg?w=2632&h=1974&th=osYJVYx6eKdseHhpeAh3qYdwdwh4 "教会")
 
 ```conversation
 つまみ: <span style="opacity: 0.3">(「リンガーハットがあります！」って言ったらウケるかな……)</span>
@@ -2313,7 +2313,7 @@ tweet: <b>新幹線乗った</b>
 
 アタリさんと暴れていたら呆れた他の3人に置いてかれてしまいました。トホホ〜
 
-![](/blog/sugadaira-travel/ADC271F3-AADF-4F9B-8629-B0AA7DFB8B4D_1_105_c.jpg?w=1024&h=768)
+![](/blog/8f05677c903d8f03.jpg?w=1024&h=768&th=HxgKHYZlcndvmGiNtpiKll-Y84V5)
 
 謎の無人販売店がありました。
 
@@ -2322,45 +2322,45 @@ tweet: <b>新幹線乗った</b>
 つまみ: 分かりました
 ```
 
-![](/blog/sugadaira-travel/E47C10C9-C0FD-492A-AFE9-9EDC8877B757_1_201_a.jpg?w=3409&h=2557)
+![](/blog/aa0c08a9d509b105.jpg?w=3409&h=2557&th=4xgKFYJPTGh5eXd0eUmXhsovnf3E)
 
 賞味期限の近いものや**賞味期限の切れている**お土産類が100円200円くらいで売られていました。
 賞味期限が切れてるものが売られてることってあるんだ
 
-![](/blog/sugadaira-travel/6B8F1DD2-3CF9-45FE-A241-0032CDA25F8C_1_105_c.jpg?w=1024&h=768)
+![](/blog/b30da5e95ef26a61.jpg?w=1024&h=768&th=XhgGDYIK6I6GjXe1g3egxx9xliB3)
 
 お得なので1つ買いました。**野沢菜門前みそ**です。
 色がヤバかった (もともと？) 記憶がありましたが、あとで美味しく食べました。
 
 ## 11:30 上田市観光会館
 
-![](/blog/sugadaira-travel/F3B3B1A6-71A7-4082-8AB8-01FECE44A8F9_1_105_c.jpg?w=1024&h=768)
+![](/blog/e02692eebda92ab8.jpg?w=1024&h=768&th=GugNHYSAd3h0iGeZdniHeE_xwwY8)
 
 **上田市観光会館**に来ました。
 
 僕らを置いていったオタクがこの建物に吸い込まれていくのを見たので追いかけます。
 
-![](/blog/sugadaira-travel/021A242C-419F-46DF-8F44-4B3FD1157E80_1_105_c.jpg?w=1024&h=768 "Sugadaira Premium Ice Cream<br>Enjoy natural!")
+![](/blog/90bdecc78ab0b20d.jpg?w=1024&h=768&th=HikKDYIshYh4hWiAemmleKDnBm_I "Sugadaira Premium Ice Cream<br>Enjoy natural!")
 
 観光会館では**レタスアイス**が売られていました。**レタスアイスって何**
 
 オタクに<b>「レタスアイス買いませんか？めちゃくちゃ気になる！気になりますよね？」</b>と言ったら<b>誰が買うんだよ……</b>みたいな目で見られてしまいました。僕が悪いんですか？少なくともあずきバーは<b>買うぞ！</b>と言うと思います。(死人に口なし)
 
-![](/blog/sugadaira-travel/0751FC32-A90D-4F60-99B2-144700CA6B59_1_105_c.jpg?w=1024&h=768)
+![](/blog/9a1e37a2bcde8313.jpg?w=1024&h=768&th=3igGHYRvyZeJqXiQi3Z5eGBmB1mm)
 
 ということで買いました。
 
-![](/blog/sugadaira-travel/E1D06E7E-BFDD-4AFB-8B7A-CE151356EBF2_1_201_a.jpg?w=2674&h=2006 "taken-by: 私のiPhoneを勝手に使っているgotti")
+![](/blog/c84bc9fb9e4cbb2b.jpg?w=2674&h=2006&th=4CgGHYYW7pu9lmxnp_lUu1iAdgVY "taken-by: 私のiPhoneを勝手に使っているgotti")
 
 流石に「レタスアイス」とかいう**謎のアイスを一人前食える自信はない**ので、店員さんに土下座してスプーンを3つもらって3人で食べることにしました。
 
-<img src="/blog/sugadaira-travel/811BCCEF-DB7B-405E-A94F-CF6AB9D8EF6B_1_105_c.jpg?w=1024&h=768" data-spoiler title="きれいではない">
+<img src="/blog/e6a165b60773f356.jpg?w=1024&h=768" data-spoiler title="きれいではない">
 
 **めちゃくちゃ薄い抹茶**……よりもうちょっと青い感じの味に、**シャキシャキの粒を混ぜた**みたいな食感でした。**微妙すぎる**、結構野菜だった
 
 まずくはなかったです。嘘かも
 
-![](/blog/sugadaira-travel/PXL_20231016_024745538.jpg?w=4032&h=3024 "taken-by: ポ")
+![](/blog/98fe2ca0aa686874.jpg?w=4032&h=3024&th=mwgGFYJwQ6XMiza-x4ZLOAxK_AGo "taken-by: ポ")
 
 観光会館の 2F に来ました。上田市はサマーウォーズの聖地だそうです。
 
@@ -2368,21 +2368,21 @@ tweet: <b>新幹線乗った</b>
 
 ## 11:50 上田城跡公園 資料館
 
-![](/blog/sugadaira-travel/20296D7C-9CC5-4124-A87D-A1BFC251972C_1_201_a.jpg?w=3673&h=2755 "刀")
+![](/blog/0d0fbba70a0cc05b.jpg?w=3673&h=2755&th=WggOFYKKdGhsd4dwmbiIWaJfBux0 "刀")
 
 外観を撮り損ねました、**上田城跡公園 資料館**に来ました。駐車場から1kmちょいしかないはずなのに、なぜか45分もかかってしまいました、**なぜでしょう……**
 
-![](/blog/sugadaira-travel/1FD93971-9EB3-4D77-9C72-06BB60D22CF2_1_105_c.jpg?w=1182&h=666 "小判")
+![](/blog/ff7346998dec7842.jpg?w=1182&h=666&th=YykKFIKWWYlguYlmqWd3T2P3JA "小判")
 
 **写真撮影OKのものとNGのものが混ざって**撮影難易度が高くなっている展示があってウケました。
 
-![](/blog/sugadaira-travel/58967DF5-0205-450C-9BA5-70A073C8F2B8_1_105_c.jpg?w=1024&h=768 "飛び石")
+![](/blog/5120cb538f3d392a.jpg?w=1024&h=768&th=m_gJHYJJiXePhoc6hniKd0pv95VY "飛び石")
 
-![](/blog/sugadaira-travel/4B4A56D1-61E2-4D31-9353-4DF9841A5479_1_105_c.jpg?w=1024&h=768 "池の水が抜かれるやつ")
+![](/blog/14e3a7f1b19d7ecc.jpg?w=1024&h=768&th=YBgODYR3l5mfd5Z3iIeIic6v9b1K "池の水が抜かれるやつ")
 
-![](/blog/sugadaira-travel/061C9758-7972-44EB-A5F6-9B4ADC4CE9CF_1_105_c.jpg?w=1024&h=768 "ラボ キタ")
+![](/blog/71fdae987b72ebee.jpg?w=1024&h=768&th=WzkOHYILtoiKd4eEinZ4l6CHBXlZ "ラボ キタ")
 
-![](/blog/sugadaira-travel/PXL_20231016_033714366.jpg?w=4624&h=3472 "taken-by: gotti")
+![](/blog/fb5eeda855f70df9.jpg?w=4624&h=3472&th=oigKDYaIenl_Z2hYVud1d2BIAJk2 "taken-by: gotti")
 
 資料館を出ます。**40分**くらい見ていました。
 これあずきバーさんいるときに見てたら絶対間に合いませんでしたね、**各施設のボリュームがいちいちデカい**
@@ -2395,34 +2395,34 @@ name: あずきバー
 userid: azukibar_D
 date: 2023-10-16
 tweet: @TrpFrog
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8h7tpGaEAAwt3Q.jpg?w=675&h=900
+image: https://media.trpfrog.net/blog/00e7f4d58682254c.jpg?w=675&h=900
 ```
 
 分かりました。
 
 駐車場に帰ります。
 
-![](/blog/sugadaira-travel/return-to-parking.jpg?w=1151&h=1057)
+![](/blog/4f62fc06b29729e9.jpg?w=1151&h=1057&th=eAgCBoKVxngI9YdUNlqEeHN398sBFgg)
 
-![](/blog/sugadaira-travel/5E51F522-6F33-4DFA-9F3F-BA10463013F5_1_201_a.jpg?w=2960&h=2220)
+![](/blog/c899794fce61c8a4.jpg?w=2960&h=2220&th=X_gNDYJVeHiAeIiHd3hoeYy_NASG)
 
 奥に**白いワンちゃんの集団**がいました。
 
-![](/blog/sugadaira-travel/6D538FC7-3526-4C7F-A746-A2C5B7C58503_1_105_c.jpg?w=1024&h=768)
+![](/blog/e8251d08ac92eac9.jpg?w=1024&h=768&th=nggKDYJShoeQeGaJiHeIlq-J-irz)
 
 あれ……？
 
-![](/blog/sugadaira-travel/06E0DAFC-56B5-46EC-B00E-27B9789B8433_1_105_c.jpg?w=1024&h=768)
+![](/blog/cb281232d3127e4f.jpg?w=1024&h=768&th=nAgGDYBfmUeFNZYSm6RWeK_D1glL)
 
 **犬じゃなかった……**
 
 ```horizontal-images
-![](/blog/sugadaira-travel/2E6E97C2-8577-4CB5-A764-5DFBF03BC728_1_201_a.jpg?w=2656&h=1992)
-![](/blog/sugadaira-travel/AA11F0E6-F9BB-4125-813B-BECA0EE5CF77_1_105_c.jpg?w=1024&h=768)
+![](/blog/2282b13de41022d6.jpg?w=2656&h=1992&th=HOgFFYQ29ld8ZIpxnSLabMh0f_g4)
+![](/blog/72722d57fd1ebd7a.jpg?w=1024&h=768&th=G_gFBYLoNJdejJOnoMwmjkBOCMh5)
 遊歩道になっているお堀
 ```
 
-![](/blog/sugadaira-travel/65903E38-4092-489F-B5B5-47A7F689E477_1_201_a.jpg?w=4032&h=3024)
+![](/blog/77d95fd18ecd3e97.jpg?w=4032&h=3024&th=WecJHYQCfpZ-d4idZliYe8iQlw2Z)
 
 進みます。
 
@@ -2431,24 +2431,24 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8h7tpGaEAAwt3Q.
 I9rJmnJq3BI
 ```
 
-![](/blog/sugadaira-travel/A3D2FDAC-192D-46F3-9546-1BF47DCFB4D3_1_201_a.jpg?w=2231&h=1673 "線路を潜る道路")
+![](/blog/926d761c1ab68285.jpg?w=2231&h=1673&th=mecNJYSImXiJeIefh4h4eJZwZAhH "線路を潜る道路")
 
-![](/blog/sugadaira-travel/F05EE584-ADE8-4481-BD9B-34C39F64941B_1_105_c.jpg?w=1024&h=768)
+![](/blog/a86e922950a73c61.jpg?w=1024&h=768&th=HNcFLYYpyHlwnoahZlhYfJiAhwl4)
 
 ```conversation
 淵野アタリ: 読み方を間違えている人「お城ロ⁉️」
 つまみ: 分かりました
 ```
 
-![](/blog/sugadaira-travel/IMG_C8287824093F-1.jpg?w=2222&h=878)
+![](/blog/f37521fe5d58b434.jpg?w=2222&h=878&th=d_gFC4IIZKfIeWh69imIUG4)
 
 駐車場に着いたので次の目的地、**道の駅 雷電くるみの里**まで車で向かいたいと思います。
 
-![](/blog/sugadaira-travel/PXL_20231016_043942493.jpg?w=4624&h=2601 "taken-by: gotti")
+![](/blog/4af22d95f686d104.jpg?w=4624&h=2601&th=H8cJNIgFdnd8ZlayiIWpYIMKNw "taken-by: gotti")
 
 今回も私が運転させていただきます。結構慣れてきました。
 
-![](/blog/sugadaira-travel/50km.png?w=3770&h=2052 "[ストリートビュー](https://www.google.co.jp/maps/@36.3604345,138.3354788,3a,75y,51.52h,92.46t/data=!3m6!1e1!3m4!1sHlOc8OXfESjLIOvlBrKpfg!2e0!7i16384!8i8192)より taken-by: Google")
+![](/blog/74902d32fa5a3376.png?w=3770&h=2052&th=H_gJLIR3iIdfh3d8eYmmcGMJRw "[ストリートビュー](https://www.google.co.jp/maps/@36.3604345,138.3354788,3a,75y,51.52h,92.46t/data=!3m6!1e1!3m4!1sHlOc8OXfESjLIOvlBrKpfg!2e0!7i16384!8i8192)より taken-by: Google")
 
 ところで途中、そこそこ細いはずなのに**50km/h制限**の道があって怖かったです。<br>
 東京だったら絶対30km/hだろこれ
@@ -2457,7 +2457,7 @@ I9rJmnJq3BI
 
 ## 13:45 道の駅 雷電くるみの里
 
-![](/blog/sugadaira-travel/11D91687-9472-4DBE-866A-D40762B4B051_1_105_c.jpg?w=1024&h=768)
+![](/blog/0839ea4e788d5346.jpg?w=1024&h=768&th=nucJHYRmeWWumIlpiAd4gneAdQd4)
 
 **道の駅 雷電くるみの里**に着きました。ここでお昼を食べたいと思います。
 
@@ -2467,12 +2467,12 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2023-10-16
 tweet: ソバの手打ち実演だ<br> #ファスト合宿
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8ibl5naIAA3Kza.jpg?w=240&h=320
+image: https://media.trpfrog.net/blog/e99400588c8caf26.jpg?w=240&h=320
 ```
 
 手打ちそば、普段は「そうなんだ」くらいのありがたみしかありませんが、**目の前で打たれると心も打たれますよね**。グフフｗ
 
-![](/blog/sugadaira-travel/594E696B-1D42-40D2-9AC8-79CCC58FDA99_1_105_c.jpg?w=1024&h=768 "くるみだれ手打ちそば")
+![](/blog/91d0bece75184d59.jpg?w=1024&h=768&th=WhgKDYIZNkRounWQa5p7Z2y6sPxd "くるみだれ手打ちそば")
 
 ということで手打ちそばを注文しました。そして *くるみの里* なので**くるみだれ**でいただきます。
 
@@ -2483,23 +2483,23 @@ image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8ibl5naIAA3Kza.
 
 **食レポ難しくないか？** 食レポやめます。
 
-![](/blog/sugadaira-travel/1BF4E539-1699-47AB-B7EC-1741476C8ED3_1_105_c.jpg?w=1024&h=768)
+![](/blog/43ede3111709c72d.jpg?w=1024&h=768&th=3_cFDYJEmKhihne_WfamnAK8VIBq)
 
 くるみソフトです。**うまい！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！**
 
 ---
 
-![](/blog/sugadaira-travel/IMG_3310B3DDE262-1.jpg?w=2228&h=1348)
+![](/blog/837f8de9aecd8c04.jpg?w=2228&h=1348&th=cMkBDIJbzIBAdZi4jIKE35VFkA)
 
 次の目的地を目指します。**遠い〜〜〜**
 
-![](/blog/sugadaira-travel/5FC8262C-320C-4F3D-A6DC-601117AE0576_1_105_c.jpg?w=1024&h=768)
+![](/blog/0e11556ff1898952.jpg?w=1024&h=768&th=3xgKJYRnd3eud3ePiLh3Z3ZwZQdo)
 
 時間が押していたので、制限速度の半分でしか運転できない私はクビになりました。
 
-![](/blog/sugadaira-travel/C3E01887-99F7-4E97-94BF-11E30AF5286C_1_105_c.jpg?w=1024&h=768 "崖")
+![](/blog/e1d58d8d00b803af.jpg?w=1024&h=768&th=nAgKLYZ7eIePh3dsh4d2ZXiAhAdY "崖")
 
-![](/blog/sugadaira-travel/6A096252-766A-49C3-897E-081FFEEA1698_1_201_a.jpg?w=4032&h=2268 "紅葉")
+![](/blog/56e84fac191b01ff.jpg?w=4032&h=2268&th=mAkKLIKYd4ifeHedZ5R1b5X0aA "紅葉")
 
 ```next-page
 お待ちかねイベント
@@ -2560,7 +2560,7 @@ gotti: うお ありがとうございます
 
 <div style="text-align: center; margin: 80px">・・・</div>
 
-![](/blog/sugadaira-travel/A5753F05-96DE-4E3A-B107-6986940C911D_1_102_o?w=2048&h=1536)
+![](/blog/fada6acd6d8cfdef.jpg?w=2048&h=1536&th=XdcJFYJhc4iQaolYl4h2h_hvy_61)
 
 ということで乗り場の方までやってきました。**追いつきました。**
 
@@ -2583,24 +2583,24 @@ gotti: うお ありがとうございます
 つまみ: ……ていうことですよね？
 ```
 
-![](/blog/sugadaira-travel/35C1A685-7F7A-41AF-973F-A525752A58AA_1_102_o?w=1454&h=1494 "……")
+![](/blog/b38a3ca7f58f9fc1.jpg?w=1454&h=1494&th=4OcFHwL012lxdIRrVIa2t3iKSOb0J1cP "……")
 
 まあ、みんな乗りたかったし、誰か1人が犠牲になるんですよね、仕方ねえ……<b style="font-size: 1.2em">それよりこれ予約したオタク予約する前にこうなるよって言ってくれませんか！？ねえ、おい〜〜〜〜</b>
 
-![](/blog/sugadaira-travel/69B0687A-0626-453E-A723-4FF52761E770_1_102_o?w=2048&h=1536)
+![](/blog/4b7716b7f8f395cd.jpg?w=2048&h=1536&th=HegJFYJLdYjNVIibZvh3iquP8yTe)
 
 失礼しました、取り乱してしまいました。<br>
 アガッタンは線路の上を走るレールバイクです。こんな感じで走っていきます。線路が見えて面白いです！
 
-![](/blog/sugadaira-travel/35B584BD-76D3-4E45-8C9B-3B2A9470F001_1_201_a.jpg?w=4032&h=3024)
+![](/blog/0ebdd2da3209ea2e.jpg?w=4032&h=3024&th=G_gFDYCPaFVjaIp3mlWYeFavkEBV)
 
 楽しそうです！
 
-![](/blog/sugadaira-travel/662C2930-EAA1-4156-A772-B7088742C9DC_1_105_c.jpg?w=1024&h=768)
+![](/blog/16772d0733432122.jpg?w=1024&h=768&th=zfcFFYIn15Oki5ekj7hYiAaCVQZ4)
 
 トンネルの中も走ります！すごいぜ！
 
-![](/blog/sugadaira-travel/537EE30E-FB7A-488F-9A8C-9F64ECB4CA9A_1_105_c.jpg?w=1024&h=768 "イルミネーション")
+![](/blog/dbbf9d38ec0554f2.jpg?w=1024&h=768&th=EAgKHYI5eGhwiYh1eYdneJeQiwbJ "イルミネーション")
 
 ```conversation
 淵野アタリ: ウワ〜ッ！クリスマスだ！
@@ -2613,15 +2613,15 @@ CjXvoCUHTPg
 
 動画もあります！高評価とチャンネル登録もよろしくお願いします！
 
-![](/blog/sugadaira-travel/BB06BF68-1E3C-498C-A967-6D9F47694ACF_1_105_c.jpg?w=1024&h=768)
+![](/blog/97d6c94ab6fc0f21.jpg?w=1024&h=768&th=HNcJLYRShnhKdoiPZleLh6uSoAka)
 
 以上、レールバイクでした！
 
-![](/blog/sugadaira-travel/D009E771-7EB6-48DE-86EA-478ACA15B12F_1_105_c.jpg?w=1024&h=768 "崖")
+![](/blog/b3412928e108bbb7.jpg?w=1024&h=768&th=m7YJPYZreHafh3dseCd2doRjMBgF "崖")
 
 ## 16:10 八ツ場ダム
 
-![](/blog/sugadaira-travel/5E361051-8C19-463C-9BC0-99207A0D094C_1_201_a.jpg?w=4032&h=3024)
+![](/blog/152e9d6e85a52791.jpg?w=4032&h=3024&th=o8YJDYKpdYafl4apeMhnaQUCQgRD)
 
  <strong style="font-size: 1.8em">おい！！！！！！悔しすぎるだろ！！！！！！俺も漕ぎたかったんだけど！！！！！！！！！！！！！</strong>
 
@@ -2639,7 +2639,7 @@ gotti: **今日もう復路ないですよ**
 わし: <strong style="font-size: 1.8em"><span style="color: red">キーーーーーーーーーーーーーーーー！！！！！</span>許せね〜〜〜〜〜〜〜〜〜〜！！！！！おい！！！！！！！許せねえよ、サルもそう思うよな！！！！！！！！</strong>
 ```
 
-![近くにいた猿の画像](/blog/sugadaira-travel/37EA2B0F-7D31-469A-A3D1-EF17C230C25A_1_102_o?w=2048&h=1536)
+![近くにいた猿の画像](/blog/e6bd0fb3cda2b34b.jpg?w=2048&h=1536&th=WtkFDYJ3H3rcp5hmjDhVn4i_UQam)
 
 ```conversation
 近くにいたサル: やめてね
@@ -2653,45 +2653,45 @@ gotti: **今日もう復路ないですよ**
 悔しすぎるのでアタリさんと2人で好き勝手寄り道しながら徒歩会をします。
 <span class="rainbow">徒歩会開始！</span>
 
-![](/blog/sugadaira-travel/AAED2C50-1B15-49DC-89AC-96449F3A8EAE_1_105_c.jpg?w=1024&h=768 "八ツ場もみじ橋<br>奥の方が降り口、手前側にはサルがたくさんいる")
+![](/blog/eea9db8d088aa251.jpg?w=1024&h=768&th=3icOFYiXh4eLiHd_d-d3iUZ_ksMI "八ツ場もみじ橋<br>奥の方が降り口、手前側にはサルがたくさんいる")
 
 
 <!-- add-read-time-seconds 5 -->
-![](/blog/sugadaira-travel/backrun.gif?w=240&h=244 "怒りのあまり後ろ向きに走る TrpFrog taken-by: りんりん")
+![](/blog/09945fd939a2dab5.gif?w=240&h=244&th=IHkGDwSS1GuTqHiTl_WIxod37vZJfZ8G "怒りのあまり後ろ向きに走る TrpFrog taken-by: りんりん")
 
 <!-- window break -->
 
 
 ## 16:20 歩いて駐車場まで戻る
 
-![](/blog/sugadaira-travel/231A8772-069C-4B5E-8E08-567D9029C437_1_105_c.jpg?w=1024&h=768)
+![](/blog/6d47ec35e679c3e9.jpg?w=1024&h=768&th=m-gFHYIYeoiAdYl-Zog3dpJ_AxPK)
 
 本当に怒りました。こんなの全部**旅行の行程会議を全部ブッチしていた自分が悪いんです**。
 お前旅行降りろ
 
-![](/blog/sugadaira-travel/stairs.png?w=1762&h=982 "階段を降りる")
+![](/blog/f2fcfd66fb54e6cc.png?w=1762&h=982&th=H_gJFIIKVpd5a3hXh3e4X_fIOQ "階段を降りる")
 
 道路なんて無視して川の方におりてしまいます！
 
-![](/blog/sugadaira-travel/58DF812F-9015-4E44-AFAE-7D1FC5F63D4C_1_105_c.jpg?w=1024&h=768)
+![](/blog/ce37e7e9ea05aa73.jpg?w=1024&h=768&th=nOgFFYIFa4WFdJeblcVYX6lvWvhK)
 
 ```conversation
 淵野アタリ: 滝の音が聞こえませんか？
 つまみ: 本当ですね、どこからか聞こえる
 ```
 
-![](/blog/sugadaira-travel/FC51AA1A-C8B9-4E4D-B050-0BAF52C47D4E_1_105_c.jpg?w=1024&h=768)
+![](/blog/8949eb47aa93ccf8.jpg?w=1024&h=768&th=WPgFFYJ2dohreHifhneYZ4WfWvek)
 
 ```conversation
 つまみ: ありましたよ！あれじゃないですか？
 淵野アタリ: 本当だ！**しょぼすぎる**
 ```
 
-![](/blog/sugadaira-travel/C9394AE5-4BE5-483E-8929-35BC7FB9E1A7_1_105_c.jpg?w=1024&h=768 "崖")
+![](/blog/a55463367a0bd724.jpg?w=1024&h=768&th=G_gFDYLzaplnhKuGqIeXaJl_nL9m "崖")
 
 この大自然の一部っぽいものが、
 
-![](/blog/sugadaira-travel/0F713593-2588-488B-B240-5D0E591D0601_1_105_c.jpg?w=1024&h=768)
+![](/blog/3e716915ed370eea.jpg?w=1024&h=768&th=HfgFFYIyiZishYNvlrmGR_3Px49r)
 
 巨大人工物のすぐそばにあるの頭がバグりそうになります。
 
@@ -2707,15 +2707,15 @@ gotti: **今日もう復路ないですよ**
 
 風景動画にオチは求めないでください。
 
-![](/blog/sugadaira-travel/4FE11344-3055-4EB6-A408-44C8525F192C_1_105_c.jpg?w=1024&h=768)
+![](/blog/c3c978d376f5a338.jpg?w=1024&h=768&th=3AgKJYAZqmljhopPhclXiIZfhvmA)
 
 進みます。
 
-![](/blog/sugadaira-travel/A7659F05-CEEC-45C8-80CF-87EE19834607_1_105_c.jpg?w=1024&h=768)
+![](/blog/e1bac66ed6bc496f.jpg?w=1024&h=768&th=XfgJFYA8Q5mGRoZvZtdXeLNfBhu1)
 
 **歩道が急に車道になった……**
 
-![](/blog/sugadaira-travel/7427049F-0137-498B-808E-453B3E0EDE14_1_105_c.jpg?w=1024&h=768)
+![](/blog/5497393da1643651.jpg?w=1024&h=768&th=HegFFYIJaXptl4hblYdqaYaPOPa5)
 
 ```conversation
 淵野アタリ: 下の道行きませんか？
@@ -2724,7 +2724,7 @@ gotti: **今日もう復路ないですよ**
 つまみ: まあそうか……**行くぞ！**
 ```
 
-![](/blog/sugadaira-travel/4A48E3D4-F2CE-47A8-9DD6-75F0B06A6974_1_201_a.jpg?w=2559&h=1919)
+![](/blog/76d004be3c3cb320.jpg?w=2559&h=1919&th=HfgFDYJJ3WA4iIauV3eGePmrJvRK)
 
 ```conversation
 つまみ: **めちゃくちゃサルに占拠されてる**、やめましょう
@@ -2733,9 +2733,9 @@ gotti: **今日もう復路ないですよ**
 
 野生生物は怖いですからね。
 
-![](/blog/sugadaira-travel/D9E58FC4-7B23-4E9C-AAED-405465C38B11_1_105_c.jpg?w=1024&h=768)
+![](/blog/d978ca64dd5f015f.jpg?w=1024&h=768&th=XwgKDYBDqVovtXhrh5iHZpCKgQiS)
 
-![](/blog/sugadaira-travel/D410B532-A426-4593-B5B5-2CA8163B0026_1_105_c.jpg?w=1024&h=768)
+![](/blog/e193f5a220d8bf44.jpg?w=1024&h=768&th=2_gFFYT4iIaJmYaZhXiHeFd_uwpm)
 
 また下に続く階段がありました。
 
@@ -2744,7 +2744,7 @@ gotti: **今日もう復路ないですよ**
 つまみ: **行くぞ！**
 ```
 
-![](/blog/sugadaira-travel/55C6E583-DA4F-4BA5-A967-548DB90353D0_1_105_c.jpg?w=1024&h=768)
+![](/blog/89e8451ea383cb18.jpg?w=1024&h=768&th=XPgJDYJLaHiPiHd5eIeIh0ePZwaH)
 
 今度はサルがいなさそうだったので降りてみます。
 
@@ -2766,41 +2766,41 @@ gotti: 向こうのチームで<b>「二手に分かれませんか？」</b>っ
 二手に分かれると迷うことが[知られています](https://trpfrog.net/blog/squirrel-walking)。<br>
 ということで、ここから つまみ + 淵野アタリ + gotti 視点です。
 
-![](/blog/sugadaira-travel/808EC422-709B-4BFB-85FA-DF288E634827_1_105_c.jpg?w=1024&h=768)
+![](/blog/a0081df60fc6c502.jpg?w=1024&h=768&th=nAgGHYQHyHlNrIWtlmh3dIePeQSF)
 
 進みます。
 
-![](/blog/sugadaira-travel/C363B25F-3CD6-489F-A87E-AE989A49E58F_1_102_o.jpg?w=2048&h=1536)
+![](/blog/5a8705d630706e31.jpg?w=2048&h=1536&th=GQgKFYCId4d_eIdoiId4eKl_mPyJ)
 
 ところであとでさっきの動画をりんりんくんに見せたら「人をそういうふうに言うのやめた方が良いですよ」と冷めた目で見られました。　🥶
 
-![](/blog/sugadaira-travel/18422C85-3C8C-460F-A7A0-F1C9A1333BD2_1_102_o.jpg?w=2048&h=1536)
+![](/blog/5744fe27198fe87c.jpg?w=2048&h=1536&th=WugFDYI0moV8gXdrdvd4mNWPS_RY)
 
 うお〜〜〜〜自然！！！！！！
 
-![](/blog/sugadaira-travel/6B4F6F41-0EDE-4924-8505-F0D27DE44699_1_201_a.jpg?w=4032&h=3024)
+![](/blog/f98ca990d4f58e74.jpg?w=4032&h=3024&th=GxkGHYIXLaT6bKp2abiFiIx_Wgp3)
 
 山登り！！！！
 
-![](/blog/sugadaira-travel/01EC87F0-454B-4DD4-B15C-70322FF883FA_1_105_c.jpg?w=1024&h=768 "パーキング")
+![](/blog/4df080d31f820328.jpg?w=1024&h=768&th=mwgGFYLacIQoSGdda5iHmvA9ygfK "パーキング")
 
 **人工物**
 
 さっきまでいい感じに山道だったり渓谷だったりしてウキウキしていたのに、
 急にパーキングの看板が出てきて産業革命が始まってしまいました。
 
-![](/blog/sugadaira-travel/422ABB42-BC43-4A9C-824E-41EEF991FB4F_1_201_a.jpg?w=4032&h=3024)
+![](/blog/b8f2a5ceb8fed89b.jpg?w=4032&h=3024&th=2vgBHYJcXrl_0aXWdJZVio2fCxln)
 
 進みます。
 
-![](/blog/sugadaira-travel/B3B1DE60-2EF7-4FD2-B715-E8C8A08C04BB_1_201_a.jpg?w=4032&h=3024)
+![](/blog/df61ec6ca08fa36b.jpg?w=4032&h=3024&th=FwkKHYQIVpd7iHejiIeIeFM_uQU4)
 
 ```conversation
 つまみ: [gotti さん、そろそろ頂上着きますか？](/blog/takao-full-search/2)
 gotti: バカ
 ```
 
-![](/blog/sugadaira-travel/6596BCCF-AC63-43AA-925E-C667976A8404_1_201_a.jpg?w=4032&h=3024)
+![](/blog/33e91d0ef7719605.jpg?w=4032&h=3024&th=mAgGDYKwh1txiJe3e7ZmWMmvKQk2)
 
 ```conversation
 つまみ: クマ出ませんかね
@@ -2808,17 +2808,17 @@ gotti: バカ
 ```
 
 ```horizontal-images
-![](/blog/sugadaira-travel/34978340-33FC-4B29-A75F-36234E91A3CE_1_105_c.jpg?w=1024&h=768)
-![](/blog/sugadaira-travel/533699E4-7B53-4663-977C-F9C7C6FA467A_1_105_c.jpg?w=1024&h=768)
+![](/blog/b2b1e2e46b9b3f46.jpg?w=1024&h=768&th=lfgFFYJuaHafaGdmd2iIm6uPBhdX)
+![](/blog/99e105c0f6ed2e55.jpg?w=1024&h=768&th=VQgGDYJAaXh8hoh-d7hmd1Cf_LZ2)
 ```
 
 黙々と山を登っていきます。
 
-![](/blog/sugadaira-travel/A84A4891-78E0-47B2-944F-C54CA26D81EF_1_105_c.jpg?w=1024&h=768)
+![](/blog/3a685793f3ba13e8.jpg?w=1024&h=768&th=nvgNFYIWZ4l6dYZvd4dnd5tosAc5)
 
 道路に出ました。この画像の左側には……
 
-![](/blog/sugadaira-travel/782A3B50-BB12-4C8E-9B2E-3C657C09D43F_1_105_c.jpg?w=1024&h=768)
+![](/blog/b0abeae9f399ce25.jpg?w=1024&h=768&th=mvgFHYRQiHh4mHmrh7d1aXeveAhZ)
 
 別の道があります。道路に沿って歩けば駐車場に着くことは分かっているのですが、**よくわからん歩道を通ってみたい気持ちもあります。**
 
@@ -2831,9 +2831,9 @@ gotti: 😅
 
 ということで歩道の方に進んでみます。
 
-![](/blog/sugadaira-travel/782A3B50-BB12-4C8E-9B2E-3C657C09D43F_1_105_c.jpg?w=1024&h=768 "(再掲)")
+![](/blog/b0abeae9f399ce25.jpg?w=1024&h=768&th=mvgFHYRQiHh4mHmrh7d1aXeveAhZ "(再掲)")
 
-![](/blog/sugadaira-travel/EBCFC60E-D6A5-4F0C-8E4E-BE7FAF9FDEB5_1_105_c.jpg?w=1024&h=768)
+![](/blog/6b84f9c6563329ee.jpg?w=1024&h=768&th=XegNDYJpd3l8dnd_lseHe8_kmPNm)
 
 ```centering-with-size-bold
 2em
@@ -2848,7 +2848,7 @@ gotti: こっち行こうって決めたのはつまみさんですよね？
 つまみ: そんな……
 ```
 
-![](/blog/sugadaira-travel/F4860950-1A4D-42B7-BA07-EFAE048B55B8_1_105_c.jpg?w=1024&h=768)
+![](/blog/9192046f9dda89a4.jpg?w=1024&h=768&th=XAgKDYIKl1ephXmKimeGZOMCNwmK)
 
 どうやら下をくぐって道路の反対側に出るだけみたいです。**高さマイナスの歩道橋！？**
 
@@ -2857,19 +2857,19 @@ gotti: こっち行こうって決めたのはつまみさんですよね？
 gotti: 😅
 ```
 
-![](/blog/sugadaira-travel/5300C9B3-A195-4A83-B1B4-509787C215A7_1_105_c.jpg?w=1024&h=768)
+![](/blog/cbe206abb0e2562c.jpg?w=1024&h=768&th=mwgGFYKUJKz3V2PWW9WKd4B2hQOY)
 
 ```conversation
 つまみ: あれ、**これ道路に戻れなくないですか？**
 ```
 
-![](/blog/sugadaira-travel/DEBA5F48-8DE3-43BB-B74A-803F35BD5C7B_1_201_a.jpg?w=3207&h=2405)
+![](/blog/10aca644b16254f7.jpg?w=3207&h=2405&th=nPgJFYIJloh4c5m_d6dWZYB2RAqN)
 
 ```conversation
 つまみ: **おや？** ちょっと！
 ```
 
-![](/blog/sugadaira-travel/2A1941E4-EE7F-4BE0-9041-E693BB949B5E_1_105_c.jpg?w=1024&h=768)
+![](/blog/a87a9b3fa4f75358.jpg?w=1024&h=768&th=XQgKDYKPZ4fsemereZd4d4E_hkCW)
 
 
 ```conversation
@@ -2877,7 +2877,7 @@ gotti: 😅
 gotti: 黙ってね
 ```
 
-![](/blog/sugadaira-travel/FF807D5F-DEEF-4AF7-BFA7-43D32D52E19D_1_105_c.jpg?w=1024&h=768)
+![](/blog/0a0de6324078a0a6.jpg?w=1024&h=768&th=nfgJHYIKp5fudXqseNeJY9BhQwRT)
 
 ```conversation
 つまみ: いや〜<b>やっぱり僕の判断は正しかったんすね〜〜〜</b>爆笑爆笑爆笑
@@ -2885,7 +2885,7 @@ gotti: 黙ってね
 
 すみません。
 
-![](/blog/sugadaira-travel/CC25952A-B3E5-42AD-913E-7EE466E099B7_1_105_c.jpg?w=1024&h=768)
+![](/blog/6eca5ce4aecb0e87.jpg?w=1024&h=768&th=XvgJFYJ5aHfLh3ePiOhXdnc1UBBC)
 
 あ！**分かれ道**が現れました。
 
@@ -2902,7 +2902,7 @@ gotti: 行くぞ！
 
 <br>
 
-![](/blog/sugadaira-travel/IMG_0549.jpg?w=1925&h=1344 "今距離測って知ったけど奥行った方が短かったんだ")
+![](/blog/782125fa2515ae00.jpg?w=1925&h=1344&th=9dgFDYKhiVgdQpmQmbu2eV_TPsUA "今距離測って知ったけど奥行った方が短かったんだ")
 
 ```conversation
 つまみ: **実はこのあとしばらく合流できないんですよ**
@@ -2922,21 +2922,21 @@ gotti: 行くぞ！
 
 何か聞こえます。
 
-![](/blog/sugadaira-travel/C62110A8-A4EC-458D-8F2F-853A86E505A5_1_201_a.jpg?w=4032&h=3024)
+![](/blog/f36891653ed8b5da.jpg?w=4032&h=3024&th=X_gJDYB_doiWiIfOefd5dnQvASUx)
 
 ```centering
 ***ゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴ………***
 ```
 
 
-![](/blog/sugadaira-travel/58E3A923-97B2-45F5-AD85-6D717FF7B8E1_1_201_a.jpg?w=4032&h=3024)
+![](/blog/eee0f908776648b3.jpg?w=4032&h=3024&th=XQgGHYCueYZxh4m5qvmaeodvZ_LT)
 
 ```centering-with-size
 2em
 ***ゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴ………***
 ```
 
-![](/blog/sugadaira-travel/05D7E00A-CDE8-46CD-B57B-05B1431B65E8_1_201_a.jpg?w=4032&h=3024)
+![](/blog/ce2634d188d69295.jpg?w=4032&h=3024&th=X_gJFYBvh3hBh4iDecZ5nnd_WfbX)
 
 ```conversation
 gotti: <span style="font-size: 1.2em">**あっち橋全然ないじゃないですか！**</span>
@@ -2944,7 +2944,7 @@ gotti: <span style="font-size: 1.2em">**あっち橋全然ないじゃないで�
 gotti: バカ
 ```
 
-![](/blog/sugadaira-travel/52A43458-0002-4DF5-A979-141432DDB2FE_1_201_a.jpg?w=4032&h=3024)
+![](/blog/2814f0716b24aa73.jpg?w=4032&h=3024&th=3_cNFYI4d3eKh4dvmJd4laeEoAk2)
 
 **走ります。**
 
@@ -2954,7 +2954,7 @@ gotti: **オタクもう走るな**
 gotti: バカ
 ```
 
-![](/blog/sugadaira-travel/90C19D8B-DBDB-4E35-BB49-74639BB51869_1_201_a.jpg?w=4032&h=3024)
+![](/blog/fc9e14d3f0a5106f.jpg?w=4032&h=3024&th=oOcRJYRmZ3h_h4eKijmIeIhghgd2)
 
 ```conversation
 つまみ: ハーッ、ハーッ、走りすぎた
@@ -2962,18 +2962,18 @@ gotti: **そういえば車の鍵持ってるのぼくじゃないですか？**
 つまみ: **おや？**
 ```
 
-![](/blog/sugadaira-travel/D0CB4C7D-4D38-40F4-93EA-5F0D5614980B_1_201_a.jpg?w=4032&h=3024)
+![](/blog/7e1b9922ee86931b.jpg?w=4032&h=3024&th=H_gJFYJWhYerd2huiPeWiLkQYAc0)
 
 ```conversation
 gotti: **走って車に戻ってつまみさん置いていくぞ！**
 つまみ: キレそ〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜
 ```
 
-![](/blog/sugadaira-travel/D3F654D1-94CC-4339-B7DE-FCD27FB3DF41_1_105_c.jpg?w=1024&h=768 "( (c ：; ]ミ")
+![](/blog/d6acfdd84ca85835.jpg?w=1024&h=768&th=3ucNHYJUhZh_hoeIiYd5l3dwRgQ2 "( (c ：; ]ミ")
 
-![](/blog/sugadaira-travel/C69D430D-4C92-49BE-9D13-6C74B55AC0CB_1_105_c.jpg?w=1024&h=768 "歩道が消えた")
+![](/blog/2b285a188cf89e51.jpg?w=1024&h=768&th=H_gNFYJDeIdqh3d_d9dnl7-pcBUH "歩道が消えた")
 
-![](/blog/sugadaira-travel/98589C66-02DA-4EC3-813E-C42160AAC05D_1_201_a.jpg?w=4032&h=3024 "ストリートビューのモザイク (trpfrog_net)")
+![](/blog/a69ee84df8150ecd.jpg?w=4032&h=3024&th=HfgJDYCZd3igiYe0ibiLrIl_x_Il "ストリートビューのモザイク (trpfrog_net)")
 
 頑張って走り、無事駐車場まで戻ってこれました。
 
@@ -2981,35 +2981,35 @@ gotti: **走って車に戻ってつまみさん置いていくぞ！**
 
 ## 17:20 (Day 3) 道の駅 あがつま峡
 
-![](/blog/sugadaira-travel/F39EBAD2-24F1-4F3F-977F-85F5B5A5C222_1_105_c.jpg?w=1024&h=768)
+![](/blog/faf1511d0df9651c.jpg?w=1024&h=768&th=GggOFYKDeHh_h4icd3iKlaYwgglU)
 
 他の2人 + アタリさんは徒歩で駐車場近くの道の駅まで向かったそうなので、我々は車で**道の駅 あがつま峡**にやってきました。
 
-![](/blog/sugadaira-travel/8D4A7393-FA1B-4A97-ABD0-AF4EDA952D1B_1_105_c.jpg?w=1024&h=768 "駐車場の直売所ではない")
+![](/blog/669c3ab4e6a530e4.jpg?w=1024&h=768&th=GCkKFYgneKduhohgjEiXeYd_fveX "駐車場の直売所ではない")
 
-![](/blog/sugadaira-travel/28029E3D-C95F-45DE-88F9-15225CE765E1_1_105_c.jpg?w=1024&h=768 "日が暮れてきた")
+![](/blog/1a609e11d53ee8af.jpg?w=1024&h=768&th=1vcRFYJmdnh_d3eGiEiId4eCYBgH "日が暮れてきた")
 
-![](/blog/sugadaira-travel/badminton.gif?w=285&h=160 "バドミントンで遊ぶ人々")
+![](/blog/25db92a9b669dc49.gif?w=285&h=160&th=XQgSJIRzd3hvd3ifd5Z4gIgHiA "バドミントンで遊ぶ人々")
 
 ここの道の駅には**自由に使って良いおもちゃ箱**が置いてあり、その中にはバドミントンもありました。
 
 当然！キッズの我々はたくさん遊びました。
 こういう道具を使った遊び、たまにするとすごく楽しいですよね。
 
-![](/blog/sugadaira-travel/C943A1EB-A2A1-48C5-805D-1601187058B1_1_105_c.jpg?w=1024&h=768 "踏んだ力で開く自動ドア")
+![](/blog/8d4c22c230e570f4.jpg?w=1024&h=768&th=1SgOFYQHeYmch4d3ipaHeM_M-p6b "踏んだ力で開く自動ドア")
 
-![](/blog/sugadaira-travel/78BEA569-8AF4-4675-985F-49A0B7303389_1_105_c.jpg?w=1024&h=768 "帰路へ……")
+![](/blog/0472582e3808f300.jpg?w=1024&h=768&th=S-cJHYIKlmeod2eHicdkceVgRS9m "帰路へ……")
 
 すっかり暗くなってしまいました。東京へ帰りましょう。
 
 ## 18:15 コスモ石油 セルフ吾妻SS
 
-![](/blog/sugadaira-travel/333F745B-DA37-4B51-A775-832090B1A84C_1_105_c.jpg?w=1024&h=768)
+![](/blog/1541fb6c437db3f1.jpg?w=1024&h=768&th=UggKDYJfl5iaeYmplRiHm8qdUN8I)
 
 2日目で車が汚れてしまったので洗いに来ました。
 ありえないぐらいどろどろになったので、借りた車で毛無峠に行くのはやめた方が良いと思います。
 
-![](/blog/sugadaira-travel/1BB7389C-4ABA-40BB-AD8B-8B1D82689ACD_1_105_c.jpg?w=1024&h=768)
+![](/blog/5f629bc940ec802e.jpg?w=1024&h=768&th=FQgWBYBXloh_ZniFZ0iJiFl_Y_Lo)
 
 今回、タイムズカーシェアを使ったので洗車代は無料でした。
 (車内に備え付けられているの給油・洗車用クレジットカードで支払いができる)
@@ -3019,12 +3019,12 @@ gotti: **走って車に戻ってつまみさん置いていくぞ！**
 
 ## 20:10 上里SA
 
-![](/blog/sugadaira-travel/344085E0-0C46-4125-8FAA-8A31F8BCB439_1_105_c.jpg?w=1024&h=768)
+![](/blog/c53ac8af6f86868a.jpg?w=1024&h=768&th=TQgKDYI4mJVQiHeWeoaIdTNweAKn)
 
 ギリギリの時間まで遊んでしまったため<b>「温泉なんか入ってる場合じゃねえ！終電が消える！」</b>とまっすぐ帰ってきています。
 ということで、夕飯は適当に発見したサービスエリアで食べました。
 
-![](/blog/sugadaira-travel/8FF3F6E2-94C4-42D9-8006-57AC10D9EED7_1_105_c.jpg?w=1024&h=768)
+![](/blog/9c64dbdc66b3312f.jpg?w=1024&h=768&th=W0kKDYTJl5efppWHWZh1is1q8EuF)
 
 私は**ひれかつソース丼**を頼みました。味噌汁がついてきて嬉しい
 
@@ -3040,7 +3040,7 @@ tweet: 豚カツ㊙情報<br>米に乗せてソースをかけると美味しい
 
 2023年10月16日22時30分、スタート地点の聖蹟桜ヶ丘まで帰ってきました。
 
-![](/blog/sugadaira-travel/87022965-86C9-4965-8733-9EA7A98874B6.jpg?w=2985&h=2239)
+![](/blog/97ca818d8a7fd367.jpg?w=2985&h=2239&th=0RgKDYIpaIeDZ4egaUeHdmqBkDMI)
 
 車を借りた駐車場に入ろうとすると、**なぜか先に帰ったはずのあずきバーさんが「ファストフードバカメニュー同好会 熱烈歓迎」の札を持って立っていました。**
 怖すぎる
@@ -3088,7 +3088,7 @@ name: りんりん
 userid: lnln_ch
 date: 2023-10-16
 tweet: <b>人身事故で帰れなくて合宿"2"始まった #ファスト合宿</b>
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8kOYHgaAAAaWKu.jpg?w=1536&h=2048
+image: https://media.trpfrog.net/blog/218a67a5fc493beb.jpg?w=1536&h=2048
 ```
 
 ```twitter-archived
@@ -3105,8 +3105,8 @@ name: gotti
 userid: _nil_a_
 date: 2023-10-16
 tweet: この世の終わりみたいな方法で聖蹟から調布に移動……
-image: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8kmY40bYAAVZ5w.jpg?w=2048&h=1538
-image2: https://res.cloudinary.com/trpfrog/blog/sugadaira-travel/F8kmZoLbMAADaKE.jpg?w=2048&h=1538
+image: https://media.trpfrog.net/blog/6ab510fe566ad2e5.jpg?w=2048&h=1538
+image2: https://media.trpfrog.net/blog/1faf7fc7d1cdf9ba.jpg?w=2048&h=1538
 ```
 
 と思いきや車で帰っていました。**車で！？** おかしい、車を片道だけ借りるのは難しいのでは……
@@ -3119,7 +3119,7 @@ date: 2023-10-16
 tweet: 片道レンタルできないタイムズでも<b>二人使って1.5往復すると片道移動が可能になる</b>とかいうクソノウハウ
 ```
 
-![](/blog/sugadaira-travel/cars.png?w=2416&h=1636 "1.5往復で片道移動する裏技の図")
+![](/blog/c5dcbced5c000ffe.png?w=2416&h=1636&th=eggGDYD4tye7N5h7hKqXeAdGhQS3 "1.5往復で片道移動する裏技の図")
 
 
 こういうことらしいです、**パワープレイすぎる**

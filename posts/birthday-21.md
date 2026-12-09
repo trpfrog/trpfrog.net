@@ -4,12 +4,12 @@ date: 2021-10-17
 updated: 2021-10-17
 tags: 日記
 description: 誕プレ紹介記事
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/birthday-21/oni.webp
+thumbnail: https://media.trpfrog.net/blog/363406e05787b6a8.webp
 ---
 
 <span style="font-size: 2em">**つまみさん誕生日おめでとう！！！！！！**</span>
 
-![oni](/blog/birthday-21/oni?w=768&h=1024)
+![oni](/blog/363406e05787b6a8.webp?w=768&h=1024&th=4BgKDQT9mX94hWq3RnfXmAiDlvVm)
 
 と言うことで**21歳**になってしまいました。うぎゃー！
 
@@ -26,7 +26,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/birthday-21/oni.
 
 ## ナカバヤシ デスクオーガナイザー M
 
-![desk1](/blog/birthday-21/desk1?w=1536&h=2048)
+![desk1](/blog/d2c115a75a10c1f0.webp?w=1536&h=2048&th=4BgGHQR3g4yRhQZHqYvWmedwiR-2)
 
 [デギ3bittoさん](https://twitter.com/degui_3bitto)から頂きました！ありがとうございます。
 
@@ -34,7 +34,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/birthday-21/oni.
 
 
 
-![desk2](/blog/birthday-21/desk2?w=2048&h=1536)
+![desk2](/blog/c595264bb70358ed.webp?w=2048&h=1536&th=3igKLYS2laiKY3ePo6eXjKVgaE_m)
 
 こんな感じ。平べったく1枚にできるので大学で使ったら便利そう。
 
@@ -55,7 +55,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/birthday-21/oni.
 
 [マトーサン](https://twitter.com/mato1370)から頂きました！こちらも欲しいものリストから。うれし〜！
 
-![jaga](/blog/birthday-21/jaga?w=2000&h=1500)
+![jaga](/blog/d6620aad7cee5917.webp?w=2000&h=1500&th=nAgKFYKIloech3eAiEh4maiAhwv5)
 
 >   お誕生日おめでとうございます！<br>
 >   これでも食べて徒歩部頑張って下さい！<br>
@@ -69,7 +69,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/birthday-21/oni.
 
 [ねぎ一世さん](https://twitter.com/negiissei)から頂きました！こちらも欲しいものリストから。**うひょ〜！**
 
-![butamen](/blog/birthday-21/butamen?w=2048&h=1536)
+![butamen](/blog/e5b4d3fd57b04a05.webp?w=2048&h=1536&th=2ygGDYI5WUhAaXlzWtl3dJNgYwlF)
 
 >   イケメンには早すぎたカナ？^^;
 
@@ -81,13 +81,13 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/birthday-21/oni.
 
 [ねぎ一世さん](https://twitter.com/negiissei) + [Shunkoさん](https://twitter.com/chikuwabutenshi) から頂きました！
 
-![handle1](/blog/birthday-21/handle1?w=2048&h=1536)
+![handle1](/blog/a26e6bc4f06a64ec.webp?w=2048&h=1536&th=HikKFYLFuJhgeYiJZ0m3h5eAhQM4)
 
 **<span style="font-size: 1.5em"> は？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？**</span>
 
 
 
-![handle2](/blog/birthday-21/handle2?w=2048&h=1536)
+![handle2](/blog/330994aef6de8447.webp?w=2048&h=1536&th=m0kKHYT3uGeImIh2iFZ3hViBgCII)
 
 **<span style="font-size: 1.5em"> ？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？**</span>
 
@@ -102,7 +102,7 @@ brevdPjOiCA
 
 **電気通信大学エクレア研究部**の[ごっちさん](https://twitter.com/_nil_a_)から頂きました！
 
-![trpfrog](/blog/birthday-21/trpfrog?w=2000&h=1500)
+![trpfrog](/blog/ccf88e8fef765a62.webp?w=2000&h=1500&th=FykKFYKWiXhwiZd4eTmHdaqAcgpG)
 
 お酒飲まないけどこういうの好きなのでわくわくしますね！ありがとうございます。
 
@@ -116,17 +116,17 @@ brevdPjOiCA
 
 [たなかさん](https://twitter.com/tnak10114101)から頂きました！ありがとうございます。
 
-![tea](/blog/birthday-21/tea?w=2048&h=1536)
+![tea](/blog/c57d8096ac0e5c9c.webp?w=2048&h=1536&th=XCkKFYK7mJh6dnh2hzi3j_eDex_n)
 
 ところでコップも後でくるらしいです。
 
-![cup](/blog/birthday-21/cup?w=653&h=353)
+![cup](/blog/41407947c530b315.webp?w=653&h=353&th=_QcGBIBAdnd1iIiHd2bTMOFvlw)
 
 ということで待っていると……
 
 <div style="height: 400px"></div>
 
-![urine1](/blog/birthday-21/urine1?w=2048&h=1536)
+![urine1](/blog/227b9f7e7c02e732.webp?w=2048&h=1536&th=XhgGLYZDdYn31pggdaZ2RXeQalf3)
 
 <span style="font-size: 4em">**え？**</span>
 
@@ -134,7 +134,7 @@ brevdPjOiCA
 
 ## PiP HEALTH 透明尿器 専用洗浄ブラシ付
 
-![urine2](/blog/birthday-21/urine2?w=2000&h=1500)
+![urine2](/blog/6ff94370617e4f33.webp?w=2000&h=1500&th=3RgGHYT82cxUr5twvEfTE7ZwaQuH)
 
 <span style="font-size: 2em">**なんで？**</span>
 
