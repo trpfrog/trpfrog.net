@@ -1,5 +1,6 @@
 'use server'
 
+import { parseResponse } from 'hono/client'
 import * as v from 'valibot'
 
 import { createTrpFrogImageGenerationClient } from '@trpfrog.net/image-generation'
@@ -32,13 +33,7 @@ export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET ?? '',
       },
     })
-    .then(res => {
-      if (res.ok) {
-        return res.json()
-      } else {
-        throw new Error('Failed to fetch images')
-      }
-    })
+    .then(parseResponse)
 
   return { result, total, numPages: Math.ceil(total / query.iconsPerPage) }
 }

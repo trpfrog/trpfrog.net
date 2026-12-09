@@ -141,3 +141,48 @@ describe('Image Generation App', () => {
     expect(json.message).toMatchInlineSnapshot(`"Image was already generated today."`)
   })
 })
+
+describe('API key', () => {
+  // Node では hono/adapter の env() が process.env を読む
+  beforeEach(() => {
+    vi.stubEnv('TRPFROG_FUNCTIONS_SECRET', 'secret-key')
+  })
+
+  afterEach(() => {
+    vi.unstubAllEnvs()
+  })
+
+  it('rejects a request with a wrong API key', async () => {
+    const res = await createMockedClient().query.$get({
+      query: {},
+      header: { 'x-api-key': 'wrong-key' },
+    })
+    expect(res.status).toBe(401)
+  })
+
+  it('accepts a request with the right API key', async () => {
+    const res = await createMockedClient().query.$get({
+      query: {},
+      header: { 'x-api-key': 'secret-key' },
+    })
+    expect(res.status).toBe(200)
+  })
+})
+
+describe('Method Not Allowed', () => {
+  const createMockedApp = () => createApp(prepareUsecasesBuilder(createDefaultDeps()).build())
+
+  it.each(['/current', '/icongen/current'])(
+    'returns 405 for an unsupported method on %s',
+    async path => {
+      const res = await createMockedApp().request(path, { method: 'PUT' })
+      expect(res.status).toBe(405)
+      expect(res.headers.get('Allow')).toBe('GET, HEAD')
+    },
+  )
+
+  it('still returns 404 for an unknown path', async () => {
+    const res = await createMockedApp().request('/unknown', { method: 'PUT' })
+    expect(res.status).toBe(404)
+  })
+})

@@ -24,12 +24,12 @@ const client = createContentServerClient(
 )
 
 async function fetchPost(slug: string, page: string): Promise<BlogPost> {
-  const res = await client.alpha.posts[':slug'].$get({ param: { slug }, query: { page } })
-  const post = await res.json()
-  if (!res.ok || 'error' in post) {
-    throw new Error(`Failed to fetch ${slug} (page ${page}): ${res.status}`)
-  }
-  return post
+  return client.alpha.posts[':slug']
+    .$get({ param: { slug }, query: { page } })
+    .then(parseResponse)
+    .catch((error: unknown) => {
+      throw new Error(`Failed to fetch ${slug} (page ${page})`, { cause: error })
+    })
 }
 
 async function write(relativePath: string, data: string | Uint8Array) {

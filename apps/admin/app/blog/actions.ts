@@ -10,9 +10,9 @@ export async function fetchPostList(tag?: string): Promise<BlogPost[]> {
 }
 
 export async function fetchSlugs(): Promise<string[]> {
-  return await client.alpha.slugs.$get().then(e => e.json())
+  return client.alpha.slugs.$get().then(parseResponse)
 }
 
 export async function fetchPostDetail(slug: string) {
-  return client.alpha.posts[':slug'].$get({ param: { slug }, query: {} }).then(async e => e.json())
+  return client.alpha.posts[':slug'].$get({ param: { slug }, query: {} }).then(parseResponse)
 }

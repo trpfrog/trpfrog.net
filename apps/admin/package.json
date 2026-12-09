@@ -18,6 +18,7 @@
     "script": "dev:app"
   },
   "dependencies": {
+    "@hono/vercel": "catalog:",
     "@mantine/charts": "catalog:",
     "@mantine/core": "catalog:",
     "@mantine/dates": "catalog:",

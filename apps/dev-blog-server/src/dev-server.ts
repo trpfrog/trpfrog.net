@@ -1,6 +1,7 @@
 import { Hono } from 'hono'
 import { cors } from 'hono/cors'
 import { logger } from 'hono/logger'
+import { methodNotAllowed } from 'hono/method-not-allowed'
 import { prettyJSON } from 'hono/pretty-json'
 
 import { services } from '@trpfrog.net/constants'
@@ -12,8 +13,11 @@ import { ssgAssetsRoute } from './routes/ssg-assets'
 import { route as uploadImageRoute } from './routes/upload-image'
 import { route as watchPostRoute } from './routes/watch-post'
 
-export const app = new Hono()
-  .use(logger())
+const root = new Hono()
+root.use(logger())
+root.use(methodNotAllowed({ app: root }))
+
+export const app = root
   .use(prettyJSON())
   .use(cors({ origin: services.website.development ?? [] }))
   .get('/health', c => c.text('OK'))

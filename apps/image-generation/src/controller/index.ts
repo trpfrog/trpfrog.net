@@ -1,6 +1,7 @@
 import { Hono } from 'hono'
 import { contextStorage } from 'hono/context-storage'
 import { cors } from 'hono/cors'
+import { methodNotAllowed } from 'hono/method-not-allowed'
 import { prettyJSON } from 'hono/pretty-json'
 import { trimTrailingSlash } from 'hono/trailing-slash'
 
@@ -42,7 +43,10 @@ export function createApp(ucs: UseCases) {
     .route('/generate', adminSandboxApp)
     .route('/query', queryApp)
     .route('/resource', resourceApp)
-  return new Hono<Env>().route('/', api).route(apiTrpfrogNetRoutePrefix, api)
+
+  const app = new Hono<Env>()
+  app.use(methodNotAllowed({ app }))
+  return app.route('/', api).route(apiTrpfrogNetRoutePrefix, api)
 }
 
 export type AppType = ReturnType<typeof createApp>

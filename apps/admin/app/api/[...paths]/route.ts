@@ -1,5 +1,5 @@
+import { handle } from '@hono/vercel'
 import { Hono } from 'hono'
-import { handle } from 'hono/vercel'
 
 const app = new Hono().basePath('/api').get('/auth/logout', c => {
   return c.text('Logout', 401)

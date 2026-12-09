@@ -1,5 +1,6 @@
 'use server'
 
+import { parseResponse } from 'hono/client'
 import * as v from 'valibot'
 
 import { createTrpFrogImageGenerationClient } from '@trpfrog.net/image-generation'
@@ -9,12 +10,7 @@ import { env } from '@/server-env'
 const client = createTrpFrogImageGenerationClient('production')
 
 export async function getCurrent() {
-  return client.current.metadata.$get().then(res => {
-    if (res.ok) {
-      return res.json()
-    }
-    throw new Error('Failed to get current image metadata')
-  })
+  return client.current.metadata.$get().then(parseResponse)
 }
 
 export async function updateCurrent(forceUpdate: boolean) {
@@ -48,24 +44,13 @@ export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET ?? '',
       },
     })
-    .then(res => {
-      if (res.ok) {
-        return res.json()
-      } else {
-        throw new Error('Failed to fetch images')
-      }
-    })
+    .then(parseResponse)
 
   return { result, total, numPages: Math.ceil(total / query.iconsPerPage) }
 }
 
 export async function fetchCurrentStatus() {
-  return client.status.$get().then(res => {
-    if (res.ok) {
-      return res.json()
-    }
-    throw new Error('Failed to get current status')
-  })
+  return client.status.$get().then(parseResponse)
 }
 
 export async function deleteImage(id: string) {
