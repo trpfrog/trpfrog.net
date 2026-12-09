@@ -3,7 +3,7 @@ title: 調布から聖蹟びっくりドンキーまで行く + おまけ
 date: 2021-10-29
 tags: 徒歩
 description: リハビリ徒歩
-thumbnail: https://res.cloudinary.com/trpfrog/blog/bikkuri-donkey-walking/20211029175219
+thumbnail: https://media.trpfrog.net/blog/01ed25b7b0ac1a2f.png
 ---
 
 こんにちは、つまみ ([@TrpFrog](https://twitter.com/trpfrog)) です。
@@ -53,15 +53,15 @@ description: 島根の合宿免許に行くらしい
 
 ## 2021年10月24日 9:30 きゅ〜ハウス
 
-![](/blog/bikkuri-donkey-walking/20211024214111?w=1200&h=900 "そうめん")
+![](/blog/9a455aec3d149759.jpg?w=1200&h=900&th=ICkKDYAIh5d2h4dwi3h3dgiHwXCJ "そうめん")
 
 **[<span style="font-size: 1.3em">もうそうめん作るな</span>](https://trpfrog.net/blog/entry/tama-lake-walking)**
 
-![](/blog/bikkuri-donkey-walking/20211024214038?w=1200&h=900 "そうめんで食神の春雨を再現しているらしい")
+![](/blog/627e21f64bc9a9f3.jpg?w=1200&h=900&th=XUkKFYSfenQ0dopzmblqh1yGkIMK "そうめんで食神の春雨を再現しているらしい")
 
-![](/blog/bikkuri-donkey-walking/20211024214331?w=1200&h=900 "きゅ〜さんのマイカー")
+![](/blog/55cf4d1ac8281788.jpg?w=1200&h=900&th=GjkGFYRANnxjipeXZ3jGp7Yqb9b0 "きゅ〜さんのマイカー")
 
-![](/blog/bikkuri-donkey-walking/20211029185110?w=1200&h=900)
+![](/blog/9adf22b151725043.jpg?w=1200&h=900&th=mRgGPYZks_eMdnlGm3eZbfaIX374)
 
 ```centering
 **<span style="font-size: 1.8em">？</span>**
@@ -69,19 +69,19 @@ description: 島根の合宿免許に行くらしい
 
 ## 10:15 調布出発
 
-![](/blog/bikkuri-donkey-walking/20211024214356?w=1200&h=900)
+![](/blog/a4518b2eeea89e2b.jpg?w=1200&h=900&th=GtcJLYZll3mPeIWah3eZeauQkwhZ)
 
 
 集合時刻の45分遅れでお送りしております。まずは**多摩川**を目指します。
 
 
-![](/blog/bikkuri-donkey-walking/20211029171916?w=1200&h=613)
+![](/blog/4479832ee6c9410b.png?w=1200&h=613&th=dugBDICT34ireFSbaldNUAnq-g)
 
 
 今日はこんな感じのルートで行きます。
 
 
-![](/blog/bikkuri-donkey-walking/20211024214524?w=1200&h=900)
+![](/blog/95a42035b303d5a7.jpg?w=1200&h=900&th=nMYJRYh2d3e_h4iIiEiGdqZgZgp2)
 
 
 **これは……？**
@@ -94,7 +94,7 @@ description: 島根の合宿免許に行くらしい
 はい。(( 徒歩部は階段を見つけたら渡らなければならないらしい[初回](https://twitter.com/TrpFrog/status/1315910401310121984) ))
  
 
-![](/blog/bikkuri-donkey-walking/20211024215330?w=1024&h=768)
+![](/blog/a4a51d4b8a9b0cbd.jpg?w=1024&h=768&th=INcJNYioZ3mvlXh2amiHhJZwZAlH)
 
 
 先に進みます。
@@ -103,36 +103,36 @@ description: 島根の合宿免許に行くらしい
 
 ## 10:40 多摩川
 
-![](/blog/bikkuri-donkey-walking/20211024215532?w=1024&h=768)
+![](/blog/ec732c85fa3b1465.jpg?w=1024&h=768&th=4MYJXYxYeHeNiYeEeAh2h4hwdwh3)
 
 
 **良い天気ですね！** 川沿いを歩いていきます。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211024215637?w=1024&h=768 "謎のオブジェ")
+![](/blog/89aeee17fd47e90e.jpg?w=1024&h=768&th=3ggGHYSVh4iLd3iAiUeZm4dwYkgH "謎のオブジェ")
 
-![](/blog/bikkuri-donkey-walking/20211024221828?w=428&h=240 "久しぶりの徒歩会にはしゃいで走るオタク")
+![](/blog/37327644961f1f26.gif?w=428&h=240&th=pecJLIY5V3ZveIhfeJWocHIIRw "久しぶりの徒歩会にはしゃいで走るオタク")
 
-![](/blog/bikkuri-donkey-walking/20211024223103?w=1024&h=768)
+![](/blog/33ed3843cb9a758e.jpg?w=1024&h=768&th=HscJVYqGaJmdh3l4eQhmhIeAdgd4)
 
 
 進みます
 
 ## 11:10 多摩川親水公園
 
-![](/blog/bikkuri-donkey-walking/20211024223404?w=1024&h=768)
+![](/blog/678077a43e70e74b.jpg?w=1024&h=768&th=odcJZYqYdomPh2iaiCeHdHiAhghn)
 
 
 多摩川の全体像を模した小川が流れる公園です。
 
 
 
-![](/blog/bikkuri-donkey-walking/20211024224624?w=428&h=240 "**連続ジャンプ男(捏造)**")
+![](/blog/76e1210d98fb1bf1.gif?w=428&h=240&th=4-cJNIbHO3hvZWt6eImHcHQJRw "**連続ジャンプ男(捏造)**")
 
  
 
-![](/blog/bikkuri-donkey-walking/20211024224812?w=1024&h=768)
+![](/blog/64d36c0a7d7aebdf.jpg?w=1024&h=768&th=X_gJLYaJiHd_d3d3d7ioiZiAgQkY)
 
 
 これが「多摩川」らしく、実在する名前の橋も至る所にかけられていました。
@@ -141,7 +141,7 @@ description: 島根の合宿免許に行くらしい
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029003744?w=1200&h=936)
+![](/blog/6534d601bc393906.jpg?w=1200&h=936&th=WQgGBYK4i_SLSmeSfAdoWnsvjakI)
 
 
 ```centering
@@ -152,43 +152,43 @@ description: 島根の合宿免許に行くらしい
 
 ## 11:30 是政駅
 
-![](/blog/bikkuri-donkey-walking/20211029003100?w=1024&h=768)
+![](/blog/5e36a1a5bc7ed910.jpg?w=1024&h=768&th=JvgJDYKkhmaPhXdYZZZoiJtnoG_m)
 
 
 是政駅です。**電話しか撮ってなかった……**
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029020737?w=660&h=722 "😅")
+![](/blog/060ba39027dbf26f.png?w=660&h=722&th=cPgNFgKbp5h4d_dkeHt3hIhIR4ewj5g "😅")
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029003255?w=1024&h=768)
+![](/blog/1b7930370c4684aa.jpg?w=1024&h=768&th=m_cFHYT1S0i9fVldc5tYdzNAIwIj)
 
 
 面白い場所があったので行ってみましょう！
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029003318?w=1024&h=768)
+![](/blog/9394632d4dd94b1f.jpg?w=1024&h=768&th=HQgKFYKDinmwi2eJZKiGlgeHiJCI)
 
 
-![](/blog/bikkuri-donkey-walking/20211029003324?w=1024&h=768)
+![](/blog/8bd7c79ea6226ff5.jpg?w=1024&h=768&th=nRgOHYJ4iId3iHeAiHiIepmIr4n4)
 
 
-![](/blog/bikkuri-donkey-walking/20211029003345?w=1024&h=768)
+![](/blog/46e46aae1db86fb9.jpg?w=1024&h=768&th=n9YFTYwlZ4hvd3d7fFiptpmAlwmI)
 
 
-![](/blog/bikkuri-donkey-walking/20211029003404?w=1024&h=768)
+![](/blog/c00e773e23c82c16.jpg?w=1024&h=768&th=nsYFLYQEfaR8b5ZEkwebj1ZwaQW3)
 
 
 **是政橋**に出ました！
 
-![](/blog/bikkuri-donkey-walking/20211029185706?w=1200&h=900)
+![](/blog/8b988b0b585a6148.jpg?w=1200&h=900&th=mvcFFYKJ59RsZZV_iNhXnKiAxAk4)
 
 
 
-![](/blog/bikkuri-donkey-walking/20211029003511?w=1024&h=768 "奥には鉄道橋")
+![](/blog/b6492ca8271f272d.jpg?w=1024&h=768&th=38YJLYaXd3iPhniHiJiHcYaQUQgZ "奥には鉄道橋")
 
 オタク(あずきバー)が電車の写真を撮っていたので
 
@@ -198,7 +198,7 @@ description: 島根の合宿免許に行くらしい
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029004054?w=1024&h=768)
+![](/blog/69a1cf812f4c3817.jpg?w=1024&h=768&th=H9cJRYhWh5aPeoa7h1qKcIiAhQdX)
 
 
 今日は行きませんでしたが、この奥は面白いです。行き止まりになっているので (行き止まりが好きなオタク) ((行き止まりに行ったときのツイート: [その1](https://twitter.com/TrpFrog/status/1235903159395991552), [その2](https://twitter.com/TrpFrog/status/1235903169785298944) ))
@@ -217,53 +217,53 @@ cSCC-oEb_QA
 
 公園の写真を撮り忘れたので、昔きゅ〜さんが撮っていた写真を無断転載します。
 
-![](/blog/bikkuri-donkey-walking/EoxwsLrUwAMpifK?w=1200&h=900)
+![](/blog/6d00d966bd0cfb6e.jpg?w=1200&h=900&th=HwgGBYANcYdqnWiI6qVntQG_D2GY)
 
-![](/blog/bikkuri-donkey-walking/EoxwsLuVQAMuGLx?w=1200&h=900)
-
- 
+![](/blog/9ec736bcc448570a.jpg?w=1200&h=900&th=IAgGBYCjeHmgqZeYZah4emDmDgl9)
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029020005?w=1024&h=768)
+ 
+
+![](/blog/cab437606063f806.jpg?w=1024&h=768&th=3rUJJYZlqYnviHdxiJdml5pwrzn3)
 
 
 公園を抜けたら川崎街道を進みます。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029020031?w=1024&h=768)
+![](/blog/2d6691526f89403b.jpg?w=1024&h=768&th=3OcFFYI-ljWES4OKq_qtfJNwUAZV)
 
 
 進みます。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029020507?w=1024&h=768)
+![](/blog/4a6ed2613689603f.jpg?w=1024&h=768&th=XucFFYIwdpglaqmmiZiXa4S_Wvea)
 
 
 **またポスターと写真撮ってる……**
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029020908?w=1200&h=900)
+![](/blog/f82f01d78c5e8c9d.jpg?w=1200&h=900&th=3-cJFYQlZqmltoivhdd2aXGAYAhp)
 
 
 進みます。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029020948?w=1024&h=768)
+![](/blog/75176f9d58834949.jpg?w=1024&h=768&th=YQgGFYJkhoNfeWlWlphmabtv9th5)
 
 
 進みます。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029020806?w=1200&h=900)
+![](/blog/04904f06798d44b8.jpg?w=1200&h=900&th=oBgGDYJx03Zmm5aJd_ZZaW_Py7b9)
 
 
-![](/blog/bikkuri-donkey-walking/20211029020818?w=1200&h=900)
+![](/blog/05d641f24802d807.jpg?w=1200&h=900&th=HggGHYQOOAlhhXe3apqLmjLPOPOM)
 
 
 **<span style="font-size: 1.3em">うれしそう</span>**
@@ -272,21 +272,21 @@ cSCC-oEb_QA
 
 ## 12:40 桜ヶ丘公園
 
-![](/blog/bikkuri-donkey-walking/20211029021144?w=1024&h=768)
+![](/blog/6a1eb43a8e821b57.jpg?w=1024&h=768&th=mscNTYYoaZe_hoiLeXaoZaZwdwtX)
 
 
 **桜ヶ丘公園**につきました。公園は面白いので近くにあったら寄ると良いと言われています。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029021224?w=1024&h=768)
+![](/blog/aa48ce695aa81036.jpg?w=1024&h=768&th=VBkGDYRih3bAmIebaXlnlWCkZweZ)
 
 
 **面白い道があります！行ってみましょう！**
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029021256?w=1024&h=768)
+![](/blog/eca328a40c2fda95.jpg?w=1024&h=768&th=WegFDYR2SnZ_qGh-ZsiHpoJvWwOI)
 
 
 **<span style="font-size: 1.2em">ハチが出る</span>らしいので引き返します。**
@@ -296,7 +296,7 @@ cSCC-oEb_QA
 
 ## 12:45 旧多摩聖蹟記念館
 
-![](/blog/bikkuri-donkey-walking/20211029021433?w=1024&h=768 "旧多摩聖蹟記念館")
+![](/blog/0b0f0f314d4472b4.jpg?w=1024&h=768&th=3CgKNYb6sFeaeoZqpjmHaWSvSfap "旧多摩聖蹟記念館")
 
 公園内にこの地域の資料館がありました。
 
@@ -312,12 +312,12 @@ cSCC-oEb_QA
 
 お腹も空いてきたので早く先に進みます。
 
-![](/blog/bikkuri-donkey-walking/20211029022017?w=1024&h=768)
+![](/blog/30d9ea6a11133492.jpg?w=1024&h=768&th=XMcJRYhvaXiKlYZIiaeXgpdQUglW)
 
 
-![](/blog/bikkuri-donkey-walking/20211029022232?w=1024&h=768 "宇宙桜、らしい")
+![](/blog/078e712038b15a4a.jpg?w=1024&h=768&th=XtgJRYJXh3h7c3iNiPiomIiAtSYK "宇宙桜、らしい")
 
-![](/blog/bikkuri-donkey-walking/20211029022302?w=1024&h=768 "おもしろ道路")
+![](/blog/ed65da57964e1c8a.jpg?w=1024&h=768&th=H-gFJYYGZVfmh3isZ4d3qKJCYAg2 "おもしろ道路")
 
 
 
@@ -325,14 +325,14 @@ cSCC-oEb_QA
 
 **<span style="font-size: 1.4em">あ！！！！！！！！！</span>**
 
-![](/blog/bikkuri-donkey-walking/20211029022338?w=1024&h=768)
+![](/blog/090cbe91b4907b6f.jpg?w=1024&h=768&th=GNcFJYRAd3m_hXeXW4e2mLmAlQp5)
 
 
 **<span style="font-size: 1.5em">歩道橋があります！！渡りましょう！！</span>**
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029022441?w=1024&h=738)
+![](/blog/b2a68eeeaf48fee1.jpg?w=1024&h=738&th=2PcJDYJil3e5d4efdreKiLHBEAZZ)
 
 
 **<span style="font-size: 1.8em">え！？！？</span>**
@@ -343,19 +343,19 @@ cSCC-oEb_QA
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029022633?w=1024&h=768)
+![](/blog/d05fb298aeb39539.jpg?w=1024&h=768&th=XtcFDYIKPEvPqndXtppXeUVwCiW2)
 
 
 老害なのでわし、きゅ〜、ふみの3人で歩道橋を渡りました😢
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029022744?w=654&h=1015)
+![](/blog/210408d040a6d6e1.png?w=654&h=1015&th=n_cRDAKHeIj3iGj3d6fLia-b-A)
 
 
 ## 13:20 びっくりドンキー聖蹟桜ヶ丘店
 
-![](/blog/bikkuri-donkey-walking/20211029022857?w=1024&h=768)
+![](/blog/4b6de1ab7b96943c.jpg?w=1024&h=768&th=ndYJNYbEeHmPd3dzhGiIinRwRwZ3)
 
 
 **<span style="font-size: 1.2em">目的地に到着しました！</span>**
@@ -364,29 +364,29 @@ cSCC-oEb_QA
 
 
 
-![](/blog/bikkuri-donkey-walking/20211029023013?w=1024&h=768)
+![](/blog/a198036d73bd22ff.jpg?w=1024&h=768&th=mykGHYR7lXaMVmWbiweFfYSQZo33)
 
 
 僕はめちゃくちゃネギが乗ってるハンバーグを食べました。ふみさんも確か同じものを頼んでいました。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029023330?w=1200&h=900 "きゅ〜さんが頼んだやつ")
+![](/blog/e66283687dfb351d.jpg?w=1200&h=900&th=WjkGFYKChakMZbeIWKY366lgpy_H "きゅ〜さんが頼んだやつ")
 
-![](/blog/bikkuri-donkey-walking/20211029023408?w=1200&h=900 "あずきバーさんが頼んだやつ")
+![](/blog/9539760fc98f8bc7.jpg?w=1200&h=900&th=WUkOFYRnaXd_l2h3d1iHhYdwkwqH "あずきバーさんが頼んだやつ")
 
-![](/blog/bikkuri-donkey-walking/20211029184907?w=655&h=435 "そうなんだ")
+![](/blog/6d20c38eeaec6a83.png?w=655&h=435&th=rBgODYLLmbh5h4dvdod3fBh00AcX "そうなんだ")
 
-![](/blog/bikkuri-donkey-walking/20211029023509?w=680&h=510 "アタリさんが頼んだやつ")
+![](/blog/1f7dbcf0e4e9e61f.jpg?w=680&h=510&th=2TgKDYJzanuPh4jFeIuIiExg6gn2 "アタリさんが頼んだやつ")
 
 ```horizontal-images
-![](/blog/bikkuri-donkey-walking/20211029023434?w=900&h=1200)
-![](/blog/bikkuri-donkey-walking/20211029023438?w=900&h=1200)
+![](/blog/f190ac20df6346ab.jpg?w=900&h=1200&th=WikGPQaKWPdnSWcaSWAXJ7VgZgpl)
+![](/blog/194a36c49498ad58.jpg?w=900&h=1200&th=mkkGJQSwTYlkaUhUaYAcSfqTqS-5)
 ごっちさんとあずきバーさんの
 ```
 
 
-![](/blog/bikkuri-donkey-walking/20211029023529?w=1024&h=768 "200円のアイス、白玉が入っている")
+![](/blog/bae680b650e76232.jpg?w=1024&h=768&th=WVoGLYZvh220cX2DbWaXdseQgw1Y "200円のアイス、白玉が入っている")
 
 以上**飯テロ祭り**でした。
 
@@ -410,36 +410,36 @@ cSCC-oEb_QA
 <ruby>工研の人<rp>(</rp><rt>歩道橋を渡ってない人</rt><rp>)</rp></ruby>たちは京王れーるランドに用事があるみたいです。
 しかし流石に徒歩だと営業時間に間に合わなそうなので**電車でワープします。**
 
-![](/blog/bikkuri-donkey-walking/20211029024009?w=1024&h=768 "駅までの道のりで見つけたしましま道路")
+![](/blog/aae173e73fbdc10a.jpg?w=1024&h=768&th=INcFJYRqaFrKiJefeXhzU2VwQwZG "駅までの道のりで見つけたしましま道路")
 
-![](/blog/bikkuri-donkey-walking/20211029024043?w=1024&h=768 "多摩動物公園線")
+![](/blog/a52d529d7d28b0de.jpg?w=1024&h=768&th=XBgGFYKIaHghamr1erUqhpFFUIgD "多摩動物公園線")
 
-![](/blog/bikkuri-donkey-walking/20211029184937?w=662&h=679)
-
-
-![](/blog/bikkuri-donkey-walking/20211029024158?w=1024&h=768 "京王れーるランド、多摩動物公園の前にある")
-
-![](/blog/bikkuri-donkey-walking/20211029024225?w=768&h=1024 "見慣れた券売機で入場券を買える")
+![](/blog/0bbcdabf492892c2.png?w=662&h=679&th=qQgSHwKHmYh6h4dvd4d4l3l291IFPVkA)
 
 
-![](/blog/bikkuri-donkey-walking/20211029024307?w=1200&h=838)
+![](/blog/1e479da6e0f9afdc.jpg?w=1024&h=768&th=29YJJYSufXmQenh9dWZ2hjSDTzP4 "京王れーるランド、多摩動物公園の前にある")
+
+![](/blog/54819844bcea3fa5.jpg?w=768&h=1024&th=XhgKBQLAZHhZaHaWWWmHiXgIc_qt "見慣れた券売機で入場券を買える")
 
 
-![](/blog/bikkuri-donkey-walking/20211029024331?w=1024&h=768)
+![](/blog/d238570533a056e7.jpg?w=1200&h=838&th=4fgFDYJ2d0cnqobMhdZdv_SZZm3z)
 
 
-![](/blog/bikkuri-donkey-walking/20211029185038?w=1200&h=900)
+![](/blog/6614c859a18269a5.jpg?w=1024&h=768&th=oRgKJYS1R5h9dYmAh_qJd_eEiQ3I)
 
 
-![](/blog/bikkuri-donkey-walking/20211029184523?w=1200&h=1041 "お土産がデカい淵野アタリ")
-
-![](/blog/bikkuri-donkey-walking/20211029184659?w=652&h=462 "1枚800円で買えるらしい")
+![](/blog/c7e985cbd33dfef0.jpg?w=1200&h=900&th=HQgOFYLGyXd_dnaHd7ZYiWCJCHm5)
 
 
+![](/blog/be718dfd80336477.jpg?w=1200&h=1041&th=nPcJFoBWWKejiHeXmfhYl3h1v6v2rRk "お土産がデカい淵野アタリ")
+
+![](/blog/81a0cbb8170a2ff8.png?w=652&h=462&th=LfgJBYCnmZdzd4h_d7d4fYZ_afrn "1枚800円で買えるらしい")
 
 
 
-![](/blog/bikkuri-donkey-walking/20211029024435?w=1024&h=768)
+
+
+![](/blog/8ac68f37d62332a8.jpg?w=1024&h=768&th=oecJHYR8l4e8iIdviOdkVJZwYgg3)
 
 
 以上京王れーるランド写真ダイジェストでした。
@@ -450,19 +450,19 @@ cSCC-oEb_QA
 
 流石に久しぶりと言えど10km程度だとしょぼいのでもっと歩きます。
 
-![](/blog/bikkuri-donkey-walking/20211029164729?w=1024&h=768)
+![](/blog/92a9a49447ee8a6b.jpg?w=1024&h=768&th=X_gJDYIDjYVGp4dOlLhkqP3E9Uhx)
 
 
 モノレールに沿って歩いて行くと多摩センターに着きます。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029164803?w=1024&h=768 "逆電気通信大学 (電通大生はむしろオンラインをやりたがるので)")
+![](/blog/10d4ef4ee96d9ecf.jpg?w=1024&h=768&th=YOgNDYJAa3lbpndrh6l3l4-2n_cH "逆電気通信大学 (電通大生はむしろオンラインをやりたがるので)")
 
-![](/blog/bikkuri-donkey-walking/20211029164853?w=1024&h=768)
+![](/blog/61dd3cf3a1a44958.jpg?w=1024&h=768&th=XdcRHYR6h3iPh4d5h2eHdpaQcgdH)
 
 
-![](/blog/bikkuri-donkey-walking/20211029164908?w=1024&h=768)
+![](/blog/18266b9367825f79.jpg?w=1024&h=768&th=2gcKDYLKJbZ_eGR2d4d4qWWggjcH)
 
 
 モノレール沿いをずっと歩いていきます。
@@ -481,17 +481,17 @@ cSCC-oEb_QA
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029164927?w=1024&h=768)
+![](/blog/c85086ea8eb979cf.jpg?w=1024&h=768&th=VfgNHYI2d4hvdYd6eKeWd7pwghcI)
 
 
 **あれは……？**
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029165029?w=1024&h=768)
+![](/blog/a30d39851dcd535a.jpg?w=1024&h=768&th=1PcNLYRZZ3iPdnd4eIdmZ4ZwdAhY)
 
 
-![](/blog/bikkuri-donkey-walking/20211029165045?w=1024&h=768)
+![](/blog/a22b2709ac09465b.jpg?w=1024&h=768&th=VegJDYILd2h6V4dpdpZpdL-NBzmW)
 
 
 渡ります。
@@ -500,26 +500,26 @@ cSCC-oEb_QA
 
 ## 17:30 多摩センター駅
 
-![](/blog/bikkuri-donkey-walking/20211029165254?w=1200&h=846 "多摩センター駅")
+![](/blog/a822cec074d2e0cf.jpg?w=1200&h=846&th=VhgOHYTXiGhwioiHeIhndXdwZgVo "多摩センター駅")
 
 つきました！ **+4km** でした。1時間歩いていたらもうあたりはすっかり真っ暗になってしまいました。
 
  
 
-![](/blog/bikkuri-donkey-walking/20211029165405?w=1024&h=768)
+![](/blog/7e8a38ee79ccc514.jpg?w=1024&h=768&th=khcOHYZqY5lweHd0qXl3ealwuAZX)
 
 
-![](/blog/bikkuri-donkey-walking/20211029165422?w=1024&h=768 "うどん")
+![](/blog/39fc01fbaa2dbd25.jpg?w=1024&h=768&th=W_gFJYaHyqdqmIigXnWYdAh2cmBX "うどん")
 
 **うどん**を食べました。とろろゆず
 
-![](/blog/bikkuri-donkey-walking/20211029165514?w=1024&h=768 "かわいい")
+![](/blog/ec009adbba197962.jpg?w=1024&h=768&th=3lkGFYQL6GaFlnhjmlR3anxP0fdE "かわいい")
 
-![](/blog/bikkuri-donkey-walking/20211029165442?w=1024&h=768 "ベネッセ")
+![](/blog/1dc23ee0ee6fd571.jpg?w=1024&h=768&th=EQgGDYAHpXhzmYZ1imZodwmRikCY "ベネッセ")
 
-![](/blog/bikkuri-donkey-walking/20211029165453?w=1024&h=768 "卵")
+![](/blog/94557f0de0630862.jpg?w=1024&h=768&th=0ggSJYJbh4dwioh4iIZ4iDqW8Ftc "卵")
 
-![](/blog/bikkuri-donkey-walking/20211029165554?w=1200&h=1160 "記念撮影")
+![](/blog/344be20d93fded1d.jpg?w=1200&h=1160&th=1BgKF4L7anh5l3iFdoh6Vnd2uD_F3lAE "記念撮影")
 
 ということで今日は
 

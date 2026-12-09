@@ -4,7 +4,7 @@ date: 2021-12-16
 updated: 2022-12-13
 tags: 大学, 技術
 description: 変なオタク鯖のチャンネルを晒すサイトを作った
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/otaku-channels/thumbnail.webp
+thumbnail: https://media.trpfrog.net/blog/267ff15517584703.webp
 ---
 
 **何？これは**
@@ -25,7 +25,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/otaku-channels/t
 
 さて、皆さんはDiscordサーバーに入ったら**粗悪なチャンネルを大量生産するバカタレがいた**という経験はありますでしょうか？そうですよね、困りますよね。
 
-![](/blog/otaku-channels/channels?w=480&h=1006)
+![](/blog/a86d13899b3cfb56.webp?w=480&h=1006&th=zvcBAwAKhlmYiYaIb4b2_oY)
 
 僕のいるサーバはこんなのが**250個**近くあり最悪です。
 
@@ -43,7 +43,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/otaku-channels/t
 
 ### Discord とは
 
-![](/blog/otaku-channels/discord?w=1058&h=562)
+![](/blog/000fbb7bbca7c6d8.webp?w=1058&h=562&th=oOMFJIK8kqowpUd4e4m4cPhnYw)
 
 [**Discord**](https://discord.com) については [UEC Advent Calendar 2021 12日目のあすなろわさび先生](https://asunarowasabi.hatenablog.jp/entry/2021/12/12/235143)が書いて下さっているのでそちらを引用したいと思います。
 
@@ -55,7 +55,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/blog/otaku-channels/t
 
 ### Disnake とは
 
-![](/blog/otaku-channels/disnake?w=1774&h=696)
+![](/blog/9331785d514f2d50.webp?w=1774&h=696&th=L_gRO4apiIaQiIiIr8r3aow)
 
 Python から簡単に Discord API を叩ける便利ライブラリといえば **discord.py** が有名でしたが、なんとこの前**開発終了**が発表されてしまいました。
 
@@ -96,11 +96,11 @@ https://gist.github.com/Rapptz/c4324f17a80c94776832430007ad40e6
 
 まずチャンネル情報を入手するために [Discord Developer Portal](https://discord.com/developers/applications) で Discord の botを作ります。
 
-![](/blog/otaku-channels/bot?w=780&h=361)
+![](/blog/69c189674d0ef09d.webp?w=780&h=361&th=zfcBC4C_eVZadmeH7yEHRPc)
 
 このスパイをとりあえず**変なオタクサーバーに侵入**させます。
 
-![](/blog/otaku-channels/join?w=511&h=167)
+![](/blog/e476e1b913eb2533.webp?w=511&h=167&th=z_cBAoCHVHmwY5eVvX-U-FY)
 
 上手く忍び込めたようです。**botの設定ページからTokenが貰える**のでこれを使ってチャンネル一覧を吐くコードを書いてみましょう。
 
@@ -136,7 +136,7 @@ if __name__ == '__main__':
 
 フォイ！できました！実行してみましょう！
 
-![](/blog/otaku-channels/channelstest?w=1132&h=906)
+![](/blog/abe0aafe0d735f6e.webp?w=1132&h=906&th=zQcCBoAvIKaPh2h4iHiGaIZ3js8NGpY)
 
 ちゃんと一覧が出ていていい感じです。
 
@@ -180,7 +180,7 @@ if __name__ == '__main__':
 
 なんかゴリゴリしてますが頑張ってやるとこんな感じです。動かしてみましょう！
 
-![](/blog/otaku-channels/array?w=1060&h=584)
+![](/blog/7cce0f67b10a05b8.webp?w=1060&h=584&th=-AcCBIDn--hrWWh2eWYsTzwNOw)
 
 気持ち悪いファイルが出てきました。しかし、これは**JavaScriptには配列に見える**のでWebページに組み込むのがかなり簡単になりました！更に頑張ってコードを書いて綺麗に出力すると[こんな感じ](https://github.com/TrpFrog/otaku-channels/blob/gh-pages/channels.js)です。
 
@@ -234,11 +234,11 @@ onload = writeChannels;
 
 できました。先ほどPythonに生成させた `categories` 配列を使ってサイトに組み込んでいます。動かしてみましょう。
 
-![](/blog/otaku-channels/simplewebsite?w=371&h=614)
+![](/blog/f83bd1570afbdfa1.webp?w=371&h=614&th=tycOHAYgU4hYiIZoaGgQh_feuQ)
 
 いい感じに出力されました！もうちょい上手く手直ししたり**CSSを書いたり**するとこうなります。
 
-![](/blog/otaku-channels/otaku-channels?w=1052&h=911)
+![](/blog/562dd3ebf3b9f2f2.webp?w=1052&h=911&th=TPcFDoBLJkWPdXaGeHiIN5iG2ISPfPc)
 
 良い感じです！**254チャンネルは多すぎるだろ**
 
@@ -254,7 +254,7 @@ onload = writeChannels;
 
 そこで環境変数とActions Secretという機能を使います。実はGitHub Actionsでは**秘密にしたい情報を隠しておく機能**があります。
 
-![](/blog/otaku-channels/secret?w=724&h=212)
+![](/blog/29adba2016f15d8d.webp?w=724&h=212&th=_fcBAoAFwf01h_aXqXAFV5o)
 
 リポジトリの設定の Secrets -> Actions にあります。この値には GitHub Actions に使うファイルからアクセスすることができます。更にこれを**環境変数にできる**ので、Pythonのコードもそんな感じで書き換えていましょう。
 
@@ -287,7 +287,7 @@ GUILD_ID = int(os.environ.get('DISCORD_GUILD_ID'))
 
 リポジトリの Actions タブから新しい workflow を作ります。
 
-![](/blog/otaku-channels/actions?w=986&h=277)
+![](/blog/78b2d85c4255a58a.webp?w=986&h=277&th=_fcBAoCAmpeUiMd8UdUgRQw)
 
 するとエディタが出てくるのでこんな感じで書きます。
 
@@ -355,13 +355,13 @@ jobs:
 
 **12/20追記:** ちゃんと毎日更新されていました！が、諸事情により GitHub Pages での公開をやめました。詳しくは記事の最後に追記したのでお読みください。新URLはこちらです: [otaku-discord.trpfrog.net](https://otaku-discord.trpfrog.net)
 
-![](/blog/otaku-channels/otaku-channels?w=1052&h=911)
+![](/blog/562dd3ebf3b9f2f2.webp?w=1052&h=911&th=TPcFDoBLJkWPdXaGeHiIN5iG2ISPfPc)
 
 
 
 ## 余談
 
-![](/blog/otaku-channels/xss?w=1610&h=200)
+![](/blog/0de90eabd1165b24.webp?w=1610&h=200&th=mAcSEYR4d3d_d7iIl2B0-po)
 
 この話を聞いたオタクがウキウキしながら**XSS(?)を仕掛けて来やがった**のでサニタイズライブラリの[**bleach**](https://github.com/mozilla/bleach)を使って殺してやりました。
 
@@ -404,7 +404,7 @@ bleachはMozillaが作っているらしいです。
 
 そこで今回は Vercel を使うことにします。なんと最近 Python **3.9** が使えるようになった？みたいなのでバージョン問題はクリアです。早速設定します。
 
-![](/blog/otaku-channels/vercel?w=2450&h=2958)
+![](/blog/4147a04982de79b6.webp?w=2450&h=2958&th=_fcBDgCjifkxrBq6pW-lo9hnu1-x-xQ)
 
 Vercel と GitHub を連携してはいはい設定を進めると上のような画面に出ます。
 
@@ -417,7 +417,7 @@ Deployを押すとデプロイが始まります。するとなんとこれだ�
 
 次に定期実行の設定をします。定期的なデプロイ自体は (おそらく) Vercel単体ではできないのでGitHub Actionsを使います。
 
-![](/blog/otaku-channels/deploy-hook?w=1608&h=778)
+![](/blog/130d936b1b253e62.webp?w=1608&h=778&th=PAgGA4Av9dI8mfWjwIsAnQc)
 
 まずはVercelの設定から git → **Deploy Hooks** に入ると「**叩くと勝手にデプロイが始まるリンク**」が手に入るのでそれをもらいます。
 

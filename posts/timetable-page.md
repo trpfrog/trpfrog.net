@@ -4,12 +4,12 @@ date: 2021-09-29
 updated: 2021-09-29
 tags: 大学, 技術
 description: ホームページに設定すると便利！
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1641545315/blog/timetable-page/thumbnail.webp
+thumbnail: https://media.trpfrog.net/blog/9b9c0a4dcde6a0bc.webp
 ---
 
 時間割がブラウザのホームページにあると便利！
 
-![thumbnail](/blog/timetable-page/thumbnail?w=1343&h=1059)
+![thumbnail](/blog/9b9c0a4dcde6a0bc.webp?w=1343&h=1059&th=uegJFoKHdXeAiHhzlxh4F5hzmI-LCVc)
 
 - [GitHubで見る](https://github.com/TrpFrog/timetable-page)
 
@@ -33,13 +33,13 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1641545315/blog/time
 
 ちなみに timetable.js はこんな感じです。
 
-![timetablejs](/blog/timetable-page/timetablejs?w=981&h=966)
+![timetablejs](/blog/448cae553c984c1c.webp?w=981&h=966&th=PPiBBYAPcMqGd4mHmE9WNNj4f_FMqFtnaQ)
 
 割とわかりやすいのではないでしょうか。
 
 これを保存してindex.htmlを開くとこうなります。
 
-![screenshot](/blog/timetable-page/screenshot?w=1340&h=1057)
+![screenshot](/blog/37935fe440b7b282.webp?w=1340&h=1057&th=-NgJFoJ1mHdwh4iDiCd4OHlzjH9YB0g)
 
 うふふ (関係ないですが、これは確定した時間割ではないです。結構単位を持っているので**ガハハ**)
 

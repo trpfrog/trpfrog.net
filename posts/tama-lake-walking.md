@@ -4,7 +4,7 @@ date: 2021-05-04
 updated: 2022-02-16
 tags: 徒歩, 長編記事
 description: 多摩湖行きたすぎ！
-thumbnail: https://res.cloudinary.com/trpfrog/blog/tama-lake-walking/20210503182116
+thumbnail: https://media.trpfrog.net/blog/82ba52cd1b3fbe7b.png
 ---
 
 こんにちは、つまみ ([@TrpFrog](https://twitter.com/trpfrog)) です。忙しくて記事を書くことが不可能です。
@@ -140,7 +140,7 @@ name: きゅ〜
 userid: kyu_099
 date: 2021-04-09
 tweet: @TrpFrog いただきます❗️
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696675914/blog/tama-lake-walking/EykXrLrUcAMfzNt.jpg
+image: https://media.trpfrog.net/blog/3bd2af3640bfafb1.jpg
 ```
 
 ```twitter-archived
@@ -149,7 +149,7 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2021-04-09
 tweet: @TrpFrog おいしそう！
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696675931/blog/tama-lake-walking/EykXrZ8VgAE-qnr.jpg
+image: https://media.trpfrog.net/blog/82928334c088d02c.jpg
 ```
 
 ```centering
@@ -170,13 +170,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696675931/blog/tama-lak
 
  
 
-![](/blog/tama-lake-walking/20210421033144?w=1024&h=768 "松屋")
+![](/blog/2908567ac554afc5.jpg?w=1024&h=768&th=2wcKFYJ7Z2hrhYafdTeneH_m0dQv "松屋")
 
  
 
 ### 8:30 ドーム絆 
 
-![](/blog/tama-lake-walking/20210420210920?w=512&h=384)
+![](/blog/a408a6d37d8a15f9.jpg?w=512&h=384&th=p9YFDYCIdHdvhneMp1eJi9x_sM4H)
 
 フリー住所ドーム絆に来ました。でも誰も来ないので先に行きましょう！
 
@@ -188,7 +188,7 @@ id: 1380666414999080960
 name: ねぎ一世
 userid: negiissei
 date: 2021-04-09
-image:https://res.cloudinary.com/trpfrog/image/upload/v1696676044/blog/tama-lake-walking/EykcyOlUUAAw1JR.jpg
+image:https://media.trpfrog.net/blog/4089b2d572b15436.jpg
 ```
 
 ```twitter-archived
@@ -197,7 +197,7 @@ name: gotti
 userid: _nil_a_
 date: 2021-04-09
 tweet: 偽造鬼面もらった
-image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lake-walking/EykcnkHUYAMCycr.jpg
+image: https://media.trpfrog.net/blog/28e1630c3f2dec90.jpg
 ```
 
 <span style="font-size: 1.5em; font-weight: bold">
@@ -208,7 +208,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 
 
-![](/blog/tama-lake-walking/20210420211605?w=716&h=537 "出発！")
+![](/blog/e863ee3b1a6dcc78.jpg?w=716&h=537&th=GtcJJYZPhneHiIh5h1hoe8RAaQyn "出発！")
 
 ということで出発！**残り20km** 
 
@@ -218,13 +218,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 ここで今日のルートです。
 
-![](/blog/tama-lake-walking/20210504014719?w=991&h=1200 "今日のルート(1) (Apple Mapsより)")
+![](/blog/3b916e628c63e5ec.jpg?w=991&h=1200&th=eQgCBgD3R5iWerclyLd3d6dIUqZA-qw "今日のルート(1) (Apple Mapsより)")
 
  
 
 ### 8:55 野川
 
-![](/blog/tama-lake-walking/20210420212139?w=716&h=537 "野川")
+![](/blog/10436da5f7518623.jpg?w=716&h=537&th=negJLYJHeoiOmZaPdch3iXhgMgk3 "野川")
 
 車道沿いでは**僕がブランコから落ちて怪我した**以外に何も起きなかったので省略、野川につきました。
 
@@ -233,37 +233,37 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
  
 
-![](/blog/tama-lake-walking/20210420212956?w=716&h=537 "下に降りてみました。たのしい")
+![](/blog/6e64968a318907eb.jpg?w=716&h=537&th=HcgJVYatZ3hfiId8eGh2hGhwlAZG "下に降りてみました。たのしい")
 
  
 
-![](/blog/tama-lake-walking/20210420213105?w=716&h=537)
+![](/blog/6921704feb91bd2c.jpg?w=716&h=537&th=HOkJFYJgdXeDWoaIeJiUaLpTUJOf)
 
 
-![](/blog/tama-lake-walking/20210420213118?w=1200&h=916)
+![](/blog/1ad0bfe5b52027db.jpg?w=1200&h=916&th=WPkFJYB1iHmleHeKeEd4gIl_pQpo)
 
 
-![](/blog/tama-lake-walking/20210420213351?w=1024&h=768 "川にカメいるもんなの？")
+![](/blog/08139cf77b46bc0e.jpg?w=1024&h=768&th=mPkFNYSulWifeIZup2ZHiJp_jgY3 "川にカメいるもんなの？")
 
-![](/blog/tama-lake-walking/20210420213428?w=1024&h=768 "川に沈んでる木みたいなやつ、なんだろう？")
+![](/blog/8ec0c231923493f9.jpg?w=1024&h=768&th=GekFLYJ0ZoiIh3Xyh-WKamiK_7gm "川に沈んでる木みたいなやつ、なんだろう？")
 
-![](/blog/tama-lake-walking/20210420214943?w=1024&h=768 "イシロックが出てきそう")
+![](/blog/ee7080be8a6365dd.jpg?w=1024&h=768&th=mukJJYIPmpZ4aXl5iGZmdw-W6FT1 "イシロックが出てきそう")
 
-![](/blog/tama-lake-walking/20210421033232?w=716&h=537 "木の切り株みたいな石")
+![](/blog/90c8e212ec118c09.jpg?w=716&h=537&th=1-gFDYKFllcqdom6WASoafFoxgHj "木の切り株みたいな石")
 
-![](/blog/tama-lake-walking/20210421033547?w=1200&h=793 "水車")
+![](/blog/f7ebe72643611c40.png?w=1200&h=793&th=GgkGFYKaRJhGlnnOZ_a3MfGnu2B0 "水車")
 
 **水車**がありました。
 
-![](/blog/tama-lake-walking/20210421033750?w=1200&h=728 "葉っぱレース")
+![](/blog/40e2d7d0f4cdcab9.png?w=1200&h=728&th=WQgKDIKHm5iAeVmHhlyP2_6cqA "葉っぱレース")
 
-![](/blog/tama-lake-walking/20210421033854?w=716&h=537 "飛び石を飛ぶ人")
+![](/blog/adc4fb6ecc36cfb4.jpg?w=716&h=537&th=l_gFHYA8WpvfiGd3h0Z2aHqveghF "飛び石を飛ぶ人")
 
 罵倒ロボ名物 **飛び石**渡り選手権です。落ちたら嫌なので彼以外誰もやりません。
 
  
 
-![](/blog/tama-lake-walking/20210501010047?w=1024&h=768)
+![](/blog/a3868e4f0f3f42b1.jpg?w=1024&h=768&th=WukFHYJwqXmKq4cpzFZgmXeQtqcJ)
 
 跳んでいます。**足から湿気を感じますが**きっと気のせいでしょう。
 
@@ -273,21 +273,21 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 きゅ〜さんが**うんこに行って**しまったので公園で遊びましょう！
 
-![](/blog/tama-lake-walking/20210501010619?w=1024&h=768 "配信をする鬼を見ながら配信をする鬼を見る")
+![](/blog/529cd3241dbf45b4.jpg?w=1024&h=768&th=3egFHYKQg6QfpnVNdXZ3ibjFoARa "配信をする鬼を見ながら配信をする鬼を見る")
 
-![](/blog/tama-lake-walking/20210501011101?w=1024&h=768 "うんてい")
+![](/blog/c82a82203d3df170.jpg?w=1024&h=768&th=HNgJTYZPl2i1Znl_h4d4c4dgZwhl "うんてい")
 
 久しぶりに雲梯をやりました。足がついて悲しかったです。
 
 
 
-![](/blog/tama-lake-walking/20210501011147?w=1024&h=768 "オニハウス")
+![](/blog/b35584f0cf159e29.jpg?w=1024&h=768&th=1xgGFYTHTHqrqId5mAqJaGmghQdI "オニハウス")
 
 **なんだこいつ！？**
 
  
 
-![](/blog/tama-lake-walking/20210501011223?w=1024&h=768)
+![](/blog/f8c920143d02c36d.jpg?w=1024&h=768&th=FvkFFYb9p5eTh6iJasWaiIuvighY)
 
 
 **<span style="font-size: 1.5em">こっち見んな</span>**
@@ -296,33 +296,33 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 
 
-![](/blog/tama-lake-walking/20210501011243?w=1024&h=768 "謎の遊具")
+![](/blog/5ee8f5acd73c1a17.jpg?w=1024&h=768&th=mvgJJYKWiZd7eHiAdmh5jnh_tmsL "謎の遊具")
 
 **輪郭がうんこに見える**
 
 うんこを見ていたらうんこマンが帰ってきたので先に進みます。
 
-![](/blog/tama-lake-walking/20210501011459?w=1024&h=768 "歩道橋 (？)")
+![](/blog/c5a38d0f19820ea9.jpg?w=1024&h=768&th=mvgFDYSLeXYaSZ4qe9V4bwa5hAdZ "歩道橋 (？)")
 
-![](/blog/tama-lake-walking/20210501011603?w=1024&h=768 "広い")
+![](/blog/0d0540a95a474720.jpg?w=1024&h=768&th=necJJYQMeIZ9eIh-mkaXZJdgcghW "広い")
 
-![](/blog/tama-lake-walking/20210501011945?w=1024&h=768 "のどか〜〜〜")
+![](/blog/9ef86fe82bdd5a6e.jpg?w=1024&h=768&th=G-kFJYRquKlFkamPh7eHTIiBoA42 "のどか〜〜〜")
 
 さっきからのどかすぎて何も起きません。**いつものキレまくってる徒歩会はなんなのでしょうか？**
 
-![](/blog/tama-lake-walking/20210501012039?w=1024&h=768 "自然観察園")
+![](/blog/1480fb371c3bb4d3.jpg?w=1024&h=768&th=GPkFFYKvmoosaZediVd4bcMq4Abx "自然観察園")
 
 自然観察園です。自然を観察しましょう！面白そうなのでここを抜けて先へ進むことにします。
 
-![](/blog/tama-lake-walking/20210501012244?w=1024&h=768 "楽しい感じのやつ")
+![](/blog/054b9508ae8f576c.jpg?w=1024&h=768&th=FukFDYKahZj3d6Y_h8aIl2kfCzqd "楽しい感じのやつ")
 
 **きゅ〜「目を瞑って歩きませんか？」**
 
 バカモン！
 
-![](/blog/tama-lake-walking/20210501012343?w=1024&h=768 "まる池")
+![](/blog/ca8b74420886a076.jpg?w=1024&h=768&th=1ekFFYKAyVZ4eHhdV_Z4NoXx27IE "まる池")
 
-![](/blog/tama-lake-walking/20210501012403?w=1024&h=768 "ほたる池")
+![](/blog/61e6e0163c08666a.jpg?w=1024&h=768&th=VvkFFYKoZq1-Zol4hviLh6DH2KoC "ほたる池")
 
 今日のルート、本当に楽しいです。いいな〜〜調布に住んでる人は〜〜こんな楽しいお散歩ルートあって！！！いいな〜〜〜〜！
 
@@ -330,14 +330,14 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
  
 
-![](/blog/tama-lake-walking/20210501021059?w=857&h=643 "勝負！")
+![](/blog/3908225572799b9d.jpg?w=857&h=643&th=l-kFJYCVjGZomIlvd4qIaKiQ1vlI "勝負！")
 
 
 そろそろ自然観察園が抜けられそうなのでこのまま進みます。
 
  
 
-![](/blog/tama-lake-walking/20210501020554?w=1200&h=900)
+![](/blog/878da8d7025eace2.jpg?w=1200&h=900&th=F-kFDYIWh4h_Z5aOZ4WYjlZiUAh2)
 
 
 ん？
@@ -346,46 +346,46 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
  
 
-![](/blog/tama-lake-walking/20210501020826?w=666&h=486)
+![](/blog/113ff30875557533.jpg?w=666&h=486&th=mOkFFYI0WGmtd3eWaPl4czBMFfcW)
 
 ```centering
 **<span style="font-size: 1.5em">行き止まり 290m戻る</span>**
 ```
  
 
-![](/blog/tama-lake-walking/20210501021254?w=857&h=643)
+![](/blog/4de1379d2bf29171.jpg?w=857&h=643&th=VekFBYKQZ4ZceXilh6mIh0NvIsUK)
 
 
 合計580m余計に歩いています。歩くって楽しい！
 
-![](/blog/tama-lake-walking/20210501021457?w=536&h=714 "木登り男")
+![](/blog/f3a3e35a869eb1e5.jpg?w=536&h=714&th=3OcFLQSZiH93eUpKdpuIdnhwmQPI "木登り男")
 
-![](/blog/tama-lake-walking/20210501021542?w=857&h=643)
+![](/blog/2aac35c19c3ed384.jpg?w=857&h=643&th=mOgJHYJxmXafmIeleJl2hczDgAMq)
 
 
 良い雰囲気のトンネルに来ました。雰囲気が良くて好きです。
 
  
 
-![](/blog/tama-lake-walking/20210501021733?w=536&h=714 "伏線")
+![](/blog/eee63466a3de4f11.jpg?w=536&h=714&th=CggGBQBPl1CIdlGXdJiISr9fs_nC "伏線")
 
 実はここには前にも来たことがあります。
 
 今どこに向かっているかというとロッテリアなのですが、
 このときも**クーポンを使うためだけに**歩いてロッテリアに向かっていました。安い飯は交通費0で食べたいですからね！
 
-![](/blog/tama-lake-walking/20210501022216?w=687&h=506 "鉄塔祭り")
+![](/blog/66b5903a62422989.jpg?w=687&h=506&th=oMYJTYhYdnd_iYh2eWhniKdwiAmH "鉄塔祭り")
 
  
 
  
 
-![](/blog/tama-lake-walking/20210501022345?w=857&h=643 "デカい階段")
+![](/blog/2ec94080648e9db9.jpg?w=857&h=643&th=HugNJYZ2d4d3dndvdqeIdamQgAlI "デカい階段")
 
 **デカい階段を見つけました！** ルートからは外れましたが、こんなデカい階段楽しいに決まっています！
 当然！登りますよ！**周りの人間の意見なんて無視です！**
 
-![](/blog/tama-lake-walking/20210501022453?w=857&h=643 "うおおおおお")
+![](/blog/af45a13ebcdd952a.jpg?w=857&h=643&th=2xgGHYY2toiwemc-ebiJemvQhwV5 "うおおおおお")
 
 **デカい階段、楽しい〜〜〜〜〜〜！！！！！**
 
@@ -397,7 +397,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 ここで問題が発生しました。この先進むと**めちゃくちゃ遠回り**になります。仕方ないので別の階段で降りましょう。
 
-![](/blog/tama-lake-walking/20210501022624?w=857&h=643 "階段2")
+![](/blog/76e30a25fc4a904f.jpg?w=857&h=643&th=W_gFLYKwZKhyjpf7ezVskZmPGfp1 "階段2")
 
 <span style="font-size: 1.5em">あ〜面白かった！</span>
 
@@ -406,29 +406,29 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
  
 
-![](/blog/tama-lake-walking/20210501024755?w=857&h=643 "綺麗めのトイレ")
+![](/blog/d0728f29ec1c8ec6.jpg?w=857&h=643&th=G-gJHYSMmFg7eZhvh7mJmC-p8iQp "綺麗めのトイレ")
 
-![](/blog/tama-lake-walking/20210501024827?w=857&h=643 "【警告】犯罪です")
+![](/blog/38b79501831459e5.jpg?w=857&h=643&th=mvgFDYI2iGV3kFqrqJhamPaQazC5 "【警告】犯罪です")
 
-![](/blog/tama-lake-walking/20210501024904?w=536&h=714 "流石にもう上らないよ")
+![](/blog/3ddbdd3d41ab9634.jpg?w=536&h=714&th=1vgFFQIrp3BG2ammaHhXmHivdgg2 "流石にもう上らないよ")
 
-![](/blog/tama-lake-walking/20210501024934?w=857&h=643 "βつょんカメラ")
+![](/blog/13b6a5779313d9c5.jpg?w=857&h=643&th=XQgGFYAgh7tTAYSEu2ZawgiGsjEH "βつょんカメラ")
 
-![](/blog/tama-lake-walking/20210501025010?w=857&h=643 "階段3")
+![](/blog/1307868b49cecef2.jpg?w=857&h=643&th=WggODYJPdneDeYd4eId2iZaAtwxF "階段3")
 
-![](/blog/tama-lake-walking/20210501025030?w=857&h=643 "街だ！")
+![](/blog/7545e922e5e61560.jpg?w=857&h=643&th=3tYJNYaAtaudp3iXmph4hpqwtgpr "街だ！")
 
 うお〜〜〜〜川祭りから変わって**街っぽいところ**に出ました。
 
 第一目的地のロッテリアはすぐそこです。はい、今日の目的もポテトバカ安クーポンです。
 
-![](/blog/tama-lake-walking/20210501025155?w=857&h=643 "色が似てる")
+![](/blog/c6ffb8e2dd3caa61.jpg?w=857&h=643&th=necJFYR5pmg_iYeMeYZ3aL3A0gs7 "色が似てる")
 
-![](/blog/tama-lake-walking/20210501025225?w=857&h=643 "この中にロッテリアが……！")
+![](/blog/3c3fe6db0fc89b3e.jpg?w=857&h=643&th=3dYJNYY6SJe_mHp2WXh1d6NQSAqE "この中にロッテリアが……！")
 
 ほぼつきました！ここです、ここでお昼を食べましょう！
 
-![](/blog/tama-lake-walking/20210501025303?w=536&h=714 "入口に手洗いコーナーがあった")
+![](/blog/e53e259ab0570296.jpg?w=536&h=714&th=nhgKDQIWla-VhZindohnmP6H1k-a "入口に手洗いコーナーがあった")
 
 可動式の手洗いコーナーがありました。インターネットで存在は知ってたけど実物は初めて見た。
 
@@ -438,13 +438,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 ### 11:50 ロッテリア武蔵小金井店
 
-![](/blog/tama-lake-walking/20210503011210?w=1100&h=825 "ロッテリア")
+![](/blog/489b54369c6a5b08.jpg?w=1100&h=825&th=4SgKHYSokKScl3mad5paZgeKcmAo "ロッテリア")
 
 うおおおおお！**ポテト祭り！** LINEクーポンでたまにバケツポテト+ポテトS 4つが500円とかいうバカモンのクーポンがあるので是非チェックしてください。
 
  
 
-![](/blog/tama-lake-walking/20210503175423?w=720&h=540 "肉")
+![](/blog/4f003ec8b6f78472.jpg?w=720&h=540&th=IUkKFYbHlolweIaMhreHZCqLgPdY "肉")
 
 
 
@@ -456,20 +456,20 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 オタクなのでゲームセンターに行きます。
 
-![](/blog/tama-lake-walking/20210503014406?w=740&h=987 "あ！")
+![](/blog/77bd111afe9973cd.jpg?w=740&h=987&th=XBkGHQTvhY1eeVOlVp-GSPOWFP56 "あ！")
 
 **<span style="font-size: 1.5em">お！楽しそうですね！やりましょう！</span>**
 
-![](/blog/tama-lake-walking/20210503014652?w=900&h=1200)
+![](/blog/0fb3ccc8a0717c3a.jpg?w=900&h=1200&th=2UkGHQR8xZ-llqdlh4IWpuofpYoE)
 
 
-![](/blog/tama-lake-walking/20210503014913?w=1100&h=825)
+![](/blog/78ec0b03647a8ffb.jpg?w=1100&h=825&th=WjoGPYhOa6hXinlgm3l4d_l4Tlz5)
 
 
-![](/blog/tama-lake-walking/20210503015101?w=1100&h=825)
+![](/blog/bf8199266b8f07ba.jpg?w=1100&h=825&th=GjoGPYg6eploeHlwq0iYhviHTk36)
 
 
-![](/blog/tama-lake-walking/20210503015212?w=1100&h=825)
+![](/blog/e801426dbae5fdff.jpg?w=1100&h=825&th=3DgGDYZBxJpwZZxmeVqFtoBSAXhI)
 
 
 **<span style="font-size: 2em">なにこれ？</span>**
@@ -482,11 +482,11 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 お昼休憩しすぎたので早く向かいましょう！
 
-![](/blog/tama-lake-walking/20210504014808?w=1200&h=1027 "午後ルート (Apple Mapsより)")
+![](/blog/bb028a2d0aa94db6.jpg?w=1200&h=1027&th=eQgCBoCXh6cJhXmHVRdXt2WU4Q5SZCA "午後ルート (Apple Mapsより)")
 
  
 
-![](/blog/tama-lake-walking/20210503015431?w=1100&h=825)
+![](/blog/2f10aecd848d5e03.jpg?w=1100&h=825&th=I9cFPYhpp3Z-iIiviHd5cYeAhQhY)
 
 
 **「あ！歩道橋があります！」**
@@ -495,7 +495,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
  
 
-![](/blog/tama-lake-walking/20210503015854?w=1100&h=825 "謎差し入れ")
+![](/blog/87af337cb15ad65b.jpg?w=1100&h=825&th=GggKDYIKmJeml2iXdneIiThmoGkH "謎差し入れ")
 
 マトーサン([@mato1370](https://twitter.com/mato1370))、Shudonさん([@0205shun](https://twitter.com/chikuwabutenshi)) にクーリッシュと
 ハイボールの差し入れをいただきました！これはなんですか？
@@ -510,13 +510,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 ```
 
 
-![](/blog/tama-lake-walking/20210503020609?w=1100&h=825 "飲酒徒歩会が始まってしまいました……")
+![](/blog/8fa93cb552502abf.jpg?w=1100&h=825&th=HfgFFYKI-JI_mH2ornclU6GfBmgk "飲酒徒歩会が始まってしまいました……")
 
  
 
  
 
-![](/blog/tama-lake-walking/20210503020742?w=1100&h=825 "餃子無人販売所")
+![](/blog/e3cc1994573b3187.jpg?w=1100&h=825&th=necNFYJsdolfl3doh4iWeKiAcQkp "餃子無人販売所")
 
 **餃子の無人販売所**がありました。中見たら本当に店員0人でびっくりしちゃった
 
@@ -528,27 +528,27 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 
 ### 13:40 玉川上水
 
-![](/blog/tama-lake-walking/20210503022532?w=1100&h=825 "玉川上水")
+![](/blog/e3d7c24355c226d4.jpg?w=1100&h=825&th=FukFJYLUSIe_l2lnZplmh7Cp-VRW "玉川上水")
 
 玉川上水です。ここを沿って進んでいきます。
 
-![](/blog/tama-lake-walking/20210503023007?w=1100&h=825 "緑道！")
+![](/blog/64f8b6a962932068.jpg?w=1100&h=825&th=2fgFFYKWl5eWaJaEifh3jGxsz1Uv "緑道！")
 
-![](/blog/tama-lake-walking/20210503023044?w=1100&h=825 "どーん、長そう！")
+![](/blog/0c057c88941eacd4.jpg?w=1100&h=825&th=mugFDYSAmYU_e3ZelldpeC7_JQbZ "どーん、長そう！")
 
-![](/blog/tama-lake-walking/20210503023224?w=1100&h=825 "長いぜ！")
+![](/blog/6a5a1785068ba6af.jpg?w=1100&h=825&th=1wgGDYQXmCUtiVmteAZadQjHeQWo "長いぜ！")
 
 めっちゃ長い道を進んでいきます。
 
-![](/blog/tama-lake-walking/20210503023330?w=900&h=1200 "ebioishii_u")
+![](/blog/862fb08ad85bd885.jpg?w=900&h=1200&th=HxkKFQTJWVaJV0cHeWdoWWpwlwdG "ebioishii_u")
 
-![](/blog/tama-lake-walking/20210503030350?w=1200&h=900 "踏切")
+![](/blog/ee7a7a48e3442bff.jpg?w=1200&h=900&th=XtcJLYZHWHm8l5afdod4g6ZwdQho "踏切")
 
-![](/blog/tama-lake-walking/20210503030415?w=1200&h=900 "**ごっち「見てください、単線です！」**")
+![](/blog/487b3149fb916284.jpg?w=1200&h=900&th=WwgOFYKAeId1doh6Z4dneYOwZAY5 "**ごっち「見てください、単線です！」**")
 
  
 
-![](/blog/tama-lake-walking/20210503023628?w=1100&h=825 "ぐねってる")
+![](/blog/32091377bf5f51dd.jpg?w=1100&h=825&th=mPgJDYR6d4idiJaPiIdpieoOcgZm "ぐねってる")
 
 こういう階段がすごいごちゃってるところはとても好きです。その場にいた徒歩部から無作為に4人ぐらい選んで聞いたら
 **「僕も好きです！」** とみんな言っていました。
@@ -558,14 +558,14 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1696676100/blog/tama-lak
 ```twitter-archived
 id: 1380752503730401282
 date: 2021-04-10
-image: https://res.cloudinary.com/trpfrog/video/upload/v1696676549/blog/tama-lake-walking/1380752443420504064.mp4
+image: https://media.trpfrog.net/blog/c6b4fc2f1a9a5351.mp4
 ```
 
  
 
  
 
-![](/blog/tama-lake-walking/20210503023734?w=1100&h=825)
+![](/blog/c2dbebf25e1092e9.jpg?w=1100&h=825&th=mvgFFYIL8SlJZYZ0e0SJnfeJiGB5)
 
 ```centering
 <div style="text-align: left; display: inline-block">
@@ -590,9 +590,9 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503023859?w=900&h=1200 "風穴が空きまくっている木")
+![](/blog/3a40922d9006d2ad.jpg?w=900&h=1200&th=lQkGDQT4NMlrxYpmPYLZpZ_ujwep "風穴が空きまくっている木")
 
-![](/blog/tama-lake-walking/20210503024252?w=900&h=1200 "玉川上水立坑")
+![](/blog/4ad791553a728256.jpg?w=900&h=1200&th=2ggKFQIwaFeHR5Zod4mmqNBKVwaL "玉川上水立坑")
 
 何？この謎の構造物？とスルーしそうになりましたが、
 ドアに浮かぶ謎の文字「**列車通過中**」にオタクの足が止まりました。耳をすますと……
@@ -612,14 +612,14 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503024812?w=1100&h=825)
+![](/blog/9c94fcd538cfb122.jpg?w=1100&h=825&th=F9gJJYJwenc9iYd3h2iXh3nA-SmL)
 
 
  **え！？**
 
  
 
-![](/blog/tama-lake-walking/20210503024914?w=1100&h=825 "小平市ふれあい下水道館")
+![](/blog/40b97cb6e0b85e41.jpg?w=1100&h=825&th=rsYFFYTXWYkuc4p0g_mHZlEQCRaT "小平市ふれあい下水道館")
 
  
 
@@ -651,11 +651,11 @@ VOLT　 ◢███◤<br>
 
 ### 14:45 小平市ふれあい下水道館
 
-![](/blog/tama-lake-walking/20210503025420?w=900&h=1200 "マンホールの下の構造")
+![](/blog/3d7b2176fbcd323e.jpg?w=900&h=1200&th=HxkGFQLqtah_ZGi9OWn2hoWghwNs "マンホールの下の構造")
 
-![](/blog/tama-lake-walking/20210503025511?w=1100&h=825 "さかな")
+![](/blog/d3f32363c49e5ea1.jpg?w=1100&h=825&th=XNYFLYJtw0c4mYZRtahokGCYHXj5 "さかな")
 
-![](/blog/tama-lake-walking/20210503025835?w=1200&h=900 "トイレでツイッターする人")
+![](/blog/0ad57cc45cbd705f.jpg?w=1200&h=900&th=VAgKDYBCloaAhomhi5Z5eAxK8YJj "トイレでツイッターする人")
 
 入場無料ですので小平市に来たの際はぜひお立ち寄りください。
 
@@ -665,11 +665,11 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503030657?w=1200&h=900 "**ごっち「見てください！単線があります！」**")
+![](/blog/8cbcfdb1d784919b.jpg?w=1200&h=900&th=GugJHYZjh5SbdWifZseJlfJRUwll "**ごっち「見てください！単線があります！」**")
 
  
 
-![](/blog/tama-lake-walking/20210503031027?w=900&h=1200 "学校の敷地内の歩道橋のため渡れず……")
+![](/blog/b95d218b180c413c.jpg?w=900&h=1200&th=WfgJFQKHiJV5CHc3Z3eViKhgFnCq "学校の敷地内の歩道橋のため渡れず……")
 
  
 
@@ -681,7 +681,7 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503161322?w=1079&h=809 "アイス")
+![](/blog/0e1882ec7b8a5738.jpg?w=1079&h=809&th=IAgGDYKQQFk8iIZUiolYikB-bHCG "アイス")
 
 眠い眠いって駄々こねてたらアイスを買わせてくれました。**うお〜元気！** 元気……
 
@@ -711,7 +711,7 @@ VOLT　 ◢███◤<br>
 <div style="height: 5em"></div>
  
 
-![](/blog/tama-lake-walking/20210503031118?w=1200&h=900)
+![](/blog/806f3ecdf040e056.jpg?w=1200&h=900&th=3OcFHYardUKZjGqvexeocEZwZgZ3)
 
 
 **バカ** (説明しよう！徒歩部は歩道橋を渡る)
@@ -722,17 +722,17 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503031214?w=1200&h=900 "眠すぎるのを必死に堪えて証拠写真を撮る人")
+![](/blog/f9269466ee211bf9.jpg?w=1200&h=900&th=2wgGHYL5t1adiYq-muqMc6B-B3xJ "眠すぎるのを必死に堪えて証拠写真を撮る人")
 
  
 
-![](/blog/tama-lake-walking/20210503161502?w=1080&h=810 "山田うどん")
+![](/blog/3308f8b1018dcb67.jpg?w=1080&h=810&th=INcNNYiIh4ePeHh4d0d4d4eAZQho "山田うどん")
 
  
 
 ### 17:00 中華そば 中野 青葉 東大和店
 
-![](/blog/tama-lake-walking/20210503161641?w=1024&h=768 "麺")
+![](/blog/4d0685891209b7c1.jpg?w=1024&h=768&th=GloGFYL9w1WESag3l2mGmgh0pkB4 "麺")
 
 気がついたらラーメン屋に連行されていました。**なんも覚えてねえ……**
 
@@ -740,13 +740,13 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503162024?w=1080&h=810 "スパチャ")
+![](/blog/9f67e26be426e4e6.jpg?w=1080&h=810&th=nygGDYLGlJmaiFePpliIh7SJYAaa "スパチャ")
 
 マトーサンから6人分のスパチャが届きました。いつもありがとうございます。ところでお茶の差し入れがあったらスーパー茶になりますね
 
  
 
-![](/blog/tama-lake-walking/20210503162238?w=1080&h=810)
+![](/blog/750a1dc67ac3e0ec.jpg?w=1080&h=810&th=3_cRFYKZh4ePh4eId2d3dsiBYA0o)
 
 
 先に進みます。というか、**今見えてる山の向こうが目的地です！** うお〜もうすぐ！
@@ -757,28 +757,28 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503162639?w=1080&h=810 "進みます。")
+![](/blog/170b6eb588a83d98.jpg?w=1080&h=810&th=3fcNFYI0q2evh3epaZZ4hruAcQxo "進みます。")
 
  
 
-![](/blog/tama-lake-walking/20210503162714?w=1080&h=810 "ここは……？")
+![](/blog/895edfa09b4925f2.jpg?w=1080&h=810&th=XPgJDYIKWXh4d4Zzh7dndQiObAeq "ここは……？")
 
-![](/blog/tama-lake-walking/20210503163132?w=1080&h=810 "おっと？")
+![](/blog/a5ca99acced7dabe.jpg?w=1080&h=810&th=G_gZFYJ4h3iPh4d3h0eHh3mBkHcI "おっと？")
 
-![](/blog/tama-lake-walking/20210503163215?w=1080&h=810)
+![](/blog/00ae450a244dbd7f.jpg?w=1080&h=810&th=3vcVFYJ4eHh_d4d4eEeHhndjYAV2)
 
 
 ### 18:10 多摩湖
 
-![](/blog/tama-lake-walking/20210503163447?w=1080&h=810 "多摩湖、デカい〜！")
+![](/blog/744f0a04299b705e.jpg?w=1080&h=810&th=IwgOJYRmd3ePiHd2iFd4dGaEYEYI "多摩湖、デカい〜！")
 
 うお〜着きました！**なぜか9時間弱ぐらいかかったけど**、着きました！
 
  
 
-![](/blog/tama-lake-walking/20210503171752?w=1080&h=810 "上ってきたところを見下ろす")
+![](/blog/c08d0eaac875acb6.jpg?w=1080&h=810&th=oucRHYJ4eHh_h3iNeFeHdYaQgAcn "上ってきたところを見下ろす")
 
-![](/blog/tama-lake-walking/20210503163419?w=1080&h=397 "パノラマ〜")
+![](/blog/8cf61d3c87d0ec63.jpg?w=1080&h=397&th=4wcOG4RohnePiGeJFXJQQAc "パノラマ〜")
 
 8、9時間かかりましたがなんとか着きました！長かった！
 毎回思うのですが、よく知ったところからなんの交通機関も使わずに歩いてきて、
@@ -793,7 +793,7 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503171909?w=1080&h=810)
+![](/blog/6080e3319da38a4a.jpg?w=1080&h=810&th=3gcKFYKKppcvhpePdYiJeV2P_7an)
 
 
 <span style="font-size: 1.5em">これはなんですか？</span>
@@ -804,7 +804,7 @@ VOLT　 ◢███◤<br>
 
  
 
-![](/blog/tama-lake-walking/20210503172220?w=1080&h=810 "飲酒徒歩会2")
+![](/blog/7162fe1e9ec7fe21.jpg?w=1080&h=810&th=n_cRHYR3mXifeHd1eGd3hXyDwDYH "飲酒徒歩会2")
 
 本当はもっと見たかったけど**もう遅いので帰りましょう！**
 
@@ -818,9 +818,9 @@ VOLT　 ◢███◤<br>
 
 ということで帰ります！**モノレール乗りたい〜〜！** の駄々こねチームはモノレールの駅まで歩いて向かいます。
 
-![](/blog/tama-lake-walking/20210503172539?w=1080&h=810 "謎のかっこよさがある写真")
+![](/blog/474b9bcf379709b8.jpg?w=1080&h=810&th=UQgGDYAJQ3osd5aHeGmJZW9XZJBj "謎のかっこよさがある写真")
 
-![](/blog/tama-lake-walking/20210503172618?w=1080&h=810 "バカモンのトイレ")
+![](/blog/ae3e144eb9ca5ba7.jpg?w=1080&h=810&th=aPgFDYCGlYmPZneEaGeHdldwagWo "バカモンのトイレ")
 
 **飲酒したバカモン**のせいで定期的にトイレに行きます。バカ？
 
@@ -833,16 +833,16 @@ id: 1380834168154693634
 name: きゅ〜
 userid: kyu_099
 date: 2021-04-10
-image: https://res.cloudinary.com/trpfrog/video/upload/v1696676715/blog/tama-lake-walking/1380834084218269697_360p.mp4
+image: https://media.trpfrog.net/blog/48fe391d51a0297e.mp4
 ```
 
 シカ漢プリケツダービー
 
  
 
-![](/blog/tama-lake-walking/20210503172927?w=1080&h=810 "モノレールの駅")
+![](/blog/3b09f40fc6cd8f48.jpg?w=1080&h=810&th=SwgKDYB1R3hgiIiCmKd5iYZQJAkH "モノレールの駅")
 
-![](/blog/tama-lake-walking/20210503173134?w=1080&h=810 "ついたついた")
+![](/blog/1eb033bd13d8e7fd.jpg?w=1080&h=810&th=DQgOBYAHlpiBi3eFiYd3igeCgwRo "ついたついた")
 
 モノレールの駅です！終わり〜！帰宅！
 

@@ -3,7 +3,7 @@ title: ある点Pから最も近い半直線上の点Qを計算する
 date: 2021-05-10
 tags: 技術, 数学
 description: 証明とProcessingによるビジュアライズ
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1642314369/blog/half-line/thumbnail.png
+thumbnail: https://media.trpfrog.net/blog/317c87e6b56fe83a.png
 ---
 
 こんにちは、つまみ (<a href="https://twitter.com/trpfrog">@TrpFrog</a>) です。生まれてから一度も歩いたことがありません。
@@ -37,13 +37,13 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1642314369/blog/half
 $xy$ 平面上に点 $A$ から点 $B$ 方向に伸びる半直線 $L$ と、点 $P$ があります。
 このとき、点 $P$ から最も近い $L$ 上の点 $Q$ を求めてください。
 
-![](/blog/half-line/thumbnail.png)
+![](/blog/317c87e6b56fe83a.png?w=645&h=427&th=OQgCBYDpqUimeISfYpdGW2EvFfZS)
 
 </div>
 
 <div style="display: none">
 <!-- register image size to my parser --->
-![](/blog/half-line/thumbnail?w=645&h=427)
+![](/blog/317c87e6b56fe83a.png?w=645&h=427&th=OQgCBYDpqUimeISfYpdGW2EvFfZS)
 </div>
 
 ## 直線で考える
@@ -184,7 +184,7 @@ $$
 $xy$ 平面上に点 $A$ から点 $B$ 方向に伸びる半直線 $L$ と、点 $P$ があります。
 このとき、点 $P$ から最も近い $L$ 上の点 $Q$ を求めてください。
         
-![](/blog/half-line/thumbnail.png)
+![](/blog/317c87e6b56fe83a.png?w=645&h=427&th=OQgCBYDpqUimeISfYpdGW2EvFfZS)
 
 </div>
 

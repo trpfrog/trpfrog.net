@@ -4,7 +4,7 @@ date: 2020-11-23
 updated: 2020-11-23
 tags: 技術, 大学
 description: Javaで作るコメント流しツール
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1641983536/blog/twitter-screen/thumbnail.png
+thumbnail: https://media.trpfrog.net/blog/6d926e17a3fd3607.png
 ---
 
 この記事は本家つまみログの [ツイートを拾ってニコニコ風に流すツールをJavaで作った](https://trpfrog.hateblo.jp/entry/twitter-screen) を焼き直したものです。
@@ -16,7 +16,7 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1641983536/blog/twit
 
 先日[某電通大東方サークル](https://twitter.com/uec_Touhou_)の[方](https://twitter.com/Asunarowasabi_U)に「ハッシュタグ拾って画面に流すツール作れない？」と頼まれ、<s>面白そうだったので</s>そういうツールを作ってみることにしました。
 
-![](/blog/twitter-screen/20201123164502?w=827&h=411)
+![](/blog/8f8904ee720640f9.png?w=827&h=411&th=PPgFBIBwdoh2iId6Z4j-ZQh0mA)
 
 車輪の再発明はしたくありません。とりあえずググってみてもヒットしなかったので作ることにしました。完成品はこちらになります！
 
@@ -25,20 +25,20 @@ thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1641983536/blog/twit
 背景を透明化できるので、Twitterのコメントを流しながら配信イベントを見たり
 
 
-![](/blog/twitter-screen/20201123201542?w=1200&h=643 "電通大のバーチャルライブ研究会のイベントMIKUECで使った例")
+![](/blog/18d83068df9c56c7.png?w=1200&h=643&th=DvcJFIL8vZt3iIdnZafLnf-2pg "電通大のバーチャルライブ研究会のイベントMIKUECで使った例")
 
 背景色を緑に設定してクロマキー合成で配信に使ったりできます。
 
-![](/blog/twitter-screen/20201123201741?w=1144&h=622 "トレンド上位にあったハッシュタグを雑に流した、政治系ハッシュタグ読まされて鬱(自爆)")
+![](/blog/43ab7fcd5f3d6d28.png?w=1144&h=622&th=YdoQPJrAdWmJh3iHd4cvdgedmA "トレンド上位にあったハッシュタグを雑に流した、政治系ハッシュタグ読まされて鬱(自爆)")
 
 ```twitter-archived
 id: 1330753236391796736
 date: 2020-11-23
 tweet: 本当にコメント<small style="opacity: 0.3">(公式のだが)</small>流れててテンション上がってる
-image: https://res.cloudinary.com/trpfrog/blog/twitter-screen/EnfJA4KUwAEheRh.jpg
+image: https://media.trpfrog.net/blog/1fdbc06f42bd0d66.jpg
 ```
 
-![](/blog/twitter-screen/20201123203116?w=541&h=197 "[依頼主のサークルの配信](https://www.youtube.com/watch?v=mzzegvls8PQ&feature=youtu.be)に使われて生まれて初めてSpecial Thanksされた、うれし〜")
+![](/blog/b61618f9df6054f6.png?w=541&h=197&th=-fcFC4Bwl4Z5dreHcJsJt5k "[依頼主のサークルの配信](https://www.youtube.com/watch?v=mzzegvls8PQ&feature=youtu.be)に使われて生まれて初めてSpecial Thanksされた、うれし〜")
 
 完成後、記事を書くぞ！と編集画面を立ち上げて「ニコニコ風に流すツール」まで書いたところで嫌な予感がしました。
 

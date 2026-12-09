@@ -3,7 +3,7 @@ title: 御岳山から大岳山に登ってきた
 date: 2022-08-23
 held: 2022-08-19
 tags: 登山
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1661080745/blog/mt-mitake-otake/mt-thumb.jpg
+thumbnail: https://media.trpfrog.net/blog/bebaba5e64b48b37.jpg
 description: きつい！
 ---
 
@@ -32,7 +32,7 @@ description: Deep Learning 男
 
 ## 2022年8月19日 6:20 立川駅
 
-![](/blog/mt-mitake-otake/1177A284-6D4C-498E-BAEB-7083FF57A383_1_105_c?w=1024&h=768 "立川駅")
+![](/blog/9a3eff767f81df48.jpg?w=1024&h=768&th=GwgGDYL-kViDyXbZ1UeGPZNACxm2 "立川駅")
 
 **立川駅**にやってきました。ここから電車を乗り継いで<ruby><b>御嶽</b><rp>(</rp><rt>みたけ</rt><rp>)</rp></ruby>**駅**まで向かいたいと思います。
 
@@ -56,7 +56,7 @@ date: 2021-07-30
 
 ## 7:05 青梅駅
 
-![](/blog/mt-mitake-otake/A068CE28-0DB3-4F53-8A98-D283A5A1292B_1_105_c?w=1024&h=768 "青梅駅")
+![](/blog/18376cf689d2013c.jpg?w=1024&h=768&th=HdcFLYYLS2maiHmHR9iHTLhgdQtH "青梅駅")
 
 **青梅駅**に来ました。
 
@@ -64,11 +64,11 @@ date: 2021-07-30
 gotti: やったー！**青海**に来ました
 ```
 
-![](/blog/mt-mitake-otake/DC2F8814-4A35-46E7-94B5-23382C00BCB5_1_105_c?w=1024&h=768 "4両編成らしい")
+![](/blog/f07370046d4a6a7d.jpg?w=1024&h=768&th=XRgGFYKzSUMxmJjio1xqP39z2QeX "4両編成らしい")
 
 奥多摩方面の電車に乗ります。山奥への電車は本数が少ないので**30分弱**待ちます。
 
-![](/blog/mt-mitake-otake/3E900DEA-76C8-4863-92B6-C4A8B546C747_1_105_c?w=1024&h=768 "使われていないホーム")
+![](/blog/91a0e71d5841ed82.jpg?w=1024&h=768&th=VtcFHYR_aGm3iHiUmGfIhnUDRSdg "使われていないホーム")
 
 ```conversation
 ちくわぶ: ウオー！こういうのテンション上がりますね！
@@ -80,7 +80,7 @@ gotti: やったー！**青海**に来ました
 
 今作っているらしいです。
 
-![](/blog/mt-mitake-otake/54957F87-07D3-4C17-8138-275258592D03_1_201_a?w=2485&h=3024 "室合待")
+![](/blog/e892416efa33cd07.jpg?w=2485&h=3024&th=WwgGFgL2h6s4h2VZV5dmd5lnc5839Wk "室合待")
 
 ```conversation
 ちくわぶ: 待合侍
@@ -89,16 +89,16 @@ gotti: やったー！**青海**に来ました
 
 ## 7:45 御嶽駅
 
-![](/blog/mt-mitake-otake/063281E1-5D87-483E-A3B7-75178EA95FFC_1_105_c?w=1024&h=768 "御嶽駅")
+![](/blog/0d4b5a3197a9a8ad.jpg?w=1024&h=768&th=nKYJZYqEiHevZ4eFmUiIV4lwiAiY "御嶽駅")
 
 ということで<ruby><b>御嶽</b><rp>(</rp><rt>みたけ</rt><rp>)</rp></ruby>**駅**につきました。**山！！！！！！**
 わくわくしてきました。駅を降りましょう！
 
-![](/blog/mt-mitake-otake/47071699-0E84-44C4-ACF2-CF07A9BF6EFC_1_201_a?w=4032&h=3024 "無人駅")
+![](/blog/af133fc726fa9654.jpg?w=4032&h=3024&th=WwgGFYK5m9tfU5gyqYdpaH9T_Sfk "無人駅")
 
 御岳山のケーブルカー下までのバスに乗ります。
 
-![](/blog/mt-mitake-otake/47DBEF62-3CCA-421B-A965-FBD81989689E_1_201_a?w=4032&h=3024 "写ってないけど写真の左側にもかなり人間がいる")
+![](/blog/5763f8440689a1a9.jpg?w=4032&h=3024&th=XNcJPYgAV4eWdod9aFiGlrqglAlZ "写ってないけど写真の左側にもかなり人間がいる")
 
 
 のんびり行ったのでバス行列に既に**20, 30人近く並んでおり**最悪になってしまいました。
@@ -108,7 +108,7 @@ gotti: やったー！**青海**に来ました
 
 ## 8:05 ケーブル下 (バス停)
 
-![](/blog/mt-mitake-otake/49995616-CC4E-4AB5-B262-48D7ACBAAEFF_1_102_o?w=2048&h=1536 "バカデカ傾斜")
+![](/blog/af9ac4475bb79484.jpg?w=2048&h=1536&th=WugNFYI0eHeQeWeKl6h4Zna_AkdJ "バカデカ傾斜")
 
 **バスを降りると早速登山が始まってしまいました！** 周辺の標識を見た限り **15%** の勾配があったみたいです。(いまいち分からん)
 
@@ -118,17 +118,17 @@ gotti: やったー！**青海**に来ました
 
 ## 8:07 滝本駅
 
-![](/blog/mt-mitake-otake/C046CC73-A8E5-4288-966E-85AC16047C72_1_105_c?w=1024&h=768)
+![](/blog/a956b780f2fa53cc.jpg?w=1024&h=768&th=2BgKDYJ4d4aPdpiYeHh5h6-S8hcn)
 
 なんかかなり苦しんで登った記憶があるのですが2分でケーブルカーの駅に着いていたようです。**滝本駅**です。乗車券も売っていますが、**Suica/PASMOで入場できる**のでそうしました。往復券を買うと70円安くなるのですが、富豪なので無視します。
 
-![](/blog/mt-mitake-otake/IMG_1886?w=4032&h=3024)
+![](/blog/53aae8c497696efc.jpg?w=4032&h=3024&th=5SgKFYSkh1mfd3d9g1eXdV8i8ShT)
 
 入場すると**乗車記念のカード**が貰えます。オブリガート(感謝)
 
 ところでケーブルカーは京王が運営してるんですね。最寄りはJRなのに…… ([大田区に府中市がある](https://www.heiwajima.gr.jp/)ようなものを感じているけどなんか違う気がする)
 
-![](/blog/mt-mitake-otake/7B13F047-B0AF-4669-8F3D-FBD7C9056A71_1_105_c?w=768&h=1024)
+![](/blog/2fd633068d3aa20e.jpg?w=768&h=1024&th=WRgGDQKap3SYmHtpiK92l0aPZIBI)
 
 ということで登ります。
 
@@ -139,11 +139,11 @@ gotti: やったー！**青海**に来ました
 わし: SDGs
 ```
 
-![](/blog/mt-mitake-otake/nobori?w=136&h=240 "すれ違い (7倍速)")
+![](/blog/72af94d443d033af.gif?w=136&h=240&th=3ugFDAJVLEMpZ4t5KwnvTgLKqQ "すれ違い (7倍速)")
 
 ## 8:30 御岳山駅
 
-![](/blog/mt-mitake-otake/B32E78A4-E41E-4C88-81ED-D228DB9A0B88_1_201_a?w=4032&h=3024 "御岳山駅")
+![](/blog/e37674022d94308b.jpg?w=4032&h=3024&th=3tYFFYIldamPd4eeZup2qMRwUU8W "御岳山駅")
 
 6分程度ケーブルカーに乗っていると**御岳山駅**につきました。「どこから来ましたか？」といった内容のアンケートがあったので電通大にシールを貼っておきました。
 
@@ -162,11 +162,11 @@ tweet: ビールの保冷剤に持ってきたアイスが溶け切るのが先�
 
 ## 8:40 登山開始！
 
-![](/blog/mt-mitake-otake/3BDCD357-52F0-4D40-AB15-D860C9F1D0ED_1_105_c?w=1024&h=768 "クマに注意")
+![](/blog/8c459c971b4000e4.jpg?w=1024&h=768&th=nSgOFYZ5VmiPiHiFeIiHiHBoB-I2 "クマに注意")
 
 クマが出るらしいです。気をつけてください。
 
-![](/blog/mt-mitake-otake/A2683F8F-E5E9-4398-ABCA-F6B0AB931AF6_1_105_c?w=768&h=1024)
+![](/blog/19ecc75466913d1a.jpg?w=768&h=1024&th=nvgJLQINl9aHuYiHVlZnZnVf9qdq)
 
 登山開始！とはいえまだしばらくコンクリートの道が続きます。まあまあつらいです。
 
@@ -177,7 +177,7 @@ tweet: ビールの保冷剤に持ってきたアイスが溶け切るのが先�
 
 登山道に入るとそうでもないみたいなので、それに賭けて進みます。
 
-![](/blog/mt-mitake-otake/49FA1B59-17CC-4F19-88D3-6110EE822562_1_201_a?w=2156&h=2875)
+![](/blog/9b7b57ac517b0c42.jpg?w=2156&h=2875&th=WOgFLQINl9G9N5uoWFiImFCFZQNk)
 
 こっちもまあまあ勾配がデカめです。**苦しい〜**
 
@@ -186,37 +186,37 @@ tweet: ビールの保冷剤に持ってきたアイスが溶け切るのが先�
 
 ## 8:55 武蔵御嶽神社
 
-![](/blog/mt-mitake-otake/FF80EEB7-E4A1-4F4F-956A-394FD7C24411_1_201_a?w=3024&h=4032)
+![](/blog/156ac141841c61b3.jpg?w=3024&h=4032&th=2ucNFQJgd5eHlniIh3uXiPXVQRkL)
 
 15分ほど歩くと神社につきました。山 (本編) はこの向こうにあります。
 
-![](/blog/mt-mitake-otake/E2F6FEBE-CB1E-4CF1-9B12-EC80BC4FB894_1_105_c?w=768&h=1024)
+![](/blog/12141540cf548d90.jpg?w=768&h=1024&th=GOgJJQIHl2uF2lmXiYhZh_CMJo9a)
 
 お参りしようかと思ったのですが、**階段がデカかった**ので泣く泣くスキップ……(こんなんで山登るの困難では？)
 
-![](/blog/mt-mitake-otake/72B0829D-B6ED-4757-8BF2-7DEF8D88C8B6_1_105_c?w=768&h=1024)
+![](/blog/58003a82ead192c6.jpg?w=768&h=1024&th=VfkFLQJvpM2Kx4yIh2pry2afKAZ3)
 
 進みます。まずは**長尾平展望台**を目指します。
 
-![](/blog/mt-mitake-otake/707A28E7-42E7-458B-AF08-86B33491976F_1_105_c?w=1024&h=768)
+![](/blog/0bfee184e2a9e45a.jpg?w=1024&h=768&th=l9gFFYI4z1ZWmIZ9WHWXifi-wygC)
 
 ところでブログ向けには横画像の方が良いはずなのに、**なぜか縦持ちで大量に写真を撮っていた**ので慌てて横向きにしました。
 
-![](/blog/mt-mitake-otake/70086CCA-9C40-4E86-9E2D-26B88B512496_1_105_c?w=1024&h=768)
+![](/blog/f47c0c28528f0149.jpg?w=1024&h=768&th=VugFDYJo_nqfnHqHO6V1aXZu0AR5)
 
 ```conversation
 ちくわぶ: なんかこの感じRPGの一本道みたいな雰囲気で良くないですか？
 ```
 
-![](/blog/mt-mitake-otake/83C1587A-0ADF-4DD4-ABD6-1D824B493012_1_105_c?w=1024&h=768)
+![](/blog/27592a1833602abd.jpg?w=1024&h=768&th=lfgFFYIGyXnHp4mLiZZXmGuqAAma)
 
 開けてきました。
 
-![](/blog/mt-mitake-otake/9AE2ACF4-887A-47D1-BB72-9EC12BEC6F33_1_105_c?w=1024&h=768)
+![](/blog/9fd03d6dcca4ca10.jpg?w=1024&h=768&th=3LcJbYSJdodniHeLmIdocHiApgc3)
 
 おお〜**広い！**
 
-![](/blog/mt-mitake-otake/B932E8E2-6493-48B4-9366-1D736E65ABB5_1_105_c?w=1024&h=768)
+![](/blog/a3bb1d89f4e68d4f.jpg?w=1024&h=768&th=E_kFFYDxhHegcodEVZjXtHCl1izg)
 
 この開けた場所にはヘリが止まれるようにしているらしいです。
 
@@ -229,14 +229,14 @@ tweet: ビールの保冷剤に持ってきたアイスが溶け切るのが先�
 id: 1241249703175413762
 date: 2020-03-21
 tweet: 僕は腹が減りポートです、いい加減にしてください
-image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitake-otake/ETnOBNRUwAElTnZ.jpg
+image: https://media.trpfrog.net/blog/6eeb8bad1f1f4a09.jpg
 ```
 
 <div style="margin: 0; opacity: 0.5; text-align: center">
 ※参考
 </div>
 
-![](/blog/mt-mitake-otake/FB7A9033-5523-4269-A7AC-6F61DA6C7BC1_1_105_c?w=1024&h=768)
+![](/blog/1e730c8b0728cadd.jpg?w=1024&h=768&th=38YNRYZoiHh8eId4eAiIm4ZwaQem)
 
 景色も良かったので写真を撮りました。
 
@@ -250,25 +250,25 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 
 ということでもうちょっと進んで展望台に来ました。
 
-![](/blog/mt-mitake-otake/5683C0E9-23AE-42D2-9FE9-832CD974F9EC_1_105_c?w=1024&h=768 "長尾平展望台からの眺望")
+![](/blog/242d2c2e5e83d9da.jpg?w=1024&h=768&th=3MYRLYR2h4iPd4iDiGh3eoqQugiq "長尾平展望台からの眺望")
 
-![](/blog/mt-mitake-otake/426D5845-F15A-40E9-B5D7-0AF162A3BC11_1_201_a?w=4032&h=3024 "自撮りを撮る人")
+![](/blog/b576c9189bf73a26.jpg?w=4032&h=3024&th=mwgGFYSDuauRlombdVhpbzorD8WT "自撮りを撮る人")
 
 以上です。次は**七代の滝**へ向かいます。
 
-![](/blog/mt-mitake-otake/48986DE1-4557-4152-B0D4-AB59DBB5951E_1_201_a?w=4032&h=3024)
+![](/blog/bd206b0ae7f7f663.jpg?w=4032&h=3024&th=mPgFDYBxdppwhniHZ4aXmPSLmFL3)
 
 滝は下の方にあるみたいなので降りていきます。**降りるということは後で上るということ**なので辛そうです。
 
-![](/blog/mt-mitake-otake/93E199BB-569E-48D6-84C2-F5A98680A835_1_105_c?w=768&h=1024)
+![](/blog/b26361921cfdf035.jpg?w=768&h=1024&th=mQgGDQSRrZCIt4jppXdXmEYMZgWK)
 
 進みます。
 
-![](/blog/mt-mitake-otake/2A484E5C-4BBE-46D0-B769-A1DB940BA8C4_1_105_c?w=1024&h=768)
+![](/blog/c891ab56d8decc80.jpg?w=1024&h=768&th=GQgKFYBJeImPhnd2Z5iImImAxQVk)
 
 **空気が美味しくて**とっても良い感じです！
 
-![](/blog/mt-mitake-otake/22CAA508-E006-405E-A3C5-31C2647FC972_1_105_c?w=886&h=886 "🍙")
+![](/blog/f4298d3488622341.jpg?w=886&h=886&th=XggCBwBY8QwteJhgjGKa2Bx3VveHo48I "🍙")
 
 
 ```conversation
@@ -276,7 +276,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 ちくわぶ: 全然おにぎりじゃないだろ！**そんなの撮るためにいちいち止まるな**😡
 ```
 
-![](/blog/mt-mitake-otake/758DE2CE-868D-42D4-9826-76933122F246_1_201_a?w=4032&h=3024 "倒木 Lv.1")
+![](/blog/d021c08f89d64bd9.jpg?w=4032&h=3024&th=mugJBYI9l2hgiIiHiKiImM4vJQN3 "倒木 Lv.1")
 
 ```conversation
 ごっち: これいつまで下るんですか？
@@ -285,9 +285,9 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 ちくわぶ: 嫌すぎ
 ```
 
-![](/blog/mt-mitake-otake/551C5115-3F35-4A0F-801C-F33C4F54C8FF_1_105_c?w=1024&h=768 "行き止まり同好会")
+![](/blog/c080f906acd358e6.jpg?w=1024&h=768&th=mfgFDYRPS3lGvGV6akmaioQ_iQea "行き止まり同好会")
 
-![](/blog/mt-mitake-otake/C73546FF-2A7B-46B4-AF7F-D0E07A1DEC58_1_201_a?w=4032&h=3024 "橋")
+![](/blog/1ef4a42d8b9ca95d.jpg?w=4032&h=3024&th=2egFDYBkf4hjjIWaZ5eFeI9XXCAU "橋")
 
 体力のないオタク集団はたくさん休憩を挟みながら進みます。
 
@@ -297,24 +297,24 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 わし: なんですか？
 ```
 
-![](/blog/mt-mitake-otake/BD58B107-427C-4B81-A2DC-8FAC532B76D1_1_201_a?w=4032&h=3024 "滑りそう")
+![](/blog/4119b55077c0c920.jpg?w=4032&h=3024&th=GfkFHYIvlpnxNoaKdth3iM-sJQaV "滑りそう")
 
 **スニーカーだと死にそうな道**がたくさんあり、ちゃんと靴を買ってよかったと思いました。そう考えると陣馬山は割と低難度な気がしますね……(**舐めた格好で全探索をして良いとは一言も言っていない**)
 
-![](/blog/mt-mitake-otake/9198CE57-98B1-40A7-BD62-6B0583756FD2_1_201_a?w=4032&h=3024)
+![](/blog/1dfac92c2bbe571c.jpg?w=4032&h=3024&th=GekFHYJvO3pviqvEUzmHh5yvOQRl)
 
 しばらく進むと……？
 
 ## 9:50 七代の滝
 
-![](/blog/mt-mitake-otake/AB673116-BC51-43E1-A86C-E463896016DF_1_105_c?w=768&h=1024 "七代の滝")
+![](/blog/44117931500c6ec3.jpg?w=768&h=1024&th=2fgFHQR9uiZo-XlYiHemVplvfQiX "七代の滝")
 
 **七代の滝**につきました！<br>
 滝に近づけることは今まであまりなかったので、間近に滝を見れて嬉しくなりました。
 
 近くの岩場には「近寄るな！ここから落ちて死んだ人がいるぞ！」みたいな張り紙がたくさんあり怖いです。
 
-![](/blog/mt-mitake-otake/28F3C70F-2763-45E3-B600-EDF2680C6512_1_105_c?w=1024&h=768)
+![](/blog/b8768b75851f826a.jpg?w=1024&h=768&th=2_gNDYKYeIdQh3iId3d5elSPtAzY)
 
 確かに **地面が滑りやすい** + **高さがある** + **柵がない** + **岩だらけ** + **山奥なので救助が来にくい** なので落ちたら確実に死にそうです。気をつけましょう
 
@@ -323,37 +323,37 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 ちくわぶ: 山でインターネットするな
 ```
 
-![](/blog/mt-mitake-otake/9C213E2D-C84E-4D76-B33D-1ABA03583859_1_105_c?w=1024&h=768)
+![](/blog/9c4aa122a4b9c19b.jpg?w=1024&h=768&th=mugFDYIzuFZReYi_Z2aJeGiPrAeH)
 
 お次は**ロックガーデン**に向かいます。階段を登ります。
 
-![](/blog/mt-mitake-otake/237FD908-E5FE-47E5-9609-30626A064044_1_105_c?w=768&h=1024)
+![](/blog/8c57f9269efe4369.jpg?w=768&h=1024&th=2ugFHQaWqn9nZ2hWl46GaJR_rAZI)
 
 傾斜が急なので手すりを強く握って登ります。
 
-![](/blog/mt-mitake-otake/74037FDF-AB48-4593-83E8-3B73886222F2_1_201_a?w=3024&h=4032)
+![](/blog/5f88357ba1b1d0ac.jpg?w=3024&h=4032&th=V9gFFQRHVp9oh2d3aHV3eaBGsAaI)
 
 めちゃくちゃ登ります。
 
-![](/blog/mt-mitake-otake/FCB06003-F6D6-4C00-BAD8-1013B5D5C5E2_1_105_c?w=768&h=1024)
+![](/blog/bc9dd3b846caa434.jpg?w=768&h=1024&th=mOgFFQS7mq-ZeGdWh4qYd2BfqQZm)
 
 登ります。
 
-![](/blog/mt-mitake-otake/8B1EE008-06E3-45D2-BB04-FD7F429E7CE6_1_105_c?w=1024&h=768 "Q. こいついつも速攻元気買ってない？<br>A. 名前が面白いから……")
+![](/blog/cb9c57ff2d920bf4.jpg?w=1024&h=768&th=GMkFDYSHRldg6M-Va6OGmYCO5wWV "Q. こいついつも速攻元気買ってない？<br>A. 名前が面白いから……")
 
 休憩します。
 
-![](/blog/mt-mitake-otake/B2FA7162-D59F-452B-B648-11A4AE6C4D8C_1_201_a?w=3024&h=4032)
+![](/blog/5636c68c44369ae7.jpg?w=3024&h=4032&th=2-gBHQaVeu-I-K5nqGNptnRvmwhY)
 
 登ります。
 
 ## 10:05 天狗岩
 
-![](/blog/mt-mitake-otake/78329639-91CD-4B72-820B-ED7770F7F20D_1_105_c?w=1024&h=768 "天狗岩")
+![](/blog/8415d8539771305f.jpg?w=1024&h=768&th=XwgODYSqh4iPiHhqaXiHaAyjQQiI "天狗岩")
 
 鎖がついている岩がありました。
 
-![](/blog/mt-mitake-otake/C114C128-C272-4B49-8CCD-5AA502C5459F_1_105_c?w=1024&h=768)
+![](/blog/e300519bfcb81f74.jpg?w=1024&h=768&th=WfgJDYRvaYd4dolpmJhnhl-pB0aX)
 
 登れるには登れそうだけど嫌な感じです。世の中にはこれを上る人がいるんですね〜
 
@@ -364,31 +364,31 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 わしら: ええ……？これを……？いやいや……
 ```
 
-![](/blog/mt-mitake-otake/AE518C3C-FC0C-4822-AC17-E741B84C209F_1_201_a?w=4032&h=3024)
+![](/blog/1717dd2e1fbfa331.jpg?w=4032&h=3024&th=mggKDYKPd4ieZ4ebiJl4h6YEByeZ)
 
 登りました……
 
-![](/blog/mt-mitake-otake/A19D9D29-753C-4862-9FE8-8A57061E79A0_1_105_c?w=1024&h=768 "これをひょいひょい登るキッズ、勇気ありすぎだろ")
+![](/blog/e69c3dc6cf1f741c.jpg?w=1024&h=768&th=XNgFDYiJe1gwmph_tdhbmoVfuAd4 "これをひょいひょい登るキッズ、勇気ありすぎだろ")
 
 鎖部分は写真で見えていた部分だけで、すぐ上には大量の木の根っこがあるのでこれを掴んで登ります。
 
-![](/blog/mt-mitake-otake/ACA9E7B3-D6A5-48B1-A54F-C08F920E4C6D_1_105_c?w=1024&h=768 "天狗岩の上")
+![](/blog/b0ecb57c592dd488.jpg?w=1024&h=768&th=VPgNDYKPhoeKd4hWl3iIh5EInASJ "天狗岩の上")
 
 眺めは微妙ですが、登るのは面白かったです。
 
-![](/blog/mt-mitake-otake/40048E37-E2DC-4D53-8FD9-5E32C7632067_1_201_a?w=4032&h=3024)
+![](/blog/017312606767b122.jpg?w=4032&h=3024&th=1NgFFYRvN9nbUVebWamabI-fJQmY)
 
 岩を降りて進みます。
 
-![](/blog/mt-mitake-otake/54D5CE27-1070-4A55-A809-2687835BE761_1_105_c?w=1024&h=768)
+![](/blog/31739d1a22ae7ab6.jpg?w=1024&h=768&th=GekFHYQ0uXZ2iYi_pWhneZWffQZl)
 
 沢が見えてきました。
 
-![](/blog/mt-mitake-otake/5B82B767-2BBB-4071-8BA4-3968FE75CC9C_1_201_a?w=3133&h=2350)
+![](/blog/9e44c9bec5cf968c.jpg?w=3133&h=2350&th=nggGDYIs3ZPngY2iT5Nqq_xXuT9q)
 
 岩に乗って渡ります。滑りやすいので慎重に……
 
-![](/blog/mt-mitake-otake/C4BDEC0D-C08B-4486-B972-DE7C9E25D733_1_105_c?w=1024&h=768)
+![](/blog/871b8010ed66441e.jpg?w=1024&h=768&th=2MgFFYK5l2hldomfZoeJaXibzykF)
 
 ```conversation
 ごっち: 飛び石がありますよ！
@@ -399,19 +399,19 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 
 ## 10:30 たぶんロックガーデン
 
-![](/blog/mt-mitake-otake/CF7DF686-0139-4E39-825A-7D630FC90B71_1_201_a?w=2760&h=3680)
+![](/blog/b008c43bcce369b6.jpg?w=2760&h=3680&th=F_kFHQKfZX5nhndomHhnhlifaxsE)
 
 たぶんこの辺りが**ロックガーデン**のはずです。沢を登るように進みます。景色が良くて、良いです。(語彙力欠損)
 
-![](/blog/mt-mitake-otake/87A9006F-469D-4665-8DBE-33620DF3F6ED_1_105_c?w=1024&h=768)
+![](/blog/1dc52b3b2d83e726.jpg?w=1024&h=768&th=WQgGDYCbnmeIeImfh9hnR3rMH7oJ)
 
 もうちょっと沢沿いに進みたいのですが、次の目的地の都合上すぐにここを離れます。次は**上高岩山**を目指します。
 
 御岳山イラストマップには「**健脚コース**」とありましたが、看板には「**悪路**」と書いてあり「健脚どころじゃねえだろ」と思ったりしました。まあ進まないと分からないので行ってみましょう♪
 
-![](/blog/mt-mitake-otake/88482CEB-B026-464E-A964-683C412494E4_1_201_a?w=4032&h=3024)
+![](/blog/f17fd0bd8664bc96.jpg?w=4032&h=3024&th=l_gFDYKAy7q8aZZ-pVl1qW19TwlZ)
 
-![](/blog/mt-mitake-otake/45CA0DE0-702A-4A77-A609-D3BA084345E7_1_201_a?w=4032&h=3024)
+![](/blog/3334734d0aaa9636.jpg?w=4032&h=3024&th=mggGDYJKs0l6elSmuPeEu3g1_0g4)
 
 ```centering-with-size
 2em
@@ -428,21 +428,21 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 
 ## 10:32 悪路を進んで上高岩山を目指す
 
-![](/blog/mt-mitake-otake/5E07B102-C738-44B2-A374-36C0FD398F2C_1_201_a?w=4032&h=3024)
+![](/blog/99e24fe8e7084740.jpg?w=4032&h=3024&th=mwgCDYIYQVVtdkWfZUmKa3cvfglY)
 
 なんとなく険しそうですが進んでみます。
 
 さっきよりも道が分かりにくくなっており遭難の危険があります。GPSを頼りに予定ルートから逸れないようにしましょう。
 
-![](/blog/mt-mitake-otake/FCC71520-C692-471D-8AEA-5AFE9552D062_1_201_a?w=4032&h=3024 "倒木 Lv.2")
+![](/blog/076b0eb06ea09fe9.jpg?w=4032&h=3024&th=mPgFDYRUp1qvh5eKhoinh2-PKgln "倒木 Lv.2")
 
-![](/blog/mt-mitake-otake/A448F805-D13A-47B8-9D08-7F573AB23F60_1_201_a?w=4032&h=3024)
+![](/blog/5a11ce813f0bf344.jpg?w=4032&h=3024&th=nPgFFYZLbIeEtWhvZ4aGh8_eKgd3)
 
 進みます。
 
-![](/blog/mt-mitake-otake/F270358E-2723-4F11-BFE1-1F11D1F1F185_1_105_c?w=1024&h=768 "行き止まり同好会")
+![](/blog/3337b2e49a75a946.jpg?w=1024&h=768&th=WPgFDYJnZ2mMl6d_dUipk7dg-E5n "行き止まり同好会")
 
-![](/blog/mt-mitake-otake/0FF05C67-3F77-4591-8E6F-B33431A50485_1_105_c?w=1024&h=768 "休憩スペース")
+![](/blog/747129fdeef60a41.jpg?w=1024&h=768&th=XQgGBYRoiIiQlndricV3hojBYAeH "休憩スペース")
 
 悪路にある割には新しめのベンチがあって驚きました。
 
@@ -451,15 +451,15 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 ちくわぶ: **依存症？**
 ```
 
-![](/blog/mt-mitake-otake/AB8E3717-C81F-4010-A671-9DA7C808FAD0_1_201_a?w=4032&h=3024)
+![](/blog/733b4033037ebb86.jpg?w=4032&h=3024&th=3egFDYZLfJaQmHeHhndIdyNPvwhZ)
 
 進みます。
 
-![](/blog/mt-mitake-otake/CD853DF1-D9B9-4823-84BA-DBFF9C96A9E1_1_201_a?w=4032&h=3024 "土砂崩れしやすそう")
+![](/blog/fa6f83b08c75c98f.jpg?w=4032&h=3024&th=l9gBDYRhZWV6D3qZpSh3U1l8zwdq "土砂崩れしやすそう")
 
 進みます。
 
-![](/blog/mt-mitake-otake/CAE5026B-8534-4024-9A01-AACCF58F7996_1_201_a?w=4032&h=3024)
+![](/blog/3d122b5cc5919e08.jpg?w=4032&h=3024&th=3PgFFYaHmnevp2iLh5d1aWZ_agh4)
 
 ```centering-with-size
 2em
@@ -468,13 +468,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661092903/blog/mt-mitak
 
 GPSを頼りにそれっぽい道を探します。
 
-![](/blog/mt-mitake-otake/48CE7EE1-708E-447E-ABE2-EB55E30834CE_1_201_a?w=3024&h=4032)
+![](/blog/ec6fd28ff1b85387.jpg?w=3024&h=4032&th=mPgFFQKdeM9nm1aoenhnmIqvbAlF)
 
-![](/blog/mt-mitake-otake/5112A912-33DD-4BA0-A29E-41E70A27190A_1_201_a?w=4032&h=3024)
+![](/blog/334903f6ee5cfe78.jpg?w=4032&h=3024&th=2_gFFYQQiItskraHdoq7qURfnAda)
 
 進みます。
 
-![](/blog/mt-mitake-otake/781A87D3-176F-4110-BAA9-241A56227E90_1_105_c?w=768&h=1024)
+![](/blog/7d30fd90a761e06a.jpg?w=768&h=1024&th=WfgFDQKQl8-C6GqWd5uGp_nLyQlV)
 
 ```centering-with-size
 3em
@@ -485,51 +485,51 @@ GPSを頼りにそれっぽい道を探します。
 
 このルート、全体的に傾斜も激しく体力的に苦しくなっています。
 
-![](/blog/mt-mitake-otake/071065E9-9E63-4002-80F0-6DF8EF572AFF_1_201_a?w=3024&h=4032)
+![](/blog/82c6ed7f2fcb4d8b.jpg?w=3024&h=4032&th=WvgFDQKVbWSmeTimdbBs2XSP3Qg1)
 
 進みます。
 
-![](/blog/mt-mitake-otake/2068049D-651C-42F9-9B4D-82AD165F84A7_1_105_c?w=1024&h=768 "落ちたら死にそう")
+![](/blog/d1c5b0712b0d1a90.jpg?w=1024&h=768&th=FegFFYRJT7lZpZVoetbLIGu24Amm "落ちたら死にそう")
 
-![](/blog/mt-mitake-otake/BE4CFC6E-7B11-4CA5-A869-DCE6FF15D5E6_1_201_a?w=4032&h=3024 "休憩")
+![](/blog/461275807ba78aa4.jpg?w=4032&h=3024&th=1vgFFYKGZ2Vfh1mJZ1q3aZifyAiX "休憩")
 
-![](/blog/mt-mitake-otake/D6AB17B7-13C6-462C-94AA-C1D9D876EB6A_1_105_c?w=1024&h=768 "道崩れてません？")
+![](/blog/1d844552dbb3840f.jpg?w=1024&h=768&th=WdgFDYIHg3hbpVaKc7eHdZB69xaI "道崩れてません？")
 
 ところで先ほどまでの道には登山客が割といましたが、このルートに入ってから人間を一人も見ていません。なんとなく孤立感がします。
 
 ```horizontal-images
-![](/blog/mt-mitake-otake/B6542BD1-61DE-427E-B0F1-7E96061BCEA9_1_105_c?w=768&h=1024)
-![](/blog/mt-mitake-otake/50AFC453-B27A-41EB-AD25-7F2053292A69_1_105_c?w=768&h=1024)
+![](/blog/c37cfe70c08c88ca.jpg?w=768&h=1024&th=l_gFDQRpand7-FZZnGtViLY9nwaJ)
+![](/blog/363ff1ea27ec64a6.jpg?w=768&h=1024&th=2PgFFQKWXM91yYfZRJlZp4if_EZx)
 ```
 
-![](/blog/mt-mitake-otake/D22AAAEF-1F50-4577-AFA4-159411D65EBE_1_201_a?w=3024&h=4032)
+![](/blog/3d3557286fd5ba1b.jpg?w=3024&h=4032&th=1_gFFQJ8R998iHtImHh2eId_iAWl)
 
 進みます。
 
 
 ## 11:25 上高岩山
 
-![](/blog/mt-mitake-otake/A67BF799-1C46-4CB9-B3B2-BEE316ACE6FC_1_105_c?w=1024&h=768 "上高岩山")
+![](/blog/ce7db5a7bad71fb6.jpg?w=1024&h=768&th=lOgFDYLfK6t5mXdRiHtlZm96dwSW "上高岩山")
 
 **上高岩山**につきました！山頂です！ ……ウム、**眺望なし**
 
 近くに展望台があるみたいなのですが、ちょっと遠そうだったのでスキップします。次行ってみよう！
 
-![](/blog/mt-mitake-otake/7A886756-B68F-4DFD-9B06-0577C14C0EE0_1_105_c?w=1024&h=768)
+![](/blog/96f59c53fc115bc3.jpg?w=1024&h=768&th=mwgGDYT3fJtciMhoU1iKjPEtngio)
 
 次はお目当て**大岳山**です。1時間かかった悪路の2倍近くの距離があり、**日没までに帰れるか不安**になってきました。GPSくん曰く大丈夫らしいですが、[真っ暗の高尾山を登った前科](/blog/takao-full-search/2)があるので嫌な気持ちになっています。
 
-![](/blog/mt-mitake-otake/AA835D0E-FDFE-4560-B855-CDACA34F49D8_1_201_a?w=4032&h=3024)
+![](/blog/4186bc156384c738.jpg?w=4032&h=3024&th=XAgCBYJwqzh_R3WeaYiUqPahRAZm)
 
 と思ったのですが、悪路とは異なり平坦な道が続き**なんとかなりそう**な気がしてきました。
 
-![](/blog/mt-mitake-otake/0C6BCE13-E7D7-4352-8778-3F7379B24087_1_105_c?w=1024&h=768 "別の世界に通じる窓に見えてきた")
+![](/blog/b4915ba772b09ca1.jpg?w=1024&h=768&th=mwgGBYDDeYdQZoyDdvqIefTq_yEh "別の世界に通じる窓に見えてきた")
 
 まあ<b>さっきの道よりは全然平気だろ！</b>と思ったものの、死ぬのは嫌なので慎重に進みます。
 
 この辺りから登山客が見えてきて嬉しくなりました。やっぱりさっきの道はおかしかったみたいです。
 
-![](/blog/mt-mitake-otake/A6DF118E-D959-4F69-9F27-1E080BFBE777_1_105_c?w=1024&h=768)
+![](/blog/d6db2efd58e22247.jpg?w=1024&h=768&th=XPgFDYRFiJWAamabloZ5h0RfZQiX)
 
 ```conversation
 ちくわぶ: ウワー！**水もう無くて、ヤバい**
@@ -550,35 +550,35 @@ $$
 
 大岳山に売店があればいいのですが、どうなんでしょうか……
 
-![](/blog/mt-mitake-otake/D92224CD-792C-4104-B72F-25B32D6DED03_1_105_c?w=768&h=1024 "これはコミケで買ったスポーツドリンク")
+![](/blog/59734b08028f3c1c.jpg?w=768&h=1024&th=2fgFJQRviDPHl4h8VXm3mcSfiA9X "これはコミケで買ったスポーツドリンク")
 
-![](/blog/mt-mitake-otake/F7C20A49-B378-46D5-89FF-4A23C2C29817_1_201_a?w=3617&h=2713)
+![](/blog/edf843ae1bc22ce9.jpg?w=3617&h=2713&th=m_gFDYKXqGjymWyKl6u4x8-rFwiK)
 
 進みます。
 
-![](/blog/mt-mitake-otake/46FA1469-10BC-49FA-8945-15A23A809354_1_201_a?w=4032&h=3024)
+![](/blog/b38196823c3fecf6.jpg?w=4032&h=3024&th=mPgFDYKoaLfxprSuVJlop6uvbQZV)
 
 急に険しくなりました。
 
-![](/blog/mt-mitake-otake/7435EC34-693E-4D72-95CB-88505AAD0D68_1_105_c?w=1024&h=768 "落ちたら死ぬ")
+![](/blog/347ac9fb942b9ac6.jpg?w=1024&h=768&th=nRgGBYTfa4e-iYdzh3iJeKv9B0aG "落ちたら死ぬ")
 
-![](/blog/mt-mitake-otake/8F29738C-FE96-4EED-A629-F5A77BDFD142_1_201_a?w=4032&h=3024)
+![](/blog/480f1c1ad3d514ee.jpg?w=4032&h=3024&th=nAgGDYRwd2eafHaKdqh3mIq_TwdW)
 
-![](/blog/mt-mitake-otake/1150FE97-BE7F-40D4-874E-6736E175C31D_1_105_c?w=1024&h=768 "滑りそうな岩")
+![](/blog/e6058800f614399d.jpg?w=1024&h=768&th=2_gFFYRPjVy5l6eWeoiHioufOQdn "滑りそうな岩")
 
-![](/blog/mt-mitake-otake/FECA8AE4-D67B-44EA-A934-45B39E6D9B6B_1_105_c?w=768&h=1024 "岩場")
+![](/blog/7d271dfa91643e4f.jpg?w=768&h=1024&th=nPgFDQQtRmC2FoaYt5mHyHipfwZW "岩場")
 
 岩場が出てきました。よじ登って進みます。
 
-![](/blog/mt-mitake-otake/D8B703FA-7AB2-4220-B0DE-61D7BD94AC39_1_201_a?w=3024&h=4032 "よじ登る人")
+![](/blog/23c8e783790d4dd5.jpg?w=3024&h=4032&th=m_gFDQRfqFGHiZXKiHk4h6rebwd2 "よじ登る人")
 
-![](/blog/mt-mitake-otake/499B920F-ABC2-4820-B463-370122C58344_1_105_c?w=1024&h=768)
+![](/blog/c46d7270ac424123.jpg?w=1024&h=768&th=2_gFFYRJt1mDiX5_Z3eUuo-vNweW)
 
 しばらく進むと……
 
 ## 12:30 大岳山下 飲み物売り場
 
-![](/blog/mt-mitake-otake/ACDAEBAC-81E8-4418-BFF0-9C9D1E0D06E3_1_201_a?w=4032&h=3024)
+![](/blog/675dde785e17263a.jpg?w=4032&h=3024&th=2AgGDYJxfMx2dUWRWHqXr2qZbwWJ)
 
 **飲み物売り場**がありました！よかったですね
 
@@ -595,36 +595,36 @@ name: gotti
 userid: _nil_a_
 date: 2022-08-19
 tweet: 山頂近くの山頂価格のジュースです、最高
-image: https://res.cloudinary.com/trpfrog/image/upload/v1661176538/blog/mt-mitake-otake/FagcA2baMAA19Uc.jpg
+image: https://media.trpfrog.net/blog/b99db49f3da75141.jpg
 ```
 
-![](/blog/mt-mitake-otake/84D434A6-871C-40F1-9E32-ABA12F5405F0_1_201_a?w=2497&h=2497)
+![](/blog/ef6b7bfedd569a0e.jpg?w=2497&h=2497&th=3CgGDwYFUlayuGhlmlekKXqVyNPydpAI)
 
 この高所でジュース**200円**とかお菓子**100円**もだいぶ狂っていると思います。ところで割と道が険しいのですが、ビール飲む人いるんですかね……
 
-![](/blog/mt-mitake-otake/40BA2F48-1F4A-471B-8AF5-96BD70A92B20_1_201_a?w=4032&h=3024 "倒木 Lv.0")
+![](/blog/6c9452a9a4cac191.jpg?w=4032&h=3024&th=WggKFYKYmIhPaZiodleZaHd_qgg4 "倒木 Lv.0")
 
 飲み物を買ってなんとか生き延びたところで山頂までのラストスパートを登っていきます。
 
-![](/blog/mt-mitake-otake/E390D277-74B4-4CC9-BE85-5BB3E0BC7AC3_1_105_c?w=768&h=1024)
+![](/blog/80e39125bb86c401.jpg?w=768&h=1024&th=nAgGDQQah4Z094a4iblXdWeIfwh4)
 
 **デカい岩場**が現れました！これを、
 
-![](/blog/mt-mitake-otake/33381CF5-D1B7-4A3D-B5C8-99E31B1A83DE_1_105_c?w=1024&h=768 "gottiのケツ、ゴチケツ")
+![](/blog/fe3f5df48f824602.jpg?w=1024&h=768&th=XAgGFYIZlYZ5eYiPaId4aXeZbweZ "gottiのケツ、ゴチケツ")
 
 ```centering-with-size
 1.5em
 ひとつ
 ```
 
-![](/blog/mt-mitake-otake/76A8973F-6A8E-434D-AC22-6135B5CBB3A5_1_105_c?w=768&h=1024 "gottiのケツ、ゴチケツ")
+![](/blog/e5f9bf9a40155d6b.jpg?w=768&h=1024&th=XfgJDQREh1CYmJiYiXioeHGJfwhZ "gottiのケツ、ゴチケツ")
 
 ```centering-with-size
 1.5em
 ふたつ
 ```
 
-![](/blog/mt-mitake-otake/8D67F2F0-720F-4E5B-8DA7-42A22707EE9B_1_105_c?w=768&h=1024 "gottiのケツ、ゴチケツ")
+![](/blog/0bd2e3076f7ab34b.jpg?w=768&h=1024&th=XQgGBQIUY3CI2Jh3iYmoZmBYbAdK "gottiのケツ、ゴチケツ")
 
 ```centering-with-size
 1.5em
@@ -635,7 +635,7 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661176538/blog/mt-mitak
 
 ## 12:54 大岳山 山頂
 
-![](/blog/mt-mitake-otake/mt-thumb?w=2016&h=1512)
+![](/blog/bebaba5e64b48b37.jpg?w=2016&h=1512&th=H_gNJYSWeYd_d3eMeGiJhqmQlge4)
 
 ```centering-with-size
 2em
@@ -644,26 +644,26 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1661176538/blog/mt-mitak
 
 4時間半くらいかかりました！標高**1266m**でかなり高いです。高いですが激熱令和ちゃんの影響により**山頂もまあまあ暑い**です。ンヒ〜 <small>(26度とかだったらしい、数字で見ると涼しいけど運動をした後なので……)</small>
 
-![](/blog/mt-mitake-otake/69616EF6-E15D-4AF8-9DE8-A304721EDF4B_1_105_c?w=1024&h=768 "景色とか")
+![](/blog/5f9548f66f79870a.jpg?w=1024&h=768&th=ntcNLYR4Z4h_iId4d1d3i3dwagXX "景色とか")
 
-![](/blog/mt-mitake-otake/6E761304-6579-4A2E-87CA-E78541FAA74D_1_201_a?w=8983&h=2797 "パノラマ")
+![](/blog/bb6c3ab72310bfe4.jpg?w=8983&h=2797&th=YdcRGoBpZ4h_iFiHpoBLr9o "パノラマ")
 
 ```conversation
 わし: (圏外にも関わらず無言でツイッターをリロードし続ける)
 ちくわぶ: オイ！ツイッターするな、病気だよ
 ```
 
-![](/blog/mt-mitake-otake/3AB73430-3A9F-478B-BC59-70D2AB6FEBA7_1_105_c?w=1024&h=768 "トンボが数匹飛んでた")
+![](/blog/7d0dd8b4563d6eb4.jpg?w=1024&h=768&th=GhkKDYJUV3igqXdydmiZZ-X2BBZX "トンボが数匹飛んでた")
 
 山頂は若干狭かったので飲み物が売っていたあたりまで降りてお昼にします。
 
-![](/blog/mt-mitake-otake/AADF7C01-88E2-4F94-A6E0-D57D84EE1489_1_105_c?w=1024&h=768 "飲み物を売っていたところのちょっと先から見える景色")
+![](/blog/3e73b8e7c9f71858.jpg?w=1024&h=768&th=HMcRNYJ5h3dvd4h1d1iIe3dwSgOY "飲み物を売っていたところのちょっと先から見える景色")
 
-![](/blog/mt-mitake-otake/EEFAC7BA-0DE4-4A30-89FB-AB26833B031D_1_201_a?w=2585&h=1939 "湯沸かしJK")
+![](/blog/7d977fc00b6059c7.jpg?w=2585&h=1939&th=HggODYCmiHdgeIeEd2eJiPmC3Qi7 "湯沸かしJK")
 
 gottiさんにお湯を沸かしてもらい……
 
-![](/blog/mt-mitake-otake/B517EF2D-6A83-4F7A-B168-3701E0AF5FA3_1_105_c?w=1024&h=768 "カレーめん")
+![](/blog/74d052c83c21e487.jpg?w=1024&h=768&th=n_cRHYR5h3iPiHd6iFiIhohwqAeW "カレーめん")
 
 **カレーめん**を食べました。めちゃくちゃ良かったです。
 
@@ -673,13 +673,13 @@ gottiさんにお湯を沸かしてもらい……
 ちくわぶ: お前の話は知らんよ
 ```
 
-![](/blog/mt-mitake-otake/C6CD9042-6CE2-4957-AB32-B31FEE230927_1_201_a?w=2238&h=1678 "シャウエッセン")
+![](/blog/3cea5f2f41feec36.jpg?w=2238&h=1678&th=2_cJDYK6rHbAqnhouleXik9Y0XIG "シャウエッセン")
 
 ソーセージも茹でていただきました。ありがとうございます。
 
 <small>※ゴミは持ち帰りました。自然を大切に (風で飛ばされかけて焦った)</small>
 
-![](/blog/mt-mitake-otake/8EB293CF-CC21-4FBF-87C0-FE8EAEDE729B_1_201_a?w=4032&h=3024)
+![](/blog/65d095f98b761944.jpg?w=4032&h=3024&th=W_gJFYK7dHqqtGfOd_dma5Y1gAwE)
 
 ```centering-with-size
 2em
@@ -688,49 +688,49 @@ gottiさんにお湯を沸かしてもらい……
 
 ## 14:00 下山開始
 
-![](/blog/mt-mitake-otake/9B50B672-3D55-47E3-B54F-E04BCA71EEAA_1_201_a?w=4032&h=3024 "謎ポーズ")
+![](/blog/b50c081eb803fc3c.jpg?w=4032&h=3024&th=2fgFDYTllmDqOSiamLeWh_Bs9kaY "謎ポーズ")
 
 ということで、帰りましょう！<b>降りるまでが登山！</b>(と思ったが登っているわけではない)
 
-![](/blog/mt-mitake-otake/B5921A1B-00C5-4C81-98A5-174A86588559_1_105_c?w=1024&h=768)
+![](/blog/4728b2d6757a3626.jpg?w=1024&h=768&th=W_gFDYJxYIlcdqrKZaapVoCKegtR)
 
 **もう疲れたので**予定していた寄り道ルートは全部スキップして一番簡単なルートを下ります。
 
 ずっと下りが続くのですが、**足を着地させる度につま先が破壊されて**ずっとキレていました。
 
-![](/blog/mt-mitake-otake/582F9513-3C02-4073-A621-FE396B4BAF26_1_201_a?w=4032&h=3024)
+![](/blog/981a12ed2246a649.jpg?w=4032&h=3024&th=nPgFFYIHc5lCe3i7iYiXZ4S_qAiG)
 
 とはいえ流石一番簡単なルート、つま先が取れて無くなる以外の事件は何も起こらず……
 
-![](/blog/mt-mitake-otake/8DF2F36E-BBCD-4387-B7D7-2165F02D5BD7_1_201_a?w=3838&h=2878)
+![](/blog/a944a26df960aab7.jpg?w=3838&h=2878&th=XAgWFYJ6iHeZh3ePdoZ3iIVweABK)
 
 入り口付近まで簡単にやってこれました。やった〜
 
-![](/blog/mt-mitake-otake/9389ED73-A8B9-439A-859D-28D2724F22E5_1_105_c?w=1024&h=768)
+![](/blog/65454c31ccd70c73.jpg?w=1024&h=768&th=3PcJJYRDxlP-RFm3dsaHh9hwRQ84)
 
 お店のある通りを抜けて……
 
-![](/blog/mt-mitake-otake/FE2CDE2D-0710-444A-9DF1-0C27F28E98D8_1_105_c?w=1024&h=768)
+![](/blog/594ccb5031d46e3c.jpg?w=1024&h=768&th=m-gJDYIJx3Yopll9dodoaPaNRGb1)
 
 **15:37**、ケーブルカーの駅までつきました。登山終了‼️✡️ 
 
 ケーブルカーで帰ります！(徒歩部ではないので)
 
-![](/blog/mt-mitake-otake/poster?w=3024&h=3024 "ポスター")
+![](/blog/cd38c7b7d5ed6afa.jpg?w=3024&h=3024&th=4BgKHwRjt61_dHdyd3hnl4iHilD3B4MP "ポスター")
 
 **お！** これは……？
 
-![](/blog/mt-mitake-otake/952E8252-98FC-431F-9B8D-DEE1CB6C74B9_1_201_a?w=499&h=499 "桐島聡")
+![](/blog/be73960db07bef13.jpg?w=499&h=499&th=XhgGFwILVGSbhoh0ishoh3aICA_X4WAM "桐島聡")
 
 なるほど〜
 
-![](/blog/mt-mitake-otake/IMG_1887?w=4032&h=3024)
+![](/blog/ef52249c355159a4.jpg?w=4032&h=3024&th=5SgKFYTlOGiPdnh6dImIeQwz2iCj)
 
 帰りは別デザインの乗車記念券をもらいました。オブリガート(感謝)
 
 ## 16:50 河辺駅
 
-![](/blog/mt-mitake-otake/34355336-5805-45E5-AFE5-367254553ED4_1_105_c?w=1024&h=768 "左の建物の屋上に温泉がある")
+![](/blog/81760c657429730d.jpg?w=1024&h=768&th=YLYFNYSDhLt6qVdwmLZliIhwmgem "左の建物の屋上に温泉がある")
 
 <ruby><b>河辺</b><rp>(</rp><rt>かべ</rt><rp>)</rp></ruby>**駅**にやってきました。全身ベトベトの怪物になっているので温泉に行きます。
 
@@ -738,15 +738,15 @@ gottiさんにお湯を沸かしてもらい……
 http://kabeonsen-umenoyu.com/
 ```
 
-![](/blog/mt-mitake-otake/C0C695FC-ADAC-4400-8015-AE972452D943_1_105_c?w=768&h=1024)
+![](/blog/5c7c85aa47f73076.jpg?w=768&h=1024&th=3kkGDQL6BCioZigHepd0OPfNi0_Y)
 
 良かったです。(サービスシーン省略)
 
 疲れすぎてロッカーに鍵を刺したまま<b>「あ！！！鍵無くした！！！！」</b>と荷物を全部ひっくり返したり、**鍵をロッカーに刺したまま撤退**したりとなかなかおしまいでした。鍵持って追いかけてくれたお兄さんありがとう……
 
-![](/blog/mt-mitake-otake/IMG_1881?w=3887&h=2915 "味噌カツラーメン (追いご飯付き) ←頭の悪いメニューで良い")
+![](/blog/602e36448ffe1516.jpg?w=3887&h=2915&th=VzkGFYJbZyNfSHiESDlTlzRFEDMB "味噌カツラーメン (追いご飯付き) ←頭の悪いメニューで良い")
 
-![](/blog/mt-mitake-otake/IMG_1880?w=4032&h=3024 "ビール")
+![](/blog/936ba3166f73e506.jpg?w=4032&h=3024&th=ljkKHYJGZIdfd3dmd2mGZzZVcGUD "ビール")
 
 ご飯も食べました。
 
@@ -755,7 +755,7 @@ id: 1560569257796046848
 name: gotti
 userid: _nil_a_
 date: 2022-08-19
-image: https://res.cloudinary.com/trpfrog/image/upload/v1661176065/blog/mt-mitake-otake/FahBdiAaMAIf08a.jpg
+image: https://media.trpfrog.net/blog/9223229bc0a0cb5a.jpg
 ```
 
 ## 記録

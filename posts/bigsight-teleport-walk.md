@@ -4,7 +4,7 @@ description: 夢の大橋の近くには面白いものがあった
 date: 2022-03-06
 held: 2022-03-06
 tags: 徒歩
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1646571828/blog/bigsight-teleport-walk/9E123609-95CB-4A1D-82F6-BEFABB803958_1_201_a.jpg
+thumbnail: https://media.trpfrog.net/blog/22f8d618952042db.jpg
 ---
 
 こんにちは、つまみです。**普段の徒歩記事は長すぎて読むのが辛い**というコメントがありました。
@@ -35,18 +35,18 @@ description: スーツ
 
 ## 17:50 東京ビッグサイト
 
-![](/blog/bigsight-teleport-walk/A6E18961-A0F8-40FD-9236-618CC0797B62_1_102_o?w=2048&h=1536 "おなか")
+![](/blog/dfcd879152dd9094.jpg?w=2048&h=1536&th=IPgFJYRp2KdSd3V7dwm5eVd_dPU4 "おなか")
 
-![](/blog/bigsight-teleport-walk/B65B4F4A-317F-443D-9006-DC2F59E68461_1_102_o?w=2048&h=1536 "帰宅開始！")
+![](/blog/504f2703c38df878.jpg?w=2048&h=1536&th=4fcJFYT3lohul4ialcZXhymQYAAa "帰宅開始！")
 
 ということで東京テレポート駅まで行きます。
 
-![](/blog/bigsight-teleport-walk/E56D6B3B-8280-4E15-8439-472DCECB7EB7_1_102_o?w=2048&h=1536 "進みます")
+![](/blog/288f105d585eff6d.jpg?w=2048&h=1536&th=2RgKLYQbinhmeYdlaDd6gASFSUCo "進みます")
 
 別に今日は記事にするつもりはなかったのですが、いつものノリでたくさん写真を撮ってくれていて助かりました。
 **冗談でも「徒歩会開始❗️」と言うと大量に写真を撮ってしまう体質**のようです。
 
-![](/blog/bigsight-teleport-walk/2FA7802B-6219-40E7-B694-789CD2C7D3BA_1_102_o?w=2048&h=1536 "ギャー！")
+![](/blog/53e0a82b7de99b39.jpg?w=2048&h=1536&th=HAgKDYIymVc_l3h-iTd5hGFfIvQ2 "ギャー！")
 
 中央環状線徒歩でブチ切れていた場所がありました。
 
@@ -56,46 +56,46 @@ https://trpfrog.net/blog/entry/c2walker
 
 と思ったのですがここの写真は撮っていませんでした。「ビッグサイトだ〜！」と言った後に昇った階段です。そういえば**このあたりはイクわぶの聖地**ですね。イクわぶって何？
 
-![](/blog/bigsight-teleport-walk/8DEC4E9F-1D58-447A-8185-E0170F744285_1_102_o?w=2048&h=1536 "この奥に進むと国際展示場駅")
+![](/blog/c76994506b707980.jpg?w=2048&h=1536&th=3vcNDYJ2dnh_d3d7d5d4hkdAIAEy "この奥に進むと国際展示場駅")
 
-![](/blog/bigsight-teleport-walk/2295E0AB-6F71-4230-B707-F39E7276E2C8_1_102_o?w=2048&h=1536 "東京テレポートはこっち")
+![](/blog/8171191b0533746c.jpg?w=2048&h=1536&th=FfgNFYI7lpePdHh6hoeYhqqFoDgH "東京テレポートはこっち")
 
 
 ところで左のサイゼリヤは**いつも激混み**で入ることのできない人気店です。のはずなのですが、今日は**なぜか**空いていたのでお昼はここで食べました。
 
-![](/blog/bigsight-teleport-walk/9FA03B09-7F24-4C08-9BDE-A379E101882A_1_102_o?w=2048&h=1536 "超人気店でお昼")
+![](/blog/b91d8f3df2169cfe.jpg?w=2048&h=1536&th=X0oGHYLuZItrlnZTljqKCtt4MMj5 "超人気店でお昼")
 
 とても喜びました。脱線終わり
 
-![](/blog/bigsight-teleport-walk/8187A388-A24F-4A01-A904-1E7636671F5A_1_102_o?w=2048&h=1536)
+![](/blog/52fc541652739973.jpg?w=2048&h=1536&th=FPgNDYAoiHh_hodrh4d3d6l2UJME)
 
 進みます。
 
-![](/blog/bigsight-teleport-walk/4B93502F-9BA6-4DC3-B291-7B426B7293AF_1_102_o?w=2048&h=1536)
+![](/blog/f4e555d5d372a429.jpg?w=2048&h=1536&th=2PcVFYJod3d_d3d5iXiXd0aAYQMX)
 
 あ〜陽が沈んでいきます。
 
-![](/blog/bigsight-teleport-walk/A78DB03F-78F3-4B98-90C2-D25962C1E986_1_102_o?w=2048&h=1536 "橋を渡る")
+![](/blog/891a73ede90d53e5.jpg?w=2048&h=1536&th=1_cRHYJFiIlvhoh4eFeIh2V0QCUG "橋を渡る")
 
 ## 18:00 夢の大橋
 
-![](/blog/bigsight-teleport-walk/3B8C7750-C80F-4417-9C81-DC2E85FEF40A_1_102_o?w=2048&h=1536 "奥にあるのが夢の大橋")
+![](/blog/a46ade9db6ff33cf.jpg?w=2048&h=1536&th=WPcJJYRgiohul3ileGiJaIiAcgco "奥にあるのが夢の大橋")
 
 夢の大橋につきました。橋から陸側を見ると……
 
-![](/blog/bigsight-teleport-walk/E5CE72E4-5EBC-4E5E-9E47-9832C0305B40_1_102_o?w=2048&h=1536 "廃橋？")
+![](/blog/cfd1d490cf4afbc4.jpg?w=2048&h=1536&th=F_gRHYKpiYd_eHd4d2eJdniQkkcI "廃橋？")
 
 **廃橋**がありました！面白そうなので見にいきましょう！
 
-![](/blog/bigsight-teleport-walk/2118FFB8-F6C6-4F78-841D-1F1E8A1F2354_1_102_o?w=2048&h=1536)
+![](/blog/fac133cfd0c38699.jpg?w=2048&h=1536&th=EvgRFYJWh4dvhod5h5iHh19m0HBz)
 
 ということで下に降ります。
 
-![](/blog/bigsight-teleport-walk/606D8662-F989-49A3-9B69-CB663EB0C4F5_1_102_o?w=2048&h=1536 "公園？")
+![](/blog/e9e352787d8325a1.jpg?w=2048&h=1536&th=VucNNYZ2eHhveHeDeVh4iYhwdgdn "公園？")
 
 ## 18:05 青海橋
 
-![](/blog/bigsight-teleport-walk/14487ABE-2C14-46A1-A361-79ABF81AFD34_1_102_o?w=2048&h=1536 "青海橋")
+![](/blog/9cb7befac66400cd.jpg?w=2048&h=1536&th=HdcJPYhod2hfiHejaBh3eIhwdQdX "青海橋")
 
 ということで橋の前までやってきました。**青海橋**だそうです。フェンスが立てられていて渡ることはできませんでしたが中の様子を覗くことはできました。いいですね！
 
@@ -104,11 +104,11 @@ https://trpfrog.net/blog/entry/c2walker
 
 そろそろ**撤去工事**も始まってしまうそうなので見てみたい方はお早めにどうぞ！ (近くのヴィーナスフォートも今月末で営業終了するらしいですし)
 
-![](/blog/bigsight-teleport-walk/7020FFAC-BCAF-435F-BE6F-2E35BF7DF93E_1_102_o?w=2048&h=1536)
+![](/blog/6858b13cb328b8f6.jpg?w=2048&h=1536&th=kwcKLYR5iHhviIh7eJh4hImAkgco)
 
 満足したので夢の大橋に戻ります！
 
-![](/blog/bigsight-teleport-walk/34FE88A8-CD91-410C-B476-37D0BC23DAD2?w=4032&h=3024)
+![](/blog/1d040ed45938929e.jpg?w=4032&h=3024&th=DggGHYQ2dYmPh3dridqYe4ihQAgp)
 
 **来た道をそのまま戻るのはつまらない**ので、**橋を潜って**向こう側から戻ろうと思いま……
 
@@ -118,7 +118,7 @@ https://trpfrog.net/blog/entry/c2walker
 <br>
 <br>
 
-![](/blog/bigsight-teleport-walk/B059D037-CAFF-4DEA-AF39-7667A0DD8264_1_102_o?w=2048&h=1536)
+![](/blog/7e1bcf785ca9e884.jpg?w=2048&h=1536&th=jPcFNYRIaHebh4eAiqh2WZdwdAlH)
 
 ```centering
 <span style="font-size: 1.8em">す！？</span>
@@ -139,39 +139,39 @@ P38ZKua75CA
 <br>
 
 
-![](/blog/bigsight-teleport-walk/CD56E719-B049-4EC9-A7B3-F723E2325C82_1_102_o?w=2048&h=1536)
+![](/blog/3cffef4338b45a85.jpg?w=2048&h=1536&th=lPcJTYhWeIhgeHeHeVh5h3iAmQeI)
 
 スロープでお散歩距離を水増ししたところで夢の大橋に戻ります。かなり暗くなってきました。
 
 ## 18:20 東京ビッグサイト 青海展示棟
 
-![](/blog/bigsight-teleport-walk/79A3693C-E274-4295-8BE6-9A114A6ED3DC_1_102_o?w=2048&h=1536 "解体作業中の青海展示棟")
+![](/blog/e846ee98ac992cfc.jpg?w=2048&h=1536&th=FvgFJYJnV5ZfiZgwhAi6WodAmgjC "解体作業中の青海展示棟")
 
 青海展示棟の前まで来ました。青海展示棟は今解体工事をしているらしいです。ご丁寧に「東京ビッグサイト 青海展示棟」の看板と半壊した部分が一緒にあって助かります。
 
 ところでこの壊れている部分、ちょうど[僕が水16.8Lを当てたところ](https://twitter.com/TrpFrog/status/1160782894920396802)なんですよね……
 
-![](/blog/bigsight-teleport-walk/4FFAA1EB-C9B5-49E3-BA00-C8CB77EFC01F_1_201_a?w=4032&h=3024 "観覧車")
+![](/blog/4a25eab9c8cb8298.jpg?w=4032&h=3024&th=S_YFNYIWtUaBmYeAi4d2pKlwuwLm "観覧車")
 
 <br>
 <br>
 <br>
 
-![](/blog/bigsight-teleport-walk/CDDB0213-21C5-4B39-B2E3-5816C5797458_1_102_o?w=2048&h=1536)
+![](/blog/d75b9251c6a8af14.jpg?w=2048&h=1536&th=kQcGHYZnV2q-d4cwhnholZdgdAd3)
 
 ```centering
 **あ！歩道橋があります！**
 ```
 
-![](/blog/bigsight-teleport-walk/2136D645-9460-40D1-B0BC-484A7FE399E3_1_102_o?w=2048&h=1536)
+![](/blog/9c255c0fc66b3f15.jpg?w=2048&h=1536&th=VzkGDYJjnHfAlllhiRdWdWOgSQeL)
 
-![](/blog/bigsight-teleport-walk/70D9312F-D011-42E5-8D16-9BC8910EAB63?w=4032&h=3024)
+![](/blog/92a4f2cfdd08352f.jpg?w=4032&h=3024&th=mRgODYCQiHiIh3iGeIeIeLpln3r3)
 
-![](/blog/bigsight-teleport-walk/F32307DC-2CBA-4F4B-9349-DF18096A1E2E_1_102_o?w=2048&h=1536 "東京テレポート駅")
+![](/blog/33ef0dc3129ad29d.jpg?w=2048&h=1536&th=DggKDYA3d4dwiXiFl5eIdmlgeQdn "東京テレポート駅")
 
 ## 18:25 東京テレポート駅
 
-![](/blog/bigsight-teleport-walk/56F0DA25-73F6-4F22-BF43-15F36D6D44E6_1_102_o?w=2048&h=1536)
+![](/blog/4bb95243796bdb88.jpg?w=2048&h=1536&th=HggSBYB4eHhwh3h8h3iIZ_2hld_Y)
 
 ということで**歩道橋を上って降りて、東京テレポート駅についた**ので今日のお散歩は終了です。
 

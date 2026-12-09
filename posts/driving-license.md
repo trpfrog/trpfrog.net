@@ -3,7 +3,7 @@ title: 1年かけて運転免許を取った
 description: 先延ばし怠惰オタク vs 予約の取れない自動車教習所
 date: 2022-03-04
 tags: 日記, 長編記事
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1646319824/blog/driving-license/22A22BDA-B5DE-4D0C-B763-228616120231_1_105_c.jpg
+thumbnail: https://media.trpfrog.net/blog/235f81127e290401.jpg
 ---
 
 こんにちは、つまみです。皆さんは運転免許証を持っていますか？**僕は持っています**(えっへん) 
@@ -86,9 +86,9 @@ date: 2021-03-01
 tweet: 安全性テスト、<b>安全運転度D……</b>
 ```
 
-![](/blog/driving-license/EvZLIg-UUAofwEu?w=680&h=249 "チクチクリザルト")
+![](/blog/c94ec8adc0a5beed.jpg?w=680&h=249&th=aggGC4CaiXhvhyiIoImQL2k "チクチクリザルト")
 
-![](/blog/driving-license/EvZLmfaVEAE9RKy?w=680&h=242)
+![](/blog/c038274814408b8c.jpg?w=680&h=242&th=aggGAoBPeXleiId4CLlnP5g)
 
 ```twitter-archived
 id: 1366296292020822018
@@ -284,7 +284,7 @@ tweet: 悔しすぎる、このまま山行こうかな
 ```twitter-archived
 id: 1369515202522218501
 date: 2021-03-10
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867314/blog/driving-license/EwF-0KZVgAAT370.jpg
+image: https://media.trpfrog.net/blog/af4a9deb1ca48a1b.jpg
 ```
 
 ### 3月14日 初実車教習
@@ -716,7 +716,7 @@ tweet: バカ
 id: 1384140856374960147
 date: 2021-04-19
 tweet: 天才
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867324/blog/driving-license/EzV0w9PVUAAd_ck.png
+image: https://media.trpfrog.net/blog/91fa0f7be4bfad9f.png
 ```
 
 十数分に予約サイトを確認して空きがあったらDiscordでお知らせしてくれます。予約機能はバグって暴走したら頭にくるので実装していません。(技術的には実装可能)
@@ -1251,7 +1251,7 @@ tweet: 運転下手くそ部はいつでも新規部員を募集しています�
 id: 1399956553554292741
 date: 2021-06-02
 tweet: ワープ
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867447/blog/driving-license/E22lD_CVIAAym_n.jpg
+image: https://media.trpfrog.net/blog/90ff406d2e7cd5d0.jpg
 ```
 
 ```twitter-archived
@@ -1260,14 +1260,14 @@ name: ふみ
 userid: fmnpt
 date: 2021-06-02
 tweet: 初山親水広場
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867661/blog/driving-license/E23BO6dVUAI8n5S.jpg
+image: https://media.trpfrog.net/blog/3e92dde0cd57470b.jpg
 ```
 
 ```twitter-archived
 id: 1400017939474968578
 date: 2021-06-02
 tweet: 仮免合格❗️
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867452/blog/driving-license/E23c5GQVkAQHV9s.jpg
+image: https://media.trpfrog.net/blog/2e89081d0c695e71.jpg
 ```
 
 ```twitter-archived
@@ -1284,7 +1284,7 @@ tweet: <b>路上行くぜ‼️オタク怖いか？</b>
 id: 1400048140300914697
 date: 2021-06-02
 tweet: 今日もgottiに奢らせています
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867460/blog/driving-license/E234V9IVUAsvntA.jpg
+image: https://media.trpfrog.net/blog/ad13632008e93807.jpg
 ```
 
 ### 6月5日 教習第二段階突入！
@@ -2093,7 +2093,7 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2021-09-17
 tweet: いくぞ！
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867974/blog/driving-license/E_dC2vDUcAYnFRG.jpg
+image: https://media.trpfrog.net/blog/182719ea61e60143.jpg
 ```
 
 ```twitter-archived
@@ -2102,7 +2102,7 @@ name: 淵野アタリ
 userid: ebioishii_u
 date: 2021-09-17
 tweet: 完成！いただきます！
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670867975/blog/driving-license/E_dFCwPUYAUb2s1.jpg
+image: https://media.trpfrog.net/blog/256904756803fd6a.jpg
 ```
 
 ```twitter-archived
@@ -2366,7 +2366,7 @@ tweet: つまみ免許取得チキンレース(教習期限ギリギリまで教
 id: 1439904767984091140
 date: 2021-09-20
 reply: @kyu_099
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868144/blog/driving-license/E_uRwSmUcAMwPMo.jpg
+image: https://media.trpfrog.net/blog/55a2dccc9c140a44.jpg
 ```
 
 ### 9月23日 技能教習
@@ -2635,14 +2635,14 @@ tweet: 3月からです😓
 id: 1455382658054180866
 date: 2021-11-02
 tweet: これは？
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868277/blog/driving-license/FDKO0FNakAEhhMA.jpg
+image: https://media.trpfrog.net/blog/3afeb76744c827d0.jpg
 ```
 
 ```twitter-archived
 id: 1455489402709241861
 date: 2021-11-02
 tweet: 最後の一言は必要でしたか❓
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868279/blog/driving-license/FDLv06yaAAA45pf.png
+image: https://media.trpfrog.net/blog/d4933419954f2200.png
 ```
 
 ```twitter-archived
@@ -2724,7 +2724,7 @@ tweet: 😨😨😨
 id: 1455789841443004418
 date: 2021-11-03
 tweet: 教習所卒業‼️✡️
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868383/blog/driving-license/FDQBI4yagAAGFLU.jpg
+image: https://media.trpfrog.net/blog/c214c6c555e3db8b.jpg
 ```
 
 ```twitter-archived
@@ -2765,14 +2765,14 @@ tweet: 徒歩はネアンデルタール人😁令和人なら自動車の運転
 id: 1455797141801091078
 date: 2021-11-03
 tweet: これは本当にそう
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868414/blog/driving-license/FDQHyIbaUAAbASo.jpg
+image: https://media.trpfrog.net/blog/408bee562b2c73b0.jpg
 ```
 
 ```twitter-archived
 id: 1455798464965578756
 date: 2021-11-03
 tweet: なんかもらった
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868417/blog/driving-license/FDQI-_oakAA0bVp.jpg
+image: https://media.trpfrog.net/blog/5f9bed6949ea2eb2.jpg
 ```
 
 ```twitter-archived
@@ -2801,7 +2801,7 @@ tweet: 今日エゴサで発見したヘイトスピーチです
 id: 1455842613668442113
 date: 2021-11-03
 tweet: レモン派だ……
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868460/blog/driving-license/FDQxIubaQAEsXeJ.jpg
+image: https://media.trpfrog.net/blog/19e67a15d165f73c.jpg
 ```
 ```centering
 つまみさん卒業おめでとう飲み会 (ではなく偶然)
@@ -2811,13 +2811,13 @@ image: https://res.cloudinary.com/trpfrog/image/upload/v1670868460/blog/driving-
 id: 1455897554365796352
 date: 2021-11-03
 tweet: …… 
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868466/blog/driving-license/FDRjGvvaQAAH91L.jpg
+image: https://media.trpfrog.net/blog/bb8ff168ccb7781f.jpg
 ```
 
 ```twitter-archived
 id: 1455900241626996739
 date: 2021-11-03
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868468/blog/driving-license/FDRljMwakAE_KWC.jpg
+image: https://media.trpfrog.net/blog/bb4b34c8bc58d317.jpg
 ```
 
 ```centering
@@ -3020,7 +3020,7 @@ tweet: つまみは早く運転免許取得モードになって
 id: 1482414125770698757
 date: 2022-01-15
 tweet: これは？
-image: https://res.cloudinary.com/trpfrog/image/upload/v1670868576/blog/driving-license/FJKXylXVkAA9rwp.jpg
+image: https://media.trpfrog.net/blog/33deeb55cccd4286.jpg
 ```
 
 ```twitter-archived
@@ -3307,7 +3307,7 @@ date: 2022-02-28
 tweet: <b>免許取得‼️もう歩きません‼️‼️‼️</b>
 ```
 
-![](/blog/driving-license/22A22BDA-B5DE-4D0C-B763-228616120231_1_105_c?w=886&h=886)
+![](/blog/235f81127e290401.jpg?w=886&h=886&th=YBgKLwaHhoefiIZ6iKlmx3Z1ZwcYZoAA)
 
 ということで無事合格しました！！！！**早く受ければよかった！！！！**
 
@@ -3328,146 +3328,146 @@ tweet: ということで<B>免許取得記念で調布まで歩いて帰る</B>
 そういうわけで (どういうわけで？) **調布まで歩いて帰ります。**
 
 
-![](/blog/driving-license/IMG_7695?w=828&h=1145 "今日のルート")
+![](/blog/469a9b4384f72a89.jpg?w=828&h=1145&th=T-cBBQAyOfUyafqFqpmsaTT8CTnZ "今日のルート")
 
 ### 14:35 武蔵野公園
 
-![](/blog/driving-license/9C724C30-3274-4F49-8F99-EA5CCFA0E22C_1_105_c?w=1024&h=768)
+![](/blog/779675cb40aa395d.jpg?w=1024&h=768&th=3vcFNYhFV17cWbeNV_hAdIVwYQg3)
 
 **武蔵野公園**です。鳥の写真を撮っている人が結構いました。僕は見つけられませんでしたが……
 
-![](/blog/driving-license/08C37F86-03F1-4AA3-94DC-F400162250EB_1_105_c?w=1024&h=768)
+![](/blog/5139a02490c97099.jpg?w=1024&h=768&th=3_cFNYh8aIhudoefiZeYh3dwcwhH)
 
 ちょっと歩くと野川につきました。景色が良さそうだったのでここで「免許取ったぞ！」写真を撮ります。
 
 ### 14:50 野川 (武蔵野公園付近) 出発
 
-![](/blog/driving-license/79516846-ABA1-42F6-8ECC-A1FAE41587F8_1_105_c?w=1024&h=768)
+![](/blog/a507e1b9f684d088.jpg?w=1024&h=768&th=YAgGHYROmlbedWmNZviJmppQkAg2)
 
 川沿いに進んでいきます。
 
-![](/blog/driving-license/2715F991-4D50-496C-A0C6-7347D3F61BE5_1_105_c?w=768&h=1024 "橋")
+![](/blog/18014b40c96080db.jpg?w=768&h=1024&th=mucRFQJ4d1-Hh3h3ioeYh6iAYgoo "橋")
 
-![](/blog/driving-license/4D4E9128-2EB1-4D4F-90B2-20B12B7CD3D7_1_105_c?w=1024&h=768)
+![](/blog/af82045155cb7b7a.jpg?w=1024&h=768&th=3-cNJYRXaHlvdoibeGeYd5twtwqY)
 
 ### 15:00 野川公園
 
 
-![](/blog/driving-license/6950D2CC-1AC6-4DF1-80ED-0DA50580656A_1_105_c?w=1024&h=768)
+![](/blog/3417df452564d9d6.jpg?w=1024&h=768&th=YvgFDYLGd0mnp1ZbpVeQnmn2oRcv)
 
 「橋の下を通ると上に出られなくなる」と思い**わざわざ橋の上を通ってきた**のですが、下に道があるあたり潜っても良かったみたいです。
 
-![](/blog/driving-license/FB0BFB6F-8C2C-4413-ACCE-26782B6DCD92_1_105_c?w=1024&h=768 "芝生")
+![](/blog/d03e13946e2c117d.jpg?w=1024&h=768&th=YwgKNYZZaXeHhnePiPh4c4dgZAhG "芝生")
 
 
-![](/blog/driving-license/9284CB01-51AE-4BB2-A65B-AF208369A9F6_1_105_c?w=1024&h=768 "Rhm_mole")
+![](/blog/5fe0ce04e7abc79e.jpg?w=1024&h=768&th=4BgKFYJ1mImCiIdwd3dneIdwcQc2 "Rhm_mole")
 
-![](/blog/driving-license/B492A659-4EB3-4A18-86EF-895F59736E2E_1_105_c?w=1024&h=768 "何度か見たけどこれすき")
+![](/blog/74eecc3544c416c4.jpg?w=1024&h=768&th=YAgGFYJsZGoyhVxSh6iAaYywsAZL "何度か見たけどこれすき")
 
-![](/blog/driving-license/265AADC0-6D75-455C-A673-CA726A0DFEFE_1_105_c?w=1024&h=768 "進みます")
+![](/blog/b1f8979a8c432f32.jpg?w=1024&h=768&th=oBgKHYQ-lnqAV4lchtlonKqQwwlH "進みます")
 
-![](/blog/driving-license/5FC97531-0B3E-4877-84DC-5570F62BA817_1_105_c?w=1024&h=768 "デカい道路")
+![](/blog/f56b148885d10375.jpg?w=1024&h=768&th=n-cJFYRPaZiulYaOlqd3ZbhwgQo3 "デカい道路")
 
-![](/blog/driving-license/171B318C-7067-442C-B076-240F47378B0A_1_105_c?w=1024&h=768 "うんこシェイプ (2回目)")
+![](/blog/98f86db504455784.jpg?w=1024&h=768&th=nBgKHYREp3l7dYmMdvmZmXiQlQhZ "うんこシェイプ (2回目)")
 
-![](/blog/driving-license/BDE7F714-47B6-476B-A79E-90C6444F53EC_1_105_c?w=1024&h=768 "中に鬼がいそう")
+![](/blog/9383c2efb07931ed.jpg?w=1024&h=768&th=HggKNYg4eImJhId_iGeXdKdwdwp3 "中に鬼がいそう")
 
-![](/blog/driving-license/8DCEB921-4065-4DB5-8DEF-61925269A347_1_105_c?w=1024&h=768 "出口")
+![](/blog/ca5547de8a4d67e4.jpg?w=1024&h=768&th=nBgKFYRqWIdgeHaGd6eJeItgpAd2 "出口")
 
 野川公園を出ます。
 
 ### 15:35 野川 (野川公園付近)
 
-![](/blog/driving-license/2AE9FF15-E9E3-4359-B30F-7D84856EAC6A_1_105_c?w=1024&h=768 "良い散歩道")
+![](/blog/127ec0b0813e149c.jpg?w=1024&h=768&th=nvgJJYIKene8hHishreIiadgJAZ6 "良い散歩道")
 
 楽しい道を歩きます。そういえばもう気がついてる方もいるかもしれませんが、ここのルートは[多摩湖に行く回](https://trpfrog.net/blog/entry/tama-lake-walking)とほぼ被っています。逆走する形ですね。
 
-![](/blog/driving-license/06CE1DD3-4BEE-4DCF-ABE3-EF07F8E41DDC?w=4032&h=3024 "淵野アタリ水上歩行ゾーン")
+![](/blog/0d113ea5be8cd8c2.jpg?w=4032&h=3024&th=oQgGFYKehohghYk2d6io2advjVj2 "淵野アタリ水上歩行ゾーン")
 
-![](/blog/driving-license/06CE1DD3-4BEE-4DCF-ABE3-EF07F8E41DDC_1_201_a?w=853&h=640 "バサバサ")
+![](/blog/471864bb2461c0d2.jpg?w=853&h=640&th=XfgFHYD-dZnCeYctead2qGBPCXU4 "バサバサ")
 
 ### 15:40 飛石があるところ
 
-![](/blog/driving-license/776F2C77-8E90-4CF9-B0F2-141EFBF68FE9_1_105_c?w=1024&h=768 "飛石")
+![](/blog/d32028cb3fb49681.jpg?w=1024&h=768&th=nwgGDYBnaYhllniGmJmFBFr4y3jv "飛石")
 
 ```centering
 あ！！！！！！
 ```
 
-![](/blog/driving-license/5778814A-CCEF-4317-8176-955518F56ABF_1_105_c?w=1024&h=768 "渡ります。")
+![](/blog/c18afaf0982b8f36.jpg?w=1024&h=768&th=IAgGBYClaVeLvXb4NiiISimpnzT8 "渡ります。")
 
 
-![](/blog/driving-license/A1AD16DB-C1F0-47BC-AE63-271E8FFDB1FF_1_105_c?w=1024&h=768 "お！")
+![](/blog/74bdde2d1f95c7d3.jpg?w=1024&h=768&th=nggGFYJgqWliiHncp-WVhIplryXy "お！")
 
-![](/blog/driving-license/A4B3C98A-0D84-4B4C-8B44-37E3A55E9269_1_105_c?w=1024&h=768 "渡る")
+![](/blog/4885a3e5e913f480.jpg?w=1024&h=768&th=YAgGDYAGazRkV1Zjtq7snTxe78H2 "渡る")
 
 
 ### 15:45 水車
 
-![](/blog/driving-license/ECAC8A8E-C2B6-499B-9000-C92B59B72346_1_105_c?w=1024&h=768)
+![](/blog/0871902b0ebb49aa.jpg?w=1024&h=768&th=nPcNJYSmaHmfh3edd3mHd6iQggko)
 
-![](/blog/driving-license/0EC92282-083B-4B15-9D56-BAA4E1B63240_1_105_c?w=1024&h=768)
+![](/blog/9de513bbbc03726c.jpg?w=1024&h=768&th=3_cNHYR2ZodPhoiPhkh5h5iQtQlL)
 
 良い雰囲気でした。
 
-![](/blog/driving-license/0AC344D7-5FCB-4165-94CC-AB5F5F31AF58_1_105_c?w=1024&h=768 "鳥がいた")
+![](/blog/b50e6d4751cad547.jpg?w=1024&h=768&th=nggGDYL4TVpWeFs3qyiagm4Osd4w "鳥がいた")
 
 
 ### 15:55 野川大沢調節池
 
-![](/blog/driving-license/9C9D409D-DDFC-44EF-8BA5-2F778B10C1C8_1_105_c?w=1024&h=768)
+![](/blog/76db05d8d91ee980.jpg?w=1024&h=768&th=4fcVDYKIiIh_d3d5h3eHdqphgAk4)
 
-![](/blog/driving-license/B6C8A83D-A860-4CEA-A7A4-D445D3E29EDF_1_105_c?w=1024&h=768 "広い！")
+![](/blog/983babdf76a468c0.jpg?w=1024&h=768&th=4PcRDYJ2iIefd3hoeWh3haBCAgpE "広い！")
 
 とても広いです。前までこんなのありましたか？
 
-![](/blog/driving-license/9A820CF0-9A13-4A3E-911A-F02BBC3885AA_1_102_o?w=3736&h=840 "パノラマ")
+![](/blog/d25faffdeba1ff77.jpg?w=3736&h=840&th=4fcJCoCIl3aPdrh474jzTwg "パノラマ")
 
-![](/blog/driving-license/113EA90D-1098-42D3-A35B-293A79A02B72_1_105_c?w=1024&h=768 "看板")
+![](/blog/30a62ef085852575.jpg?w=1024&h=768&th=oecRDYJ3iXmPh3iJaHiHeKtkv1r2 "看板")
 
 どうやら最近できたみたいですね。**調節池**らしいです。普段はサッカー・野球・テニスのコートとして使われるらしいです。
 
 先に進みます。
 
-![](/blog/driving-license/3C8C6CAC-BF08-48E0-8EEC-9E0BAD65600E_1_105_c?w=1024&h=768 "おもしろポイント")
+![](/blog/1d57c48027b464f8.jpg?w=1024&h=768&th=YAgKHYKPdmjIaIZ-d8d4eGdgZgeW "おもしろポイント")
 
-![](/blog/driving-license/D9989966-C8F1-48E5-889F-53289EA7A6EE_1_105_c?w=1024&h=768)
+![](/blog/755c074f0edfdd00.jpg?w=1024&h=768&th=ZOgJHYSUmHdOdnhchfaKnGeQivgo)
 
-![](/blog/driving-license/8010E474-DDEE-4DEF-89F7-B83FA637600B_1_105_c?w=1024&h=768 "これ前も撮った気がするな")
+![](/blog/4e88559a86297b69.jpg?w=1024&h=768&th=FwgODYIUm3lflZh2iHeXeHeggghK "これ前も撮った気がするな")
 
 ここも歩いてみたいですね。**歩くことを歓迎している感じはしませんが……**
 
-![](/blog/driving-license/1CFA6356-31F8-4ECA-823A-38F169FC2AA5_1_105_c?w=1024&h=768 "進みます")
+![](/blog/2b8942f1f4dd1434.jpg?w=1024&h=768&th=oBgGFYJceLavpnRUjNZserH8KYqv "進みます")
 
 ### 16:25 野川を出る
 
 川沿いを出て調布駅に向かいます。
 
-![](/blog/driving-license/288F095D-9B1E-4253-8F20-5584E076EA65_1_105_c?w=1024&h=768 "お前は！！！！")
+![](/blog/ba205efec268261b.jpg?w=1024&h=768&th=3BgODYJ3iGend3hvZqh4li6D8AA7 "お前は！！！！")
 
 僕が落ちたブランコがありました。許せん！！！！(自業自得)
 
 ### 16:40 電気通信大学
 
-![](/blog/driving-license/0B155D94-8C4B-4B9C-8B8F-DAA9DC03BF8C_1_105_c?w=1024&h=768 "ドーム")
+![](/blog/7824d146044e9e15.jpg?w=1024&h=768&th=I9cNLYSDl4l_iIeCiJeGeIdghwh2 "ドーム")
 
 大学まで来ました。この写真を「**オタクがたくさん詰まってるところだ！**」とツイートしたところ、**鍵引用RTがついて怖くて泣いてしまいました。**
 
-![](/blog/driving-license/3481443F-8EC2-49C4-9598-E412FB4D6DD0_1_105_c?w=1024&h=768 "ログボポイント")
+![](/blog/4e3000aa36b937f3.jpg?w=1024&h=768&th=INcNFYJ1iGd_d4eYdziJd13Q8RY8 "ログボポイント")
 
 ### 16:55 調布駅
 
-![](/blog/driving-license/EEA6C5A9-4CF6-400E-80D6-32AD320FF6ED_1_105_c?w=1024&h=768)
+![](/blog/0ad57a479de597a8.jpg?w=1024&h=768&th=HfgJFYKBZ4krh3pBdjeoYE6g9BM6)
 
 ということで調布駅につきました。ここからは電車を使って帰ろうと思います。
 
-![](/blog/driving-license/9C68F6D6-2E9B-4B1D-B8EF-F356B2535409_1_105_c?w=1024&h=768 "6.85km歩きました")
+![](/blog/72ff6c9eb2399450.jpg?w=1024&h=768&th=HggOFYL2VpiJe3eKhWlXh9pbYKwE "6.85km歩きました")
 
 ということで今日は武蔵野公園から調布駅まで歩く記事でした。**いかがでしたか？**
 
 それでは次回の徒歩記事でお会いしましょう！さようなら
 
-![](/blog/driving-license/11F8AD9E-67AA-466A-8222-75187D133A19_1_105_c?w=1024&h=768 "食べた、うまい")
+![](/blog/cfb4a5375a4744d1.jpg?w=1024&h=768&th=YDkKHYKsx2ePdnZzfKRoefZ6e7_H "食べた、うまい")
 
 
 

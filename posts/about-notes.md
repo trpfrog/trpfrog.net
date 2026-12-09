@@ -24,7 +24,7 @@ description: Pythonで作る静的サイトジェネレータ
 
 「Python のスクリプトでmdファイルをHTMLに変換、自作のテンプレHTMLに貼り付ける」というのを **Cloudflare Pages** にやらせています。
 
-![build_config](/blog/about-notes/build_config?w=812&h=592)
+![build_config](/blog/6b250dc06de2dcca.webp?w=812&h=592&th=_QcCBYCg65p1domaZ3WEj1_QBvuh)
 
 ライブラリのインストールとかもやりたいのでシェルスクリプトも使います。
 
@@ -36,7 +36,7 @@ description: Pythonで作る静的サイトジェネレータ
 
 Cloudflare Pages が新しいサービスすぎたのか、あと Python 動かしたいぜ！みたいな変な人がいない (普通はHugoとか使うので) ので3.7で動かす方法を探るのが一番大変でした。うにうに
 
-![errors](/blog/about-notes/errors?w=577&h=438)
+![errors](/blog/fcad8f43443c0877.webp?w=577&h=438&th=_vcBBYBgt6yId4d4iHiIiFB2CFF3)
 
 数多の失敗
 

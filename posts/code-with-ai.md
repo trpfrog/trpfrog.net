@@ -3,7 +3,7 @@ title: コードはAIと書いた方が良い
 date: 2022-12-17
 tags: 技術
 description: AI は物知りなお友達です
-thumbnail: https://res.cloudinary.com/trpfrog/image/upload/v1671174054/blog/code-with-ai/code-with-ai.jpg
+thumbnail: https://media.trpfrog.net/blog/13384fb7f85b1076.jpg
 ---
 
 ```centering
@@ -25,7 +25,7 @@ https://qiita.com/advent-calendar/2022/nyobi
 [ChatGPT](https://chat.openai.com) は OpenAI の開発したチャットボットです。とても賢くてすごいので、
 連日ツイッターでは ChatGPT とのやりとりのスクリーンショットが流れてきます。
 
-![](/blog/code-with-ai/chatgpt-intro?w=1902&h=1136 "ChatGPTとの対話の様子 (めちゃくちゃ喋るな……)")
+![](/blog/b1309e9033c73e87.jpg?w=1902&h=1136&th=-_cBBIDGx5hrdod_hYmmfQ80sg "ChatGPTとの対話の様子 (めちゃくちゃ喋るな……)")
 
 もし **ChatGPT を初めて知ったよ！** という方がいれば**今すぐ** OpenAI の ID を取得して ChatGPT を使ってみてください。
 面倒だから登録したくないぜ……！という方も Twitter でバズっている ChatGPT 関連のツイートを見てみてください。
@@ -48,7 +48,7 @@ https://qiita.com/advent-calendar/2022/nyobi
 
 と言ってみます。
 
-![](/blog/code-with-ai/chatgpt3?w=1906&h=2432)
+![](/blog/c8adb10f08b65bdf.jpg?w=1906&h=2432&th=5QceBQDIp3d4-FeId3iHV2Z3gFUE)
 
 **適切な答えが返ってきました。**
 
@@ -93,7 +93,7 @@ https://qiita.com/advent-calendar/2022/nyobi
 
 ### Case 1: とりあえず補完してもらう
 
-![](/blog/code-with-ai/copilot2?w=1116&h=250)
+![](/blog/53d3f4a99550e4aa.jpg?w=1116&h=250&th=zAcCAoCeNWSpiQd1rLhPN_Y)
 
 これはエディタにインストールするタイプの AI ツール (後述) 限定の機能ですが、一番よくある (というか勝手にやられる) 使い方です。
 
@@ -137,7 +137,7 @@ const result = array.slice(startIndex + 1, endIndex);
 console.log(result); // ["3", "4", "5"]
 ```
 
-![](/blog/code-with-ai/chatgpt4?w=1842&h=2120)
+![](/blog/7412f9c8e50923e3.jpg?w=1842&h=2120&th=7_cRBgC3p0iXh_dXaH-FeEd4Q15QUQQ)
 
 一発で目的のコードが出てきました！しかし先ほど「提案してくるコードが誤っている場合があるので、必ずコードの確認はしてください」と書きました。
 ですので、ここで知った関数について JavaScript の公式ドキュメントを調べてみましょう。
@@ -156,7 +156,7 @@ console.log(result); // ["3", "4", "5"]
 
 これは他のコード生成サービス (後述) でも使うことができます。例えば GitHub Copilot では次のような使い方ができます。
 
-![](/blog/code-with-ai/copilot3?w=1706&h=300)
+![](/blog/2232845bbf7166ea.jpg?w=1706&h=300&th=zAcCAYA9Zligh7h3Bm1M8cU)
 
 コメントに処理したい内容を書いて改行、しばらく待つと候補が出てきます。これを使えばブラウザを開かずともエディタ上で推論してもらうことができて便利です。
 
@@ -166,7 +166,7 @@ console.log(result); // ["3", "4", "5"]
 
 ### Tabnine
 
-![](/blog/code-with-ai/tabnine?w=2704&h=1574)
+![](/blog/6836e83d76db18fb.jpg?w=2704&h=1574&th=EQcGFIrSeFpahWaHiIBPq_d3eg)
 
 - [Tabnine (公式サイト)](https://www.tabnine.com/)
 
@@ -175,7 +175,7 @@ Tabnine 社の AI コーディング支援ツールです。独自でトレー�
 
 以前は学生無料だったはずだったのですが無くなってしまいました。残念
 
-![](/blog/code-with-ai/tabnine2?w=1208&h=416)
+![](/blog/392dfff51d362f2c.jpg?w=1208&h=416&th=zgcGAoBHeHmVeAeoBoUBBbQ)
 
 エディタにプラグインとしてインストールして使います。
 入力候補がポップアップの中に出てくるので邪魔にならなくて良いです。
@@ -184,7 +184,7 @@ Tabnine 社の AI コーディング支援ツールです。独自でトレー�
 
 ### GitHub Copilot
 
-![](/blog/code-with-ai/copilot?w=2410&h=1900)
+![](/blog/c83a25e835477886.jpg?w=2410&h=1900&th=TfcFDoIrdWhvdJh6h6aHSaeIVaBj-Zk)
 
 
 - [GitHub Copilot (公式サイト)](https://github.com/features/copilot)
@@ -192,7 +192,7 @@ Tabnine 社の AI コーディング支援ツールです。独自でトレー�
 GitHub 社の AI コーディング支援ツールです。OpenAI Codex (OpenAI GPT-3 をコード生成向けに改良したもの) を使っているみたいです。
 Tabnine 同様にエディタにプラグインとしてインストールして使います。
 
-![](/blog/code-with-ai/copilot2?w=1116&h=250)
+![](/blog/53d3f4a99550e4aa.jpg?w=1116&h=250&th=zAcCAoCeNWSpiQd1rLhPN_Y)
 
 GitHub Copilot はエディタにそのまま介入してきて入力候補を提示してきます。
 <kbd>Ctrl</kbd> + <kbd>[</kbd>, <kbd>Ctrl</kbd> + <kbd>]</kbd> で別の候補を見ることもできます。
@@ -205,7 +205,7 @@ GitHub Copilot はエディタにそのまま介入してきて入力候補を�
 
 ### AI Programmer
 
-![](/blog/code-with-ai/aiprog?w=2994&h=1364)
+![](/blog/f3309de58d3e671b.jpg?w=2994&h=1364&th=_vcBA4D3aHd4h-gn93hvf-Y)
 
 
 - [AI Programmer](https://aiprogrammer.hashlab.jp/)
@@ -213,11 +213,11 @@ GitHub Copilot はエディタにそのまま介入してきて入力候補を�
 
 こちらは Tabnine や GitHub Copilot とは異なって Web アプリケーションです。
 
-![](/blog/code-with-ai/aiprog1?w=1866&h=880)
+![](/blog/abc3e4c2099283ca.jpg?w=1866&h=880&th=eNcFG4b2yLl9iBaYqH-H-nc)
 
 書かせたいコードの内容を説明すると、
 
-![](/blog/code-with-ai/aiprog2?w=2218&h=1688)
+![](/blog/504d05603ccd23ac.jpg?w=2218&h=1688&th=u-cFDYK2uYl5h4aAe4h3d6ePcPsI)
 
 コードを書いてくれます。
 実は OpenAI GPT-3 (めっちゃ強い言語モデル) のフロントエンドなので、性能はかなり良いです。
@@ -225,7 +225,7 @@ GitHub Copilot はエディタにそのまま介入してきて入力候補を�
 
 ### OpenAI ChatGPT
 
-![](/blog/code-with-ai/chatgpt?w=2368&h=1600)
+![](/blog/c7e9c64959feed23.jpg?w=2368&h=1600&th=_gcCBYDYp8d4iXZ_hoSIc7h3f3UI)
 
 - [ChatGPT](https://chat.openai.com/)
 - [公式の紹介記事](https://openai.com/blog/chatgpt/)
@@ -236,11 +236,11 @@ OpenAI が先日公開したばかりのチャットボットです。OpenAI は
 
 チャットボットなので自然言語でのやり取りができます。
 
-![](/blog/code-with-ai/chatgpt2?w=1984&h=1354)
+![](/blog/cfc7b3c029d29787.jpg?w=1984&h=1354&th=-_cBBYD1uIl6d3d8drd3e8V9DzVy)
 
 ChatGPT にはコーディングに関する質問をすることもできます。例えば以下のようになります。
 
-![](/blog/code-with-ai/chatgpt3?w=1906&h=2432)
+![](/blog/c8adb10f08b65bdf.jpg?w=1906&h=2432&th=5QceBQDIp3d4-FeId3iHV2Z3gFUE)
 
 コードを提示してくるだけでなく、内容について説明もしてくれます。便利です。
 
@@ -804,9 +804,9 @@ if __name__ == '__main__':
 
 そして最終的にはこのように推論できました。
 
-![](/blog/code-with-ai/myplot2?w=640&h=480 "最終的な推論結果 (オレンジが正解、青が予測、横軸が $x$、縦軸が $f(x) = x^2$)")
+![](/blog/99699429788196aa.png?w=640&h=480&th=PggCBYBB19lodItg672mzgMEMFEA "最終的な推論結果 (オレンジが正解、青が予測、横軸が $x$、縦軸が $f(x) = x^2$)")
 
-![](/blog/code-with-ai/myplot1?w=640&h=480 "各段階での推論結果 (濃い方が新しい)")
+![](/blog/a46c3cf0eab6f1ff.png?w=640&h=480&th=_fcBBYCx72d2l2msZraIifjtf878 "各段階での推論結果 (濃い方が新しい)")
 
 このように徐々にパラメータを変化させ、正解に近づけることをパラメータの**学習**と言います。なので、**学習されるパラメータ** はそれぞれを徐々に変化させることによって勝手に決まるものなんだな〜と思ってください。
 
