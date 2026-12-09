@@ -1,6 +1,6 @@
 import * as React from 'react'
 
-import { mediaUrl } from '@trpfrog.net/constants'
+import { mediaImageUrl } from '@trpfrog.net/constants'
 
 import { ogFonts, ogpImageSize } from './variables.ts'
 
@@ -116,9 +116,9 @@ export function OgThumbnail({ src }: { src?: string }) {
 }
 
 export function OgTrpFrogIcon({ size, pos }: { size: number; pos: { x: number; y: number } }) {
-  const logoPath = mediaUrl('trpfrogblog.png')
   const originalSize = { width: 3342, height: 778 }
   const width = (size / originalSize.height) * originalSize.width
+  const logoPath = mediaImageUrl('trpfrogblog.png', { width: Math.ceil(width) })
 
   return (
     <div
