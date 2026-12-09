@@ -176,11 +176,11 @@ tweet: おはよーーーーーーーーーーーーーーーーーーーーー�
 あずきバー: **日付以外全部信用できない新聞**！？！？(偏見)
 ```
 
-![](/blog/658b6a188e66fde4.jpg?w=1024&h=768&th=YBgGFYIGVJcxhnhSlXmWenGbAMo6 "？")
+![](/blog/658b6a188e66fde4.jpg?w=1024&h=768&th=YBgGFYIGVJcxhnhSlXmWenGbAMo6&lat=35.65502&lng=139.74436&dir=98 "？")
 
 ということで始めていきましょう！
 
-![](/blog/736bf3adba82d712.jpg?w=1024&h=768&th=H7YJNYZjiHh_eYeTiJh3e7yQ7AvJ "駅を出た")
+![](/blog/736bf3adba82d712.jpg?w=1024&h=768&th=H7YJNYZjiHh_eYeTiJh3e7yQ7AvJ&lat=35.65493&lng=139.74499&dir=0 "駅を出た")
 
 ところでオタクはもう集まってるのでしょうか？
 
@@ -190,7 +190,7 @@ tweet: おはよーーーーーーーーーーーーーーーーーーーーー�
 
 さて集合場所の**芝公園 18号地児童遊園**にやってきました。**オタクすぐここ行こうとするのやめろよ**
 
-![](/blog/9c745bf51122ff3f.jpg?w=1024&h=768&th=3ecJLYZYeIl1hpiPd5d3Z7WAkAlZ "来すぎて近所の公園みたいな感覚になりつつある")
+![](/blog/9c745bf51122ff3f.jpg?w=1024&h=768&th=3ecJLYZYeIl1hpiPd5d3Z7WAkAlZ&lat=35.65637&lng=139.74570&dir=310 "来すぎて近所の公園みたいな感覚になりつつある")
 
 ![](/blog/68f0e5a2f88251b0.jpg?w=2048&h=1536&th=mdcNNYaTR5iPeYe2d4iIeHyAtwWX "？ taken-by: あずきバー")
 
@@ -204,7 +204,7 @@ tweet: おはよーーーーーーーーーーーーーーーーーーーーー�
 
 きゅ〜さんとわゃをんさんと合流するまでぐねぐねお散歩をします。
 
-![](/blog/042f1430d1d7de3d.jpg?w=1024&h=768&th=necJJYZTinYwmHhtd8eZhJ_RxAla)
+![](/blog/042f1430d1d7de3d.jpg?w=1024&h=768&th=necJJYZTinYwmHhtd8eZhJ_RxAla&lat=35.65677&lng=139.74594&dir=43)
 
 ```twitter-archived
 id: 1521321051757899776
@@ -216,17 +216,17 @@ tweet: オタクデレステやるな
 image: https://pbs.twimg.com/media/FRzRbVjaUAA-HYr?format=jpg
 ```
 
-![](/blog/f0953db39d216c01.jpg?w=1024&h=768&th=mBcGFYKBW3WveniJWLd2Zb_Baim_ "鯉のぼり")
+![](/blog/f0953db39d216c01.jpg?w=1024&h=768&th=mBcGFYKBW3WveniJWLd2Zb_Baim_&lat=35.65859&lng=139.74611&dir=290 "鯉のぼり")
 
 そういえば今日は<ruby>憲法<rp>(</rp><rt>健歩</rt><rp>)</rp></ruby>記念日らしいです。
 
-![](/blog/371b28a2fd8edfc9.jpg?w=1024&h=768&th=1PgFDYRSC2eYhWdjRm2pfURMUAeo "公園")
+![](/blog/371b28a2fd8edfc9.jpg?w=1024&h=768&th=1PgFDYRSC2eYhWdjRm2pfURMUAeo&lat=35.65790&lng=139.74564&dir=110 "公園")
 
 ![](/blog/d4c325ad24a9a6fa.png?w=882&h=686&th=NAgKBYDauZeheXh_hbZnhtBPDetF)
 
 わゃをんさんが集合場所に来たみたいなので向かいます。**勝手に集合場所を離れてウロウロするのをやめろ**
 
-![](/blog/dbbc4a01dbb7a53a.jpg?w=1024&h=768&th=l-gFHYJgaHiGl3e2WKmFplBuVwia "集合場所に向かうぞ")
+![](/blog/dbbc4a01dbb7a53a.jpg?w=1024&h=768&th=l-gFHYJgaHiGl3e2WKmFplBuVwia&lat=35.65790&lng=139.74532&dir=167 "集合場所に向かうぞ")
 
 ```conversation
 わゃをん (DM): 朝から何も食べず<br>おにぎりも得ず<br>敗北者……………………………………
@@ -251,7 +251,7 @@ tweet: 遊具で遊んでる人いたから「オタク見つけた！」って�
 
 ということで、45分遅れになりましたが始めていきます………
 
-![](/blog/a6405b5b454fee79.jpg?w=4032&h=3024&th=mwcKFYScVZlvZ5nIdil4arcEw44C)
+![](/blog/a6405b5b454fee79.jpg?w=4032&h=3024&th=mwcKFYScVZlvZ5nIdil4arcEw44C&lat=35.65886&lng=139.74586)
 
 ```centering
 
@@ -305,7 +305,7 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 
 ## 12:10 レインボーブリッジに向かう
 
-![](/blog/b1d950f37a6779c7.jpg?w=1024&h=768&th=1ugFDYK_kcizWIV-uSeZS03Pt2Cs "芝公園")
+![](/blog/b1d950f37a6779c7.jpg?w=1024&h=768&th=1ugFDYK_kcizWIV-uSeZS03Pt2Cs&lat=35.65854&lng=139.74658&dir=211 "芝公園")
 
 ということで東京タワー10往復 3rd をキャンセルして、**ディズニーランド**まで歩きます。**15km** くらい歩きます。
 
@@ -313,15 +313,15 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 
 まずは **レインボーブリッジ** を目指して歩いていきます。
 
-![](/blog/750dc33b04fc2a4e.jpg?w=1024&h=768&th=nLYRPYaXeXiPd4iHZlmHeWdwZweX)
+![](/blog/750dc33b04fc2a4e.jpg?w=1024&h=768&th=nLYRPYaXeXiPd4iHZlmHeWdwZweX&lat=35.65681&lng=139.74594&dir=133)
 
 進みます。
 
-![](/blog/789b8d05d4fe52f9.jpg?w=768&h=1024&th=2vcJDQQ_2Il51rZ5emq4ymgBmwdV "公害防止のため 駐車中の *おなら* は やめましょう")
+![](/blog/789b8d05d4fe52f9.jpg?w=768&h=1024&th=2vcJDQQ_2Il51rZ5emq4ymgBmwdV&lat=35.65433&lng=139.74730&dir=154 "公害防止のため 駐車中の *おなら* は やめましょう")
 
-![](/blog/7989d0704e1d3d70.jpg?w=1024&h=768&th=HccNNYhJdVaOhnZfiDeWiKVwdAln)
+![](/blog/7989d0704e1d3d70.jpg?w=1024&h=768&th=HccNNYhJdVaOhnZfiDeWiKVwdAln&lat=35.65411&lng=139.74951&dir=142)
 
-![](/blog/30055003c6faec76.jpg?w=1024&h=768&th=3-cJHYRGl4hwhohvmdiYhdlwYwpW)
+![](/blog/30055003c6faec76.jpg?w=1024&h=768&th=3-cJHYRGl4hwhohvmdiYhdlwYwpW&lat=35.65316&lng=139.74944&dir=96)
 
 ```conversation
 あずきバー: つまみさんはこっちですよね？
@@ -330,15 +330,15 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 
 ※自転車を自称しているので駐輪場を見つけたら自分を止めないといけない謎の決まりがある
 
-![](/blog/a2b921b98acc19e3.jpg?w=1024&h=768&th=WwgKDYKIiGh_aIdqeHZ3clB5p2f3 "ヤバい匂いの川")
+![](/blog/a2b921b98acc19e3.jpg?w=1024&h=768&th=WwgKDYKIiGh_aIdqeHZ3clB5p2f3&lat=35.65319&lng=139.74975&dir=75 "ヤバい匂いの川")
 
-![](/blog/b9574bb2d3096e38.jpg?w=1024&h=768&th=Z-cBBYCGTmPFapmhTPVqij8Q-G-l "これになりたい")
+![](/blog/b9574bb2d3096e38.jpg?w=1024&h=768&th=Z-cBBYCGTmPFapmhTPVqij8Q-G-l&lat=35.65234&lng=139.74951&dir=84 "これになりたい")
 
-![](/blog/55e0e4fc2896fcd3.jpg?w=1024&h=768&th=2ucFFYTSm2RmWXg5hwiImjuljwW4)
+![](/blog/55e0e4fc2896fcd3.jpg?w=1024&h=768&th=2ucFFYTSm2RmWXg5hwiImjuljwW4&lat=35.65185&lng=139.74953&dir=229)
 
 お！歩道橋が現れました！楽しいですね！
 
-![](/blog/c8230f489ea313b0.jpg?w=1024&h=768&th=XucJJYRumXafh3dliHaIadpwmi-Z)
+![](/blog/c8230f489ea313b0.jpg?w=1024&h=768&th=XucJJYRumXafh3dliHaIadpwmi-Z&lat=35.65014&lng=139.74927&dir=115)
 
 ```conversation
 よろしゅう: お！あっちの道にも歩道橋がありますね！行かないんです？
@@ -347,23 +347,23 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 わし: 😡😡😡
 ```
 
-![](/blog/1c4ef469d6827fa1.jpg?w=1024&h=768&th=oaYNFYaYeXmAd4iDd7iHiplkjwqo "[あすなろわさび](https://twitter.com/Asunarowasabi_U)建設")
+![](/blog/1c4ef469d6827fa1.jpg?w=1024&h=768&th=oaYNFYaYeXmAd4iDd7iHiplkjwqo&lat=35.64909&lng=139.75285&dir=149 "[あすなろわさび](https://twitter.com/Asunarowasabi_U)建設")
 
-![](/blog/5b30bfb75244d85c.jpg?w=1024&h=768&th=nOgJFYSXhoaFd3eVp4l3b7p_ZwlH "みんなで町を美しく")
-
-進みます。
-
-![](/blog/ee028a6dff60fa18.jpg?w=768&h=1024&th=HAgKDQCfZK9nJneJp6d4V6JvFOoG "きれいなガード下 行きも帰りも気持がいい みんなの協力ありがとう")
-
-![](/blog/25dfc6ca53567030.jpg?w=1024&h=768&th=n8YFPYgunHqMloZraAZ4iJZwdwmX)
+![](/blog/5b30bfb75244d85c.jpg?w=1024&h=768&th=nOgJFYSXhoaFd3eVp4l3b7p_ZwlH&lat=35.64892&lng=139.75352&dir=85 "みんなで町を美しく")
 
 進みます。
 
-![](/blog/c148802862220b37.jpg?w=3808&h=2856&th=YcYFLYZrjLmPrJlRWkhYfbeAegu5)
+![](/blog/ee028a6dff60fa18.jpg?w=768&h=1024&th=HAgKDQCfZK9nJneJp6d4V6JvFOoG&lat=35.64892&lng=139.75352&dir=356 "きれいなガード下 行きも帰りも気持がいい みんなの協力ありがとう")
+
+![](/blog/25dfc6ca53567030.jpg?w=1024&h=768&th=n8YFPYgunHqMloZraAZ4iJZwdwmX&lat=35.64830&lng=139.75479&dir=98)
+
+進みます。
+
+![](/blog/c148802862220b37.jpg?w=3808&h=2856&th=YcYFLYZrjLmPrJlRWkhYfbeAegu5&lat=35.64711&lng=139.75842&dir=80)
 
 お、海ですか？
 
-![](/blog/b9ba8c022f54b875.jpg?w=1024&h=768&th=IqYJNYRVhoiPiXeFiFdnerlglwuY)
+![](/blog/b9ba8c022f54b875.jpg?w=1024&h=768&th=IqYJNYRVhoiPiXeFiFdnerlglwuY&lat=35.64622&lng=139.75850&dir=121)
 
 海だ！
 
@@ -372,18 +372,18 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 あずきバー: 愛知県にも海はあるだろ
 ```
 
-![](/blog/61f5a42332017fdf.jpg?w=3904&h=2928&th=GegJFYJSlldQiJdqiIh4Y4-0tgiZ)
+![](/blog/61f5a42332017fdf.jpg?w=3904&h=2928&th=GegJFYJSlldQiJdqiIh4Y4-0tgiZ&lat=35.64508&lng=139.75825&dir=69)
 
 ```conversation
 あずきバー: 𝑤𝑖(𝑙)𝑑-𝑠𝑐𝑟𝑒𝑒𝑛 𝗯𝗮𝗿𝗼𝗾𝘂𝗲
 わし: ちがうよ
 ```
 
-![](/blog/0743e5fcd7668c75.jpg?w=3854&h=2890&th=HscJFYKWV6d_VnXeill3eb5lkAgl)
+![](/blog/0743e5fcd7668c75.jpg?w=3854&h=2890&th=HscJFYKWV6d_VnXeill3eb5lkAgl&lat=35.64304&lng=139.75780&dir=199)
 
 進みます……
 
-![](/blog/1146442c1e0e551b.jpg?w=2514&h=1886&th=4fcNFYJ6eIifd4d4d1eJlWdvdPd2 "徒歩会最高の瞬間")
+![](/blog/1146442c1e0e551b.jpg?w=2514&h=1886&th=4fcNFYJ6eIifd4d4d1eJlWdvdPd2&lat=35.64224&lng=139.75804&dir=276 "徒歩会最高の瞬間")
 
 <div style="font-size: 3em">
 
@@ -393,11 +393,11 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 
 **最高の車**が現れてしまいました。そういえば今日は健歩記念日でしたね。
 
-![](/blog/fd4f9cc983973313.jpg?w=768&h=1024&th=n-cNJQRrd4-Xh4d4h5pod4BQAwgj "芝浦ふ頭駅")
+![](/blog/fd4f9cc983973313.jpg?w=768&h=1024&th=n-cNJQRrd4-Xh4d4h5pod4BQAwgj&lat=35.64166&lng=139.75830&dir=17 "芝浦ふ頭駅")
 
 渡ります。
 
-![](/blog/7fa82951da424785.jpg?w=1024&h=768&th=HtcRJYSZlnifd4dleGiHmJRANQlm "駅から道を見下ろす")
+![](/blog/7fa82951da424785.jpg?w=1024&h=768&th=HtcRJYSZlnifd4dleGiHmJRANQlm&lat=35.64169&lng=139.75801&dir=177 "駅から道を見下ろす")
 
 ```conversation
 わし: あ！自販機！飲み物欲しかったんだよ〜！
@@ -405,19 +405,19 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 あずきバー: **今の時代現金払いって反知性主義！？**  ←？
 ```
 
-![](/blog/5dc19d9ffa4f2712.jpg?w=1024&h=768&th=HwgGDYBcwpYlzpd1-Fm2iz-A1ARI)
+![](/blog/5dc19d9ffa4f2712.jpg?w=1024&h=768&th=HwgGDYBcwpYlzpd1-Fm2iz-A1ARI&lat=35.64173&lng=139.75749&dir=164)
 
 進みます。
 
-![](/blog/f570722ed9187e1d.jpg?w=1024&h=768&th=3_cNDYJ5d2eVd3hviIeHlnSJT4j4)
+![](/blog/f570722ed9187e1d.jpg?w=1024&h=768&th=3_cNDYJ5d2eVd3hviIeHlnSJT4j4&lat=35.64066&lng=139.75749&dir=112)
 
 ん？
 
-![](/blog/2644fffa0a8c601b.jpg?w=1024&h=768&th=3PcNDYJqeHeNhodgh4d2jYNlT0j2 "面白い階段")
+![](/blog/2644fffa0a8c601b.jpg?w=1024&h=768&th=3PcNDYJqeHeNhodgh4d2jYNlT0j2&lat=35.64059&lng=139.75761&dir=105 "面白い階段")
 
 **面白い階段**を見つけました！しかも左を向くと……
 
-![](/blog/063a0568a3cb42b2.jpg?w=1024&h=768&th=XwgGDYKTeJT9SGhLemhmtQmJz3D3 "もうスロープ走ってるやついるけど")
+![](/blog/063a0568a3cb42b2.jpg?w=1024&h=768&th=XwgGDYKTeJT9SGhLemhmtQmJz3D3&lat=35.64064&lng=139.75784&dir=337 "もうスロープ走ってるやついるけど")
 
 **長いスロープ！**
 
@@ -483,25 +483,25 @@ tweet: <b>？？？？？？？？？？？？？？？？？？？？？？？�
 
 <br><br><br>
 
-![](/blog/302df04d93b0673e.jpg?w=1024&h=768&th=3tYJDYKHiYh_iHd8iNd5iqJmX4j3 "レインボーな駐車場")
+![](/blog/302df04d93b0673e.jpg?w=1024&h=768&th=3tYJDYKHiYh_iHd8iNd5iqJmX4j3&lat=35.63920&lng=139.75803&dir=134 "レインボーな駐車場")
 
 ## 13:15 レインボーブリッジ
 
-![](/blog/fb7ab735f8122e89.jpg?w=1024&h=768&th=XsYRNYZ5eIePhodkiIeIeYVQWAiG "レインボーブリッジ")
+![](/blog/fb7ab735f8122e89.jpg?w=1024&h=768&th=XsYRNYZ5eIePhodkiIeIeYVQWAiG&lat=35.63931&lng=139.75803&dir=118 "レインボーブリッジ")
 
 **レインボーブリッジ**につきました。
 
-![](/blog/d9e4b9e696d997e7.jpg?w=3587&h=2690&th=IbYJJYRfpnaJhniAh8d5c7AyDFu1)
+![](/blog/d9e4b9e696d997e7.jpg?w=3587&h=2690&th=IbYJJYRfpnaJhniAh8d5c7AyDFu1&lat=35.63840&lng=139.75809&dir=111)
 
-![](/blog/18a52850ca919354.jpg?w=3024&h=4032&th=XNcJDQJ1um-GNbZVq3hmdZ-m8yhY "入口")
+![](/blog/18a52850ca919354.jpg?w=3024&h=4032&th=XNcJDQJ1um-GNbZVq3hmdZ-m8yhY&lat=35.63790&lng=139.75920 "入口")
 
 遊歩道を歩いてお台場に向かいます。
 
-![](/blog/9505681722190fcc.jpg?w=2048&h=1536&th=ILYJJYSIiHh-eHiAiHh3eHiAiAiJ)
+![](/blog/9505681722190fcc.jpg?w=2048&h=1536&th=ILYJJYSIiHh-eHiAiHh3eHiAiAiJ&lat=35.63513&lng=139.76999&dir=49)
 
 今日は遊歩道の**南ルート**を通っているので本土側(？)がよく見えます。[前回](/blog/c2walker)は北ルートを通っていました。
 
-![](/blog/e60ecbc46f4fb3fb.jpg?w=1024&h=768&th=nfcNDYJldHt_doV3qHZ5h4B4LE90)
+![](/blog/e60ecbc46f4fb3fb.jpg?w=1024&h=768&th=nfcNDYJldHt_doV3qHZ5h4B4LE90&lat=35.63734&lng=139.76209&dir=68)
 
 **急に何！？**
 
@@ -512,25 +512,25 @@ suzu: 10連ガチャバトルです
 
 そうなんだ
 
-![](/blog/1f0fa4dc056ced91.jpg?w=4032&h=3024&th=XucJDYBPaXiLl4eKaciJZFA7JeAj "南ルート・北ルートの連絡通路")
+![](/blog/1f0fa4dc056ced91.jpg?w=4032&h=3024&th=XucJDYBPaXiLl4eKaciJZFA7JeAj&lat=35.63596&lng=139.77290 "南ルート・北ルートの連絡通路")
 
 **南ルート・北ルートの連絡通路**がありました。前回は南ルートが封鎖されていて通れなかったので通ってみましょう！
 
-![](/blog/55dcb8deae162754.jpg?w=3776&h=2832&th=3fcJDYCPlpYqiIe0eIZoeHamIIgM "南ルート・北ルートの連絡通路(2)")
+![](/blog/55dcb8deae162754.jpg?w=3776&h=2832&th=3fcJDYCPlpYqiIe0eIZoeHamIIgM&lat=35.63596&lng=139.77300 "南ルート・北ルートの連絡通路(2)")
 
-![](/blog/08e1d34491f9cceb.jpg?w=4032&h=3024&th=nPcNFYLXWodmholgeIiHiDOPSvSY "レインボーブリッジの裏側")
+![](/blog/08e1d34491f9cceb.jpg?w=4032&h=3024&th=nPcNFYLXWodmholgeIiHiDOPSvSY&lat=35.63591&lng=139.77298 "レインボーブリッジの裏側")
 
-![](/blog/df2e435c60fc2cf9.jpg?w=3872&h=2904&th=o7YNNYZ2h3d_iIeFd0iIa4dwhgh4 "お台場側")
+![](/blog/df2e435c60fc2cf9.jpg?w=3872&h=2904&th=o7YNNYZ2h3d_iIeFd0iIa4dwhgh4&lat=35.63565&lng=139.77309 "お台場側")
 
 北ルートに出ました。お台場側がよく見えます。ところで**手前の公園も気になりますね！** あとで行ってみましょう！
 
 ## 13:55 潮風公園・台場公園
 
-![](/blog/b7cb7d371ff7a67e.jpg?w=4032&h=3024&th=nsYNLYaOe3ZvZodbhliod4RwVQh3 "潮風公園")
+![](/blog/b7cb7d371ff7a67e.jpg?w=4032&h=3024&th=nsYNLYaOe3ZvZodbhliod4RwVQh3&lat=35.63519&lng=139.77525 "潮風公園")
 
 ということでその公園に向かいます。
 
-![](/blog/c22a2b18d311e029.jpg?w=4012&h=3010&th=nOcRLYZfiIaLhXiGeGiId6RAWAqE)
+![](/blog/c22a2b18d311e029.jpg?w=4012&h=3010&th=nOcRLYZfiIaLhXiGeGiId6RAWAqE&lat=35.63495&lng=139.77481)
 
 この写真、何かに似ていませんか？
 
@@ -540,11 +540,11 @@ suzu: 10連ガチャバトルです
 
 </div>
 
-![](/blog/ad3fce4af4cb374c.jpg?w=3956&h=2225&th=XNcNDIKoh2eQiXeEl3hCXB_T9Q "すごい人")
+![](/blog/ad3fce4af4cb374c.jpg?w=3956&h=2225&th=XNcNDIKoh2eQiXeEl3hCXB_T9Q&lat=35.63451&lng=139.77388&dir=157 "すごい人")
 
 向こう側のビーチには**大量の人**が見えます。ゴールデンウィークこわ〜
 
-![](/blog/7b6abb310cbeb7d2.jpg?w=1024&h=768&th=pdcFPYYa2fVqXXiNh5ZWaHhwlAlH "台場公園の説明")
+![](/blog/7b6abb310cbeb7d2.jpg?w=1024&h=768&th=pdcFPYYa2fVqXXiNh5ZWaHhwlAlH&lat=35.63441&lng=139.77371&dir=110 "台場公園の説明")
 
 正方形の公園は**台場公園**というそうです。砲台跡地だったそうな
 
@@ -557,11 +557,11 @@ suzu: 10連ガチャバトルです
 : **なんで誰も日本語解説読もうとしないの？**
 ```
 
-![](/blog/46a320f4c0413bea.jpg?w=4032&h=3024&th=mvcNDYL5WWSKiol5h3h4eHNgESMF "あずきバーのケツ、バケツ")
+![](/blog/46a320f4c0413bea.jpg?w=4032&h=3024&th=mvcNDYL5WWSKiol5h3h4eHNgESMF&lat=35.63410&lng=139.77324 "あずきバーのケツ、バケツ")
 
-![](/blog/1efe4bd1ba897e45.jpg?w=1024&h=768&th=INgRRYKIh3ePeIh7hzeHh3dwaAZF "中央は窪んでいる")
+![](/blog/1efe4bd1ba897e45.jpg?w=1024&h=768&th=INgRRYKIh3ePeIh7hzeHh3dwaAZF&lat=35.63315&lng=139.77267&dir=296 "中央は窪んでいる")
 
-![](/blog/f8917bd1c77a12d2.jpg?w=1024&h=768&th=HtgNRYRmhnhvh4eNd4iJl4hwRgpJ "おにぎりタイム")
+![](/blog/f8917bd1c77a12d2.jpg?w=1024&h=768&th=HtgNRYRmhnhvh4eNd4iJl4hwRgpJ&lat=35.63295&lng=139.77217&dir=272 "おにぎりタイム")
 
 僕はおにぎりタイムをしようと思います。
 
@@ -580,7 +580,7 @@ suzu: 10連ガチャバトルです
 
 **3分ぐらい悶絶**していました。**水を飲め**
 
-![](/blog/faf611b16bf61fbe.jpg?w=4032&h=3024&th=XOkJHYIJdqiZloZwjUiYdvZ1u6Bo "AR")
+![](/blog/faf611b16bf61fbe.jpg?w=4032&h=3024&th=XOkJHYIJdqiZloZwjUiYdvZ1u6Bo&lat=35.63295&lng=139.77226 "AR")
 
 AR大砲を見るQRコードがありました。
 
@@ -590,7 +590,7 @@ AR大砲を見るQRコードがありました。
 
 3Dモデルがデカすぎるのかロードに1分以上かかって暴れてしまいました。
 
-![](/blog/5676695c8edcbe58.jpg?w=4032&h=3024&th=2_cJDYIBm5OYiKilh4doeQtICFGi)
+![](/blog/5676695c8edcbe58.jpg?w=4032&h=3024&th=2_cJDYIBm5OYiKilh4doeQtICFGi&lat=35.63304&lng=139.77168)
 
 ```conversation
 きゅ〜: つまみさんの買ってきたスポーツ新聞良いですよ！**競馬情報が載っています！**
@@ -598,7 +598,7 @@ AR大砲を見るQRコードがありました。
 
 そうなんだ
 
-![](/blog/83601e05e3858cb0.jpg?w=1024&h=768&th=XtgJXYKJh4iPeIh8hziIhIeApwcq)
+![](/blog/83601e05e3858cb0.jpg?w=1024&h=768&th=XtgJXYKJh4iPeIh8hziIhIeApwcq&lat=35.63311&lng=139.77148&dir=356)
 
 ```conversation
 オタク: じゃあ来た道戻りますか
@@ -606,14 +606,14 @@ AR大砲を見るQRコードがありました。
 オタク: いいですね
 ```
 
-![](/blog/27c5215dc95cfacb.jpg?w=1024&h=768&th=1rgFFYKb-HqUmopXZFO3mZVrwPpX)
+![](/blog/27c5215dc95cfacb.jpg?w=1024&h=768&th=1rgFFYKb-HqUmopXZFO3mZVrwPpX&lat=35.63401&lng=139.77150&dir=88)
 
 ```conversation
 オタク: 本当にそうですか？
 わし: いやまあ降りるだけで戻れるだろ……
 ```
 
-![](/blog/77d712691649e897.jpg?w=1024&h=768&th=1fgFJYKfp3XfineIhziGWJxAA2aX)
+![](/blog/77d712691649e897.jpg?w=1024&h=768&th=1fgFJYKfp3XfineIhziGWJxAA2aX&lat=35.63411&lng=139.77176&dir=66)
 
 ```conversation
 オタク: **無駄にアップダウンあっただけじゃないですか！**
@@ -622,11 +622,11 @@ AR大砲を見るQRコードがありました。
 
 東京タワーで無駄に上下するよりかはマシだろ！
 
-![](/blog/e11822c8a2792843.jpg?w=1024&h=768&th=4McJZYZmdodfd3ebiUiKdIiApglY)
+![](/blog/e11822c8a2792843.jpg?w=1024&h=768&th=4McJZYZmdodfd3ebiUiKdIiApglY&lat=35.63418&lng=139.77232&dir=126)
 
 戻ります。
 
-![](/blog/1aa96fd9840851fb.jpg?w=1024&h=768&th=n-cNNYh4hnh6d3hfiFeHlaeQpAlp)
+![](/blog/1aa96fd9840851fb.jpg?w=1024&h=768&th=n-cNNYh4hnh6d3hfiFeHlaeQpAlp&lat=35.63504&lng=139.77568&dir=145)
 
 進みます。
 
@@ -634,15 +634,15 @@ AR大砲を見るQRコードがありました。
 
 有明方面へ向かいます。
 
-![](/blog/a90420b30cff522e.jpg?w=1024&h=768&th=JwgGDYLofChGiptto-c1cA1TqwG1 "小中一貫校、珍しくない？")
+![](/blog/a90420b30cff522e.jpg?w=1024&h=768&th=JwgGDYLofChGiptto-c1cA1TqwG1&lat=35.63356&lng=139.77704&dir=57 "小中一貫校、珍しくない？")
 
-![](/blog/51092a8db4d0ed89.jpg?w=3893&h=2920&th=3-cJJYaHR4qIp2dveViGloyQ1QpZ)
+![](/blog/51092a8db4d0ed89.jpg?w=3893&h=2920&th=3-cJJYaHR4qIp2dveViGloyQ1QpZ&lat=35.63167&lng=139.77849&dir=153)
 
-![](/blog/3b5e5616b9fae127.jpg?w=2042&h=1532&th=nPgJDYR1W0Zhp3Z_eKWHh_ahsU-a "ん")
+![](/blog/3b5e5616b9fae127.jpg?w=2042&h=1532&th=nPgJDYR1W0Zhp3Z_eKWHh_ahsU-a&lat=35.63055&lng=139.77920&dir=67 "ん")
 
-![](/blog/c2d6db7e6ed74827.jpg?w=2048&h=1535&th=GugRFYRYd5eXdniPiHeIl7VgJC-G "あー")
+![](/blog/c2d6db7e6ed74827.jpg?w=2048&h=1535&th=GugRFYRYd5eXdniPiHeIl7VgJC-G&lat=35.63057&lng=139.77930&dir=332 "あー")
 
-![](/blog/9aeb046853b51049.jpg?w=2681&h=2011&th=WCgGDYIImal1ZnpfiUine4-j96Vc "土地代高そうなのに……")
+![](/blog/9aeb046853b51049.jpg?w=2681&h=2011&th=WCgGDYIImal1ZnpfiUine4-j96Vc&lat=35.63020&lng=139.77953 "土地代高そうなのに……")
 
 あ！**おにぎりが50円で買える店**がありました！1年後期のお昼にはいつも**50円おにぎり**を3つ食べていました。
 
@@ -672,21 +672,21 @@ suzu: 硬いですね……でもまあ**セメントと言うほどでは**…�
 わし: その評価方法はおかしい😡
 ```
 
-![](/blog/62f1581b07a9b28e.jpg?w=3048&h=2286&th=YLYNJYZldWddZXZwh7iIeKqQmgmo)
+![](/blog/62f1581b07a9b28e.jpg?w=3048&h=2286&th=YLYNJYZldWddZXZwh7iIeKqQmgmo&lat=35.62962&lng=139.77995&dir=164)
 
 進みます。
 
-![](/blog/be6c7a3945073e44.jpg?w=3781&h=2836&th=3pUNLYaHh3ePiHh1d0eIiYpwoRkH)
+![](/blog/be6c7a3945073e44.jpg?w=3781&h=2836&th=3pUNLYaHh3ePiHh1d0eIiYpwoRkH&lat=35.63001&lng=139.78104&dir=40)
 
 ここは丁度この前[疲れすぎておかしくなっていたところ](/blog/c2walker/5#1555-国際展示場駅-405km地点)です。古の男性が出てくるビデオが面白くなっていました。今は疲れていないのでそんなことしません。
 
-![](/blog/6a3f697e7bce54c1.jpg?w=1024&h=768&th=ncYJNYaIZpefd4dyeHd3mImAlQlX)
+![](/blog/6a3f697e7bce54c1.jpg?w=1024&h=768&th=ncYJNYaIZpefd4dyeHd3mImAlQlX&lat=35.63114&lng=139.78314&dir=52)
 
 進みます。
 
-![](/blog/76b458a1d3efde66.jpg?w=1024&h=768&th=GwgKBYSEBXgoqqdGmHh0VZJfDSZ6 "NAZE")
+![](/blog/76b458a1d3efde66.jpg?w=1024&h=768&th=GwgKBYSEBXgoqqdGmHh0VZJfDSZ6&lat=35.63174&lng=139.78435&dir=98 "NAZE")
 
-![](/blog/a6e182f48b57237b.jpg?w=3862&h=2896&th=HtcJRYhAuXlsh4i6elaKeJqAlgh4)
+![](/blog/a6e182f48b57237b.jpg?w=3862&h=2896&th=HtcJRYhAuXlsh4i6elaKeJqAlgh4&lat=35.63516&lng=139.79051&dir=66)
 
 ```conversation
 : あれは歩道橋……！？
@@ -695,7 +695,7 @@ suzu: 硬いですね……でもまあ**セメントと言うほどでは**…�
 
 歩道橋にビビる人何？
 
-![](/blog/a87ed82ab7c8bdb4.jpg?w=1024&h=768&th=WNcJHYZrpXefZXhWd1aWiLAxRweF)
+![](/blog/a87ed82ab7c8bdb4.jpg?w=1024&h=768&th=WNcJHYZrpXefZXhWd1aWiLAxRweF&lat=35.63523&lng=139.79038&dir=212)
 
 歩道橋を見つけたので渡ります！
 
@@ -708,13 +708,13 @@ suzu: 硬いですね……でもまあ**セメントと言うほどでは**…�
 
 ## 15:05 東京ビッグサイト
 
-![](/blog/b4bf864f65354c86.jpg?w=1024&h=768&th=YucFRY5PdsWPllh7eDiXhYiAdwiJ "東京ビッグサイト")
+![](/blog/b4bf864f65354c86.jpg?w=1024&h=768&th=YucFRY5PdsWPllh7eDiXhYiAdwiJ&lat=35.63483&lng=139.79005&dir=153 "東京ビッグサイト")
 
 歩道橋を渡ると……**東京ビッグサイト**が見えてきました！
 
 無理かもめは高いので今度からビッグサイトまで歩いて行ったほうが良さそうですね！
 
-![](/blog/3c186b1ed3aa2490.jpg?w=3770&h=2827&th=n_cJDYJznFafmYiHd0d3aDByAAMl)
+![](/blog/3c186b1ed3aa2490.jpg?w=3770&h=2827&th=n_cJDYJznFafmYiHd0d3aDByAAMl&lat=35.63417&lng=139.79160)
 
 ということで**国際展示場駅**です。今日はデカめの同人イベントがやっていたらしく、めちゃくちゃ人がいました。
 
@@ -734,26 +734,26 @@ date: 2022-05-03
 tweet: <b>アルハラ(歩けハラスメント)を受けています</b>
 ```
 
-![](/blog/34053c05978f9a37.jpg?w=4032&h=3024&th=nPcFHYSoeFaaVHR1aQuYacdmj2z1)
+![](/blog/34053c05978f9a37.jpg?w=4032&h=3024&th=nPcFHYSoeFaaVHR1aQuYacdmj2z1&lat=35.63473&lng=139.79260&dir=111)
 
 すぐお隣、有明駅です。謎の一周徒歩会であずきバーさんが尿意を堪えてわざわざ渡っていたところです。
 **どうしてそんなことするんです？**
 
-![](/blog/986d21155c7e95a7.jpg?w=3927&h=2945&th=XAgKDYK4ell_hnZkh2maeAU7T5DT)
+![](/blog/986d21155c7e95a7.jpg?w=3927&h=2945&th=XAgKDYK4ell_hnZkh2maeAU7T5DT&lat=35.63480&lng=139.79279)
 
 渡って、
 
-![](/blog/ab3ca55d39bd5e30.jpg?w=4032&h=3024&th=3fcJDYCjemaXZIewh7doeZbAcAou)
+![](/blog/ab3ca55d39bd5e30.jpg?w=4032&h=3024&th=3fcJDYCjemaXZIewh7doeZbAcAou&lat=35.63508&lng=139.79323&dir=244)
 
 降ります。
 
 そういえばこの辺りには最近**新しい商業施設**ができたっぽいので行ってみます。
 
-![](/blog/e4729a7942981c41.jpg?w=1024&h=768&th=nOcFHYJHQNnuObfxWLh7pYRgQwhV "オリンピックの痕跡")
+![](/blog/e4729a7942981c41.jpg?w=1024&h=768&th=nOcFHYJHQNnuObfxWLh7pYRgQwhV&lat=35.63599&lng=139.79243&dir=11 "オリンピックの痕跡")
 
 ## 15:25 有明ガーデン
 
-![](/blog/c526f3deb2974762.jpg?w=3848&h=2886&th=mfcNHYRwa4dmh3h4d4iJeK-z9Tp7 "有明ガーデン")
+![](/blog/c526f3deb2974762.jpg?w=3848&h=2886&th=mfcNHYRwa4dmh3h4d4iJeK-z9Tp7&lat=35.63713&lng=139.79236&dir=49 "有明ガーデン")
 
 **有明ガーデン**です。バカデカいです。イベントホールとか温泉とかもあるみたいですね。
 
@@ -763,7 +763,7 @@ tweet: <b>アルハラ(歩けハラスメント)を受けています</b>
 
 徒歩に飽きていますね
 
-![](/blog/6d2ca4580d23d1dc.jpg?w=3759&h=2819&th=3_cJDYJYjFlumokwhsl4lr-Flww7)
+![](/blog/6d2ca4580d23d1dc.jpg?w=3759&h=2819&th=3_cJDYJYjFlumokwhsl4lr-Flww7&lat=35.63788&lng=139.79257)
 
 ```conversation
 よろしゅう: ゲムセン行きたすぎ！
@@ -790,7 +790,7 @@ tweet: <b>アルハラ(歩けハラスメント)を受けています</b>
 
 ---  
 
-![](/blog/4f2769df2b28e6eb.jpg?w=3750&h=2812&th=3tYJDYBqhpZPhWfbV6l4WkefVVgI "どこに続くのかわからん階段")
+![](/blog/4f2769df2b28e6eb.jpg?w=3750&h=2812&th=3tYJDYBqhpZPhWfbV6l4WkefVVgI&lat=35.63743&lng=139.79255&dir=237 "どこに続くのかわからん階段")
 
 (ゲムセンも確認しつつ)一通りビルの中を見たので抜けます。
 
@@ -800,13 +800,13 @@ tweet: <b>アルハラ(歩けハラスメント)を受けています</b>
 
 その前にエネルギーがなくなったのでコンビニに寄らせてもらいます。
 
-![](/blog/8013f9866277235d.jpg?w=768&h=1024&th=4vcNFQJ0lK-IV4Yop3l4V1x_2PN2 "コンビニと住居が合体している")
+![](/blog/8013f9866277235d.jpg?w=768&h=1024&th=4vcNFQJ0lK-IV4Yop3l4V1x_2PN2&lat=35.63692&lng=139.79207&dir=124 "コンビニと住居が合体している")
 
-![](/blog/61047196711f6742.jpg?w=3024&h=3024&th=ovcFHwI8W4rxkll8Z7mJuFuId135m2AP)
+![](/blog/61047196711f6742.jpg?w=3024&h=3024&th=ovcFHwI8W4rxkll8Z7mJuFuId135m2AP&lat=35.63662&lng=139.79210&dir=142)
 
 もう徒歩会中はゼリー飲料しか口にできなくなってしまいました。
 
-![](/blog/6fa82b9e3da46b2f.jpg?w=3024&h=4032&th=I7YJHQTXaY9mh3d4aGNml2ZwYAUX)
+![](/blog/6fa82b9e3da46b2f.jpg?w=3024&h=4032&th=I7YJHQTXaY9mh3d4aGNml2ZwYAUX&lat=35.63698&lng=139.79370)
 
 あずきバーさんはおにぎりを買っていました。
 
@@ -825,11 +825,11 @@ image: https://pbs.twimg.com/media/FR0Gtv3aMAAPQ6A?format=jpg&name=large
 きゅ〜さんはゴチケツを買っていました。
 
 
-![](/blog/fcda3bca817c9421.jpg?w=1024&h=768&th=3vcJJYR5iIeUh4d_d3d4lodwdgh3)
+![](/blog/fcda3bca817c9421.jpg?w=1024&h=768&th=3vcJJYR5iIeUh4d_d3d4lodwdgh3&lat=35.63835&lng=139.79613&dir=36)
 
 公園がありました。
 
-![](/blog/9193280b6efee004.jpg?w=3701&h=2775&th=HfgJHYRph4eAeIh9h6d3hpWAVAdY)
+![](/blog/9193280b6efee004.jpg?w=3701&h=2775&th=HfgJHYRph4eAeIh9h6d3hpWAVAdY&lat=35.63840&lng=139.79616)
 
 ```centering
 
@@ -839,11 +839,11 @@ image: https://pbs.twimg.com/media/FR0Gtv3aMAAPQ6A?format=jpg&name=large
 
 遊具には対象年齢ではなく**耐荷重30kg**のような具体的な表記があり、年齢よりも使ってはいけない感がすごかったです。**対象年齢も守れ……**
 
-![](/blog/5ac0304ea7cbcdd3.jpg?w=1024&h=768&th=GNcJDYJ4a1VYl3lfdnl2hHCGBld4)
+![](/blog/5ac0304ea7cbcdd3.jpg?w=1024&h=768&th=GNcJDYJ4a1VYl3lfdnl2hHCGBld4&lat=35.63841&lng=139.79626&dir=55)
 
 進みます。
 
-![](/blog/67e52ccf3ee911b9.jpg?w=4032&h=3024&th=XrYJJYRUmplviYh3eBaIipmQogpJ)
+![](/blog/67e52ccf3ee911b9.jpg?w=4032&h=3024&th=XrYJJYRUmplviYh3eBaIipmQogpJ&lat=35.64140&lng=139.80232)
 
 この日は警察官が大量集結して周囲を警備していました。何があったんでしょうね？
 
@@ -854,31 +854,31 @@ image: https://pbs.twimg.com/media/FR0Gtv3aMAAPQ6A?format=jpg&name=large
 わし: **バカ！！！！警官の前ででっけえ声出すな！！！！！！！**
 ```
 
-![](/blog/27bdc331f32cd007.jpg?w=1024&h=768&th=3PcFFYY6nhq_ioyMmtqUbmqAcgd3 "ところどころ封鎖されている")
+![](/blog/27bdc331f32cd007.jpg?w=1024&h=768&th=3PcFFYY6nhq_ioyMmtqUbmqAcgd3&lat=35.63955&lng=139.79861&dir=350 "ところどころ封鎖されている")
 
-![](/blog/43591919024fade1.jpg?w=768&h=1024&th=X9cNDQR3Z3-Jl4iYWIVXd-Zwej_3 "5G")
+![](/blog/43591919024fade1.jpg?w=768&h=1024&th=X9cNDQR3Z3-Jl4iYWIVXd-Zwej_3&lat=35.64027&lng=139.79997&dir=322 "5G")
 
-![](/blog/d88f114a45de75ee.jpg?w=3716&h=2786&th=HtcJPYZFqmd_mXhmaUZ4mZigqAqK)
+![](/blog/d88f114a45de75ee.jpg?w=3716&h=2786&th=HtcJPYZFqmd_mXhmaUZ4mZigqAqK&lat=35.64198&lng=139.80420&dir=10)
 
 進みます。
 
-![](/blog/07c342dc0b835312.jpg?w=1024&h=768&th=IbYJRYh3eHeNeYhwd3eIe4eAegi4 "古い車道？なので歩ける")
+![](/blog/07c342dc0b835312.jpg?w=1024&h=768&th=IbYJRYh3eHeNeYhwd3eIe4eAegi4&lat=35.64265&lng=139.80635&dir=88 "古い車道？なので歩ける")
 
-![](/blog/8000cbec02bcea38.jpg?w=1024&h=768&th=oMYNFYJreYd_h4d4eaiHeaB1UDoI "ハトの餌やり禁止")
+![](/blog/8000cbec02bcea38.jpg?w=1024&h=768&th=oMYNFYJreYd_h4d4eaiHeaB1UDoI&lat=35.64287&lng=139.80692&dir=48 "ハトの餌やり禁止")
 
 ## 16:15 辰巳の森緑道公園
 
-![](/blog/c31e1f0b2a617210.jpg?w=1024&h=768&th=XMcJJYR9i4ivlYhtaJaJU7GQQQpY)
+![](/blog/c31e1f0b2a617210.jpg?w=1024&h=768&th=XMcJJYR9i4ivlYhtaJaJU7GQQQpY&lat=35.64402&lng=139.81038&dir=347)
 
 公園があったので寄ります。ところで今回は北側のルートで来ているのですがおもしろポイントがたくさんあって良いです。中央環状線徒歩会が如何にカスであったのかがわかりますね。
 
 ![](/blog/cecb8d901bed4f36.jpg?w=1448&h=1026&th=9vcBFYKj272YeJiMU9aQpFMKcDcA "中央環状線徒歩は海側")
 
-![](/blog/4fc3d058dfe5ccd6.jpg?w=1024&h=768&th=IccNRYiXZ3efeIh4hkmId3iAhgeI)
+![](/blog/4fc3d058dfe5ccd6.jpg?w=1024&h=768&th=IccNRYiXZ3efeIh4hkmId3iAhgeI&lat=35.64437&lng=139.81035&dir=10)
 
 公園にある**丘**としては結構大きいものがありました。大きな丘です。
 
-![](/blog/858970c58ecc824d.jpg?w=1024&h=768&th=nsgJRYTNt4ifaYhbZtVXaVaAggUH)
+![](/blog/858970c58ecc824d.jpg?w=1024&h=768&th=nsgJRYTNt4ifaYhbZtVXaVaAggUH&lat=35.64460&lng=139.81035&dir=18)
 
 ```centering
 
@@ -887,8 +887,8 @@ image: https://pbs.twimg.com/media/FR0Gtv3aMAAPQ6A?format=jpg&name=large
 ```
 
 ```horizontal-images
-![](/blog/b7319119e4d151f8.jpg?w=2097&h=1573&th=2ekJLYJcZoeQWHa5ePeJdlZghgUC)
-![](/blog/1741a8ea6ca3a92b.jpg?w=1382&h=1036&th=2fkNNYJ5ZmaQaGaqeKd5hmVwWAVE)
+![](/blog/b7319119e4d151f8.jpg?w=2097&h=1573&th=2ekJLYJcZoeQWHa5ePeJdlZghgUC&lat=35.64460&lng=139.81035&dir=15)
+![](/blog/1741a8ea6ca3a92b.jpg?w=1382&h=1036&th=2fkNNYJ5ZmaQaGaqeKd5hmVwWAVE&lat=35.64461&lng=139.81035&dir=14)
 ```
 
 ```centering
@@ -902,43 +902,43 @@ image: https://pbs.twimg.com/media/FR0Gtv3aMAAPQ6A?format=jpg&name=large
 
 ```
 
-![](/blog/7a259ec388527699.jpg?w=3846&h=2884&th=29cRLYR4h3ePd3d4eIeJh5mS0Akq "丘の上からの景色")
+![](/blog/7a259ec388527699.jpg?w=3846&h=2884&th=29cRLYR4h3ePd3d4eIeJh5mS0Akq&lat=35.64497&lng=139.81041&dir=306 "丘の上からの景色")
 
-![](/blog/d83be2ec6cf0054c.jpg?w=1024&h=768&th=FgkGFYIJlqKPtWtcq0aqeeOPLlL3)
+![](/blog/d83be2ec6cf0054c.jpg?w=1024&h=768&th=FgkGFYIJlqKPtWtcq0aqeeOPLlL3&lat=35.64503&lng=139.81043&dir=302)
 
 降ります。
 
-![](/blog/d662896fea079cda.jpg?w=3273&h=2455&th=2dcJLYYfeIjPd4eYe3eHZJNQUQZV "タコ")
+![](/blog/d662896fea079cda.jpg?w=3273&h=2455&th=2dcJLYYfeIjPd4eYe3eHZJNQUQZV&lat=35.64534&lng=139.81043&dir=65 "タコ")
 
-![](/blog/1babfad83cd9a38d.jpg?w=3666&h=2749&th=3tcJPYgdaZdZhoWfdzimZMeAcwlX "辰巳駅")
+![](/blog/1babfad83cd9a38d.jpg?w=3666&h=2749&th=3tcJPYgdaZdZhoWfdzimZMeAcwlX&lat=35.64518&lng=139.81137 "辰巳駅")
 
 公園に駅があるのは珍しい気がします。
 
-![](/blog/a52d79125e28af78.jpg?w=3024&h=4032&th=4-cNJQJ3Z1V4CHUohoRoiEt_2vOm "休憩")
+![](/blog/a52d79125e28af78.jpg?w=3024&h=4032&th=4-cNJQJ3Z1V4CHUohoRoiEt_2vOm&lat=35.64513&lng=139.81155&dir=25 "休憩")
 
-![](/blog/00a162b5d111ea5b.jpg?w=1024&h=768&th=m_gJHYSXY4uFdVethvipetQAMglX "謎オブジェ")
+![](/blog/00a162b5d111ea5b.jpg?w=1024&h=768&th=m_gJHYSXY4uFdVethvipetQAMglX&lat=35.64501&lng=139.81185&dir=55 "謎オブジェ")
 
-![](/blog/36295fd55897d2ab.jpg?w=3952&h=2964&th=XwgGHYpISYhmh4e_e5h1ibpQhAiX)
+![](/blog/36295fd55897d2ab.jpg?w=3952&h=2964&th=XwgGHYpISYhmh4e_e5h1ibpQhAiX&lat=35.64497&lng=139.81192&dir=99)
 
 進みます。わりと疲れている人が増えてきている気がします。
 
-![](/blog/12da9a0cb2453db8.jpg?w=1024&h=768&th=H-gRJYh4h3doh3h_h5iJd4dwkgh4)
+![](/blog/12da9a0cb2453db8.jpg?w=1024&h=768&th=H-gRJYh4h3doh3h_h5iJd4dwkgh4&lat=35.64534&lng=139.81332&dir=37)
 
 黒と緑のうんこがありました。
 
-![](/blog/0929fdde4de7dc3d.jpg?w=1024&h=768&th=mOgJJYI3mUifhJaKpbeWpO_VhHkv)
+![](/blog/0929fdde4de7dc3d.jpg?w=1024&h=768&th=mOgJJYI3mUifhJaKpbeWpO_VhHkv&lat=35.64525&lng=139.81421&dir=47)
 
 進みます。
 
-![](/blog/14cff9e7746b8403.jpg?w=768&h=1024&th=lwgGJQKDRo-IRYyGyZd6V69U93mR)
+![](/blog/14cff9e7746b8403.jpg?w=768&h=1024&th=lwgGJQKDRo-IRYyGyZd6V69U93mR&lat=35.64609&lng=139.81708&dir=59)
 
 **すべり止め砂置き場**がありました。本当にあるのかどうかまでは確認できず……
 
-![](/blog/c00692e7db79f3a4.jpg?w=3712&h=2784&th=3cYRLYZ0eHePh4iYeHiIhouSoAgo)
+![](/blog/c00692e7db79f3a4.jpg?w=3712&h=2784&th=3cYRLYZ0eHePh4iYeHiIhouSoAgo&lat=35.64642&lng=139.81973)
 
 進みます。
 
-![](/blog/7a8d2ecf07f70871.jpg?w=3995&h=2996&th=m9cNFYJEZ2evd3aleZd2adYBBDxC "突然の聖地")
+![](/blog/7a8d2ecf07f70871.jpg?w=3995&h=2996&th=m9cNFYJEZ2evd3aleZd2adYBBDxC&lat=35.64663&lng=139.82132&dir=356 "突然の聖地")
 
 **ア！！！！！**
 
@@ -949,7 +949,7 @@ image: https://pbs.twimg.com/media/FR0Gtv3aMAAPQ6A?format=jpg&name=large
 
 進みます。**もう走るな**
 
-![](/blog/9f4531aa577c7179.jpg?w=1024&h=768&th=WrcVRYR4d4iPeIiGiFeHd5eAZwlI "道路がぐねぐねしている清掃工場")
+![](/blog/9f4531aa577c7179.jpg?w=1024&h=768&th=WrcVRYR4d4iPeIiGiFeHd5eAZwlI&lat=35.64774&lng=139.83365&dir=350 "道路がぐねぐねしている清掃工場")
 
 ```twitter-archived
 id: 1521395826932989953
@@ -964,11 +964,11 @@ image: https://media.trpfrog.net/blog/fa176c2492e0704c.jpg
 歩きながら馬をやるオタク😢
 ```
 
-![](/blog/a76b785510e43958.jpg?w=4032&h=3024&th=2fgFHYIcdnd7Znl0eIiJf_Z4iwqY "？")
+![](/blog/a76b785510e43958.jpg?w=4032&h=3024&th=2fgFHYIcdnd7Znl0eIiJf_Z4iwqY&lat=35.64793&lng=139.83456 "？")
 
 進みます。
 
-![](/blog/ccf6886b919f8050.jpg?w=1024&h=768&th=INcJRYpaiHefiIhqh1WFdodwdAhn)
+![](/blog/ccf6886b919f8050.jpg?w=1024&h=768&th=INcJRYpaiHefiIhqh1WFdodwdAhn&lat=35.64799&lng=139.83756&dir=97)
 
 ```centering
 
@@ -993,11 +993,11 @@ image: https://media.trpfrog.net/blog/fa176c2492e0704c.jpg
 
 お前が走りすぎなだけだが……
 
-![](/blog/2412bf013aec3052.jpg?w=1024&h=768&th=obYRNYZ2h4efiId0eFh4iYlglQk2)
+![](/blog/2412bf013aec3052.jpg?w=1024&h=768&th=obYRNYZ2h4efiId0eFh4iYlglQk2&lat=35.64789&lng=139.84030&dir=62)
 
 進みます。
 
-![](/blog/46fe189d3ced991b.jpg?w=3963&h=2972&th=Y6YJPYqIh3h_h3eCeGiIiYaAZAhI)
+![](/blog/46fe189d3ced991b.jpg?w=3963&h=2972&th=Y6YJPYqIh3h_h3eCeGiIiYaAZAhI&lat=35.64751&lng=139.84611&dir=95)
 
 進みます。……あれ？
 
@@ -1005,7 +1005,7 @@ image: https://media.trpfrog.net/blog/fa176c2492e0704c.jpg
 
 どうせ吹くならまだ元気な今日にやってほしかったですね、まったく……(？)
 
-![](/blog/f2f574217330664e.jpg?w=3800&h=2850&th=4rYNLYiKh3iPh3h1iFeId5agYwhK "C2一周から半年近く経つらしい")
+![](/blog/f2f574217330664e.jpg?w=3800&h=2850&th=4rYNLYiKh3iPh3h1iFeId5agYwhK&lat=35.64721&lng=139.84952 "C2一周から半年近く経つらしい")
 
 ```conversation
 オタク: そういえばなんで中央環状線一周やったんです？
@@ -1013,83 +1013,83 @@ image: https://media.trpfrog.net/blog/fa176c2492e0704c.jpg
 オタク: **は？** それだけであんなに……？
 ```
 
-![](/blog/7c46e326e25eeee9.jpg?w=1024&h=768&th=nOcNLYaHd3iPh4iYh1iHaIZwYggn "みんな大好きムキムキ工場")
+![](/blog/7c46e326e25eeee9.jpg?w=1024&h=768&th=nOcNLYaHd3iPh4iYh1iHaIZwYggn&lat=35.64720&lng=139.85088&dir=38 "みんな大好きムキムキ工場")
 
-![](/blog/5d9e0dccccc52e57.jpg?w=4032&h=3024&th=WNcNHYQohniPdne2eVeYlduQkA03)
+![](/blog/5d9e0dccccc52e57.jpg?w=4032&h=3024&th=WNcNHYQohniPdne2eVeYlduQkA03&lat=35.64725&lng=139.85211)
 
 **全然風の強くなかったしょぼい橋**を抜けて先に進みます。
 
-![](/blog/c3c8ec9c828465fe.jpg?w=3622&h=2716&th=n8YJLYaYd3d_iHh5lzh4dYeAcQco "水素ステーション")
+![](/blog/c3c8ec9c828465fe.jpg?w=3622&h=2716&th=n8YJLYaYd3d_iHh5lzh4dYeAcQco&lat=35.64702&lng=139.85513&dir=61 "水素ステーション")
 
 ```conversation
 あずきバー: [きゅ〜さん水素飲まないんです？](https://trpfrog.net/blog/omiya-walk/6#:~:text=%E3%81%8D%E3%82%85%E3%80%9C%E3%81%95%E3%82%93%E3%81%8C%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E6%AC%B2%E3%81%97%E3%81%95%E3%81%AB%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%92%E9%A3%B2%E3%81%BF%E5%A7%8B%E3%82%81%E3%81%A6%E3%81%97%E3%81%BE%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82)
 きゅ〜: 飲まないが……
 ```
 
-![](/blog/969847d48706480c.jpg?w=4032&h=3024&th=H8cJNYiAiVZMY5j8eVeZaZuglQlp)
+![](/blog/969847d48706480c.jpg?w=4032&h=3024&th=H8cJNYiAiVZMY5j8eVeZaZuglQlp&lat=35.64703&lng=139.85602)
 
 歩道橋がありました！が、**回り道する必要がある**ので回り道をします。
 
-![](/blog/83bce9a6645ec1d6.jpg?w=4032&h=3024&th=GfkJFYKJaXcghaideCiaR5efaAW4)
+![](/blog/83bce9a6645ec1d6.jpg?w=4032&h=3024&th=GfkJFYKJaXcghaideCiaR5efaAW4&lat=35.64704&lng=139.85603)
 
 行くぞ！
 
-![](/blog/5491cbb495a1c21a.jpg?w=4032&h=3024&th=ofgNFYJHemZllYiPl5dmdrefEnr6)
+![](/blog/5491cbb495a1c21a.jpg?w=4032&h=3024&th=ofgNFYJHemZllYiPl5dmdrefEnr6&lat=35.64761&lng=139.85605)
 
 進みます。
 
-![](/blog/3091dfb38cbcec9e.jpg?w=4032&h=3024&th=GukJFYC6iWZQd5mad2iId2mw56Jw)
+![](/blog/3091dfb38cbcec9e.jpg?w=4032&h=3024&th=GukJFYC6iWZQd5mad2iId2mw56Jw&lat=35.64802&lng=139.85611)
 
 うお〜ん遠い
 
-![](/blog/d6ebb9660ac3f6c0.jpg?w=4032&h=3024&th=YOgNDYIWqGZHdIl_eXaIZ_osowem)
+![](/blog/d6ebb9660ac3f6c0.jpg?w=4032&h=3024&th=YOgNDYIWqGZHdIl_eXaIZ_osowem&lat=35.64833&lng=139.85622)
 
 **遠回りすぎるよ！！！！！！**
 
-![](/blog/531d59675e8832ec.jpg?w=4032&h=3024&th=4OcNJYZ6d2eeiXeQiKeHd3mQlgaI)
+![](/blog/531d59675e8832ec.jpg?w=4032&h=3024&th=4OcNJYZ6d2eeiXeQiKeHd3mQlgaI&lat=35.64690&lng=139.85779)
 
 オタクと一生文句を言いつつ、なんとか歩道橋まで辿り着きました………
 
 ………！！！！！
 
-![](/blog/b43bebfc03442477.jpg?w=1024&h=768&th=mwgKJYJXdodvd3d8d7d2iN_J1gh7 "徒歩会最高の瞬間 (2)")
+![](/blog/b43bebfc03442477.jpg?w=1024&h=768&th=mwgKJYJXdodvd3d8d7d2iN_J1gh7&lat=35.64679&lng=139.85786&dir=130 "徒歩会最高の瞬間 (2)")
 
 **アツい！！！！** 健歩記念日に歩くと最高になります。皆さんもやってみてください。
 
-![](/blog/3cdd1e72fc1906bb.jpg?w=4032&h=3024&th=YtcNLYiIh4d_iHh4iFiIhodgdAhW)
+![](/blog/3cdd1e72fc1906bb.jpg?w=4032&h=3024&th=YtcNLYiIh4d_iHh4iFiIhodgdAhW&lat=35.64685&lng=139.85785)
 
 進みます。ここでは<b>「手つなぎ自転車JK」とかいう劇物</b>を観測してしまい、オタクが2人ほど死んで天に召されていました。
 
 ## 17:30 葛西臨海公園
 
-![](/blog/0d4f193c93921881.jpg?w=1690&h=1268&th=oQgSFYR7l5efd3iIiIeIdIpQkJgH "カニ")
+![](/blog/0d4f193c93921881.jpg?w=1690&h=1268&th=oQgSFYR7l5efd3iIiIeIdIpQkJgH&lat=35.64475&lng=139.85826&dir=97 "カニ")
 
-![](/blog/1aad140be3cfbf27.jpg?w=1024&h=768&th=XucNLYZod3hveIhgh6d5eHeAZwaI)
+![](/blog/1aad140be3cfbf27.jpg?w=1024&h=768&th=XucNLYZod3hveIhgh6d5eHeAZwaI&lat=35.64348&lng=139.85870&dir=282)
 
 **葛西臨海公園**につきました。ここでも**ガチのオタサーの姫とその取り巻き**がおり、感動のあまりオタクが数人天に召されてしまいました。
 
-![](/blog/d6b1e80737ded30a.jpg?w=4032&h=3024&th=XvgJFYIsuGendHmvedeKd8hqkAlH)
+![](/blog/d6b1e80737ded30a.jpg?w=4032&h=3024&th=XvgJFYIsuGendHmvedeKd8hqkAlH&lat=35.64297&lng=139.85994&dir=68)
 
-![](/blog/ccee207e0af84fe2.jpg?w=2515&h=1886&th=IQkCDYCkd3oGVokUdUZwVZVv4xP1 "ぶどう")
+![](/blog/ccee207e0af84fe2.jpg?w=2515&h=1886&th=IQkCDYCkd3oGVokUdUZwVZVv4xP1&lat=35.64115&lng=139.85972&dir=131 "ぶどう")
 
-![](/blog/0c29cf89359c62df.jpg?w=3990&h=2992&th=JdcRJYaHh4d_eHeFiGiHh5VgVQhW "海！")
+![](/blog/0c29cf89359c62df.jpg?w=3990&h=2992&th=JdcRJYaHh4d_eHeFiGiHh5VgVQhW&lat=35.63801&lng=139.85678&dir=203 "海！")
 
 ```conversation
 わゃをん: うおーーーーー！！！
 ```
 
-![](/blog/fb41d7787e8cda31.jpg?w=1024&h=768&th=pfcRDYKXd4iPh3h3d5iHhoB2B3hX "飛石渡！？")
+![](/blog/fb41d7787e8cda31.jpg?w=1024&h=768&th=pfcRDYKXd4iPh3h3d5iHhoB2B3hX&lat=35.63937&lng=139.85811&dir=188 "飛石渡！？")
 
 ```conversation
 あずきバー: つまみさんも渡ってください
 わし: 嫌だが……
 ```
 
-![](/blog/70e0ef7b1806e269.jpg?w=4032&h=3024&th=YvcRLYiId3Z_h4eIiFiId4hwggYo)
+![](/blog/70e0ef7b1806e269.jpg?w=4032&h=3024&th=YvcRLYiId3Z_h4eIiFiId4hwggYo&lat=35.63929&lng=139.85939)
 
 進みます。
 
-![](/blog/874e5d95369dd225.jpg?w=4032&h=3024&th=XggOHYROl3jfV4hieFeXeoGAAxhI "船着場")
+![](/blog/874e5d95369dd225.jpg?w=4032&h=3024&th=XggOHYROl3jfV4hieFeXeoGAAxhI&lat=35.63907&lng=139.86096 "船着場")
 
 おしゃれスポットがありました。カップルもいますね！
 
@@ -1118,30 +1118,30 @@ tweet: <b>オタク集団いやすぎ</b>
 あずきバー: 僕のではないが……というか**排尿シーンを撮らないでください！**
 ```
 
-![](/blog/cb4a2604f464e3ea.jpg?w=1024&h=768&th=3ekFFYLMiHlvh5h6d6eYaUDf9Iry "サメ")
+![](/blog/cb4a2604f464e3ea.jpg?w=1024&h=768&th=3ekFFYLMiHlvh5h6d6eYaUDf9Iry&lat=35.63896&lng=139.86264&dir=104 "サメ")
 
-![](/blog/41327962dc7b7713.jpg?w=1024&h=768&th=YegVRYJ2iHePiIiZd2eIZniAdgcH)
+![](/blog/41327962dc7b7713.jpg?w=1024&h=768&th=YegVRYJ2iHePiIiZd2eIZniAdgcH&lat=35.63914&lng=139.86505&dir=124)
 
 ```conversation
 きゅ〜: 生協前誰もいない
 ```
 
-![](/blog/3b54861e2771c279.jpg?w=1024&h=768&th=HggWHYR3eYePeIiGd1iHhnmDkEcI "鳥類園ウォッチングセンター")
+![](/blog/3b54861e2771c279.jpg?w=1024&h=768&th=HggWHYR3eYePeIiGd1iHhnmDkEcI&lat=35.64021&lng=139.86551&dir=301 "鳥類園ウォッチングセンター")
 
 進みます。
 
-![](/blog/35101da81d486ea7.jpg?w=4032&h=3024&th=m-gJHYIH1FlnlImOd5l2mKg_WRCz)
+![](/blog/35101da81d486ea7.jpg?w=4032&h=3024&th=m-gJHYIH1FlnlImOd5l2mKg_WRCz&lat=35.64177&lng=139.86716)
 
 ```conversation
 わし: **行き止まり同好会！？！？！？！？**
 あずきバー: 横から出られますよ
 ```
 
-![](/blog/4358d2fd7a349c29.jpg?w=3654&h=2740&th=4QgOFYJadYhreIiPl5eIhofPtvW1)
+![](/blog/4358d2fd7a349c29.jpg?w=3654&h=2740&th=4QgOFYJadYhreIiPl5eIhofPtvW1&lat=35.64214&lng=139.86713&dir=300)
 
 進みます。
 
-![](/blog/53279915861f8e32.jpg?w=4032&h=3024&th=HPgJDYL2WIZZaJeQhkdceCscb_GF)
+![](/blog/53279915861f8e32.jpg?w=4032&h=3024&th=HPgJDYL2WIZZaJeQhkdceCscb_GF&lat=35.64265&lng=139.86716)
 
 ```centering
 
@@ -1156,7 +1156,7 @@ tweet: <b>オタク集団いやすぎ</b>
 
 はい、自転車なので歩道橋を通行します。
 
-![](/blog/afe91e2e80495bc6.jpg?w=4032&h=3024&th=IPgNDYI5doifYWZ9iKaHdY3g9FpK)
+![](/blog/afe91e2e80495bc6.jpg?w=4032&h=3024&th=IPgNDYI5doifYWZ9iKaHdY3g9FpK&lat=35.64258&lng=139.86736)
 
 ```centering
 
@@ -1168,13 +1168,13 @@ tweet: <b>オタク集団いやすぎ</b>
 
 ```
 
-![](/blog/31888db6fe81d1d6.jpg?w=4032&h=3024&th=mOcJHYZndndwmIild4eGmYdwZwd3 "歩き方変ですよ")
+![](/blog/31888db6fe81d1d6.jpg?w=4032&h=3024&th=mOcJHYZndndwmIild4eGmYdwZwd3&lat=35.64276&lng=139.86704 "歩き方変ですよ")
 
-![](/blog/b8176e0482454591.jpg?w=3105&h=2328&th=5fcRFYSHeIePhnd4eHiHdqegUwhL)
+![](/blog/b8176e0482454591.jpg?w=3105&h=2328&th=5fcRFYSHeIePhnd4eHiHdqegUwhL&lat=35.64314&lng=139.86755&dir=31)
 
-![](/blog/3fd66b24623b0183.jpg?w=1024&h=768&th=KggODYKHhniPh3d4d3h4do9e9dpU "D棟")
+![](/blog/3fd66b24623b0183.jpg?w=1024&h=768&th=KggODYKHhniPh3d4d3h4do9e9dpU&lat=35.64336&lng=139.86763&dir=9 "D棟")
 
-![](/blog/af20e26df622f0ea.jpg?w=1024&h=768&th=4OcNHYRXeXh_h3eceHeZdpyQkAhY)
+![](/blog/af20e26df622f0ea.jpg?w=1024&h=768&th=4OcNHYRXeXh_h3eceHeZdpyQkAhY&lat=35.64318&lng=139.86757&dir=110)
 
 ディズニーランドが近くなってきました。行くぞ！
 
@@ -1182,25 +1182,25 @@ tweet: <b>オタク集団いやすぎ</b>
 
 あと2kmくらいです。
 
-![](/blog/2fdd6e61680a90f8.jpg?w=1024&h=768&th=mvgNHYRnaHePd3d8eMeIhpmAYgeJ)
+![](/blog/2fdd6e61680a90f8.jpg?w=1024&h=768&th=mvgNHYRnaHePd3d8eMeIhpmAYgeJ&lat=35.64280&lng=139.86917&dir=203)
 
 進みます。
 
 ![](/blog/ad99c6df83d49619.jpg?w=1536&h=2048&th=3fgFDQKEdnSIF4f5aZW0ppqAb_hm "ディズニーランドが近い taken-by: あずきバー")
 
-![](/blog/cbbfbbb0d1ea8169.jpg?w=1024&h=768&th=2tcJHYQCqlhapnhrineGhp-1pghp "橋")
+![](/blog/cbbfbbb0d1ea8169.jpg?w=1024&h=768&th=2tcJHYQCqlhapnhrineGhp-1pghp&lat=35.64198&lng=139.87103&dir=121 "橋")
 
-![](/blog/6e9095ecdda90a4d.jpg?w=1024&h=768&th=XtcNFYSFh4ifdWmNmKaJd3xVoEYD "歩道が並行している")
+![](/blog/6e9095ecdda90a4d.jpg?w=1024&h=768&th=XtcNFYSFh4ifdWmNmKaJd3xVoEYD&lat=35.64171&lng=139.87192&dir=97 "歩道が並行している")
 
 ## 18:30 舞浜大橋
  
-![](/blog/709ff1ac8493169c.jpg?w=1024&h=768&th=5cYRHYaZaHd_d4iIh2h4d0aQVwRp "舞浜大橋")
+![](/blog/709ff1ac8493169c.jpg?w=1024&h=768&th=5cYRHYaZaHd_d4iIh2h4d0aQVwRp&lat=35.64158&lng=139.87215&dir=138 "舞浜大橋")
 
 橋です。渡ります。
 
 ```horizontal-images
-![](/blog/9fc5dc0eb087ffdf.jpg?w=1024&h=768&th=otYJDYC0h3efh4dpdqh3iMlhf_rp)
-![](/blog/cf995bf18385485f.jpg?w=1024&h=768&th=pbUFHYT4J4hadnlygqq4cFiAeAWX)
+![](/blog/9fc5dc0eb087ffdf.jpg?w=1024&h=768&th=otYJDYC0h3efh4dpdqh3iMlhf_rp&lat=35.64055&lng=139.87495&dir=61)
+![](/blog/cf995bf18385485f.jpg?w=1024&h=768&th=pbUFHYT4J4hadnlygqq4cFiAeAWX&lat=35.64054&lng=139.87501&dir=98)
 県境
 ```
 
@@ -1217,17 +1217,17 @@ tweet: 東京タワー登ろうとしたら千葉県に着いていました（�
 
 ところで右の方を見ると……
 
-![](/blog/15c5ca218868f2fa.jpg?w=3189&h=2392&th=I5YNNYp3d4h_d3iEiHh3iHdwiAeI)
+![](/blog/15c5ca218868f2fa.jpg?w=3189&h=2392&th=I5YNNYp3d4h_d3iEiHh3iHdwiAeI&lat=35.63970&lng=139.87726&dir=162)
 
 **何かありますね！**
 
 下の方を見ると
 
-![](/blog/88084e0f40fd773e.jpg?w=1024&h=768&th=3cYJHYSDiIe-d4d_iZeIiJagUgc6 "**ディズニーランド**が道路に印字されてるのちょっと面白い")
+![](/blog/88084e0f40fd773e.jpg?w=1024&h=768&th=3cYJHYSDiIe-d4d_iZeIiJagUgc6&lat=35.63952&lng=139.87779&dir=53 "**ディズニーランド**が道路に印字されてるのちょっと面白い")
 
 **何かありますね！**
 
-![](/blog/0e016d722a151e36.jpg?w=3399&h=2549&th=X6YJHYSYeWefZod9iIiIdTZwYAEH)
+![](/blog/0e016d722a151e36.jpg?w=3399&h=2549&th=X6YJHYSYeWefZod9iIiIdTZwYAEH&lat=35.63934&lng=139.87840)
 
 進みます。
 
@@ -1241,7 +1241,7 @@ tweet: 東京タワー登ろうとしたら千葉県に着いていました（�
 
 ## 18:45 東京ディズニーリゾート
 
-![](/blog/0ef6e1972b9c0fe5.jpg?w=1024&h=768&th=1PcFLYilhWlaeHhIa_d3i1qQsQUa "東京ディズニーリゾート")
+![](/blog/0ef6e1972b9c0fe5.jpg?w=1024&h=768&th=1PcFLYilhWlaeHhIa_d3i1qQsQUa&lat=35.63849&lng=139.87695&dir=184 "東京ディズニーリゾート")
 
 つきました！**東京ディズニーリゾート**です！
 
@@ -1273,15 +1273,15 @@ tweet: 東京タワー登ろうとしたら千葉県に着いていました（�
 
 ![](/blog/ad0e67140d520eb7.jpg?w=1947&h=1105&th=OPgFFIIwZWcypqhbqIkQZQNiNw)
 
-![](/blog/be3d55a8274fd3a0.jpg?w=1024&h=768&th=UfcJHYKZiXZ_eHh_Zthoe5mo0HoN "わざわざ「キャスト専用」と書いてあると客から見られて嫌な気持ちになりそう、<s>写真撮られてるし</s>")
+![](/blog/be3d55a8274fd3a0.jpg?w=1024&h=768&th=UfcJHYKZiXZ_eHh_Zthoe5mo0HoN&lat=35.63842&lng=139.87709&dir=16 "わざわざ「キャスト専用」と書いてあると客から見られて嫌な気持ちになりそう、<s>写真撮られてるし</s>")
 
-![](/blog/8d4afb102d4e00db.jpg?w=1024&h=768&th=EtcJVY5ml3Z_h3eOiYaKhYlwkwhI "ディズニーランドホテル (ブレすぎ)")
+![](/blog/8d4afb102d4e00db.jpg?w=1024&h=768&th=EtcJVY5ml3Z_h3eOiYaKhYlwkwhI&lat=35.63798&lng=139.87831&dir=156 "ディズニーランドホテル (ブレすぎ)")
 
-![](/blog/2e7ac51d557e269a.jpg?w=1024&h=768&th=ktYJZYxqeIiPeHd2eHh4eImAuAiJ)
+![](/blog/2e7ac51d557e269a.jpg?w=1024&h=768&th=ktYJZYxqeIiPeHd2eHh4eImAuAiJ&lat=35.63723&lng=139.88046&dir=128)
 
 進みます。
 
-![](/blog/a59829b1269f95c0.jpg?w=1024&h=768&th=zcUJPYYHmKd6eXeCfJdnh_lznE-3)
+![](/blog/a59829b1269f95c0.jpg?w=1024&h=768&th=zcUJPYYHmKd6eXeCfJdnh_lznE-3&lat=35.63720&lng=139.88055&dir=202)
 
 ```conversation
 あずきバー: 自転車なんですよね？ここで止まっててください
@@ -1290,11 +1290,11 @@ tweet: 東京タワー登ろうとしたら千葉県に着いていました（�
 
 30秒くらい止まっていましたが、普通に置き去りにされてしまいました。
 
-![](/blog/7dbb965cb0cae4d1.jpg?w=1024&h=768&th=0vYFTYq2h3aOiIeAdmhmaY2Q9wiK "ここは？")
+![](/blog/7dbb965cb0cae4d1.jpg?w=1024&h=768&th=0vYFTYq2h3aOiIeAdmhmaY2Q9wiK&lat=35.63676&lng=139.88158&dir=207 "ここは？")
 
 ## 19:00 舞浜駅
 
-![](/blog/2b2e4977f7c86236.jpg?w=1024&h=768&th=1wcOLYSah4eAeYh0h5dnd7qAkw1H "舞浜駅")
+![](/blog/2b2e4977f7c86236.jpg?w=1024&h=768&th=1wcOLYSah4eAeYh0h5dnd7qAkw1H&lat=35.63636&lng=139.88310&dir=88 "舞浜駅")
 
 **舞浜駅**につきました。
 一旦東京タワーからつけてきた りんご時計のウォーキング測るやつを止めます。
@@ -1305,24 +1305,24 @@ tweet: 東京タワー登ろうとしたら千葉県に着いていました（�
 
 とりあえず疲れたのでご飯を食べます。
 
-![](/blog/72be294b34bbd136.jpg?w=1024&h=768&th=VfcNPYZ2iHiAiIiGd5d3eohwhwiY "イクスピアリ")
+![](/blog/72be294b34bbd136.jpg?w=1024&h=768&th=VfcNPYZ2iHiAiIiGd5d3eohwhwiY&lat=35.63583&lng=139.88415&dir=164 "イクスピアリ")
 
 ということで**イクスピアリ**に来ました。ちょっとツイッタで調べたら<b>「ディズニーの中で食べるのは情弱❗️イクスピアリ行け❗️」</b>と書いてあったので情強としてこっちでご飯を食べたいと思います。<s>←ディズニーの中入るつもりないだろ</s>
 
-![](/blog/10931253717e4e04.jpg?w=1024&h=768&th=2hgKFYJvyWecmWdlZmh3h1SPLMDJ "水飲み場")
+![](/blog/10931253717e4e04.jpg?w=1024&h=768&th=2hgKFYJvyWecmWdlZmh3h1SPLMDJ&lat=35.63495&lng=139.88510&dir=45 "水飲み場")
 
-![](/blog/b7932dcc56473511.jpg?w=1024&h=768&th=VwgKJYKak2pme5lgiWaGhJdQRApS)
+![](/blog/b7932dcc56473511.jpg?w=1024&h=768&th=VwgKJYKak2pme5lgiWaGhJdQRApS&lat=35.63495&lng=139.88515&dir=93)
 
 イクスピアリ、普通に**おしゃれ構造物**ばかりでぶっ倒れてしまいました。
 
 「ディズニーの近くにたまたまおしゃれ商業施設できてるのすごいな」と思ったのですが、オリエンタルランドの子会社が運営してるんですねこれ((http://www.olc.co.jp/ja/tdr/profile/ikspiari.html)) **外までネズミ帝国だった**
 
-![](/blog/3b78e3f119e738bf.jpg?w=1024&h=768&th=0VcKHYhqiXhCiIeQeXeHedZwekcH)
+![](/blog/3b78e3f119e738bf.jpg?w=1024&h=768&th=0VcKHYhqiXhCiIeQeXeHedZwekcH&lat=35.63470&lng=139.88560&dir=143)
 
 **僕が数秒でシャッター切ってブレブレ写真を量産する中**、わゃをん先生はめちゃくちゃ丁寧に撮影していました。
 絵が上手い人、写真も上手かったりするので漏れも見習わんと……と思いました。思っただけでやらんのだが……**(は？)**
 
-![](/blog/b5f7210cd79aeab9.jpg?w=1372&h=573&th=0igKC4IoqWmpiga5SZ9w9xo "わしだけご飯が来ない")
+![](/blog/b5f7210cd79aeab9.jpg?w=1372&h=573&th=0igKC4IoqWmpiga5SZ9w9xo&lat=35.63498&lng=139.88466&dir=29 "わしだけご飯が来ない")
 
 ほとんどの店に**人間が無限人湧いていた**ため、フードコートにやってきました。ここも6人座れる席が一箇所しかなくギリギリでした。
 
@@ -1411,11 +1411,11 @@ tweet: <b>オタク半分食い終わってるな</b>
 
 ### 出てきた
 
-![](/blog/297c26a589266a70.jpg?w=4032&h=3024&th=oEoORYSXl4eHdYeEiQd4hkiGkAMI "ふわふわデミオムライス")
+![](/blog/297c26a589266a70.jpg?w=4032&h=3024&th=oEoORYSXl4eHdYeEiQd4hkiGkAMI&lat=35.63520&lng=139.88434 "ふわふわデミオムライス")
 
 ウオ〜〜〜〜！**美味しそう！！！！！！！！** 切るぞ！！！
 
-![](/blog/285b602af928a5bc.jpg?w=1024&h=768&th=mikKHYJGZ1ZpeXiAiMlmZgV5EfMT)
+![](/blog/285b602af928a5bc.jpg?w=1024&h=768&th=mikKHYJGZ1ZpeXiAiMlmZgV5EfMT&lat=35.63513&lng=139.88441)
 
 切った！**切るの初めて**なのでワクワクしました。**待ち時間長かったの許した**
 
@@ -1458,30 +1458,30 @@ tweet: JD集団「私今日<b>43000歩</b>も歩いちゃった〜」<br/>👹�
 
 <br>
 
-![](/blog/0088b91e7921a93a.jpg?w=3024&h=4032&th=XzkGFQLNFo-ZZoeHSGpYeTCCHRC6)
+![](/blog/0088b91e7921a93a.jpg?w=3024&h=4032&th=XzkGFQLNFo-ZZoeHSGpYeTCCHRC6&lat=35.63503&lng=139.88472)
 
 ```conversation
 わし: **後ろでめちゃくちゃ怒ってるけど**
 きゅ〜: ワハハ
 ```
 
-![](/blog/30ab83231a14c490.jpg?w=3024&h=2268&th=XTkGFYLNB8V6eHVlZ4iplhB5W1Cp)
+![](/blog/30ab83231a14c490.jpg?w=3024&h=2268&th=XTkGFYLNB8V6eHVlZ4iplhB5W1Cp&lat=35.63504&lng=139.88470)
 
 ![](/blog/136f717b541d150a.png?w=1780&h=2000&th=HTkOFgL7ibh3dmdoiXp4eYiIdJ8nsBg "taken-by: きゅ〜")
 
 店を出ます。
 
-![](/blog/5a410be4d682d2d8.jpg?w=1024&h=768&th=SggKFYIWh3mAeYhknJdnmmhwlgV3)
+![](/blog/5a410be4d682d2d8.jpg?w=1024&h=768&th=SggKFYIWh3mAeYhknJdnmmhwlgV3&lat=35.63519&lng=139.88385&dir=205)
 
 花火をやるらしい？ので**ディズニーシー**まで行って見ましょう！
 
-![](/blog/fdda47e3fe7199a2.jpg?w=1024&h=768&th=DwgGNYZXd4hwiHiEeLeHiIiAeAiI)
+![](/blog/fdda47e3fe7199a2.jpg?w=1024&h=768&th=DwgGNYZXd4hwiHiEeLeHiIiAeAiI&lat=35.62976&lng=139.88853&dir=310)
 
 進みます。
 
-![](/blog/415d0212d482959f.jpg?w=1024&h=768&th=UzoGHYKMLl9fh3Zyd7dmcgucpqBp "夢の国プライス")
+![](/blog/415d0212d482959f.jpg?w=1024&h=768&th=UzoGHYKMLl9fh3Zyd7dmcgucpqBp&lat=35.62867&lng=139.88818&dir=41 "夢の国プライス")
 
-![](/blog/0e6d07cadb6a1dc4.jpg?w=3128&h=2346&th=zAcGNYZEaYdweImnZ5eGhXiAqgaW "ディズニーシー")
+![](/blog/0e6d07cadb6a1dc4.jpg?w=3128&h=2346&th=zAcGNYZEaYdweImnZ5eGhXiAqgaW&lat=35.62787&lng=139.88858&dir=210 "ディズニーシー")
 
 **ディズニーシー**まで着きました！
 
@@ -1583,9 +1583,9 @@ tweet: シー！だよ！
 
 ところで花火は今日は中止らしいです。シクシク
 
-![](/blog/c2c0c6be5367748e.jpg?w=1024&h=768&th=1igGDYZDnzj5uZdshoaHe9nEbwnK "水飲み場")
+![](/blog/c2c0c6be5367748e.jpg?w=1024&h=768&th=1igGDYZDnzj5uZdshoaHe9nEbwnK&lat=35.62756&lng=139.88826&dir=200 "水飲み場")
  
-![](/blog/e2829413360f1439.jpg?w=1024&h=768&th=1SgGHYRmx4ZwdIiDdbd4irhrkLsG "ディズニーリゾートライン<br>東京ディズニーシー・ステーション")
+![](/blog/e2829413360f1439.jpg?w=1024&h=768&th=1SgGHYRmx4ZwdIiDdbd4irhrkLsG&lat=35.62771&lng=139.88905&dir=127 "ディズニーリゾートライン<br>東京ディズニーシー・ステーション")
 
 **260円のアトラクション**に乗って帰ろうと思います。
 
@@ -1599,7 +1599,7 @@ tweet: Suicaで乗れるディズニーのアトラクション乗りにきた
 
 ## 20:38 東京ディズニーシー・ステーション
 
-![](/blog/6f841c39c79b99b1.jpg?w=1024&h=768&th=FfgFHYQNa6hPiKKL1yiau7iQiw3p)
+![](/blog/6f841c39c79b99b1.jpg?w=1024&h=768&th=FfgFHYQNa6hPiKKL1yiau7iQiw3p&lat=35.62772&lng=139.88910&dir=117)
 
 ```centering
 
@@ -1607,7 +1607,7 @@ tweet: Suicaで乗れるディズニーのアトラクション乗りにきた
 
 ```
 
-![](/blog/42f567215ba47b95.jpg?w=1024&h=768&th=1xgKDYKah3iAeHeNh4h4WGaIr5f3 "ホーム")
+![](/blog/42f567215ba47b95.jpg?w=1024&h=768&th=1xgKDYKah3iAeHeNh4h4WGaIr5f3&lat=35.62764&lng=139.88939&dir=170 "ホーム")
 
 テーマパークに来たみたいだぜ テンション上がるなぁ〜
 
@@ -1628,19 +1628,19 @@ tweet: Suicaで乗れるディズニーのアトラクション乗りにきた
 よろしゅう: ？？？
 ```
 
-![](/blog/c5bc3038ea0e9686.jpg?w=3066&h=2299&th=3BgKFYJ0ppavh5ZzmkZohIevmvir)
+![](/blog/c5bc3038ea0e9686.jpg?w=3066&h=2299&th=3BgKFYJ0ppavh5ZzmkZohIevmvir&lat=35.63605&lng=139.87828)
 
 リゾートゲートウェイ・ステーションで**無限人降りた**ので快適になりました！ 1 駅後の「東京ディズニーランド・ステーション」で降りても駅から **500m しか離れていない**のでもう 1 駅分 *アトラクション* を楽しみます。
 
 ## 20:49 東京ディズニーランド・ステーション
 
-![](/blog/41570541bec3bb41.jpg?w=1024&h=768&th=kCgKDYJYZoebeHajbJiJj-ePmv7p "東京ディズニーランド・ステーション")
+![](/blog/41570541bec3bb41.jpg?w=1024&h=768&th=kCgKDYJYZoebeHajbJiJj-ePmv7p&lat=35.63590&lng=139.87833&dir=126 "東京ディズニーランド・ステーション")
 
 人がいなくなった車内を目に焼き付けていたら**東京ディズニーランド・ステーション**についていました。
 
-![](/blog/a7c41175b6295b6a.jpg?w=1024&h=768&th=1ygGDYI4WaqjjYqHk-ipn2dmkOoG)
+![](/blog/a7c41175b6295b6a.jpg?w=1024&h=768&th=1ygGDYI4WaqjjYqHk-ipn2dmkOoG&lat=35.63592&lng=139.87869&dir=348)
 
-![](/blog/c9bf21d7a97be085.jpg?w=1024&h=768&th=TggOJYRZeHdwiYh2iKd4eXhwiAWn)
+![](/blog/c9bf21d7a97be085.jpg?w=1024&h=768&th=TggOJYRZeHdwiYh2iKd4eXhwiAWn&lat=35.63589&lng=139.87872&dir=162)
 
 ディズニー楽しかったね！！！！！！！
 
@@ -1655,7 +1655,7 @@ tweet: 面白履歴だ
 image: https://media.trpfrog.net/blog/a11e89c4f490a44f.jpg
 ```
 
-![](/blog/8d75a80b1b118d44.jpg?w=1024&h=768&th=jRgGDYLDiHtQi4dkd7dXd-MwIg4U "東京ディズニーランドホテル")
+![](/blog/8d75a80b1b118d44.jpg?w=1024&h=768&th=jRgGDYLDiHtQi4dkd7dXd-MwIg4U&lat=35.63597&lng=139.87883&dir=330 "東京ディズニーランドホテル")
 
 
 これは後日談なのですが、ラボ同期がゼミの近況報告で<b>「彼女とディズニーランドホテルに泊まって来ました！」</b>と言っていてぶっ倒れました。
@@ -1665,15 +1665,15 @@ image: https://media.trpfrog.net/blog/a11e89c4f490a44f.jpg
 
 ![](/blog/3f0ef602dcbd3a7e.png?w=3224&h=2268&th=MggGDYKklqduhJlveUh4pJKzLzX7 "？")
 
-![](/blog/0042159ef250b30d.jpg?w=1024&h=768&th=UBgGPYY5douQiVdmdmeYd3dwdwaI)
+![](/blog/0042159ef250b30d.jpg?w=1024&h=768&th=UBgGPYY5douQiVdmdmeYd3dwdwaI&lat=35.63634&lng=139.87982&dir=91)
 
 ということで 500m ほど歩いて戻ります。
 
 柵？にはキャラクターの像が並んでいるのですが、たまに音楽の出る像がいて良かったです。キッズなので<b>「え！？これ音鳴ってる！？」</b>と はしゃいでしまいました。
 
 ```horizontal-images
-![](/blog/0b6129995e657746.jpg?w=1024&h=768&th=DQgKFYKvV4e1WFZleIdnd6yAtgmJ)
-![](/blog/3133e1bb1c700d1f.jpg?w=1024&h=768&th=SwgOHYJmh4aAiIiImIZ3eEhwaQeo)
+![](/blog/0b6129995e657746.jpg?w=1024&h=768&th=DQgKFYKvV4e1WFZleIdnd6yAtgmJ&lat=35.63648&lng=139.88113&dir=259)
+![](/blog/3133e1bb1c700d1f.jpg?w=1024&h=768&th=SwgOHYJmh4aAiIiImIZ3eEhwaQeo&lat=35.63648&lng=139.88150&dir=207)
 ```
 
 ![](/blog/680e6fc96d9d9951.jpg?w=1024&h=768&th=UBgGHYTem4bpaGRgWGZnVamwgwlL "ディズニーを楽しんだ人")
