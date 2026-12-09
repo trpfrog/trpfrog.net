@@ -25,15 +25,15 @@ const workStyles = tv({
 function Work(props: { content: MarkdownWithFrontmatter<WorksFrontmatter>; className?: string }) {
   const { content, className } = props
   const imagePath = content.metadata.image?.path
-  const background = imagePath && `, url('${mediaImageUrl(imagePath, { width: 150 })}')`
+  const backgroundImage = [
+    'linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.7))',
+    imagePath && `url('${mediaImageUrl(imagePath, { width: 150 })}')`,
+  ]
+    .filter(Boolean)
+    .join(', ')
 
   return (
-    <div
-      className={workStyles.wrapper({ className })}
-      style={{
-        backgroundImage: `linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.7))${background ?? ''}`,
-      }}
-    >
+    <div className={workStyles.wrapper({ className })} style={{ backgroundImage }}>
       <div className={workStyles.backdrop()}>
         <div className={workStyles.keywords()}>
           {content.metadata.keywords?.filter(hasDevicon).map(k => (
