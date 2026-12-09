@@ -15,7 +15,7 @@ export const metadata = {
 export default function Index() {
   const imagePaths: ImagePaths[] = Array.from(Array(80), (_, k) => k).map(i => {
     return {
-      src: 'stickers/' + i,
+      src: `stickers/${i}.png`,
       url: '/stickers/' + i,
     }
   })

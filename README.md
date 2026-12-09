@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://trpfrog.net">
-    <img alt="" src="https://res.cloudinary.com/trpfrog/image/upload/v1717325153/kawaii-with-outline.png" width="500" height="auto">
+    <img alt="" src="https://media.trpfrog.net/kawaii-with-outline.png" width="500" height="auto">
   </a>
 </p>
 
@@ -64,7 +64,7 @@ trpfrog.net and admin are built with Void and run on Cloudflare Workers. Void re
 - **CSS Modules** for *complex* styling
 - **Vanilla Extract** for *more complex* styling
 - **Hono** for BFF
-- **Cloudinary** for image CDN
+- **Cloudflare R2** and **Image Transformations** for images
 - **unified** (remark / rehype) for rendering blog articles from Markdown
 - **OpenAI API** for resolving ambiguous URLs (`trpfrog.net/fuzzy`)
 - **microCMS** for hosting draft articles

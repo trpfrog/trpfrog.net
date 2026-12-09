@@ -1,6 +1,8 @@
 import pRetry, { AbortError } from 'p-retry'
 import dedent from 'ts-dedent'
 
+import { mediaUrl } from '@trpfrog.net/constants'
+
 import type { ImageBrief } from '../domain/entities/generation-result'
 import { AssetsRepo } from '../domain/repos/assets-repo'
 import { InvalidTextToImageInputError, TextToImage } from '../domain/services/text-to-image'
@@ -40,16 +42,14 @@ export function buildTsmamiImagePrompt(caption: string, brief?: ImageBrief): str
 }
 
 async function fetchTsmamiImageBase64(): Promise<string> {
-  // FIXME: なぜか Workers Assets が取れないので一時的に Cloudinary から取ってくる。あとで deps.assetsRepo.fetch('/tsmami.png') にする
-  const res = await fetch(
-    'https://res.cloudinary.com/trpfrog/image/upload/f_png,c_limit,w_1024/icons_gallery/22.png',
-    {
-      // @ts-ignore -- Workers では cf を使えるが、client ビルド時に巻き込まれて TypeError が発生するので ignore する
-      cf: {
-        cacheTtl: 60 * 60 * 24 * 7,
-      },
+  // FIXME: なぜか Workers Assets が取れないので一時的に media.trpfrog.net から取ってくる。あとで deps.assetsRepo.fetch('/tsmami.png') にする
+  const res = await fetch(mediaUrl('icons_gallery/22.png'), {
+    // @ts-ignore -- Workers では cf を使えるが、client ビルド時に巻き込まれて TypeError が発生するので ignore する
+    cf: {
+      cacheTtl: 60 * 60 * 24 * 7,
+      image: { width: 1024, fit: 'scale-down', format: 'png' },
     },
-  )
+  })
   if (!res.ok) {
     throw new Error(`Failed to fetch the reference image: ${res.status}`)
   }

@@ -2,7 +2,7 @@
 title: Otaku Discord Channels
 h2icon: otaku
 image: 
-  path: works/otaku-discord
+  path: works/otaku-discord.webp
   width: 3110
   height: 1721
 keywords:

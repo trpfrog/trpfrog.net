@@ -1,7 +1,7 @@
 ---
 title: つまみネット (初代)
 image: 
-  path: works/trpfrog-net-1st
+  path: works/trpfrog-net-1st.png
   width: 587
   height: 674
 keywords:

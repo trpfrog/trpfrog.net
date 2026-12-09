@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-import { CldLegacyImage as Image } from '@/components/utils/CldLegacyImage'
+import { MediaLegacyImage as Image } from '@/components/utils/MediaLegacyImage'
 
 type ImageListProps = {
   images: ImagePaths[]

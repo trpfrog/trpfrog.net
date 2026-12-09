@@ -1,6 +1,7 @@
 import { ImageResponse } from 'next/og'
 import { ImageResponseOptions } from 'next/server'
 
+import { mediaImageUrl } from '@trpfrog.net/constants'
 import type { BlogPost } from '@trpfrog.net/posts'
 
 import { splitIntoPhrases } from '@/lib/budoux'
@@ -26,12 +27,8 @@ import { ogFonts, ogpImageSize } from './variables'
  */
 function toOgThumbnailUrl(thumbnail: string | undefined): string | undefined {
   if (!thumbnail) return undefined
-  const jpeg = thumbnail.replace(/\.webp$/, '.jpg')
   const { width, height } = ogpImageSize
-  return jpeg.replace(
-    'https://res.cloudinary.com/trpfrog/image/upload/',
-    `https://res.cloudinary.com/trpfrog/image/upload/c_fill,w_${width},h_${height}/`,
-  )
+  return mediaImageUrl(thumbnail, { width, height, fit: 'cover', format: 'jpeg' })
 }
 
 export type OgImagePost = Pick<BlogPost, 'title' | 'subtitle' | 'thumbnail' | 'tags' | 'date'>

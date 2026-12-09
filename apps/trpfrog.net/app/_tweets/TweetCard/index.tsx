@@ -7,6 +7,7 @@ import reactStringReplace from 'react-string-replace'
 
 import { InlineLink } from '@/components/atoms/InlineLink'
 import { PlainBlock } from '@/components/atoms/PlainBlock'
+import { trpfrogIconUrl } from '@/components/atoms/twitter/TwitterIcon/preset'
 import { A } from '@/components/wrappers'
 import type { Tweet, Media } from '@/generated/prisma/client'
 import { formatDateToDisplay, formatDateTimeToDisplay } from '@/lib/date'
@@ -112,7 +113,6 @@ export function TweetCard({
   tweet: Tweet & { media: Media[] }
   keywords?: string[]
 }) {
-  const trpfrogUrl = 'https://res.cloudinary.com/trpfrog/image/upload/w_50,q_auto/icons_gallery/28'
   const statusUrl = `https://twitter.com/${tweet.screenName}/status/${tweet.id}`
   const isMyTweet = tweet.screenName === 'TrpFrog'
   const photos = tweet.media.filter(e => e.type === 'photo').length
@@ -126,7 +126,7 @@ export function TweetCard({
           className={styles.icon}
           style={{
             background: isMyTweet
-              ? `url("${trpfrogUrl}")`
+              ? `url("${trpfrogIconUrl}")`
               : createColorFromScreenName(tweet.screenName),
             backgroundPosition: 'center',
           }}

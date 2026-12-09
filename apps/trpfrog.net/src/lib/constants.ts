@@ -7,5 +7,3 @@ export const LOREM_IPSUM = [
 ].join('')
 
 export const SITE_NAME = 'つまみネット'
-
-export const DEFAULT_BLOG_THUMBNAIL = 'https://res.cloudinary.com/trpfrog/TwitterCard'

@@ -1,7 +1,7 @@
 ---
 title: Timetable Page
 image: 
-  path: works/timetable-page
+  path: works/timetable-page.png
   width: 1396
   height: 1094
 keywords:

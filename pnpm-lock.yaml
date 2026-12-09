@@ -357,6 +357,9 @@ catalogs:
     tailwindcss:
       specifier: ^4.3.3
       version: 4.3.3
+    thumbhash:
+      specifier: ^0.1.1
+      version: 0.1.1
     ts-dedent:
       specifier: ^2.3.0
       version: 2.3.0
@@ -900,9 +903,6 @@ importers:
       classnames:
         specifier: 'catalog:'
         version: 2.5.1
-      cloudinary:
-        specifier: 'catalog:'
-        version: 2.11.0
       consola:
         specifier: 'catalog:'
         version: 3.4.2
@@ -1002,6 +1002,9 @@ importers:
       tailwind-variants:
         specifier: 'catalog:'
         version: 3.3.1(tailwind-merge@3.7.0)(tailwindcss@4.3.3)
+      thumbhash:
+        specifier: 'catalog:'
+        version: 0.1.1
       ts-dedent:
         specifier: 'catalog:'
         version: 2.3.0
@@ -7423,6 +7426,9 @@ packages:
     resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
     engines: {node: '>=10'}
     hasBin: true
+
+  thumbhash@0.1.1:
+    resolution: {integrity: sha512-kH5pKeIIBPQXAOni2AiY/Cu/NKdkFREdpH+TLdM0g6WA7RriCv0kPLgP731ady67MhTAqrVG/4mnEeibVuCJcg==}
 
   tiny-inflate@1.0.3:
     resolution: {integrity: sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw==}
@@ -14065,6 +14071,8 @@ snapshots:
       acorn: 8.16.0
       commander: 2.20.3
       source-map-support: 0.5.21
+
+  thumbhash@0.1.1: {}
 
   tiny-inflate@1.0.3: {}
 

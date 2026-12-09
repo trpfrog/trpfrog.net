@@ -1,7 +1,7 @@
 ---
 title: つまみネット (3代目)
 image: 
-  path: works/trpfrog-net-3rd
+  path: works/trpfrog-net-3rd.png
   width: 2324
   height: 1794
 keywords:

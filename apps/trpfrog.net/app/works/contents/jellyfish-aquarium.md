@@ -1,7 +1,7 @@
 ---
 title: Jellyfish Aquarium
 image: 
-  path: works/jellyfish-aquarium
+  path: works/jellyfish-aquarium.png
   width: 1060
   height: 628
 keywords:

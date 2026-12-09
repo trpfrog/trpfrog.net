@@ -1,7 +1,7 @@
 ---
 title: AI つまみロボ
 image:
-  path: works/frogrobo-system
+  path: works/frogrobo-system.jpg
   width: 2746
   height: 1564
 keywords:

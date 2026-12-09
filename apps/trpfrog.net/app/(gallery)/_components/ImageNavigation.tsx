@@ -1,7 +1,7 @@
 import * as React from 'react'
 
 import { RichButton } from '@/components/atoms/RichButton'
-import { CldLegacyImage as Image } from '@/components/utils/CldLegacyImage'
+import { MediaLegacyImage as Image } from '@/components/utils/MediaLegacyImage'
 
 type ImageNavigationProps = {
   icons: {

@@ -1,7 +1,7 @@
 ---
 title: つまみネット (2代目)
 image: 
-  path: works/trpfrog-net-2nd
+  path: works/trpfrog-net-2nd.png
   width: 702
   height: 830
 keywords:

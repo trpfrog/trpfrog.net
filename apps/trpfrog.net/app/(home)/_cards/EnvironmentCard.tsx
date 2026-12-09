@@ -1,11 +1,10 @@
 import { LinkTopCard } from '@app/(home)/_components/TopCard'
 
-import { tv } from '@/lib/tailwind'
-import { replaceWithLighterImageFormat } from '@/lib/utils'
+import { mediaImageUrl } from '@trpfrog.net/constants'
 
-const src = replaceWithLighterImageFormat(
-  'https://res.cloudinary.com/trpfrog/image/upload/f_auto,c_limit,w_100,q_auto/environment/desk',
-)
+import { tv } from '@/lib/tailwind'
+
+const src = mediaImageUrl('environment/desk.jpg', { width: 100 })
 
 const styles = tv({
   slots: {

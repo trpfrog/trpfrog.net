@@ -15,7 +15,7 @@ export const metadata = {
 export default function Index() {
   const imagePaths: ImagePaths[] = Array.from(Array(33), (_, k) => k).map(i => {
     return {
-      src: 'icons_gallery/' + i,
+      src: `icons_gallery/${i}.png`,
       url: '/icons/' + i,
     }
   })

@@ -1,7 +1,7 @@
 import * as React from 'react'
 import type { JSX } from 'react'
 
-import { CldLegacyImage as Image } from '@/components/utils/CldLegacyImage'
+import { MediaLegacyImage as Image } from '@/components/utils/MediaLegacyImage'
 import { H4 } from '@/components/wrappers'
 
 import styles from './style.module.css'
@@ -18,7 +18,7 @@ export const GadgetIntro: React.FunctionComponent<Props> = ({ children, name, im
     imageHtml = (
       <div className={styles.gadget_image_wrapper}>
         <Image
-          src={'environment/' + imagePath}
+          src={`environment/${imagePath}.jpg`}
           alt={name + 'の画像'}
           width={800}
           height={600}

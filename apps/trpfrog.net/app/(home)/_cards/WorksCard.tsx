@@ -1,10 +1,11 @@
 import { LinkTopCard } from '@app/(home)/_components/TopCard'
 import { WorksFrontmatter, WorksFrontmatterSchema } from '@app/works/schema'
 
+import { mediaImageUrl } from '@trpfrog.net/constants'
+
 import { Devicon, hasDevicon } from '@/components/atoms/Devicon'
 import { MarkdownWithFrontmatter, parseMarkdowns } from '@/lib/mdLoader'
 import { tv } from '@/lib/tailwind'
-import { replaceWithLighterImageFormat } from '@/lib/utils'
 import { ParseWithBudouX } from '@/lib/wordSplit'
 
 const workStyles = tv({
@@ -23,15 +24,14 @@ const workStyles = tv({
 
 function Work(props: { content: MarkdownWithFrontmatter<WorksFrontmatter>; className?: string }) {
   const { content, className } = props
-  const imageUrl = replaceWithLighterImageFormat(
-    `https://res.cloudinary.com/trpfrog/image/upload/w_150/${content.metadata.image?.path}`,
-  )
+  const imagePath = content.metadata.image?.path
+  const background = imagePath && `, url('${mediaImageUrl(imagePath, { width: 150 })}')`
 
   return (
     <div
       className={workStyles.wrapper({ className })}
       style={{
-        backgroundImage: `linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.7)), url('${imageUrl}')`,
+        backgroundImage: `linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.7))${background ?? ''}`,
       }}
     >
       <div className={workStyles.backdrop()}>

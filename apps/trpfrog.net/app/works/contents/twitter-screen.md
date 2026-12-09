@@ -1,7 +1,7 @@
 ---
 title: TwitterScreen
 image: 
-  path: works/twitter-screen
+  path: works/twitter-screen.png
   width: 1200
   height: 670
 keywords:

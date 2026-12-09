@@ -1,7 +1,7 @@
 ---
 title: Space Wandering
 image: 
-  path: works/space-wandering
+  path: works/space-wandering.png
   width: 2776
   height: 1958
 keywords:

@@ -1,7 +1,7 @@
 ---
 title: Cookie Animation
 image: 
-  path: works/cookie-animation
+  path: works/cookie-animation.png
   width: 200
   height: 300
 keywords:

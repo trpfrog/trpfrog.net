@@ -1,4 +1,4 @@
-import { CldLegacyImage as Image } from '@/components/utils/CldLegacyImage'
+import { MediaLegacyImage as Image } from '@/components/utils/MediaLegacyImage'
 
 type ImageViewerProps = {
   src: string

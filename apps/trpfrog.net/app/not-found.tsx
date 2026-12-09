@@ -1,7 +1,7 @@
 import { MainWrapper } from '@/components/atoms/MainWrapper'
 import { RichButton } from '@/components/atoms/RichButton'
 import { Title } from '@/components/organisms/Title'
-import { CldImageWrapper as Image } from '@/components/utils/CldImageWrapper'
+import { MediaImage as Image } from '@/components/utils/MediaImage'
 
 export default function NotFound() {
   return (
@@ -16,7 +16,7 @@ export default function NotFound() {
           <div style={{ fontSize: '0.9em' }}>Not Found</div>
         </h1>
         <div className="tw:mt-4 tw:grid tw:place-items-center">
-          <Image src="/images/404.png" width={300} height={300} alt="" />
+          <Image src="404.png" width={300} height={300} alt="" />
         </div>
         <div style={{ padding: '0 1em' }}>
           <p>

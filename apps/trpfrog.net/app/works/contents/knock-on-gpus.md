@@ -3,7 +3,7 @@ title: knock-on-gpus
 subtitle: GPU の空き状況を確認してから次のコマンドを実行するツール
 id: knock-on-gpus
 image:
-  path: works/knock-on-gpus
+  path: works/knock-on-gpus.jpg
   width: 1680
   height: 1266
 keywords:

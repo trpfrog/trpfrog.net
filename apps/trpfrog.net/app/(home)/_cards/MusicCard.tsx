@@ -1,12 +1,11 @@
 import { LinkTopCard } from '@app/(home)/_components/TopCard'
 import { cardButtonStyle } from '@app/(home)/_styles/cardButtonStyle'
 
-import { tv } from '@/lib/tailwind'
-import { replaceWithLighterImageFormat } from '@/lib/utils'
+import { mediaUrl } from '@trpfrog.net/constants'
 
-const src = replaceWithLighterImageFormat(
-  'https://res.cloudinary.com/trpfrog/image/upload/w_1000/musicbanner-with-notext',
-)
+import { tv } from '@/lib/tailwind'
+
+const src = mediaUrl('musicbanner-with-notext.svg')
 
 const styles = tv({
   slots: {

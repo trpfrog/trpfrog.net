@@ -1,7 +1,7 @@
 ---
 title: つまみネット (4代目) (現在)
 image: 
-  path: works/trpfrog-net-4th
+  path: works/trpfrog-net-4th.png
   width: 1592
   height: 1714
 keywords:

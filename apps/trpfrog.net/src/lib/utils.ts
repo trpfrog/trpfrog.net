@@ -10,9 +10,3 @@ export function clamp(x: number, min: number, max: number): number {
 export function getTypedEntries<T extends Record<PropertyKey, unknown>>(obj: T): Entries<T> {
   return Object.entries(obj) as Entries<T>
 }
-
-export function replaceWithLighterImageFormat(srcUrl: string) {
-  const expectedImageExt = /\.(png|jpe?g|webp|gif|avif)$/
-  srcUrl = srcUrl.replace(expectedImageExt, '')
-  return srcUrl + '.avif'
-}

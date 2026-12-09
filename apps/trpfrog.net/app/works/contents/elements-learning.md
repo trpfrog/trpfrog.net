@@ -1,7 +1,7 @@
 ---
 title: 元素記号学習サイト
 image: 
-  path: works/elements-learning
+  path: works/elements-learning.png
   width: 1241
   height: 1020
 keywords:
