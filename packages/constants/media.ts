@@ -6,13 +6,12 @@ export function toMediaKey(src: string) {
   return path.replace(/^\/+/, '')
 }
 
-// 移行前の記事が返す Cloudinary の URL などは変換できないのでそのまま使う
-function isExternalUrl(src: string) {
-  return /^https?:\/\//.test(src) && !src.startsWith(`${MEDIA_ORIGIN}/`)
+/** R2 のキーか media.trpfrog.net の URL なら true */
+export function isMediaSrc(src: string) {
+  return !/^https?:\/\//.test(src) || src.startsWith(`${MEDIA_ORIGIN}/`)
 }
 
 export function mediaUrl(src: string) {
-  if (isExternalUrl(src)) return src
   return `${MEDIA_ORIGIN}/${toMediaKey(src)}`
 }
 
@@ -27,7 +26,6 @@ interface MediaImageOptions {
 
 /** Cloudflare Image Transformations で縮小と形式の最適化をした URL */
 export function mediaImageUrl(src: string, options: MediaImageOptions) {
-  if (isExternalUrl(src)) return src
   const params = [
     `width=${options.width}`,
     options.height && `height=${options.height}`,

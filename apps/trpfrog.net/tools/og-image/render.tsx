@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 import { ImageResponseOptions } from 'next/server'
 
-import { mediaImageUrl } from '@trpfrog.net/constants'
+import { isMediaSrc, mediaImageUrl } from '@trpfrog.net/constants'
 import type { BlogPost } from '@trpfrog.net/posts'
 
 import { splitIntoPhrases } from '@/lib/budoux'
@@ -21,21 +21,14 @@ import {
 } from './components'
 import { ogFonts, ogpImageSize } from './variables'
 
-const CLOUDINARY_UPLOAD_URL = 'https://res.cloudinary.com/trpfrog/image/upload/'
-
 /**
  * サムネイルを OG 画像の大きさに縮めた JPEG の URL にする。原寸の画像を埋め込むと
  * SVG が数 MB になり、描画が重くなるうえ sharp の XML パーサの上限も超える。
  */
 export function toOgThumbnailUrl(thumbnail: string | undefined): string | undefined {
-  if (!thumbnail) return undefined
+  // R2 にない画像は縮められないので使わない
+  if (!thumbnail || !isMediaSrc(thumbnail)) return undefined
   const { width, height } = ogpImageSize
-  // 移行前の記事を返す content-server でもビルドできるよう Cloudinary の画像は Cloudinary で縮める
-  if (thumbnail.startsWith(CLOUDINARY_UPLOAD_URL)) {
-    return thumbnail
-      .replace(/\.webp$/, '.jpg')
-      .replace(CLOUDINARY_UPLOAD_URL, `${CLOUDINARY_UPLOAD_URL}c_fill,w_${width},h_${height}/`)
-  }
   return mediaImageUrl(thumbnail, { width, height, fit: 'cover', format: 'jpeg' })
 }
 

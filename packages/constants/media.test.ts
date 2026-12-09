@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import { mediaImageUrl, mediaUrl, toMediaKey } from './media'
+import { isMediaSrc, mediaImageUrl, mediaUrl, toMediaKey } from './media'
 
 describe('toMediaKey', () => {
   it.each([
@@ -12,14 +12,20 @@ describe('toMediaKey', () => {
   })
 })
 
+describe('isMediaSrc', () => {
+  it.each([
+    ['blog/a.jpg', true],
+    ['/blog/a.jpg?w=1', true],
+    ['https://media.trpfrog.net/blog/a.jpg', true],
+    ['https://res.cloudinary.com/trpfrog/image/upload/v1/blog/a.jpg', false],
+  ])('%s は %s', (src, expected) => {
+    expect(isMediaSrc(src)).toBe(expected)
+  })
+})
+
 describe('mediaUrl', () => {
   it('変換しない元ファイルの URL を返す', () => {
     expect(mediaUrl('/balloon/a.mp3')).toBe('https://media.trpfrog.net/balloon/a.mp3')
-  })
-
-  it('他所の URL はそのまま返す', () => {
-    const url = 'https://res.cloudinary.com/trpfrog/image/upload/v1/blog/a.jpg'
-    expect(mediaUrl(url)).toBe(url)
   })
 })
 
@@ -28,11 +34,6 @@ describe('mediaImageUrl', () => {
     expect(mediaImageUrl('/stickers/1.png', { width: 300 })).toBe(
       'https://media.trpfrog.net/cdn-cgi/image/width=300,quality=75,fit=scale-down,format=auto/stickers/1.png',
     )
-  })
-
-  it('他所の URL は変換せずそのまま返す', () => {
-    const url = 'https://res.cloudinary.com/trpfrog/image/upload/v1/blog/a.jpg'
-    expect(mediaImageUrl(url, { width: 1200, height: 630, fit: 'cover' })).toBe(url)
   })
 
   it('AVIF を読めない処理向けに JPEG を指定できる', () => {

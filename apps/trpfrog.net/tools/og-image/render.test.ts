@@ -9,12 +9,10 @@ describe('toOgThumbnailUrl', () => {
     )
   })
 
-  it('Cloudinary の画像は Cloudinary で OG 画像の大きさの JPEG に切り抜く', () => {
+  it('R2 にない画像は縮められないので使わない', () => {
     expect(
-      toOgThumbnailUrl('https://res.cloudinary.com/trpfrog/image/upload/v1/blog/a/thumbnail.webp'),
-    ).toBe(
-      'https://res.cloudinary.com/trpfrog/image/upload/c_fill,w_1200,h_630/v1/blog/a/thumbnail.jpg',
-    )
+      toOgThumbnailUrl('https://res.cloudinary.com/trpfrog/image/upload/v1/blog/a/thumbnail.jpg'),
+    ).toBeUndefined()
   })
 
   it('サムネイルがなければ何も返さない', () => {
