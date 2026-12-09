@@ -108,6 +108,9 @@ catalogs:
     '@types/bun':
       specifier: ^1.4.4
       version: 1.4.4
+    '@types/heic-decode':
+      specifier: ^2.0.1
+      version: 2.0.1
     '@types/katex':
       specifier: ^0.16.8
       version: 0.16.8
@@ -207,12 +210,18 @@ catalogs:
     drizzle-orm:
       specifier: ^0.45.4
       version: 0.45.4
+    exiftool-vendored:
+      specifier: ^39.5.0
+      version: 39.5.0
     happy-dom:
       specifier: ^21.0.4
       version: 21.0.4
     hast-util-to-jsx-runtime:
       specifier: ^2.3.6
       version: 2.3.6
+    heic-decode:
+      specifier: ^2.1.0
+      version: 2.1.0
     hono:
       specifier: ^5.0.0
       version: 5.0.0
@@ -721,9 +730,15 @@ importers:
       clipboardy:
         specifier: 'catalog:'
         version: 5.3.2
+      exiftool-vendored:
+        specifier: 'catalog:'
+        version: 39.5.0
       happy-dom:
         specifier: 'catalog:'
         version: 21.0.4(bufferutil@4.1.0)
+      heic-decode:
+        specifier: 'catalog:'
+        version: 2.1.0
       hono:
         specifier: 'catalog:'
         version: 5.0.0
@@ -743,6 +758,9 @@ importers:
       '@types/bun':
         specifier: 'catalog:'
         version: 1.4.4
+      '@types/heic-decode':
+        specifier: 'catalog:'
+        version: 2.0.1
 
   apps/image-generation:
     dependencies:
@@ -3120,6 +3138,9 @@ packages:
     resolution: {integrity: sha512-tmmZ3lQxAe/k/+rNnXQRawJ4NjxO2hqiOLTHvWchtGZULp4RyFeh6aU4XdOYBFe2KE1oShQTv4AblOs2iOrNnQ==}
     engines: {node: '>= 10.0.0'}
 
+  '@photostructure/tz-lookup@11.8.0':
+    resolution: {integrity: sha512-RvTkAjjWAfgvoaHVXugwi9XOw4rwyrL8wuqox4PwRLW9FZwpmPhNUY31MgY7k5avK6sbD9S7i1/rUtM4A310/g==}
+
   '@planetscale/database@1.20.1':
     resolution: {integrity: sha512-DeMEVtQXwyYQDEztj3iuwJ7IdIqYgd68m26gsXpkRJ7rJd0V9Q0cSzQQ32ziwK04nFXuOfu1/RKAXwq6arIZZA==}
     engines: {node: '>=16'}
@@ -3980,6 +4001,9 @@ packages:
   '@types/hast@3.0.5':
     resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==}
 
+  '@types/heic-decode@2.0.1':
+    resolution: {integrity: sha512-p5Jf4TvYb5LfGI+rSLuw5XgiC0DPbIzIlj3kfEHOLE/hPdnmGR5IqpEs5YJ7xTQ4QQ8G7nq0phzwdyK2zra3Mg==}
+
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
@@ -3988,6 +4012,9 @@ packages:
 
   '@types/lodash@4.17.25':
     resolution: {integrity: sha512-+K1NIO8I+F9/wNulfVvu23QYd0Pe9/OCqRrim4NoYIf1VoEDL90Ve4ClzpyqBLc7NpGGWRvYNCKZ1BE/Jpf8dQ==}
+
+  '@types/luxon@3.7.6':
+    resolution: {integrity: sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==}
 
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
@@ -4724,6 +4751,10 @@ packages:
     resolution: {integrity: sha512-br0LOmjJqr6Rt4AEkadbcNf67Zpo7EPwKsWbjnRrJIa1QYFHQBqM4C7F2WTbV8ahTEcg1Eo+Y0aWjjORInYFyA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
+
+  batch-cluster@19.6.0:
+    resolution: {integrity: sha512-tibOaQDbkVOLYXDTfEodesAdalJfeE84+R79RcjMm0YcP+NWIKolfIOO6xvu65CVtQWnl3BOGuUDT1HVynExVQ==}
+    engines: {node: '>=22'}
 
   better-auth@1.7.29:
     resolution: {integrity: sha512-UuLwvDBfg3dNMNfV8lubu13LNLhLtHMZbUVAn9nkTQ/a2pk+Keto+U7ZXbiP3k98GZ+fYWc/HX8Rv81iA+wGvg==}
@@ -5587,6 +5618,19 @@ packages:
     resolution: {integrity: sha512-9Be3ZoN4LmYR90tUoVu2te2BsbzHfhJyfEiAVfz7N5/zv+jduIfLrV2xdQXOHbaD6KgpGdO9PRPM1Y4Q9QkPkA==}
     engines: {node: ^18.19.0 || >=20.5.0}
 
+  exiftool-vendored.exe@13.65.0:
+    resolution: {integrity: sha512-IrqZg5Du0v+VO/1UIfHp0FEBfM6KsPrkPdnjL0+pTEsBUXXI8ahKDkUtfFCQev91b5et/syeKSpqL8O0mfa9rA==}
+    os: [win32]
+
+  exiftool-vendored.pl@13.65.0:
+    resolution: {integrity: sha512-EtW2o8ZoysjzHdk/Ag9d1zmuUuHD7YOjB+s30VUpq8PXdCuMZ7iKUJN5eqhOETfUhu3naIhbsvdeT58CTz0LdQ==}
+    os: ['!win32']
+    hasBin: true
+
+  exiftool-vendored@39.5.0:
+    resolution: {integrity: sha512-7gg7Noh0/gFM7mvbaKLYohfoBfRP6rH97qNpevRMNPfEbT4rkA30MYXcVKzI32Pq1MlDlDhaN//ZMDkqYxYmCQ==}
+    engines: {node: '>=22'}
+
   expect-type@1.4.0:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
     engines: {node: '>=12.0.0'}
@@ -5799,6 +5843,14 @@ packages:
 
   hastscript@9.0.1:
     resolution: {integrity: sha512-g7df9rMFX/SPi34tyGCyUBREQoKkapwdY/T04Qn9TDWfHhAYt4/I0gMVirzK5wEzeUqIjEB+LXC/ypb7Aqno5w==}
+
+  he@1.2.0:
+    resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
+    hasBin: true
+
+  heic-decode@2.1.0:
+    resolution: {integrity: sha512-0fB3O3WMk38+PScbHLVp66jcNhsZ/ErtQ6u2lMYu/YxXgbBtl+oKOhGQHa4RpvE68k8IzbWkABzHnyAIjR758A==}
+    engines: {node: '>=8.0.0'}
 
   hex-rgb@4.3.0:
     resolution: {integrity: sha512-Ox1pJVrDCyGHMG9CFg1tmrRUMRPRsAWYc/PinY0XzJU4K7y7vjNoLKIQ7BR5UJMCxNN8EM1MNDmHWA/B3aZUuw==}
@@ -6062,6 +6114,10 @@ packages:
   layout-base@2.0.1:
     resolution: {integrity: sha512-dp3s92+uNI1hWIpPGH3jK2kxE2lMjdXdr+DH8ynZHpd6PUlH6x6cbuXnoMmiNumznqaNO31xu9e79F0uuZ0JFg==}
 
+  libheif-js@1.23.7:
+    resolution: {integrity: sha512-jX25Uc3WYfIG3w3FJAMOIsW+H1mbnjcTA9S0E+a272o4WKQNgUBXMhWpPFijvwzHU2D0nKVuNx0zJY4qYk0dwg==}
+    engines: {node: '>=8.0.0'}
+
   lightningcss-android-arm64@1.32.0:
     resolution: {integrity: sha512-YK7/ClTt4kAK0vo6w3X+Pnm0D2cf2vPHbhOXdoNti1Ga0al1P4TBZhwjATvjNwLEBCnKvjJc2jQgHXH0NEwlAg==}
     engines: {node: '>= 12.0.0'}
@@ -6242,6 +6298,10 @@ packages:
   lru.min@1.1.5:
     resolution: {integrity: sha512-5J9ysMYUpYIg9RF2vJpy9SinEmSviFSe0GyPpCQ4L5QSkLAgeLXlTAOu2ZwWUU5m+0SBl6gUU1R1ZQB3aKypfA==}
     engines: {bun: '>=1.0.0', deno: '>=1.30.0', node: '>=8.0.0'}
+
+  luxon@3.7.2:
+    resolution: {integrity: sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==}
+    engines: {node: '>=12'}
 
   lz-string@1.5.0:
     resolution: {integrity: sha512-h5bgJWpxJNswbU7qCrV0tIKQCaS3blPDrqKWx+QxzuzL1zGUzij9XCWLrSLsJPu5t+eWA/ycetzYAO5IOMcWAQ==}
@@ -9558,6 +9618,8 @@ snapshots:
       '@parcel/watcher-win32-x64': 2.5.6
     optional: true
 
+  '@photostructure/tz-lookup@11.8.0': {}
+
   '@planetscale/database@1.20.1': {}
 
   '@polka/url@1.0.0-next.29': {}
@@ -10288,11 +10350,15 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
+  '@types/heic-decode@2.0.1': {}
+
   '@types/json-schema@7.0.15': {}
 
   '@types/katex@0.16.8': {}
 
   '@types/lodash@4.17.25': {}
+
+  '@types/luxon@3.7.6': {}
 
   '@types/mdast@4.0.4':
     dependencies:
@@ -11064,6 +11130,8 @@ snapshots:
   base64-js@0.0.8: {}
 
   baseline-browser-mapping@2.11.28: {}
+
+  batch-cluster@19.6.0: {}
 
   better-auth@1.7.29(3547e879c7fecc53ecb84d0ee3431481):
     dependencies:
@@ -11917,6 +11985,23 @@ snapshots:
       strip-final-newline: 4.0.0
       yoctocolors: 2.2.0
 
+  exiftool-vendored.exe@13.65.0:
+    optional: true
+
+  exiftool-vendored.pl@13.65.0:
+    optional: true
+
+  exiftool-vendored@39.5.0:
+    dependencies:
+      '@photostructure/tz-lookup': 11.8.0
+      '@types/luxon': 3.7.6
+      batch-cluster: 19.6.0
+      he: 1.2.0
+      luxon: 3.7.2
+    optionalDependencies:
+      exiftool-vendored.exe: 13.65.0
+      exiftool-vendored.pl: 13.65.0
+
   expect-type@1.4.0: {}
 
   exsolve@1.1.1: {}
@@ -12232,6 +12317,12 @@ snapshots:
       property-information: 7.1.0
       space-separated-tokens: 2.0.2
 
+  he@1.2.0: {}
+
+  heic-decode@2.1.0:
+    dependencies:
+      libheif-js: 1.23.7
+
   hex-rgb@4.3.0: {}
 
   hono@4.13.23: {}
@@ -12454,6 +12545,8 @@ snapshots:
 
   layout-base@2.0.1: {}
 
+  libheif-js@1.23.7: {}
+
   lightningcss-android-arm64@1.32.0:
     optional: true
 
@@ -12583,6 +12676,8 @@ snapshots:
   lru-cache@11.5.3: {}
 
   lru.min@1.1.5: {}
+
+  luxon@3.7.2: {}
 
   lz-string@1.5.0: {}
 

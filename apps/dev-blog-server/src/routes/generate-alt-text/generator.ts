@@ -12,7 +12,7 @@ const AltTextObjectSchema = v.object({
   altText: v.pipe(v.string(), v.description('Japanese alt text for the image')),
 })
 
-export async function generateAltText(image: ArrayBuffer): Promise<string> {
+export async function generateAltText(image: Uint8Array): Promise<string> {
   const { object: output } = await generateObject({
     model: openai('gpt-5.2'),
     schema: jsonSchema<InferSchemaOutput<typeof AltTextObjectSchema>>(

@@ -4,6 +4,7 @@ import * as v from 'valibot'
 
 import { formatArticleImageSrc } from '@trpfrog.net/posts'
 
+import { toPublishableImage } from '../../lib/publishable-image'
 import { describeImage, UnsupportedImageFormatError } from './describe-image'
 import { uploadToR2 } from './upload-to-r2'
 
@@ -13,7 +14,7 @@ export const route = new Hono().post(
   async c => {
     const { image } = c.req.valid('form')
     try {
-      const body = new Uint8Array(await image.arrayBuffer())
+      const body = await toPublishableImage(new Uint8Array(await image.arrayBuffer()))
       const described = await describeImage(body)
       await uploadToR2(described.key, body, described.contentType)
       return c.json({ path: formatArticleImageSrc(described) }, 200)

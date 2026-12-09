@@ -31,7 +31,9 @@
     "ai": "catalog:",
     "chokidar": "catalog:",
     "clipboardy": "catalog:",
+    "exiftool-vendored": "catalog:",
     "happy-dom": "catalog:",
+    "heic-decode": "catalog:",
     "hono": "catalog:",
     "sharp": "catalog:",
     "thumbhash": "catalog:",
@@ -39,6 +41,7 @@
   },
   "devDependencies": {
     "@trpfrog.net/config-typescript": "workspace:*",
-    "@types/bun": "catalog:"
+    "@types/bun": "catalog:",
+    "@types/heic-decode": "catalog:"
   }
 }
