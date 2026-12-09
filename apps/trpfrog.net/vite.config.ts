@@ -7,6 +7,8 @@ import vinext from 'vinext'
 import { defineConfig, loadEnv, runnerImport, type Plugin, type PluginOption } from 'vite-plus'
 import { voidPlugin } from 'void'
 
+import { postModulesPlugin } from './tools/postModulesPlugin'
+
 const alias = {
   '@': path.resolve(import.meta.dirname, './src'),
   '@app': path.resolve(import.meta.dirname, './app'),
@@ -53,8 +55,12 @@ function vercelOidcBrowserEntryPlugin(): Plugin {
 
 // Vitest は Node.js で動かすので、vinext と Void のプラグインはテスト以外でだけ使う
 function plugins(mode: string): PluginOption[] {
-  if (mode === 'test') return []
+  const postModules = postModulesPlugin({
+    postsDir: path.resolve(import.meta.dirname, '../../posts'),
+  })
+  if (mode === 'test') return [postModules]
   return [
+    postModules,
     exportBlogStaticFilesPlugin(),
     vercelOidcBrowserEntryPlugin(),
     {
