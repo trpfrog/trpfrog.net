@@ -11,13 +11,13 @@ function client(origin: string) {
 }
 
 export async function fetchSeedWords(origin: string) {
-  const { words } = await parseResponse(
-    client(origin).generate['seed-words'].$get({
+  const { words } = await client(origin)
+    .generate['seed-words'].$get({
       header: {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
       },
-    }),
-  )
+    })
+    .then(parseResponse)
   return words
 }
 
@@ -38,14 +38,14 @@ export async function generatePromptFromWords(
   words: string[],
   origin: string,
 ): Promise<GeneratedPrompt> {
-  return parseResponse(
-    client(origin).generate.prompt.$post({
+  return client(origin)
+    .generate.prompt.$post({
       json: { words },
       header: {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
       },
-    }),
-  )
+    })
+    .then(parseResponse)
 }
 
 export type GeneratedImageBase64 = {
@@ -59,14 +59,14 @@ export async function generateImageFromText(
   origin: string,
   brief?: ImageBrief,
 ): Promise<GeneratedImageBase64> {
-  const json = await parseResponse(
-    client(origin).generate.image.$post({
+  const json = await client(origin)
+    .generate.image.$post({
       json: { text, brief },
       header: {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET,
       },
-    }),
-  )
+    })
+    .then(parseResponse)
   return {
     dataUrl: `data:image/${json.extension};base64,${json.base64}`,
     extension: json.extension,

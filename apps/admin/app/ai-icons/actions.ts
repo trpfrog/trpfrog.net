@@ -10,7 +10,7 @@ import { env } from '@/server-env'
 const client = createTrpFrogImageGenerationClient('production')
 
 export async function getCurrent() {
-  return parseResponse(client.current.metadata.$get())
+  return client.current.metadata.$get().then(parseResponse)
 }
 
 export async function updateCurrent(forceUpdate: boolean) {
@@ -33,8 +33,8 @@ export type FetchImageRecordsQuery = InferSchemaInput<typeof fetchImageRecordsQu
 
 export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
   const query = validate(fetchImageRecordsQuerySchema, rawQuery)
-  const { result, total } = await parseResponse(
-    client.query.$get({
+  const { result, total } = await client.query
+    .$get({
       query: {
         limit: query.iconsPerPage.toString(),
         offset: ((query.page - 1) * query.iconsPerPage).toString(),
@@ -43,14 +43,14 @@ export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
       header: {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET ?? '',
       },
-    }),
-  )
+    })
+    .then(parseResponse)
 
   return { result, total, numPages: Math.ceil(total / query.iconsPerPage) }
 }
 
 export async function fetchCurrentStatus() {
-  return parseResponse(client.status.$get())
+  return client.status.$get().then(parseResponse)
 }
 
 export async function deleteImage(id: string) {

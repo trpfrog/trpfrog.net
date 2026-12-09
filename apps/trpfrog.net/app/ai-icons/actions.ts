@@ -23,8 +23,8 @@ const prodImageGenClient = createTrpFrogImageGenerationClient('production')
 
 export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
   const query = validate(fetchImageRecordsQuerySchema, rawQuery)
-  const { result, total } = await parseResponse(
-    prodImageGenClient.query.$get({
+  const { result, total } = await prodImageGenClient.query
+    .$get({
       query: {
         limit: query.iconsPerPage.toString(),
         offset: ((query.page - 1) * query.iconsPerPage).toString(),
@@ -32,8 +32,8 @@ export async function fetchImageRecords(rawQuery: FetchImageRecordsQuery) {
       header: {
         'x-api-key': env.TRPFROG_FUNCTIONS_SECRET ?? '',
       },
-    }),
-  )
+    })
+    .then(parseResponse)
 
   return { result, total, numPages: Math.ceil(total / query.iconsPerPage) }
 }
