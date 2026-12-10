@@ -51,18 +51,24 @@ thumbnail: https://media.trpfrog.net/blog/74f0980e742eefde.jpg
 }
 </style>
 
-```define-component
-start-rental
-
-let [finishHour, finishMinute] = props.start.split(':').map(e => parseInt(e, 10))
-finishMinute += 30;
-if (finishMinute >= 60) {
-  finishMinute = finishMinute % 60;
-  finishHour = (finishHour + 1) % 24;
+```post-module
+function toMinutesOfDay(hhmm: string) {
+  const [hours, minutes] = hhmm.split(':').map(e => parseInt(e, 10))
+  return hours * 60 + minutes
 }
-const finish = `${finishHour}:${finishMinute < 10 ? ('0' + finishMinute) : finishMinute}`
 
-return `
+function formatTime(minutesOfDay: number) {
+  const hours = Math.floor(minutesOfDay / 60) % 24
+  const minutes = minutesOfDay % 60
+  return `${hours}:${minutes < 10 ? '0' + minutes : minutes}`
+}
+
+type RentalProps = { station: string; start: string; times?: number }
+
+export function startRental(props: RentalProps) {
+  const finish = formatTime(toMinutesOfDay(props.start) + 30)
+
+  return `
 <div class="rental-block">
 <div class="rental-block-top-text">
 ${props.times ? `🚲 ${props.times} Ride 🚲<br>` : ''}${props.station}
@@ -74,22 +80,14 @@ ${props.start} レンタル開始
 返却期限 ${finish}
 </div>
 </div>
-`;
-```
+`
+}
 
-```define-component
-finish-rental
+export function finishRental(props: RentalProps & { finish: string; 'total-price': number }) {
+  const minutes = toMinutesOfDay(props.finish) - toMinutesOfDay(props.start)
+  const price = minutes > 30 ? 230 : 130
 
-let [startH, startM] = props.start.split(':').map(e => parseInt(e, 10))
-let [finishH, finishM] = props.finish.split(':').map(e => parseInt(e, 10))
-
-const startMinutes = startH * 60 + startM;
-const finishMinutes = finishH * 60 + finishM;
-
-const minutes = finishMinutes - startMinutes;
-const price = minutes > 30 ? 230 : 130;
-
-return `
+  return `
 <div class="rental-block">
 <div class="rental-block-top-text">
 ${props.times ? `🚲 ${props.times} Ride 🚲<br>` : ''}${props.station}
@@ -101,7 +99,21 @@ ${props.finish} 返却完了
 利用時間 <b style="${minutes > 30 ? 'color: red' : ''}">${minutes}</b> 分<br>料金 <b style="${minutes > 30 ? 'color: red' : ''}">${price}</b> 円 (累積 <b>${props['total-price']}</b> 円)
 </div>
 </div>
-`;
+`
+}
+
+export function timeLimit(props: { start: string; current: string }) {
+  const minutesLeft = 30 - (toMinutesOfDay(props.current) - toMinutesOfDay(props.start))
+
+  if (minutesLeft >= 0) {
+    return `<div class="time-limit">返却予定時刻まで残り <span class="time-limit-counter">${minutesLeft || 1}</span> 分${minutesLeft === 0 ? '未満' : ''}</div>`
+  } else {
+    return `
+<div class="time-limit" data-time-limit="expired">
+返却予定時刻から <span style="color: red"><span class="time-limit-counter">${-minutesLeft}</span> 分経過</span>
+</div>`
+  }
+}
 ```
 
 <style>
@@ -130,26 +142,6 @@ ${props.finish} 返却完了
 }
 
 </style>
-
-```define-component
-time-limit
-
-let [startH, startM] = props.start.split(':').map(e => parseInt(e, 10))
-let [currentH, currentM] = props.current.split(':').map(e => parseInt(e, 10))
-
-const startMinutes = startH * 60 + startM;
-const currentMinutes = currentH * 60 + currentM;
-const minutesLeft = 30 - (currentMinutes - startMinutes);
-
-if (minutesLeft >= 0) {
-  return `<div class="time-limit">返却予定時刻まで残り <span class="time-limit-counter">${minutesLeft || 1}</span> 分${minutesLeft === 0 ? '未満' : ''}</div>`
-} else {
-  return `
-<div class="time-limit" data-time-limit="expired">
-返却予定時刻から <span style="color: red"><span class="time-limit-counter">${-minutesLeft}</span> 分経過</span>
-</div>`
-}
-```
 
 <!-- end head -->
 
@@ -417,8 +409,8 @@ tweet: 今回は課金アイテムを使います、ふっふっふ
 
 それでは自転車に乗って次の目的地、**三軒茶屋**に向かいましょう！
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 station: SANパーク下北沢4
 start: 11:29
 ```
@@ -435,8 +427,8 @@ start: 11:29
 初手パンク自転車
 ```
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 station: SANパーク下北沢4
 start: 11:29
 finish: 11:31
@@ -597,15 +589,15 @@ https://luup.sc/news/2023-09-29-fee-revision/
 
 そんなわけで今度こそ、**パンクしていないことも確認**し、自転車で移動しようと思います。
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 1st
 station: さいとうビル (三軒茶屋付近)
 start: 12:13
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 12:13
 current: 12:13
 ```
@@ -695,8 +687,8 @@ Ride on...
 
 ![](/blog/51c427ff1d304bb8.jpg?w=2048&h=1536&th=mAgGHYa-cnRHhqVUZwl4kUa_S_Xa)
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 1st
 station: 駒沢オリンピック公園きりんさんパーキング
 start: 12:13
@@ -747,15 +739,15 @@ total-price: 130
 
 かっこいい自転車は高いので、先ほどと同じく奥のママチャリを使いたいと思います。**レンタル開始！**
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 start: 12:54
 station: 駒沢オリンピック公園サービスセンター駐輪場
 times: 2nd
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 12:54
 current: 12:54
 ```
@@ -778,8 +770,8 @@ current: 12:54
 
 進みます。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 12:54
 current: 13:03
 ```
@@ -789,8 +781,8 @@ current: 13:03
 
 ![](/blog/c6d858c1b18b2903.jpg?w=2609&h=1957&th=3OcNFYJDh4ppd4hveId4hr2gtwuK "突然道が細くなる")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 12:54
 current: 13:10
 ```
@@ -809,8 +801,8 @@ current: 13:10
 ![](/blog/b589db0c2e22c37e.jpg?w=2000&h=769&th=4fcJE4JNebcmmPiKDEK2MGM "直進しても左折しても踏切に引っかかる")
 
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 12:54
 current: 13:16
 ```
@@ -872,8 +864,8 @@ current: 13:16
 ![](/blog/1021a4b98bd21015.jpg?w=1024&h=768&th=mecJHYRXhnmPeHaKd6eJh1qglAY5)
 
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 2nd
 start: 12:54
 finish: 13:30
@@ -914,15 +906,15 @@ total-price: 360
 
 エネルギー補給も済んだので、自転車に乗って次の場所へ向かいましょう！
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 3rd
 start: 13:46
 station: ローソン 世田谷玉堤一丁目店
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 13:46
 current: 13:46
 ```
@@ -934,8 +926,8 @@ current: 13:46
 
 写真を撮るペースを落として急げば大丈夫！そういうことにしておきます。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 13:46
 current: 13:48
 ```
@@ -954,8 +946,8 @@ current: 13:48
 
 ## 14:00 🚲 丸子橋
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 13:46
 current: 14:00
 ```
@@ -973,8 +965,8 @@ tweet: <b>不思議な形の足をしてますね、サイボーグ？</b>
 
 **今日は自転車なんだって！！！！！！！！！！！**
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 13:46
 current: 14:03
 ```
@@ -988,8 +980,8 @@ current: 14:03
 このあたりは三軒茶屋周辺と違って歩道が自転車通行可になっています。走りやすくてありがたいです。
 でもまあ、どこでも走れる徒歩の方が万能だよなあ、と改めて思い知らされています。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 13:46
 current: 14:11
 ```
@@ -1000,8 +992,8 @@ current: 14:11
 
 **中原平和公園はギリギリ間に合わなそう**という時間になってきています。ここは一旦公園の方を諦めて、**セブンイレブンの方へ向かう**ことにします。微々たる差のようにも思えますが、1秒の差が100円のペナルティの付く付かないを分けてしまいます。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 13:46
 current: 14:13
 ```
@@ -1025,8 +1017,8 @@ current: 14:13
 
 ![](/blog/90938fdff1ba6990.jpg?w=1024&h=768&th=XAgGFYJWp2lvlYhLdZeneJJvV_mn)
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 3rd
 start: 13:46
 finish: 14:18
@@ -1124,15 +1116,15 @@ tweet: 今日のレギュレーションは<br><br>- 自転車は30分以内に�
 
 そんなことを言っててもこの企画から逃れられるわけではないので乗ります。
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 4th
 start: 14:35
 station: 川崎市中原平和公園1
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 14:35
 current: 14:35
 ```
@@ -1146,8 +1138,8 @@ current: 14:35
 そういえば目的地への道案内には Apple マップを使って Apple Watch に地図を出させています。
 iPhone を出さなくてもすぐ確認できるのでめちゃ便利です。苦しみを減らす機能も実装して欲しいです。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 14:35
 current: 14:38
 ```
@@ -1159,8 +1151,8 @@ current: 14:38
 
 ![](/blog/0e8adc32a66be27b.jpg?w=1024&h=768&th=XecNJYRoeId_hnd5eIiXhrZhYAsH "「二手に分かれましょう！(幻聴)」")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 14:35
 current: 14:48
 ```
@@ -1173,8 +1165,8 @@ current: 14:48
 
 せっかく走りやすい道なのですが、自転車がハズレで**ガコンガコン**と大きな音を立てながら走っています。**最悪**、さっさと返却したいです。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 14:35
 current: 14:55
 ```
@@ -1189,8 +1181,8 @@ current: 14:55
 
 ## 15:02 🚲 ローソン 横浜樽町三丁目店
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 14:35
 current: 15:02
 ```
@@ -1211,16 +1203,16 @@ current: 15:02
 
 祈りながらアプリの再起動を繰り返します。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 14:35
 current: 15:03
 ```
 
 アプリの再起動を繰り返したり、**スマホを空中でブンブン振ったり**しているとようやく……
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 4th
 start: 14:35
 finish: 15:03
@@ -1270,15 +1262,15 @@ HELLO CYCLING のアプリ、返却予約のロードが異常に遅かったり
 
 それでは5回目のライドを始めていきましょう。
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 5th
 start: 15:19
 station: 綱島温泉 湯けむりの庄
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 15:19
 current: 15:19
 ```
@@ -1291,8 +1283,8 @@ current: 15:19
 
 川の方へ向かって走っていきます。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 15:19
 current: 15:26
 ```
@@ -1325,8 +1317,8 @@ current: 15:26
 
 アプリではバッテリー残量が確認できるので、**バッテリーがカスの自転車**は選ばないようにしましょう。**(1敗)**
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 15:19
 current: 15:29
 ```
@@ -1349,8 +1341,8 @@ https://www.koyama.co.jp/yokohama/
 
 サイトを見た感じ**そういうオブジェ**っぽさがあります。流石にそうか……
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 15:19
 current: 15:33
 ```
@@ -1371,8 +1363,8 @@ current: 15:33
 
 ![](/blog/0a955c0780e996e3.jpg?w=1024&h=768&th=IugVLYaIiIiPiHd0d3eHiHiAdAhI "そり立つ壁 (SASUKE 1st Stage)")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 15:19
 current: 15:45
 ```
@@ -1394,8 +1386,8 @@ current: 15:45
 
 ![](/blog/fadd945b14cdb800.jpg?w=1024&h=768&th=HAgGDYLFfEvYhrYwqVXlOVjfycuf)
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 5th
 start: 15:19
 finish: 15:47
@@ -1501,15 +1493,15 @@ return () => {
 
 6回目のライドを始めていきましょう。
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 6th
 start: 16:30
 station: ファミリーマート 港北篠原町店
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 16:30
 ```
@@ -1530,8 +1522,8 @@ current: 16:30
 
 ![](/blog/09b6fe57f641a38d.jpg?w=2527&h=1895&th=YAgGFYKWCqalqYgzjEl6QQaLVLBH "冷食の自販機")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 16:37
 ```
@@ -1548,8 +1540,8 @@ current: 16:37
 
 ## 16:40 岸根公園
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 16:40
 ```
@@ -1572,8 +1564,8 @@ current: 16:40
 目の前には**バカ長い坂**が続いています。電チャリじゃなかったら許していません (2)。
 
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 16:43
 ```
@@ -1588,8 +1580,8 @@ current: 16:43
 
 ![](/blog/73e4ad265abba17b.jpg?w=1024&h=768&th=DwgWFYJqeYevhoiLh4h3dnqvqveZ "富士山 (別の場所から)")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 16:47
 ```
@@ -1600,8 +1592,8 @@ current: 16:47
 
 ![](/blog/59fdeb658b522909.jpg?w=1553&h=1165&th=XAgKHYJIeIifhoiOdrd4iFiPavaX "こういう分かれ方してる道路好き")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 16:56
 ```
@@ -1616,8 +1608,8 @@ current: 16:56
 
 ## 16:59 ファミリーマート 横浜片倉町店
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 16:59
 ```
@@ -1658,8 +1650,8 @@ current: 16:59
 
 ## 17:05 🚲 三ツ沢上町駅自転車駐車場
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 16:30
 current: 17:05
 ```
@@ -1668,8 +1660,8 @@ current: 17:05
 
 ということで、**三ツ沢上町駅自転車駐車場**に来ました。返却します。
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 6th
 start: 16:30
 finish: 17:05
@@ -1704,15 +1696,15 @@ HELLO CYCLING、冒頭にもちょろっと書いたように **12時間1800円*
 
 7回目のライドを始めましょう。
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 7th
 start: 17:17
 station: ファミリーマート 三ツ沢上町駅前
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:17
 ```
@@ -1724,8 +1716,8 @@ current: 17:17
 それは、**高速道路を横断する箇所がある**からです。自転車で高速道路の上を渡ります！
 
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:21
 ```
@@ -1739,8 +1731,8 @@ current: 17:21
 
 **面白すぎ！！！！** こんなに面白いものがあって良いのか……
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:23
 ```
@@ -1755,8 +1747,8 @@ current: 17:23
 
 進みます。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:27
 ```
@@ -1771,8 +1763,8 @@ current: 17:27
 
 **面白い！！！！！！！**
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:29
 ```
@@ -1781,8 +1773,8 @@ current: 17:29
 
 だいぶ暗くなってきました。(気温は伴っていませんが、) やはり冬ということもあり18時前にはすっかり暗くなってしまっています。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:31
 ```
@@ -1805,8 +1797,8 @@ current: 17:31
 
 進みます。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:36
 ```
@@ -1816,8 +1808,8 @@ current: 17:36
 このあたりは高台で、ちょっと横にそれると**激坂**が現れます。お〜こわこわ と避けながら進みます。
 登山でいうところの縦走をしている感覚です (？)
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 17:17
 current: 17:39
 ```
@@ -1847,8 +1839,8 @@ current: 17:39
 ![](/blog/f99099061f76755b.jpg?w=1024&h=768&th=CQgGDYCqJVy-R1h0mFmDULmv2Pqc)
 
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 7th
 start: 17:17
 finish: 17:46
@@ -1960,15 +1952,15 @@ Sof' は売っていたのですが、やっぱりクリアファイルがあり
 いつものようにお支払いの手続きをして、8回目のライドを始めます。
 流石に長めに歩いたので、自転車の移動速度が恋しくなってきました。**徒歩は遅い！！！！！！**
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 8th
 start: 18:47
 station: 横浜銀行保土ヶ谷支店
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 18:47
 ```
@@ -1981,8 +1973,8 @@ current: 18:47
 
 今回はこんな感じで行きますが、このときは<b>「残り10分になったら最寄りのステーションに返そう！」</b>という作戦だったので、目的地を決めず適当に走っています。**ステーションスカスカだけどそんな適当なプランで大丈夫なのか？**
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 18:55
 ```
@@ -1991,8 +1983,8 @@ current: 18:55
 
 またアップダウンの激しい地帯に来ました。心の底から「家から自分の自転車を持ってこなくて良かった……」と思いました。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 18:59
 ```
@@ -2001,8 +1993,8 @@ current: 18:59
 
 引き続き走っています。先は長いです。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 19:07
 ```
@@ -2021,8 +2013,8 @@ current: 19:07
 
 結構時間が怪しいですが、間に合うことを祈って走ります。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 19:12
 ```
@@ -2045,8 +2037,8 @@ current: 19:12
 
 仕方ないのでステーションの場所を確認しながら待ちます。イメージトレーニングは大切ですからね。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 19:14
 ```
@@ -2056,8 +2048,8 @@ current: 19:14
 
 ## 19:16 三春ビル
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 19:16
 ```
@@ -2079,8 +2071,8 @@ current: 19:16
 それにしてもだいぶ奥まったところにありますが、一体どこから入れるのでしょうか？
 地図からは確認できないので、行って確認しましょう。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 19:18
 ```
@@ -2093,8 +2085,8 @@ current: 19:18
 
 登ったあと、周辺をうろうろしたのですが、どうしてもステーションが見つかりません。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 18:47
 current: 19:21
 ```
@@ -2116,8 +2108,8 @@ current: 19:21
 
 <span style="font-size: 1.5em">うおおおお、**本当にあった！！！！！！**</span>
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 8th
 start: 18:47
 finish: 19:22
@@ -2145,15 +2137,15 @@ total-price: ???
 
 戻ってきました。**三春ビル**です。それでは9回目のライドを始めましょう。
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 9th
 start: 19:37
 station: 三春ビル
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 19:37
 current: 19:37
 ```
@@ -2166,8 +2158,8 @@ current: 19:37
 
 今回はこのルートで行きます。前回、「残り10分になったら最寄りのステーションに返そう！」とか言っていたのは**流石にバカすぎの作戦だった**ので、今回はきちんと目的地を決めます。距離も控えめで、無理ゲー感は少ないと思います。**毎回似たようなこと言ってないか？**
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 19:37
 current: 19:39
 ```
@@ -2181,16 +2173,16 @@ current: 19:39
 
 待ちます。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 19:37
 current: 19:43
 ```
 
 ![](/blog/9e99f053820466dc.jpg?w=1024&h=768&th=TAgKDYBHanhgeZaGiYdnh7eAMwgo "ぐねぐねロード")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 19:37
 current: 19:46
 ```
@@ -2198,8 +2190,8 @@ current: 19:46
 
 ![](/blog/73045f1c017e21d3.jpg?w=1024&h=768&th=kwgKFYDsVmZ8eIawhUlaaN92po9z "なんか普通の路地bot")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 19:37
 current: 19:56
 ```
@@ -2220,8 +2212,8 @@ current: 19:56
 
 ## 20:05 🚲 ヨークフーズ 上大岡店
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 19:37
 current: 20:05
 ```
@@ -2240,8 +2232,8 @@ current: 20:05
 
 ………………
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 19:37
 current: 20:07
 ```
@@ -2283,8 +2275,8 @@ HELLO CYCLING アプリに載ってる場所にもステーションが無い！
 </p>
 
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 9th
 start: 19:37
 finish: 20:08
@@ -2361,15 +2353,15 @@ Apple Maps や Google Maps に**詳細な返却場所が載っている**こと�
 
 ステーションがありました。**10回目**のライドを始めましょう……**全然気が乗らねえ………**
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 10th
 start: 20:43
 station: 江ノ電バス 横浜営業所
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 20:43
 current: 20:43
 ```
@@ -2386,8 +2378,8 @@ current: 20:43
 
 <b>「キーッ！！！！」</b>と私が怒る姿を見たかった皆様、申し訳ありません😅
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 20:43
 current: 20:45
 ```
@@ -2413,8 +2405,8 @@ current: 20:45
 
 ゴツめの歩道橋がありました。自転車も通れそうですが、面白いとか言ってる場合ではないのでスルーします。**本当に時間がない**
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 20:43
 current: 20:54
 ```
@@ -2428,8 +2420,8 @@ current: 20:54
 
 ## 21:00 🚲 新杉田駅
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 20:43
 current: 21:00
 ```
@@ -2468,8 +2460,8 @@ current: 21:00
 
 また、金沢八景方面から若干離れている「新杉田駅東口」でレンタル開始すると、**2ステーション間分タイムロスすることになる**ため、その観点からも引き返して自転車を返却した方が良さそうです。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 20:43
 current: 21:05
 ```
@@ -2485,8 +2477,8 @@ current: 21:05
 
 ## 21:09 🚲 新杉田駅東口
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 20:43
 current: 21:09
 ```
@@ -2521,8 +2513,8 @@ current: 21:09
 さっきの駐輪場の返却予約して爆速で戻ります！！！！！<br><span style="color: red">キーッ！！！！！！！</span>
 </div>
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 20:43
 current: 21:11
 ```
@@ -2536,8 +2528,8 @@ current: 21:11
 
 ![](/blog/9f369f48ea6fdda3.jpg?w=1024&h=768&th=VggOBYJ3d4dgeoiXh3l2iT96JVP2)
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 10th
 start: 20:43
 finish: 21:12
@@ -2678,15 +2670,15 @@ UNEXPECTED AEON
 
 ![](/blog/c537137f3ee2f71f.jpg?w=1024&h=768&th=jggGFYJaqolhe3o7swidqYxg2Ah6)
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 11th
 start: 21:32
 station: 新杉田駅東口
 ```
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 21:36
 ```
@@ -2695,8 +2687,8 @@ current: 21:36
 
 またここを通ります。
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 21:38
 ```
@@ -2713,8 +2705,8 @@ current: 21:38
 
 **戻ります。**
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 21:44
 ```
@@ -2728,8 +2720,8 @@ current: 21:44
 
 ## 21:48 🚲 湾岸道路
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 21:48
 ```
@@ -2746,8 +2738,8 @@ current: 21:48
 
 まあ、もう時間ないので「30分以内に返却！」とか**気にせず**走ります。いや、時間ないからこそ気にするのか？
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 21:50
 ```
@@ -2770,24 +2762,24 @@ current: 21:50
 
 ![](/blog/4c4a92cdf99206bf.jpg?w=1024&h=768&th=0BgKDYJ4h3dweHebh2iHeJR5P2r3 "良さめ工業 かと思ったら ヲサメ だった")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 21:56
 ```
 
 ![](/blog/e1edbacfa8dc9c46.jpg?w=1024&h=768&th=FfgNFYLfd4dhd4hnh4eIiOmg-mpm "鳥浜駅 (三井アウトレットパーク 横浜ベイサイド前)")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 21:58
 ```
 
 ![](/blog/0a1fe971b7bdbbba.jpg?w=1024&h=768&th=jwgGDYAJeYjKWKrGfJZpdGFmcAB3 "並木北駅⁉️")
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 22:01
 ```
@@ -2801,8 +2793,8 @@ current: 22:01
 
 ## 22:06 🚲 幸浦駅
   
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 22:06
 ```
@@ -2827,8 +2819,8 @@ current: 22:06
 
 <small>(初見の方向け: 私は調布の大学に通っています)</small>
 
-```use-defined-component
-use: time-limit
+```use-component
+component: timeLimit
 start: 21:32
 current: 22:08
 ```
@@ -2841,8 +2833,8 @@ current: 22:08
 
 ![](/blog/9b47bcf19dc9a244.jpg?w=1024&h=768&th=jQgKDYB1d4iAiHeGd2iHeL4W8C5E)
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 11th
 start: 21:32
 finish: 22:09
@@ -3033,8 +3025,8 @@ total-price: ???
 ここまでの11 (+1) 回のライドで培った経験を活かして、爆速レンタルを試みます。
 **HELLO CYCLING 早くロードしろ！！！！！！！！！**
 
-```use-defined-component
-use: start-rental
+```use-component
+component: startRental
 times: 12th
 start: 22:45
 station: ⻑浜公園
@@ -3142,8 +3134,8 @@ station: ⻑浜公園
 
 ![](/blog/016f10e775021186.jpg?w=1024&h=768&th=SQgGDYBrWJZwh4hxiZlndqWglIsJ)
 
-```use-defined-component
-use: finish-rental
+```use-component
+component: finishRental
 times: 12th
 start: 22:45
 finish: 23:11
