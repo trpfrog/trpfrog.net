@@ -91,7 +91,7 @@
     "use-sound": "catalog:"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.0-rc.7",
+    "@cloudflare/vite-plugin": "2.0.0",
     "@mdx-js/rollup": "catalog:",
     "@shikijs/transformers": "catalog:",
     "@tailwindcss/postcss": "catalog:",
