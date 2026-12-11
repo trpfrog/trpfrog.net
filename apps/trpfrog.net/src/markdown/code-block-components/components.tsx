@@ -6,7 +6,6 @@ import {
 } from './definitions/centering'
 import { conversationCCBC } from './definitions/conversation'
 import { dangerouslySetInnerHtmlCCBC } from './definitions/dangerously-set-inner-html'
-import { defineComponentCCBC, useDefinedComponentCCBC } from './definitions/define-component'
 import { detailsCCBC } from './definitions/details'
 import { horizontalImagesCCBC } from './definitions/horizontal-images'
 import { horizontalScrollCCBC } from './definitions/horizontal-scroll'
@@ -51,8 +50,6 @@ export const components = {
   'show-all': deprecatedShowAllCCBC,
   'details': detailsCCBC,
   'use-effect': markdownUseEffectCCBC,
-  'define-component': defineComponentCCBC,
-  'use-defined-component': useDefinedComponentCCBC,
   'post-module': postModuleCCBC,
   'use-component': useComponentCCBC,
   'markdown-example': markdownExampleCCBC,
