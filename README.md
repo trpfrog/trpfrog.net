@@ -24,7 +24,7 @@
 vp run -r secrets:dev                            # writes .env, .env.local and .dev.vars, overwriting existing files
 ```
 
-trpfrog.net and admin are built with Void and run on Cloudflare Workers. Void reads only `.env`, so the templates are not named `.env.*`.
+trpfrog.net and admin run on Cloudflare Workers through `@cloudflare/vite-plugin`, which reads `.env` in development. It also reads `.env.local` and lets it override `.env`, so do not keep one in these apps.
 
 ### Deployment
 
@@ -60,7 +60,7 @@ trpfrog.net and admin are built with Void and run on Cloudflare Workers. Void re
 ### trpfrog.net
 
 - **Next.js** APIs on **vinext** (Vite) for building the website
-- **Void** on **Cloudflare Workers** for website hosting
+- **Cloudflare Workers** for website hosting
 - **CSS Modules** for *complex* styling
 - **Vanilla Extract** for *more complex* styling
 - **Hono** for BFF

@@ -6,7 +6,7 @@ type RateLimiter = {
 
 /**
  * Workers の Rate Limiting binding で、キーごとのリクエスト数を数える。
- * 上限は void.config.ts の `ratelimits` で決める。カウントは Cloudflare 側で共有されるので、
+ * 上限は cloudflare.config.ts で決める。カウントは Cloudflare 側で共有されるので、
  * Worker のインスタンスが入れ替わっても効く。binding がない環境 (テストなど) では制限しない。
  */
 export async function isRateLimited(binding: string, key: string): Promise<boolean> {

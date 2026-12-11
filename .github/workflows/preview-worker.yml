@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       worker:
-        description: Worker name in the app's void.config.ts
+        description: Worker name in the app's cloudflare.config.ts
         required: true
         type: string
 

@@ -1,11 +1,11 @@
 import path from 'node:path'
 
+import { cloudflare } from '@cloudflare/vite-plugin'
 import mdx from '@mdx-js/rollup'
 import { staticAssetsAdapter } from '@vinext/cloudflare/cache/static-assets-adapter'
 import remarkGfm from 'remark-gfm'
 import vinext from 'vinext'
 import { defineConfig, loadEnv, runnerImport, type Plugin, type PluginOption } from 'vite-plus'
-import { voidPlugin } from 'void'
 
 import { postModulesPlugin } from './tools/postModulesPlugin'
 
@@ -53,7 +53,7 @@ function vercelOidcBrowserEntryPlugin(): Plugin {
   }
 }
 
-// Vitest は Node.js で動かすので、vinext と Void のプラグインはテスト以外でだけ使う
+// Vitest は Node.js で動かすので、vinext と Cloudflare のプラグインはテスト以外でだけ使う
 function plugins(mode: string): PluginOption[] {
   const postModules = postModulesPlugin({
     postsDir: path.resolve(import.meta.dirname, '../../posts'),
@@ -79,7 +79,12 @@ function plugins(mode: string): PluginOption[] {
       prerender: true,
       cache: { cdn: staticAssetsAdapter() },
     }),
-    voidPlugin(),
+    cloudflare({
+      viteEnvironment: { name: 'rsc', childEnvironments: ['ssr'] },
+      // inspectorPort は既定で 9229 を使うので、衝突を避けるために自動選択させる (0)
+      inspectorPort: 0,
+      types: { generate: false },
+    }),
   ]
 }
 

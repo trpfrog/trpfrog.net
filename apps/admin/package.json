@@ -45,6 +45,7 @@
     "ts-pattern": "catalog:"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.7",
     "@trpfrog.net/config-typescript": "workspace:*",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
@@ -59,8 +60,7 @@
     "react-server-dom-webpack": "catalog:",
     "tailwindcss": "catalog:",
     "vinext": "catalog:",
-    "vite": "catalog:",
-    "void": "catalog:"
+    "vite": "catalog:"
   },
   "type": "module"
 }

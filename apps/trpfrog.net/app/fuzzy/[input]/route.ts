@@ -6,7 +6,7 @@ import { isRateLimited } from '@/lib/rateLimit'
 import { fetchCandidatePaths } from '../paths'
 import { suggestFuzzyPath } from '../suggestFuzzyPath'
 
-/** 上限は void.config.ts の `ratelimits` で決める */
+/** 上限は cloudflare.config.ts で決める */
 const RATE_LIMITER = 'FUZZY_RATE_LIMITER'
 /** IP を変えて送られても OpenAI の呼び出しが増えすぎないよう全体でも数える */
 const GLOBAL_RATE_LIMITER = 'FUZZY_GLOBAL_RATE_LIMITER'
