@@ -1,4 +1,4 @@
-# `vp run secrets:dev` writes .env from this file. Void reads no other dotenv file.
+# `vp run secrets:dev` writes .env from this file. A .env.local would override it.
 DATABASE_URL=op://Development/trpfrog.net/DATABASE_URL
 MICRO_CMS_API_KEY=op://Development/trpfrog.net/MICRO_CMS_API_KEY
 GOOGLE_FONTS_API_KEY=op://Development/trpfrog.net/GOOGLE_FONTS_API_KEY
