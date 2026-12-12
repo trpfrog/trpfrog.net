@@ -34,7 +34,7 @@
     "prettier-plugin-tailwindcss": "catalog:",
     "skills": "catalog:",
     "tsr": "catalog:",
-    "turbo": "^2.11.10",
+    "turbo": "^2.11.14",
     "type-fest": "catalog:",
     "typescript": "catalog:",
     "vite-plus": "catalog:"
