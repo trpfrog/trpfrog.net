@@ -8,25 +8,30 @@
       <stop offset="1" stop-color="#258efd"/>
     </linearGradient>
     <clipPath id="frame"><circle cx="50" cy="50" r="50"/></clipPath>
+    <path id="box" d="M11.46599 66.51471L1.6 58.5Q.3 56.9 2.7 56.7L27.5 54.9L97.7 49.5Q100.5 49.3 98.8 51.5L90.5 61.5L88 104H15.54253Z"/>
+    <clipPath id="leftPanel">
+      <path d="M11.46599 66.51471L1.6 58.5Q.3 56.9 2.7 56.7L26.5 54.97Q27.5 54.9 28.2 55.7L37.5 65L39 104H15.54253Z"/>
+    </clipPath>
   </defs>
   <g clip-path="url(#frame)" stroke-linejoin="round">
     <rect width="100" height="100" fill="url(#sky)"/>
     <path d="M50.75 52.5L34.8 -25.89L66.7 -25.89Z M50.75 52.5L94.9 -14.21L117.46 8.35Z M50.75 52.5L129.14 36.55L129.14 68.45Z M50.75 52.5L117.46 96.65L94.9 119.21Z M50.75 52.5L66.7 130.89L34.8 130.89Z M50.75 52.5L6.6 119.21L-15.96 96.65Z M50.75 52.5L-27.64 68.45L-27.64 36.55Z M50.75 52.5L-15.96 8.35L6.6 -14.21Z" fill="#fff" fill-opacity=".45"/>
     <circle cx="50.75" cy="51.75" r="43.75" fill="#fff"/>
-    <polygon points="84,50 99,50 90.25,61.83 84,62.24" fill="#d6a972" stroke="#fff" stroke-width="5.8"/>
-    <polygon points="84,50 99,50 90.25,61.83 84,62.24" fill="#d6a972"/>
-    <g fill="none" stroke="#fff" stroke-width="5.8">
-      <polygon points="1.25,57 27.5,54.9 36.9,65 10.6,66.25"/>
-      <polygon points="10.6,66.25 39.2,64.89 39.2,104 10.6,104"/>
-      <polygon points="38.2,65.21 90.25,61.83 90.25,104 38.2,104"/>
-    </g>
+    <!-- 箱の外周をまとめて縁取り、右のふたは顔の後ろに置く -->
+    <use href="#box" fill="#fff" stroke="#fff" stroke-width="6.2"/>
+    <use href="#box" fill="#d6a972"/>
     <circle cx="50.75" cy="51.75" r="40.65" fill="#86dc21"/>
-    <polygon points="10.6,66.25 39.2,64.89 39.2,104 10.6,104" fill="#d4a972"/>
-    <polygon points="19.7,65.82 27.7,65.44 27.7,104 19.7,104" fill="#bc8c4c"/>
-    <polygon points="38.2,65.21 90.25,61.83 90.25,104 38.2,104" fill="#e0c399"/>
-    <polygon points="59,63.86 70,63.15 70,104 59,104" fill="#cd9b5c"/>
-    <polygon points="1.25,57 27.5,54.9 36.9,65 10.6,66.25" fill="#bc8c4c"/>
-    <polygon points="10.07,56.29 17.83,55.67 27.7,65.44 19.7,65.82" fill="#9f7140"/>
+    <!-- 左のふたと側面 -->
+    <g clip-path="url(#leftPanel)">
+      <rect width="40" height="104" fill="#bc8c4c"/>
+      <path d="M11.46599 66.51471L37.5 65L39 104H15.54253Z" fill="#d4a972"/>
+      <!-- テープの左上を顔の円とふたの交点に合わせる -->
+      <path d="M20.25 66.0036L28.25 65.5382L30.15 104H22.15Z" fill="#bc8c4c"/>
+      <path d="M10.338264 56.144782l-2 -2h8L28.25 65.5382L20.25 66.0036Z" fill="#9f7140"/>
+    </g>
+    <!-- 正面 -->
+    <path d="M37.5 65L90.5 61.5L88 104H39Z" fill="#e0c399"/>
+    <path d="M59 63.58L70 62.85L70.3 104H59.3Z" fill="#cd9b5c"/>
     <circle cx="39.5" cy="37" r="4.2" fill="#262823"/>
     <circle cx="68.5" cy="34.8" r="4.1" fill="#262823"/>
     <line x1="50.5" y1="46" x2="62" y2="45" stroke="#262823" stroke-width="2.1" stroke-linecap="round"/>
