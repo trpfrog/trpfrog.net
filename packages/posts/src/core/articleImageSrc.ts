@@ -1,3 +1,7 @@
+import * as v from 'valibot'
+
+import { safeValidateUnknown } from '@trpfrog.net/utils'
+
 /** 撮影地点 direction は真北から時計回りの度数 */
 export interface ArticleImageLocation {
   lat: number
@@ -43,28 +47,27 @@ export function formatArticleImageSrc({
   return `/${key}${query ? `?${query}` : ''}`
 }
 
+const DegreesSchema = v.pipe(v.string(), v.decimal(), v.toNumber())
+
+const LocationQuerySchema = v.pipe(
+  v.object({
+    lat: v.pipe(DegreesSchema, v.minValue(-90), v.maxValue(90)),
+    lng: v.pipe(DegreesSchema, v.minValue(-180), v.maxValue(180)),
+    dir: v.fallback(v.optional(DegreesSchema), undefined),
+  }),
+  v.transform(({ lat, lng, dir }): ArticleImageLocation => ({ lat, lng, direction: dir })),
+)
+
 export function parseArticleImageSrc(src: string): ArticleImageSrc {
   const [path = '', query] = src.split('?')
   const params = new URLSearchParams(query)
+  const location = safeValidateUnknown(LocationQuerySchema, Object.fromEntries(params))
   const toNumber = (value: string | null) => parseInt(value ?? '', 10) || undefined
   return {
     key: path.replace(/^\/+/, ''),
     width: toNumber(params.get('w')),
     height: toNumber(params.get('h')),
     thumbHash: params.get('th') ?? undefined,
-    location: parseLocation(params),
+    location: location.success ? location.output : undefined,
   }
-}
-
-function parseLocation(params: URLSearchParams): ArticleImageLocation | undefined {
-  const toFloat = (value: string | null) => {
-    const n = parseFloat(value ?? '')
-    return Number.isFinite(n) ? n : undefined
-  }
-  const lat = toFloat(params.get('lat'))
-  const lng = toFloat(params.get('lng'))
-  if (lat === undefined || lng === undefined) return undefined
-  if (Math.abs(lat) > 90 || Math.abs(lng) > 180) return undefined
-  const direction = toFloat(params.get('dir'))
-  return direction === undefined ? { lat, lng } : { lat, lng, direction }
 }

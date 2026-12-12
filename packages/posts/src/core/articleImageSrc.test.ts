@@ -86,6 +86,20 @@ describe('parseArticleImageSrc', () => {
     expect(parseArticleImageSrc(`/blog/a.jpg?${query}`).location).toBeDefined()
   })
 
+  it.each(['lat=&lng=139.2', 'lat=35.1north&lng=139.2'])(
+    '座標が数字でない %s は撮影地点とみなさない',
+    query => {
+      expect(parseArticleImageSrc(`/blog/a.jpg?${query}`).location).toBeUndefined()
+    },
+  )
+
+  it('方角が数字でなければ方角だけを捨てる', () => {
+    expect(parseArticleImageSrc('/blog/a.jpg?lat=35.1&lng=139.2&dir=north').location).toEqual({
+      lat: 35.1,
+      lng: 139.2,
+    })
+  })
+
   it('緯度か経度が欠けていれば撮影地点はない', () => {
     expect(parseArticleImageSrc('/blog/a.jpg?lat=35.1&dir=90').location).toBeUndefined()
   })
