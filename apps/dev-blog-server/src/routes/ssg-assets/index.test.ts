@@ -1,5 +1,7 @@
+import path from 'node:path'
+
 import * as v from 'valibot'
-import { describe, expect, it } from 'vite-plus/test'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
 import { validateUnknown } from '@trpfrog.net/utils'
 
@@ -16,6 +18,15 @@ async function fetchJson(path: string): Promise<unknown> {
   expect(response.status).toBe(200)
   return response.json()
 }
+
+// 記事の置き場所はアプリのディレクトリを基準に決まる
+beforeEach(() => {
+  vi.spyOn(process, 'cwd').mockReturnValue(path.resolve(import.meta.dirname, '../../..'))
+})
+
+afterEach(() => {
+  vi.restoreAllMocks()
+})
 
 describe('photo-locations', () => {
   it('撮影地点のある公開記事だけを返す', async () => {
