@@ -33,8 +33,8 @@ export function BottomRightResizableBox({
         render={<button type="button" aria-label={handleLabel} />}
       >
         {/* 箱の角の丸みに沿った弧 */}
-        <svg viewBox="0 0 16 16" aria-hidden>
-          <path d="M1 15 V13 A12 12 0 0 1 13 1 H15" />
+        <svg viewBox="0 0 20 20" aria-hidden>
+          <path d="M1.5 18 V13.5 A12 12 0 0 1 13.5 1.5 H18" />
         </svg>
       </Handle>
     </Box>

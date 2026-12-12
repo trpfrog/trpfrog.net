@@ -2,8 +2,7 @@
   --edge: 8px;
   /* 指でもつかめるように 箱の外まで当たり判定を広げる 中の操作は邪魔しない */
   --overhang: 16px;
-  --grip-width: 2px;
-  --corner-grip-size: 16px;
+  --grip-width: 3px;
   position: relative;
   box-sizing: border-box;
   padding: var(--edge);
@@ -16,19 +15,19 @@
   position: absolute;
   top: calc(-1 * var(--overhang));
   left: calc(-1 * var(--overhang));
-  --grip-opacity: 0.4;
+  --grip-opacity: 0.3;
 
   /* マウスなら 地図に触れるまでつまみを隠しておく */
   @media (hover: hover) {
     --grip-opacity: 0;
 
     .box:is(:hover, :active, :has(:focus-visible)) & {
-      --grip-opacity: 0.4;
+      --grip-opacity: 0.3;
     }
   }
 
   .box &:is(:hover, :active) {
-    --grip-opacity: 0.8;
+    --grip-opacity: 0.6;
   }
 }
 
@@ -53,12 +52,12 @@
 .top {
   right: 0;
   height: calc(var(--overhang) + var(--edge));
-  /* 角のつまみを除いた残りの真ん中に置く */
-  padding: var(--overhang) 0 0 calc(var(--overhang) + var(--corner-grip-size));
+  /* 箱の外に広げた分を除いて つまみを辺の真ん中に置く */
+  padding: var(--overhang) 0 0 var(--overhang);
   place-items: center;
 
   &::before {
-    width: 28px;
+    width: 32px;
     height: var(--grip-width);
   }
 }
@@ -66,12 +65,12 @@
 .left {
   bottom: 0;
   width: calc(var(--overhang) + var(--edge));
-  padding: calc(var(--overhang) + var(--corner-grip-size)) 0 0 var(--overhang);
+  padding: var(--overhang) 0 0 var(--overhang);
   place-items: center;
 
   &::before {
     width: var(--grip-width);
-    height: 28px;
+    height: 32px;
   }
 }
 
@@ -89,8 +88,8 @@
     /* 線を枠の真ん中に通す */
     top: calc(var(--overhang) + (var(--edge) - var(--grip-width)) / 2);
     left: calc(var(--overhang) + (var(--edge) - var(--grip-width)) / 2);
-    width: var(--corner-grip-size);
-    height: var(--corner-grip-size);
+    width: 20px;
+    height: 20px;
     fill: none;
     stroke: currentColor;
     stroke-width: var(--grip-width);
