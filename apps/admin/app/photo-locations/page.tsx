@@ -2,7 +2,7 @@
 
 import { Loader, Text, Title } from '@mantine/core'
 import { useAtomValue } from 'jotai'
-import useSWR from 'swr'
+import useSWRImmutable from 'swr/immutable'
 
 import { websiteOriginAtom } from '@/atom/origin'
 
@@ -10,7 +10,7 @@ import { fetchAllPhotoLocations } from './actions'
 import { PhotoMap } from './PhotoMap'
 
 export default function PhotoLocationsPage() {
-  const { data, error } = useSWR('photo-locations', fetchAllPhotoLocations)
+  const { data, error } = useSWRImmutable('photo-locations', fetchAllPhotoLocations)
   const websiteOrigin = useAtomValue(websiteOriginAtom)
   const postCount = data?.length ?? 0
   const photoCount = data?.reduce((sum, post) => sum + post.locations.length, 0) ?? 0
