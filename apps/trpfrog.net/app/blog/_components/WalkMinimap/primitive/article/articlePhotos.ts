@@ -1,10 +1,11 @@
 import type { BlogPageNumber, PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
 import { clearFragment, photoFragment } from '../../photoFragment'
+import { bindPageScroll } from '../behaviors/pageScroll'
 import type { RouteProgress } from '../route'
 import { locate } from './locate'
 import { type ImageAnchor, matchAnchors } from './photoAnchors'
-import { scrollToCenter, trackPhotos } from './photoTracker'
+import { measurePhotos, scrollToCenter } from './photoElements'
 
 export interface Article {
   locations: readonly PostImageLocation[]
@@ -18,7 +19,7 @@ export function createArticlePhotos(
   onRead: (progress: RouteProgress | undefined) => void,
 ) {
   let anchors: ImageAnchor[] = []
-  let tracking: ReturnType<typeof trackPhotos> | undefined
+  let pageScroll: ReturnType<typeof bindPageScroll> | undefined
   /** リンクで移ってきた写真と そのとき合わせたスクロール位置 */
   let linkedPhoto: { id: PostPhotoId; scrollY: number } | undefined
 
@@ -40,20 +41,21 @@ export function createArticlePhotos(
 
   return {
     track: () => {
-      tracking = trackPhotos({
-        onMeasure: photos => {
+      pageScroll = bindPageScroll({
+        // 本文が後から流れてきたり画像が読み込まれたりすると位置がずれるので測り直す
+        onLayout: () => {
           const { locations, page } = getArticle()
-          anchors = matchAnchors(locations, page, photos)
+          anchors = matchAnchors(locations, page, measurePhotos())
           followPhotoLink()
         },
         onScroll: viewport => onRead(locate(getArticle().locations, anchors, viewport)),
       })
       return () => {
-        tracking?.stop()
-        tracking = undefined
+        pageScroll?.stop()
+        pageScroll = undefined
       }
     },
-    remeasure: () => tracking?.remeasure(),
+    remeasure: () => pageScroll?.refresh(),
     scrollTo: (index: number) => {
       const anchor = anchors.find(a => a.index === index)
       if (anchor) scrollToCenter(anchor, 'smooth')

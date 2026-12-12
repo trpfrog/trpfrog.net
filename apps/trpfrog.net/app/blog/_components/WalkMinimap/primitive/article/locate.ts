@@ -1,5 +1,6 @@
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
+import type { Viewport } from '../behaviors/pageScroll'
 import { interpolateDirection, routeLength, type RouteProgress, splitRoute } from '../route'
 import type { ImageAnchor } from './photoAnchors'
 
@@ -7,12 +8,6 @@ import type { ImageAnchor } from './photoAnchors'
 const SCROLL_METERS_PER_VIEWPORT = 200
 /** スクロール位置の端数で写真に着いたり離れたりしないための余裕 */
 const PHOTO_CENTER_TOLERANCE_PX = 1
-
-/** 画面に映っている範囲 ページ全体の座標で持つ */
-export interface Viewport {
-  top: number
-  bottom: number
-}
 
 const anchorCenter = ({ top, bottom }: ImageAnchor) => (top + bottom) / 2
 

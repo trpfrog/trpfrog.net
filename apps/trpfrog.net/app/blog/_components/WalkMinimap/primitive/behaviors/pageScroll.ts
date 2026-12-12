@@ -1,0 +1,46 @@
+/** 画面に映っている範囲 ページ全体の座標で持つ */
+export interface Viewport {
+  top: number
+  bottom: number
+}
+
+/**
+ * ページのスクロールと高さの変化を 1 フレームに 1 回にまとめて知らせる
+ * 高さが変わったときは onLayout の後に onScroll を呼ぶ
+ */
+export function bindPageScroll(handlers: {
+  onLayout: () => void
+  onScroll: (viewport: Viewport) => void
+}) {
+  let frame = 0
+  let isLayoutChanged = false
+  const schedule = () => {
+    frame ||= requestAnimationFrame(() => {
+      frame = 0
+      if (isLayoutChanged) {
+        isLayoutChanged = false
+        handlers.onLayout()
+      }
+      handlers.onScroll({ top: window.scrollY, bottom: window.scrollY + window.innerHeight })
+    })
+  }
+  const refresh = () => {
+    isLayoutChanged = true
+    schedule()
+  }
+
+  const observer = new ResizeObserver(refresh)
+  observer.observe(document.body)
+  window.addEventListener('scroll', schedule, { passive: true })
+  refresh()
+
+  return {
+    /** 高さが変わらなくても onLayout から呼び直す */
+    refresh,
+    stop: () => {
+      observer.disconnect()
+      window.removeEventListener('scroll', schedule)
+      cancelAnimationFrame(frame)
+    },
+  }
+}

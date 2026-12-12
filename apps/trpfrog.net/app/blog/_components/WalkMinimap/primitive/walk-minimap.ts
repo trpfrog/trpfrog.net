@@ -1,16 +1,9 @@
-import {
-  type ChangeDetails,
-  createRovingFocus,
-  css,
-  definePrimitive,
-  dispatch,
-  live,
-  selects,
-} from '@ui-sdk/core'
+import { type ChangeDetails, css, definePrimitive, dispatch, live, selects } from '@ui-sdk/core'
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
 import { type Article, createArticlePhotos } from './article'
+import { createSequenceFocus } from './behaviors/sequenceFocus'
 import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from './map'
 import { createLocationEaser } from './motion'
 import { type CurrentLocation, isSameRoute, latLngAt } from './route'
@@ -35,25 +28,6 @@ interface WalkMinimapState extends MapViewState {
 /** 新しいタブで開くなどの修飾キー付きのクリックはリンクのまま通す */
 const isPlainClick = (event: MouseEvent) =>
   event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey
-
-/** 矢印キーなら歩いた順で前後の写真 Home と End なら最初と最後の写真 */
-function photoIndexAfterKey(event: KeyboardEvent, index: number, count: number) {
-  if (event.ctrlKey || event.metaKey || event.altKey) return undefined
-  switch (event.key) {
-    case 'ArrowRight':
-    case 'ArrowDown':
-      return Math.min(index + 1, count - 1)
-    case 'ArrowLeft':
-    case 'ArrowUp':
-      return Math.max(index - 1, 0)
-    case 'Home':
-      return 0
-    case 'End':
-      return count - 1
-    default:
-      return undefined
-  }
-}
 
 /** 本文のスクロールに合わせて地図の現在地を動かす 見た目は React 側で付ける */
 export const walkMinimap = definePrimitive({
@@ -98,16 +72,17 @@ export const walkMinimap = definePrimitive({
     const articlePhotos = createArticlePhotos(() => ({ locations, page }), easer.moveTo)
 
     // Tab では現在地の写真に入り 矢印キーで歩いた順に移る
-    const photoFocus = createRovingFocus<WalkMinimapState, { value: number }>(context, {
+    const photoFocus = createSequenceFocus(context, {
       slot: 'photo',
       key: 'focusedPhoto',
+      count: () => locations.length,
       remember: false,
       preferred: ({ props }) => locations[props.value] === store.get().nearestPhoto,
       // 地図の外の点にフォーカスすると見えないうえにページがスクロールする
       focusable: ({ props }) => store.get().visiblePhotos.includes(props.value),
       // 見えていない点へは地図を動かしてからフォーカスが移る
-      reveal: key => {
-        const photo = locations[Number(key)]
+      reveal: index => {
+        const photo = locations[index]
         if (photo) mapView.panTo(photo)
       },
     })
@@ -132,12 +107,6 @@ export const walkMinimap = definePrimitive({
       },
       mountMap: mapView.mount,
       photoFocus,
-      movePhotoFocus: (event: KeyboardEvent, index: number) => {
-        const next = photoIndexAfterKey(event, index, locations.length)
-        if (next === undefined) return
-        event.preventDefault()
-        photoFocus.focus(String(next))
-      },
       selectPhoto: (
         index: number,
         details: { reason: PhotoSelectReason; event?: Event } = { reason: 'imperative' },
@@ -180,7 +149,8 @@ export const walkMinimap = definePrimitive({
           event.preventDefault()
           api.selectPhoto(props.value, { reason: 'photo-press', event })
         },
-        keydown: (event, { props, api }) => api.movePhotoFocus(event as KeyboardEvent, props.value),
+        keydown: (event, { props, api }) =>
+          api.photoFocus.keydown(event as KeyboardEvent, props.value),
       },
     }),
     'nearest-photo': slot<{}, { location: PostImageLocation | undefined }>({

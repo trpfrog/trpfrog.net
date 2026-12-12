@@ -1,18 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import { easeInOut, easingFor, nearestAngle } from './ease'
-
-describe('easeInOut', () => {
-  it('強さ 1 では等速になる', () => {
-    expect(easeInOut(0.25, 1)).toBe(0.25)
-  })
-
-  it('強いほど出だしがゆっくりで 真ん中では半分に達する', () => {
-    expect(easeInOut(0.1, 3)).toBeLessThan(easeInOut(0.1, 2))
-    expect(easeInOut(0.5, 3)).toBe(0.5)
-    expect(easeInOut(1, 3)).toBe(1)
-  })
-})
+import { easingFor, nearestAngle } from './ease'
 
 describe('easingFor', () => {
   it('遠いほど緩急が強く時間も長いが 上限で止まる', () => {
