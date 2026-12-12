@@ -21,6 +21,7 @@ import { postModuleCCBC, useComponentCCBC } from './definitions/post-module'
 import { profileCardsCCBC } from './definitions/profile-cards'
 import { resultBoxCCBC } from './definitions/result-box'
 import { deprecatedShowAllCCBC } from './definitions/show-all'
+import { svgDiagramCCBC } from './definitions/svg-diagram'
 import { titledFrameCCBC } from './definitions/titled-frame'
 import { twitterCCBC } from './definitions/twitter'
 import { twitterArchivedCCBC } from './definitions/twitter-archived'
@@ -43,6 +44,7 @@ export const components = {
   'ignore-read-count': ignoreReadCountCCBC,
   'dangerously-set-inner-html': dangerouslySetInnerHtmlCCBC,
   'mermaid': mermaidCCBC,
+  'svg-diagram': svgDiagramCCBC,
   'titled-frame': titledFrameCCBC,
   'caution': cautionCCBC,
   'infobox': infoboxCCBC,
