@@ -6,8 +6,6 @@ import { BlogPostBuildOption, buildBlogPost } from '../core/buildBlogPost.ts'
 import { getPostSlugFromPath, getPostsDirectory, resolvePostPath } from '../core/paths.ts'
 import { searchBlogPost as search, SearchOption } from '../core/search.ts'
 
-const postsDirectory = getPostsDirectory()
-
 export { getPostSlugFromPath, getPostsDirectory, resolvePostPath }
 
 /**
@@ -17,7 +15,9 @@ export { getPostSlugFromPath, getPostsDirectory, resolvePostPath }
 export function readMarkdownFromSlug(slug: string): Promise<string> {
   const resolvedPath = resolvePostPath(slug)
   if (!resolvedPath) {
-    return Promise.reject(new Error(`No such file: ${path.join(postsDirectory, `${slug}.md`)}`))
+    return Promise.reject(
+      new Error(`No such file: ${path.join(getPostsDirectory(), `${slug}.md`)}`),
+    )
   }
   return fs.promises.readFile(resolvedPath, 'utf8')
 }
@@ -36,7 +36,8 @@ export async function readBlogPost(slug: string, option?: BlogPostBuildOption): 
  * Read all markdown file names
  */
 async function readAllMarkdownFileNames(): Promise<string[]> {
-  return fs.promises.readdir(postsDirectory).then(dir => dir.filter(e => path.extname(e) === '.md'))
+  const entries = await fs.promises.readdir(getPostsDirectory())
+  return entries.filter(e => path.extname(e) === '.md')
 }
 
 /**
