@@ -4,6 +4,7 @@ date: 2020-12-30
 updated: 2022-06-09
 held: 2020-12-28
 tags: 徒歩, 長編記事
+minimap: enabled
 description: 楽しいね
 thumbnail: https://media.trpfrog.net/blog/cbeef4f590a14f91.png
 ---
@@ -80,15 +81,15 @@ description: 歩くときにぐるぐる回ったりとか、いきなりダッ�
 
 前日に18時間睡眠をキメた私は始発できゅ〜さんと江ノ島へ向かいました。到着は午前7時。まだうっすら暗い時間です。徒歩部の朝は早い。**集合は8時半なのに。** バカだろ
 
-![](/blog/33646f08382a1cef.jpg?w=1200&h=900&th=4AcODYJGhHpvp3aJeqiImeeQkT8J "到着する鬼")
+![](/blog/33646f08382a1cef.jpg?w=1200&h=900&th=4AcODYJGhHpvp3aJeqiImeeQkT8J&lat=35.30953&lng=139.48263&dir=23 "到着する鬼")
 
-![](/blog/b5aa2ef198978407.jpg?w=1200&h=900&th=k0gGRYZw2rm0d2aImLRnfPOLHu_5 "くらげ〜(本物)")
+![](/blog/b5aa2ef198978407.jpg?w=1200&h=900&th=k0gGRYZw2rm0d2aImLRnfPOLHu_5&lat=35.30894&lng=139.48330&dir=159 "くらげ〜(本物)")
 
 そういえばきゅ〜さんが「くらげは飼うのがとても楽」と言っていました。だから駅にいるのかな
 
  
 
-![](/blog/edeb98d4d2398f81.jpg?w=1200&h=900&th=3tYJLYanZ3l_eYeLhrhHd0lglAM3 "駅")
+![](/blog/edeb98d4d2398f81.jpg?w=1200&h=900&th=3tYJLYanZ3l_eYeLhrhHd0lglAM3&lat=35.30877&lng=139.48350&dir=334 "駅")
 
 早く来ているのは僕たちだけではなく、ふみさんもその一人でした。
 
@@ -103,11 +104,11 @@ image: https://media.trpfrog.net/blog/3e434122f4230ef9.jpg
 
  
 
-![](/blog/91812ff65d76b7d7.jpg?w=1200&h=900&th=pvcNBYCXiIh_eHiNdYeHgAWBWwHX "反射する江ノ島")
+![](/blog/91812ff65d76b7d7.jpg?w=1200&h=900&th=pvcNBYCXiIh_eHiNdYeHgAWBWwHX&lat=35.30663&lng=139.48182&dir=195 "反射する江ノ島")
 
-![](/blog/0519c7a8db0e0a2a.jpg?w=1200&h=900&th=5fcRFYJ3iHiPh3eIiFd3h3aAaQeo "を、撮影するオタク")
+![](/blog/0519c7a8db0e0a2a.jpg?w=1200&h=900&th=5fcRFYJ3iHiPh3eIiFd3h3aAaQeo&lat=35.30665&lng=139.48182&dir=137 "を、撮影するオタク")
 
-![](/blog/bbeecf0186b585a9.jpg?w=1200&h=900&th=JtcRFYJniHh_iHeFeHd3iXaAaQip "海に伸びてるやつの先まで行く")
+![](/blog/bbeecf0186b585a9.jpg?w=1200&h=900&th=JtcRFYJniHh_iHeFeHd3iXaAaQip&lat=35.30519&lng=139.48016&dir=201 "海に伸びてるやつの先まで行く")
 
 変な人とも遭遇しました。(羽田の記事を参照)
 
@@ -150,7 +151,7 @@ eno=passをご存知ですか？
 **それを1000円にまとめた**、**eno=pass**なるものが存在するのです！
 ということでまずそれを10人分買います。再発行はできないので注意しましょう。
 
-![](/blog/e478185b62e2c2cd.jpg?w=1200&h=900&th=4ucNFYKHiYh_iXeOd2ZohUiAlgSI "eno=pass")
+![](/blog/e478185b62e2c2cd.jpg?w=1200&h=900&th=4ucNFYKHiYh_iXeOd2ZohUiAlgSI&lat=35.30781&lng=139.48440&dir=325 "eno=pass")
 
 今回は行っていませんが、スパとか水族館とかもこれで割引になるらしいです。
 
@@ -176,11 +177,11 @@ image: https://media.trpfrog.net/blog/035e0753f7e06d1e.jpg
 
 ## 入島
 
-![](/blog/6d44e7618e1d080f.jpg?w=1200&h=900&th=5PcRHYJ5d3d6iIhvhneYd5aAZwl4 "江ノ島の入り口")
+![](/blog/6d44e7618e1d080f.jpg?w=1200&h=900&th=5PcRHYJ5d3d6iIhvhneYd5aAZwl4&lat=35.30763&lng=139.48446&dir=187 "江ノ島の入り口")
 
 江ノ島に入ります。にゅうとうって温泉に入るみたいですね。きゅ〜さんにこの話をしたらケーキの話を始めました。
 
-![](/blog/f3d1a8ec5429e4b7.jpg?w=900&h=1200&th=4egRFQSWiV-XWXiYd3dniI2GMK73 "公衆電話")
+![](/blog/f3d1a8ec5429e4b7.jpg?w=900&h=1200&th=4egRFQSWiV-XWXiYd3dniI2GMK73&lat=35.30676&lng=139.48364&dir=131 "公衆電話")
 
 公衆電話を見つけました。最近の**オタク・ウォーキング**のルールとして、公衆電話を見つけたら[あすなろママ](https://twitter.com/Asunarowasabi_U)に電話をしなくてはいけない……ではなくて連絡を取らないといけないのでTwitterで写真を送ります。微笑んでくれるといいですね。
 
@@ -245,7 +246,7 @@ image: https://media.trpfrog.net/blog/32116aeb683d3244.jpg
 
 **これをあえて避けて**左に曲がり、横断歩道をわたり、しばらく進んで左に曲がると第一チェックポイント、**モース記念碑**が現れます。苔むしてたらモス記念碑だったな(爆笑)
 
-![](/blog/de67f017c8fecc30.jpg?w=1200&h=900&th=YggSNYh4d4iJeYd_eHdndniAhgeI "モース記念碑")
+![](/blog/de67f017c8fecc30.jpg?w=1200&h=900&th=YggSNYh4d4iJeYd_eHdndniAhgeI&lat=35.30256&lng=139.48195&dir=349 "モース記念碑")
 
 海洋生物の研究をしたエドワード・S・モースの功績を讃える記念碑、らしいです。江ノ島に実験所があったとか。**「ここにあったんじゃない？」みたいな碑** があったらしいのですが調査不足により巡り忘れてしまいました……。
 
@@ -269,7 +270,7 @@ tweet: しょぼいチェックポイント
 
 ### 弁財天と世界女性群像噴水池
 
-![](/blog/44cb7a8a47e75911.jpg?w=1200&h=900&th=5ecJHYJNd4ePh3lNmWZ2o7KANwmI "弁財天と世界女性群像噴水池")
+![](/blog/44cb7a8a47e75911.jpg?w=1200&h=900&th=5ecJHYJNd4ePh3lNmWZ2o7KANwmI&lat=35.30244&lng=139.48228&dir=98 "弁財天と世界女性群像噴水池")
 
 こちらはチェックポイントではありません。チェックポイントらしいといえばらしいのですが、なんとなく省きました。モース記念碑と近かったため……
 
@@ -289,7 +290,7 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 ### なんか行き止まりになってるところ (チェックポイント2/18)
 
-![](/blog/28f76bf35ccc516d.jpg?w=1200&h=900&th=5_cJDYJsd4mrh4c_hseUhUByBxOn "なんか行き止まりになってるところ")
+![](/blog/28f76bf35ccc516d.jpg?w=1200&h=900&th=5_cJDYJsd4mrh4c_hseUhUByBxOn&lat=35.30214&lng=139.48307&dir=141 "なんか行き止まりになってるところ")
 
 穴場休憩スペースという感じがします。ただ**バカのオタクが侵攻してくる可能性**((普通はない))があるのでデートにはお勧めはしません。
 
@@ -299,7 +300,7 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 ### 江ノ島ヨットハーバー (チェックポイント 3/18)
 
-![](/blog/66ac2a67c48a795e.jpg?w=1200&h=900&th=Z-cNDYJXinePWXd3lkiIaIZwYgk4 "江ノ島ヨットハーバー展望デッキ")
+![](/blog/66ac2a67c48a795e.jpg?w=1200&h=900&th=Z-cNDYJXinePWXd3lkiIaIZwYgk4&lat=35.29946&lng=139.48382&dir=51 "江ノ島ヨットハーバー展望デッキ")
 
 建物を撮るのを忘れてしまいましたが、江ノ島ヨットハーバーの展望デッキです。こっちも穴場ではないでしょうか？というか**江ノ島の東側は普通来ない。**
 
@@ -313,7 +314,7 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 展望デッキからは海が見えます。あと江ノ島と、海が見えます。
 
-![](/blog/80755304537f7b85.jpg?w=1200&h=900&th=ZecNFYKpiHd_hodqd0iJhneAdgh3 "江ノ島とか崖とかが見える")
+![](/blog/80755304537f7b85.jpg?w=1200&h=900&th=ZecNFYKpiHd_hodqd0iJhneAdgh3&lat=35.29945&lng=139.48370&dir=256 "江ノ島とか崖とかが見える")
 
 曇っているのであんまり良い景色には見えないけど、晴れてたら良い景色だと思います。分かりません。
 
@@ -329,7 +330,7 @@ tweet: ⠀  　　　　　　　　　 、、、<br/>マジでワシ以外み�
 
 ということで当然行きます。楽しそうですね！
 
-![](/blog/d9b8faf131668d6d.jpg?w=1200&h=900&th=o-cNHYRzh3h_h3eKhoZ5m4mAiQaZ "工事中")
+![](/blog/d9b8faf131668d6d.jpg?w=1200&h=900&th=o-cNHYRzh3h_h3eKhoZ5m4mAiQaZ&lat=35.29905&lng=139.48652&dir=283 "工事中")
 
 オリンピックか何かの**工事をしていて入れませんでした**……泣いちゃった。
 
@@ -353,7 +354,7 @@ date: 2020-12-28
 
 ### 湘南港灯台 (チェックポイント5/18)
 
-![](/blog/af461038af9f51a2.jpg?w=1200&h=900&th=rOcNFYJ4eHePeIh0d3iHiXiAiQio "湘南港灯台")
+![](/blog/af461038af9f51a2.jpg?w=1200&h=900&th=rOcNFYJ4eHePeIh0d3iHiXiAiQio&lat=35.29895&lng=139.48774&dir=69 "湘南港灯台")
 
 江ノ島の最東端、**湘南港灯台**です。結構灯台という感じ。これで僕は灯台にも東大((国立天文台にある東大生協))にも行ったことがある人間になりました。
 
@@ -365,7 +366,7 @@ date: 2020-12-28
 
 
 
-![](/blog/e82d36e3bf3172d9.jpg?w=1200&h=900&th=5_cJFYSKeIePd4hrh6h1h2ZwZQdn "テトラちゃん")
+![](/blog/e82d36e3bf3172d9.jpg?w=1200&h=900&th=5_cJFYSKeIePd4hrh6h1h2ZwZQdn&lat=35.29880&lng=139.48707&dir=238 "テトラちゃん")
 
 ナフサくんと**テトラポッド**を見に行きました。テトラテトラしている。テトラポッドを見に行ったつもりだったのに何故か**謎の儀式が始まってしまいました。**
 
@@ -424,7 +425,7 @@ image: https://media.trpfrog.net/blog/dd5c2e8f2fe194f7.jpg
 
 ### なんか立入禁止のところ (チェックポイント 6/18)
 
-![](/blog/b6c15a5277a954f5.jpg?w=1200&h=900&th=pBgGFYKOWpj6W3V9OYhqZDBSCDSX "立入危険、だった")
+![](/blog/b6c15a5277a954f5.jpg?w=1200&h=900&th=pBgGFYKOWpj6W3V9OYhqZDBSCDSX&lat=35.29819&lng=139.48156&dir=273 "立入危険、だった")
 
 なんか立入**禁止**、だった気がするのですが立入禁止ではありませんでした。あれー？
 
@@ -436,7 +437,7 @@ image: https://media.trpfrog.net/blog/dd5c2e8f2fe194f7.jpg
 
 この先は磯場で釣り人がたくさんいました。釣具は持っていませんが、オタクも突進します。**楽しそうなので。**
 
-![](/blog/54b0178ab6551f7f.jpg?w=1200&h=900&th=5PcNLYZneGiPiIhqaIiXhnaQZwhp "磯場")
+![](/blog/54b0178ab6551f7f.jpg?w=1200&h=900&th=5PcNLYZneGiPiIhqaIiXhnaQZwhp&lat=35.29795&lng=139.48138&dir=219 "磯場")
 
 濡れているところは結構ぬめっているので避けて歩く必要があります。誰かコケそうだなって思ったけど誰もコケてなかった、と思います。**残念〜**
 
@@ -456,7 +457,7 @@ image: https://media.trpfrog.net/blog/07dc88478b1ac118.jpg
 
 この近くの立入危険エリアでは岩が**イワイワ**していました。
 
-![](/blog/787d2e233eb1fe0e.jpg?w=1200&h=900&th=3_cFBYBkime0eWp3dfZ4lR-Q-SWJ "立入危険！")
+![](/blog/787d2e233eb1fe0e.jpg?w=1200&h=900&th=3_cFBYBkime0eWp3dfZ4lR-Q-SWJ&lat=35.29803&lng=139.48106&dir=356 "立入危険！")
 
 あの看板も危険を覚悟で設置しに行ったのでしょうか。
 
@@ -466,7 +467,7 @@ image: https://media.trpfrog.net/blog/07dc88478b1ac118.jpg
 
 ### 聖天島公園 (チェックポイント 7/18)
 
-![](/blog/4d122837db2e996e.jpg?w=1200&h=900&th=JfgJLYgwmmdsdneuaNeLpHiQhwdp "聖天島公園")
+![](/blog/4d122837db2e996e.jpg?w=1200&h=900&th=JfgJLYgwmmdsdneuaNeLpHiQhwdp&lat=35.29994&lng=139.48222&dir=76 "聖天島公園")
 
 たぶん唯一の公園です。観光地にある割には普通に公園公園していました。いや、観光地に公園がないわけではないんだけどこう、狭いエリアにもあるんだなあ、と。
 
@@ -486,7 +487,7 @@ image: https://media.trpfrog.net/blog/24def0e81ac0ffb7.mp4
 
 ### さざえ島 (チェックポイント 8/18)
 
-![](/blog/19377c3c2d20e7e7.jpg?w=1200&h=900&th=p-cRJYZ6d3h_iIh2h2eIiGiAiQaY "さざえ島")
+![](/blog/19377c3c2d20e7e7.jpg?w=1200&h=900&th=p-cRJYZ6d3h_iIh2h2eIiGiAiQaY&lat=35.30051&lng=139.48530&dir=59 "さざえ島")
 
 ヨットハーバーの奥に進むと行けるのですが、さっき行き忘れていたのでここで回収します。
 
@@ -506,13 +507,13 @@ date: 2020-12-28
 image: https://media.trpfrog.net/blog/150590e527e93df2.jpg
 ```
 
-![](/blog/359820522e6dc539.jpg?w=900&h=1200&th=JvgNHQR4eI-I14dXZ4OniHdwdAdn "オリンピックの聖火台")
+![](/blog/359820522e6dc539.jpg?w=900&h=1200&th=JvgNHQR4eI-I14dXZ4OniHdwdAdn&lat=35.29985&lng=139.48410&dir=53 "オリンピックの聖火台")
 
-![](/blog/26745a583b4fba27.jpg?w=1200&h=900&th=pOcVJYZ4d3d_d4iGiGh4d3aAaQeY)
+![](/blog/26745a583b4fba27.jpg?w=1200&h=900&th=pOcVJYZ4d3d_d4iGiGh4d3aAaQeY&lat=35.29984&lng=139.48255&dir=358)
 
-![](/blog/59c98c757c92288c.jpg?w=1200&h=900&th=YvgNFYSPaHipdohrdXl3h3FgWQi4 "さざえ島までの景色")
+![](/blog/59c98c757c92288c.jpg?w=1200&h=900&th=YvgNFYSPaHipdohrdXl3h3FgWQi4&lat=35.30003&lng=139.48460&dir=73 "さざえ島までの景色")
 
-![](/blog/3157bb821a265086.jpg?w=1200&h=900&th=4PcNDYJHd4h8d3h8efiIe5RwUgcH "磯遊び？ができるスペース？磯遊べなかったけども")
+![](/blog/3157bb821a265086.jpg?w=1200&h=900&th=4PcNDYJHd4h8d3h8efiIe5RwUgcH&lat=35.30130&lng=139.48539&dir=7 "磯遊び？ができるスペース？磯遊べなかったけども")
 
 
 
@@ -528,7 +529,7 @@ image: https://media.trpfrog.net/blog/150590e527e93df2.jpg
 
 そういう声も聞こえましたが、これから<b>ご飯食べずにチェックポイント回るぞ！</b>とか言い出すバカは出てくると思うし、そもそもお昼時間帯でこんな大人数受け付けてくれる店があるとは思えません。ここは食べに行くところでしょう！**行くぞ！**
 
-![](/blog/80ed092165c250fe.jpg?w=1200&h=900&th=5fcJFYSHeZmMd6h_d6iWd7eCgApI "テラス席！")
+![](/blog/80ed092165c250fe.jpg?w=1200&h=900&th=5fcJFYSHeZmMd6h_d6iWd7eCgApI&lat=35.30098&lng=139.48249&dir=74 "テラス席！")
 
 というわけでテラス席につきました。**こんなとこに来てまでツイッターすんな**
 
@@ -545,7 +546,7 @@ tweet: オタクテラス席占領❗️
 
 僕は無難に**生しらす丼**(たしか税込1265円くらい？)を注文しました。
 
-![](/blog/eaee2a5918be3815.jpg?w=1200&h=900&th=GQgGDYCSmZafZne3W8qZbGOZAJhc "生しらす丼")
+![](/blog/eaee2a5918be3815.jpg?w=1200&h=900&th=GQgGDYCSmZafZne3W8qZbGOZAJhc&lat=35.30100&lng=139.48246&dir=82 "生しらす丼")
 
 過去2, 3回江ノ島には来ているんだけども、生しらす丼は初めて食べた来た気がします。**つるつるしてて良いですね！** おいしかったです！
 
@@ -707,7 +708,7 @@ tweet: エスカー勢全員ツイッターしてないか？おかしいよ
 
 ### 江島神社 (チェックポイント 9/18)
 
-![](/blog/960b66aad59cd148.jpg?w=1200&h=900&th=n-cRHYSIdnivd4eniFeId06Q_BPp "江島神社")
+![](/blog/960b66aad59cd148.jpg?w=1200&h=900&th=n-cRHYSIdnivd4eniFeId06Q_BPp&lat=35.30036&lng=139.47984&dir=277 "江島神社")
 
 
 100分ぶりぐらいのチェックポイントです。神社の紋章が三角形三つだからか、後ろに並んでた小学生が「トライフォースだ！」と嬉しそうでした。**大学生も嬉しそうです。**
@@ -733,7 +734,7 @@ image: https://media.trpfrog.net/blog/5f2bb0654b3e67cf.jpg
 手を清めるところが567対策されていました。にしても水がちょろちょろすぎる、端っこ何も流れてなかった。
 
 
-![](/blog/8f9528b6a95f1e2b.jpg?w=1200&h=900&th=VQgKDYAIx2h2iId3mXeId_eTqeP8 "上から見た景色")
+![](/blog/8f9528b6a95f1e2b.jpg?w=1200&h=900&th=VQgKDYAIx2h2iId3mXeId_eTqeP8&lat=35.30030&lng=139.48005&dir=28 "上から見た景色")
 
 **縁結びの絵馬**が吊るされてて、それを見てまわってキャッキャしてるオタクがいっぱいいました。**恥ずかしいからやめてくれ……** 
 
@@ -741,13 +742,13 @@ image: https://media.trpfrog.net/blog/5f2bb0654b3e67cf.jpg
 
 ### 児玉神社 (チェックポイント 10/18)
 
-![](/blog/7b0f9915856b4608.jpg?w=1200&h=900&th=mAgKFYIHuGdshnh8driIhsiQ8xmJ "児玉神社")
+![](/blog/7b0f9915856b4608.jpg?w=1200&h=900&th=mAgKFYIHuGdshnh8driIhsiQ8xmJ&lat=35.30078&lng=139.48116&dir=221 "児玉神社")
 
 下に降りていくと**児玉神社**に行けます。看板の解説によると神楽殿が建て直しされるらしく、今だけ本殿を覗くことができるみたいです。レア。
 
 **激穴場スポット**なのか、本当に人が誰もいませんでした。確かに誰も行かなそうなひっそりした感じの所に道がありました。**こういう微おもしろスポットが見つかるとアツいんですよ！！！！！！！！！！(大声)(失礼)**
 
-![](/blog/87d4cbb84a492654.jpg?w=1200&h=900&th=FzkGFYhRqXXAbHildnlneJ-4BUwZ "神社へと向かう道")
+![](/blog/87d4cbb84a492654.jpg?w=1200&h=900&th=FzkGFYhRqXXAbHildnlneJ-4BUwZ&lat=35.30077&lng=139.48078&dir=56 "神社へと向かう道")
 
 神社へと向かう道がなんか隠れた感じの、崖沿いの細い道で良かったです。こういう雰囲気好き！
 
@@ -757,11 +758,11 @@ image: https://media.trpfrog.net/blog/5f2bb0654b3e67cf.jpg
 
 ### 展望台広場ウッドデッキ (チェックポイント 11/18)
 
-![](/blog/d09db6324f7dd6ec.jpg?w=1200&h=900&th=IfgJHYRVeIhfiIl-d2aKiHpQUgVG "ウッドデッキ")
+![](/blog/d09db6324f7dd6ec.jpg?w=1200&h=900&th=IfgJHYRVeIhfiIl-d2aKiHpQUgVG&lat=35.29960&lng=139.48075&dir=68 "ウッドデッキ")
 
 ウッドなデッキに来ました。
 
-![](/blog/5eb84d34b69a3008.jpg?w=1200&h=900&th=Y9cVLYh2d4h_iIh0iHh3d4ZQVghU "ウッドデッキからの眺め")
+![](/blog/5eb84d34b69a3008.jpg?w=1200&h=900&th=Y9cVLYh2d4h_iIh0iHh3d4ZQVghU&lat=35.29941&lng=139.48088&dir=49 "ウッドデッキからの眺め")
 
 右側も撮れ！
 
@@ -777,11 +778,11 @@ image: https://media.trpfrog.net/blog/5f52cd3a8fdfadc6.jpg
 
 ### 江ノ島展望台(名称不明) (チェックポイント 12/18)
 
-![](/blog/cf95385f6b7d5d1f.jpg?w=1200&h=900&th=4_cRHYZ2eHifeHiXeDiHeJiApwiG "Enoshima Aussichtsplatform")
+![](/blog/cf95385f6b7d5d1f.jpg?w=1200&h=900&th=4_cRHYZ2eHifeHiXeDiHeJiApwiG&lat=35.29860&lng=139.47990&dir=212 "Enoshima Aussichtsplatform")
 
 Googleマップには「**Enoshima Aussichtsplatform**」と書いてあったので直訳したチェックポイントですが、正式名称は謎。まさかEnoshima Aussichtsplatformが正式名称とは思えないしな……。展望台と聞いてパッとAussichtsplatformが思い浮かぶ人もそう多くはないと思うし、Aussichtsplatformと聞いて展望台が浮かぶ人もそんなにいないと思います。僕はAussichtsplatformを見てGoogle翻訳にかけてしまいました。ダメ学生でごめんなAussichtsplatform。読み方わからないけど
 
-![](/blog/695aba023680228d.jpg?w=1200&h=900&th=45URPYqYiIh-d3eAiLiHdomAmAiI "富士山")
+![](/blog/695aba023680228d.jpg?w=1200&h=900&th=45URPYqYiIh-d3eAiLiHdomAmAiI&lat=35.29863&lng=139.47979&dir=284 "富士山")
 
 富士山がよく見えました。すごいぞ、Enoshima Aussichtsplatform
  
@@ -803,9 +804,9 @@ image: https://media.trpfrog.net/blog/b3838d47b80c51c7.jpg
 
 **そんな寝ることある？** と思いましたが、調布から江ノ島まで歩いていく会をしていた可能性を話したらみんな納得していました。**納得するな**
 
-![](/blog/6de592559650423c.jpg?w=1200&h=900&th=J8cNPYqjZ4hveIdzh3mHiZZQRwh1 "自撮りできるスタンドがあったので撮った")
+![](/blog/6de592559650423c.jpg?w=1200&h=900&th=J8cNPYqjZ4hveIdzh3mHiZZQRwh1&lat=35.29987&lng=139.48016&dir=47 "自撮りできるスタンドがあったので撮った")
 
-![](/blog/d457a4aee3c2c318.jpg?w=1200&h=900&th=1wgKDYIFymaEinR3d5d2iOh_fAdn "こんな感じの道がある、おもしろい")
+![](/blog/d457a4aee3c2c318.jpg?w=1200&h=900&th=1wgKDYIFymaEinR3d5d2iOh_fAdn&lat=35.29944&lng=139.47946&dir=221 "こんな感じの道がある、おもしろい")
 
 ここ自体は植物園？花がいっぱい咲いてるところ？とかそんな感じのお庭((お庭の鬼の部分))です。奥まで進むと次のチェックポイント、シーキャンドルにたどり着きます。
 
@@ -813,13 +814,13 @@ image: https://media.trpfrog.net/blog/b3838d47b80c51c7.jpg
 
 ### 江ノ島シーキャンドル (展望灯台) (チェックポイント 13/18)
 
-![](/blog/9d883cba27c8a0c4.jpg?w=900&h=1200&th=4NYFJQj8KK2JJ1bodoln1x6gzzP5 "シーキャンドル")
+![](/blog/9d883cba27c8a0c4.jpg?w=900&h=1200&th=4NYFJQj8KK2JJ1bodoln1x6gzzP5&lat=35.29968&lng=139.47856&dir=311 "シーキャンドル")
 
 海のろうそく、**シーキャンドル**です。**螺旋階段**が魅力的です。しかし上りはエレベーター強制らしく、泣いてしまいました。今度**東京タワーを階段使って上りましょう！** 皆さん
 
 
 
-![](/blog/af904af2cffaa9fd.jpg?w=1200&h=900&th=ocYNNYiKd4efd4eBiKiJeG-k-FaK "海が二色！")
+![](/blog/af904af2cffaa9fd.jpg?w=1200&h=900&th=ocYNNYiKd4efd4eBiKiJeG-k-FaK&lat=35.30000&lng=139.47846&dir=263 "海が二色！")
 
 ```twitter-archived
 id: 1343413393621807104
@@ -832,7 +833,7 @@ tweet: みんな２つの海の色の写真あげてるかど最初に見つけ�
 
  
 
-![](/blog/7d0102f2159d6f1d.jpg?w=1200&h=472&th=IKYNK4aGmIifiBiH25DGD1o "パノラマ")
+![](/blog/7d0102f2159d6f1d.jpg?w=1200&h=472&th=IKYNK4aGmIifiBiH25DGD1o&lat=35.29991&lng=139.47854&dir=3 "パノラマ")
 
 ```twitter-archived
 id: 1343413149895065600
@@ -875,7 +876,7 @@ image: https://media.trpfrog.net/blog/7351027a96d266fc.jpg
 
 帰りは当然階段を使います。
 
-![](/blog/46652c1b72d756cd.jpg?w=1200&h=900&th=3-cJFYSWZnmPlnmdiJeXaVUwNQd0 "下り階段")
+![](/blog/46652c1b72d756cd.jpg?w=1200&h=900&th=3-cJFYSWZnmPlnmdiJeXaVUwNQd0&lat=35.29986&lng=139.47837&dir=0 "下り階段")
 
 下の売店ではお土産を売っています。
 
@@ -903,7 +904,7 @@ image: https://media.trpfrog.net/blog/eae0de22cfd90cb2.jpg
 
 ### 山ふたつ
 
-![](/blog/3cabe56b42c6693e.jpg?w=1024&h=768&th=X9cRHYQIh4h9eHZ6eod3d6hxjzr3 "山ふたつ")
+![](/blog/3cabe56b42c6693e.jpg?w=1024&h=768&th=X9cRHYQIh4h9eHZ6eod3d6hxjzr3&lat=35.29930&lng=139.47796&dir=183 "山ふたつ")
 
 山が二つあるところです。
 
@@ -930,7 +931,7 @@ image: https://media.trpfrog.net/blog/7bcd1f32fdd2319c.mp4
 
 ### 稚児ヶ淵 (チェックポイント 15/18)
 
-![](/blog/c183ac4f91b794e1.jpg?w=1200&h=900&th=YtcNHYRph3ifeIeTd4iIeD-i-TSq "稚児ヶ淵")
+![](/blog/c183ac4f91b794e1.jpg?w=1200&h=900&th=YtcNHYRph3ifeIeTd4iIeD-i-TSq&lat=35.29906&lng=139.47460&dir=216 "稚児ヶ淵")
 
 ここは磯場です。しかし**整備されすぎていて**さっきの磯場で遊んだオタクの皆さんは不満を垂れていました。**なんでだよ**
 
@@ -948,7 +949,7 @@ image: https://media.trpfrog.net/blog/462c0c29d5c48098.jpg
 
 ### べんてん丸乗り場 (チェックポイント 16/18)
 
-![](/blog/0bae2aea0541b048.jpg?w=1200&h=900&th=4NYFTYoaSFuNyIZQK1mjmJZwZgl3 "べんてん丸乗り場")
+![](/blog/0bae2aea0541b048.jpg?w=1200&h=900&th=4NYFTYoaSFuNyIZQK1mjmJZwZgl3&lat=35.29982&lng=139.47448&dir=31 "べんてん丸乗り場")
 
 別に乗るわけではないですが、べんてん丸乗り場まで来ました。
 今回の目標が**江ノ島の行ける場所だいたい全部行く**((そのつもりだけど結構網羅できてなそう))、
@@ -960,17 +961,17 @@ image: https://media.trpfrog.net/blog/462c0c29d5c48098.jpg
 
 ### 江ノ島岩屋 (チェックポイント 17/18)
 
-![](/blog/231093b139a2fb68.jpg?w=1200&h=900&th=lBgKJYQFmWfDaHhoeHZ4iMiweQ2b)
+![](/blog/231093b139a2fb68.jpg?w=1200&h=900&th=lBgKJYQFmWfDaHhoeHZ4iMiweQ2b&lat=35.29930&lng=139.47285&dir=164)
 
 
-![](/blog/752384298aecac3b.jpg?w=1200&h=900&th=SAgGDYAKpImKdodxm4ZndymLUL9X "江ノ島岩屋")
+![](/blog/752384298aecac3b.jpg?w=1200&h=900&th=SAgGDYAKpImKdodxm4ZndymLUL9X&lat=35.29930&lng=139.47285&dir=344 "江ノ島岩屋")
 
 **岩屋！** 洞窟みたいなやつです。洞窟なのかな？穴の一番奥まで辿ると富士山の地下の洞窟にまでつながるらしいです。行きてえ〜〜〜(行けない)
 
-![](/blog/bc45c7f85150a4e9.jpg?w=1200&h=900&th=0AcODYIJqIZ2h3hzi2aYh_l2p0-H "岩屋から見た海")
+![](/blog/bc45c7f85150a4e9.jpg?w=1200&h=900&th=0AcODYIJqIZ2h3hzi2aYh_l2p0-H&lat=35.29943&lng=139.47238&dir=186 "岩屋から見た海")
 
 
-![](/blog/f6ebefa03b99db30.jpg?w=900&h=1200&th=EkoKFQJUVJB3l4iIh6WXZgSgTATZ "岩屋・イルミネーション")
+![](/blog/f6ebefa03b99db30.jpg?w=900&h=1200&th=EkoKFQJUVJB3l4iIh6WXZgSgTATZ&lat=35.29823&lng=139.47692&dir=358 "岩屋・イルミネーション")
 
 イルミネーションされた岩屋がありました。イルミネーテッド岩屋、岩屋ネーション。
 
@@ -993,22 +994,22 @@ image: https://media.trpfrog.net/blog/66cb4d8e8698313a.jpg
 
 
 
-![](/blog/6ee7688cd314ce9b.jpg?w=1200&h=900&th=H_gFVYogQ4jVqnmteoeXeJaAZAlI "ヤギとか住んでそう")
+![](/blog/6ee7688cd314ce9b.jpg?w=1200&h=900&th=H_gFVYogQ4jVqnmteoeXeJaAZAlI&lat=35.29827&lng=139.47650&dir=20 "ヤギとか住んでそう")
 
 **寝不足オタクがだいぶ厳しそう**にしていました。あとチェックポイント1つだから頑張って！僕は死にかけのiPhoneをこの隙に充電します。
 
 ### 西浦漁港 (チェックポイント 18/18)
 
-![](/blog/97d224f0e6f12eda.jpg?w=1200&h=487&th=oucJE4IWx3kMg1l6PvTiIi8 "西浦漁港")
+![](/blog/97d224f0e6f12eda.jpg?w=1200&h=487&th=oucJE4IWx3kMg1l6PvTiIi8&lat=35.30163&lng=139.47976&dir=297 "西浦漁港")
 
 漁港です。細い道を伝わないといけない場所なのであまり人がいません。もう1組ぐらい学生グループがいたくらいでした。そういうところです。雰囲気が良いのでデートにおすすめ！**オタクが突撃します！**
 
-![](/blog/ee6ca42fe11ae3c4.jpg?w=900&h=1200&th=IggKFQIpjYqF-ZjWmouJd-828x1i "漁港への道")
+![](/blog/ee6ca42fe11ae3c4.jpg?w=900&h=1200&th=IggKFQIpjYqF-ZjWmouJd-828x1i&lat=35.30151&lng=139.48028&dir=291 "漁港への道")
 
 
 奥の出っ張ってるところには歩いて行けるのでちゃんと行きます。
 
-![](/blog/20d048c6ca1f32ce.png?w=1200&h=303&th=3NYRGoRXV2V_dmenvKDQChs "出っ張りからの景色")
+![](/blog/20d048c6ca1f32ce.png?w=1200&h=303&th=3NYRGoRXV2V_dmenvKDQChs&lat=35.30137&lng=139.47892&dir=329 "出っ張りからの景色")
 
 **オタク、来い！** と構えていたのですが、来たのはkissyくんだけでした。**オタク疲れてる？** あと、ふみさんからの「早く戻ってこーい」という電話をガン無視(気づかなかった)したので怒られました。**ガハハ**
 
@@ -1036,13 +1037,13 @@ image: https://media.trpfrog.net/blog/d95bd1522dbab3e0.jpg
 
 楽しかったですね！ということで、楽しく入り口の通りのお店でいろいろ買って食べます。アイスクリームのリベンジとか僕はしました。
 
-![](/blog/a0ae0797f0f09881.jpg?w=900&h=1200&th=J_gJDQL4eYKIaEcHh4I4OMCXKo75 "しらすアイス")
+![](/blog/a0ae0797f0f09881.jpg?w=900&h=1200&th=J_gJDQL4eYKIaEcHh4I4OMCXKo75&lat=35.30226&lng=139.48132&dir=105 "しらすアイス")
 
 しらす入りミルクアイスを食べました。**しらすが入っているなあ**。しらすアイスは普通に美味しいです。しらす風味はあまりしないです。しらすが入ってるだけ。おすすめです！
 
  
 
-![](/blog/47b0e94fecddbc9e.jpg?w=1200&h=900&th=ZBgGDYKyeYegg4ukRi2HYRPnEGEO "しらすコロッケ")
+![](/blog/47b0e94fecddbc9e.jpg?w=1200&h=900&th=ZBgGDYKyeYegg4ukRi2HYRPnEGEO&lat=35.30240&lng=139.48132&dir=60 "しらすコロッケ")
 
 こちらはしらすコロッケ。しらすが入ったコロッケです。**しらすが入っているなあ**。いや、それだけではなかった、イモ部分が結構もちもちしていました。いももちと一緒に売ってたからかな？(？) おすすめです！(雑な締め)
 
@@ -1087,7 +1088,7 @@ image: https://media.trpfrog.net/blog/d95bd1522dbab3e0.jpg
 
 ### いざ鎌倉
 
-![](/blog/995d7b64c354a154.jpg?w=1200&h=900&th=nxgODYJId4aAh3d2iJh4eLh1jzn4 "第二部開始！")
+![](/blog/995d7b64c354a154.jpg?w=1200&h=900&th=nxgODYJId4aAh3d2iJh4eLh1jzn4&lat=35.30766&lng=139.48449&dir=130 "第二部開始！")
 
 ということで始まりました。現時点で総歩行距離はだいたい15km。 しょぼい〜！徒歩部にとっては15kmなぞ、
 **電通大から国立天文台まで行って府中の丸亀製麺に行くぐらいの距離**なのです。**伝わらない例えやめろ**
@@ -1117,7 +1118,7 @@ date: 2020-12-28
 tweet: <b>死の行軍が始まってしまいました</b>
 ```
 
-![](/blog/2a64dce85ad26934.jpg?w=1200&h=900&th=3AcSJYSHd4hvh3hyiGiJeZVxMAoI "一旦江ノ島を離れます")
+![](/blog/2a64dce85ad26934.jpg?w=1200&h=900&th=3AcSJYSHd4hvh3hyiGiJeZVxMAoI&lat=35.30768&lng=139.48638&dir=212 "一旦江ノ島を離れます")
 
 **<span style="font-size:1.5em">楽しいね！！！！！</span>**
 
@@ -1151,18 +1152,18 @@ image: https://media.trpfrog.net/blog/dc6a7a6aab70fadc.jpg
 
 ### 2km地点 鎌倉高校前
 
-![](/blog/b609234408741f3d.jpg?w=962&h=1200&th=3fcJHgTFh_lkd4lVh4iFeWVov6P0Czo "江ノ電")
+![](/blog/b609234408741f3d.jpg?w=962&h=1200&th=3fcJHgTFh_lkd4lVh4iFeWVov6P0Czo&lat=35.30670&lng=139.49616&dir=45 "江ノ電")
 
 江ノ電の線路と歩道がセットになっているところです。つまりめっちゃ真横を江ノ電が走ります。
 そういえば3年前写真部((僕が1年生のときはまともに活動してたけど、2年になってわしの代になってから全てが破壊された。主に僕のせい、たぶん))のときも同じところに来た気がします。
 
  
 
-![](/blog/84998488b199018f.jpg?w=1200&h=900&th=5tYFJYTzV4ehiXd2hMpYhWeAigWp "フォントがかわいい")
+![](/blog/84998488b199018f.jpg?w=1200&h=900&th=5tYFJYTzV4ehiXd2hMpYhWeAigWp&lat=35.30605&lng=139.50639&dir=121 "フォントがかわいい")
 
 ### 3km地点
 
-![](/blog/276868f2a48a008d.jpg?w=1200&h=900&th=yvcFFYJGl3eZiIhweZaHikdweQOY "火を吹く店")
+![](/blog/276868f2a48a008d.jpg?w=1200&h=900&th=yvcFFYJGl3eZiIhweZaHikdweQOY&lat=35.30561&lng=139.50854&dir=74 "火を吹く店")
 
 火を噴く店がありました。ファイヤー！ファイヤーエンブレム。死ぬほどどうでもいいんだけど、なんか珍しくてみんな写真を撮っています。常識人チームは「撮るほどか？」みたいに言っています。**お前らにこの気持ちはわからないぜ……**(？)
 
@@ -1175,7 +1176,7 @@ tweet: ゴジラビーム‼️‼️‼️
 image: https://media.trpfrog.net/blog/6711435b11c0f6b2.jpg
 ```
 
-![](/blog/9baf1c90d1e9b8e1.jpg?w=1200&h=900&th=2gcSNYiKd3h_h4djiGiIiIqCsDgI "結構離れた")
+![](/blog/9baf1c90d1e9b8e1.jpg?w=1200&h=900&th=2gcSNYiKd3h_h4djiGiIiIqCsDgI&lat=35.30520&lng=139.51068&dir=269 "結構離れた")
 
 **シーキャンドルが白く光っています。** そうなのです。江ノ島ではイルミネーション((イルミネーションってなんかイリュージョンしてるイルカみたいな感じしませんか？))をやっているのです。これに間に合うためにも早く帰る必要があります。この時点で17時、イルミネーション会場のサムエル・コッキング苑の入場は20時30分まで、つまり**残り3時間30分。**
 
@@ -1194,10 +1195,10 @@ tweet: <b>皆さんは自転車やバイク、電車などと言った文明の�
 
 ### 4km地点 稲村ヶ崎
 
-![](/blog/9afe678ad247f9ab.jpg?w=1200&h=900&th=kxgOPYRmeHeAh3d8h2h4dYiAhweo)
+![](/blog/9afe678ad247f9ab.jpg?w=1200&h=900&th=kxgOPYRmeHeAh3d8h2h4dYiAhweo&lat=35.30259&lng=139.52446&dir=108)
 
 
-![](/blog/2a9812c1e2cff9db.jpg?w=1200&h=900&th=FRgKJYJKaIiYd3hAeEeIioeQlgYI "稲村ヶ崎とそこから見た江ノ島")
+![](/blog/2a9812c1e2cff9db.jpg?w=1200&h=900&th=FRgKJYJKaIiYd3hAeEeIioeQlgYI&lat=35.30259&lng=139.52443&dir=268 "稲村ヶ崎とそこから見た江ノ島")
 
 というわけで特に難なく稲村ヶ崎まで到着しました。**なーんだ！楽勝じゃん！**
 
@@ -1265,7 +1266,7 @@ tweet: <b>ざけんな</b>
 
 時刻は17時半。残り**3時間**。楽勝な気がしますが徒歩会は順調に進むとは限りません。なぜなら寄り道するバカが現れたり、足が痛んで速度が落ちたりするからです。**前者は防げるだろ**
 
-![](/blog/a40412a1b3b9af1f.jpg?w=1200&h=900&th=lwcOJYZVd3ePd4dyiEiIeYaQSAiY "誰がなんと言おうと真っ暗な海")
+![](/blog/a40412a1b3b9af1f.jpg?w=1200&h=900&th=lwcOJYZVd3ePd4dyiEiIeYaQSAiY&lat=35.30314&lng=139.52888&dir=187 "誰がなんと言おうと真っ暗な海")
 
 真っ黒の海を撮ったつもりだったのにiPhoneのナイトモードのせいで青い海が撮れてキレています。ナイトモードを切れ！
 
@@ -1305,7 +1306,7 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 ### 6.5km地点 ローソン休憩
 
-![](/blog/15ecef25f884d72d.jpg?w=900&h=1200&th=lSgODQSGh5-Hl4eWd2dnZ0V-YIQJ "羽田のときも食べた気がする")
+![](/blog/15ecef25f884d72d.jpg?w=900&h=1200&th=lSgODQSGh5-Hl4eWd2dnZ0V-YIQJ&lat=35.31370&lng=139.54318&dir=277 "羽田のときも食べた気がする")
 
 ローソンがありました！**休憩タイム**です！やったー！……じゃなかった、クソ〜まだ歩き足りないぜ！
 
@@ -1320,13 +1321,13 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 ### 7.5km地点 鶴岡八幡宮 段葛
 
-![](/blog/19e907617164c3e6.jpg?w=1200&h=900&th=iwgKFYKDZ3mAeXiEh3hpiWpQtgdz "段葛")
+![](/blog/19e907617164c3e6.jpg?w=1200&h=900&th=iwgKFYKDZ3mAeXiEh3hpiWpQtgdz&lat=35.31971&lng=139.55251&dir=28 "段葛")
 
 現在時刻は18時40分。タイムリミットは2時間を切り、**残り110分**です。ここをどう乗り切るかがカギとなります。とか言ってるけどあまり時間は気にしていません。**江ノ電**もあるし、**エスカー**もあるので。
 
 段葛は「だんかずら」と読みます。道路より一段高くなった鶴岡八幡宮へと続く参道のことらしいです。神社の土地のくせに、檀家ずらするな！
 
-![](/blog/49b19f5f0b9b9348.jpg?w=900&h=1200&th=0igKLQZneIB5V4d4d3mJZ3iAmQao "段葛 (2)")
+![](/blog/49b19f5f0b9b9348.jpg?w=900&h=1200&th=0igKLQZneIB5V4d4d3mJZ3iAmQao&lat=35.32239&lng=139.55418&dir=27 "段葛 (2)")
 
 ラスト500m。足がしんどい人々が大勢いるわけですが、乗り切れるでしょうか。僕ときゅ〜さんとふみさんは **「5本目の国旗まで競争な！」** と言って競争しました。げんき、げんきー！
 
@@ -1338,7 +1339,7 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 ### 目的地 鶴岡八幡宮
 
-![](/blog/576552bab0af0751.jpg?w=1200&h=900&th=FhgOLYSHl5dweIhreHiXdXdwiAXG "八幡宮前")
+![](/blog/576552bab0af0751.jpg?w=1200&h=900&th=FhgOLYSHl5dweIhreHiXdXdwiAXG&lat=35.32357&lng=139.55490&dir=22 "八幡宮前")
 
 すごい！着いてしまいました。
 
@@ -1346,10 +1347,10 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
  
 
-![](/blog/e4e2a831063da0af.jpg?w=1200&h=900&th=EQgOJYRnd3iAeHiJh3d3d3mBcDMI)
+![](/blog/e4e2a831063da0af.jpg?w=1200&h=900&th=EQgOJYRnd3iAeHiJh3d3d3mBcDMI&lat=35.32511&lng=139.55583&dir=23)
 
 
-![](/blog/5014765d4d4e2fae.jpg?w=1200&h=900&th=TwgOHYRIh3dwiId5iXd4d6VQkgmG "最後の関門、大階段")
+![](/blog/5014765d4d4e2fae.jpg?w=1200&h=900&th=TwgOHYRIh3dwiId5iXd4d6VQkgmG&lat=35.32562&lng=139.55610&dir=28 "最後の関門、大階段")
 
 出た！デカい階段が現れました！勝負です。実は**足の痛みは引いている**ので、なんとなく場の空気に合わせてとりあえず「ウワー！階段があります！」と嫌がる声を出しました。大げさ。
 
@@ -1357,7 +1358,7 @@ tweet: 江ノ島から鎌倉まで歩いている間に塾講から採用の電�
 
 実際、神社の階段でグリコされたら神様はどうするのでしょうか？僕だったら階段から突き落とします。
 
-![](/blog/687f5271a29f6551.jpg?w=1200&h=952&th=kAgKFoIUZ2hQeoiHeKlIKIech4QQRAY "オタク・スナイパー")
+![](/blog/687f5271a29f6551.jpg?w=1200&h=952&th=kAgKFoIUZ2hQeoiHeKlIKIech4QQRAY&lat=35.32589&lng=139.55628&dir=208 "オタク・スナイパー")
 
 階段を上りきり後ろを振り返ると、スローオタクが下にいました。意外と早い。**よく見てみるとレンズでこっちを撃ち抜こうと狙っています**。怖すぎる
 
@@ -1425,10 +1426,10 @@ style: {"width": "250px", "height": "460px"}
 
 間に合うわけがないので仕方なく江ノ電です。まあ観光しにきた感じがするしいいよね。
 
-![](/blog/669e622d40185966.jpg?w=1200&h=900&th=CQgKDYJIiXZweYiGiMd3hiaAZgOJ)
+![](/blog/669e622d40185966.jpg?w=1200&h=900&th=CQgKDYJIiXZweYiGiMd3hiaAZgOJ&lat=35.31901&lng=139.55088&dir=263)
 
 
-![](/blog/283f90b8851a5937.jpg?w=1200&h=900&th=2xgKJYSKhGZvmHeImHeHiWKMMMcI "鎌倉駅から江ノ電で向かう")
+![](/blog/283f90b8851a5937.jpg?w=1200&h=900&th=2xgKJYSKhGZvmHeImHeHiWKMMMcI&lat=35.31895&lng=139.55099&dir=275 "鎌倉駅から江ノ電で向かう")
 
 鎌倉駅につき、江ノ電で江ノ島駅へと向かいます。
 
@@ -1479,7 +1480,7 @@ id:
 
  
 
-![](/blog/3334b405ae7246c5.jpg?w=1200&h=900&th=ERkGHYBVR5lgdGZniBhGmYZ_Mp9q "江ノ島駅")
+![](/blog/3334b405ae7246c5.jpg?w=1200&h=900&th=ERkGHYBVR5lgdGZniBhGmYZ_Mp9q&lat=35.31107&lng=139.48735&dir=108 "江ノ島駅")
 
 電車に揺らされること30分。江ノ島駅につきました。時刻は19時48分。**残り42分**です。**勝ちました。** ゆっくり行ってエスカーに乗れば、間に合います。**エスカー最高！**
 
@@ -1537,7 +1538,7 @@ tweet: 江ノ島上陸！！(2度目)
 
 <br><br><br>
 
-![](/blog/1df6ad32568819a9.jpg?w=1200&h=900&th=CwgKDYJKSYRQeJmBWrl4eq80_HeD "デデドン")
+![](/blog/1df6ad32568819a9.jpg?w=1200&h=900&th=CwgKDYJKSYRQeJmBWrl4eq80_HeD&lat=35.30067&lng=139.48036&dir=138 "デデドン")
 
 **<span style="font-size:2em">バカ！！！！！！！！エスカーやってねえ！！！！！！！！！！！！</span>**
 
@@ -1545,7 +1546,7 @@ tweet: 江ノ島上陸！！(2度目)
 
 **<span style="font-size:1.5em">うぎゃー！階段を駆け上がります！</span>**
 
-![](/blog/06837f5b50dbdbca.jpg?w=1200&h=900&th=GCkKFYRap5iTh4uAdidYeriAeguI "江島神社に続く階段、長い")
+![](/blog/06837f5b50dbdbca.jpg?w=1200&h=900&th=GCkKFYRap5iTh4uAdidYeriAeguI&lat=35.30067&lng=139.48033&dir=225 "江島神社に続く階段、長い")
 
 ところでこれは**道を間違えています**。こっちルートは無駄に階段を登ることになるため、左に行くのが正しいです。
 
@@ -1561,13 +1562,13 @@ tweet: 江ノ島上陸！！(2度目)
 
 ちなみに徒歩部とタコさんは**それ以上に**まだ元気です。**くるくる回ったりダッシュしたり**してる。意味がわからない。
 
-![](/blog/133cdb29aef3c2c4.jpg?w=1200&h=900&th=ixgGDYJld4aAiGiTh7h3ZmpwkQRH "中間地点、こっちもイルミネーションしている")
+![](/blog/133cdb29aef3c2c4.jpg?w=1200&h=900&th=ixgGDYJld4aAiGiTh7h3ZmpwkQRH&lat=35.30012&lng=139.48023&dir=136 "中間地点、こっちもイルミネーションしている")
 
 なんだかんだ**全員ぐんぐん階段を登って行きます。すごい。**
 
  
 
-![](/blog/f23e91c971347b89.jpg?w=1200&h=900&th=TQgGDYIAeIdxmZaVfHZ4mBlQyECU "10分前に到着！")
+![](/blog/f23e91c971347b89.jpg?w=1200&h=900&th=TQgGDYIAeIdxmZaVfHZ4mBlQyECU&lat=35.29907&lng=139.48004&dir=292 "10分前に到着！")
 
 そんなこんなでサムエル・コッキング苑までの**エスカー3本分**を全部脚でかっ飛ばしてギリギリ、というか飛ばしすぎて**10分前**に間に合いました。
 
@@ -1581,17 +1582,17 @@ tweet: 江ノ島上陸！！(2度目)
 
 ということで、無事つきました。あとはもう、イルミネーション見てるだけなので画像だけ貼ります。((書くのをサボるだと？つまみ、男塾観てもっと勉強しろよ))
 
-![](/blog/e54727cc6e1f4ccc.jpg?w=1200&h=900&th=xgYGHYA4iIeDd3eAepeXecmPfRII "イルミネーション (1)")
+![](/blog/e54727cc6e1f4ccc.jpg?w=1200&h=900&th=xgYGHYA4iIeDd3eAepeXecmPfRII&lat=35.29933&lng=139.47969&dir=41 "イルミネーション (1)")
 
 
-![](/blog/661903abeda885c6.jpg?w=1200&h=900&th=USQKHYJJd3hgiXh5eHd4d4aPlQOW "イルミネーション (2)")
+![](/blog/661903abeda885c6.jpg?w=1200&h=900&th=USQKHYJJd3hgiXh5eHd4d4aPlQOW&lat=35.29964&lng=139.47933&dir=289 "イルミネーション (2)")
 
 
-![](/blog/cf0e2403f72bd5e3.jpg?w=1200&h=900&th=RvcFFYIYqYeFeYeAe7ZXeOdun8_I "小さいシーキャンドル")
+![](/blog/cf0e2403f72bd5e3.jpg?w=1200&h=900&th=RvcFFYIYqYeFeYeAe7ZXeOdun8_I&lat=35.29977&lng=139.47879&dir=185 "小さいシーキャンドル")
 
 シーキャンドルに上って**上から**イルミネーションを見ることもできます。
 
-![](/blog/fc1c3efaad388b04.jpg?w=1200&h=900&th=xAcGDYAahndgm4iHiadZdvaYjRBo "イルミネーション 上から見るか")
+![](/blog/fc1c3efaad388b04.jpg?w=1200&h=900&th=xAcGDYAahndgm4iHiadZdvaYjRBo&lat=35.29981&lng=139.47833&dir=52 "イルミネーション 上から見るか")
 
 ```twitter
 1343521222823309313

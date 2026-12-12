@@ -7,6 +7,7 @@ tags:
   - 日記
   - 旅行
   - 長編記事
+minimap: enabled
 description: '徒歩は怒りと共に #ファスト合宿'
 thumbnail: https://media.trpfrog.net/blog/a5955824377c35c3.jpg
 
@@ -208,7 +209,7 @@ tweet: <b>普段から頑張って活動している会員達の慰安のため�
 
 ## Day 1: 2023年10月14日 6:30 聖蹟桜ヶ丘駅
 
-![歩道橋を上るオタク一行の写真](/blog/761902998ba1959a.jpg?w=4032&h=3024&th=3ucFHYQczIq_eHZdeFV3d7BgMgs3 "旅の始まりは歩道橋から")
+![歩道橋を上るオタク一行の写真](/blog/761902998ba1959a.jpg?w=4032&h=3024&th=3ucFHYQczIq_eHZdeFV3d7BgMgs3&lat=35.65163&lng=139.44766&dir=312 "旅の始まりは歩道橋から")
 
 2023年10月14日、タイムズカーシェアでデカい車を借りるため、**聖蹟桜ヶ丘駅**へやってきました。普段なら寝ている時間に外で活動しているのは、なんとなく特別感があって良いですね。<s>いつもは11時くらいまで寝ているため……</s>
 
@@ -229,14 +230,14 @@ tweet: <b>普段から頑張って活動している会員達の慰安のため�
 
 このリュック、かなり物が入るので高校時代は愛用していたのですが、少し物を入れるだけで前後にありえん伸び方をするのでクビにしました。クビにしたらオタクに怒られました。
 
-![gottiさんが近道を指差し、アタリさんが通り抜け不可の看板を見つめている写真](/blog/bfe3aeb3d445fe8a.jpg?w=4032&h=3024&th=HvgJDYL5aWZ9O0maWJdVenB3EFYG)
+![gottiさんが近道を指差し、アタリさんが通り抜け不可の看板を見つめている写真](/blog/bfe3aeb3d445fe8a.jpg?w=4032&h=3024&th=HvgJDYL5aWZ9O0maWJdVenB3EFYG&lat=35.65172&lng=139.44772&dir=71)
 
 ```conversation
 gotti: あ！これってもしかして近道ですか？
 淵野アタリ: クソ〜**通り抜け不可って書いてある**………
 ```
 
-![緩やかなS字カーブの写真](/blog/8af9d65eae4eef04.jpg?w=4032&h=3024&th=H_gJFYIEh1huhIh-mKh4lKRKAIsi)
+![緩やかなS字カーブの写真](/blog/8af9d65eae4eef04.jpg?w=4032&h=3024&th=H_gJFYIEh1huhIh-mKh4lKRKAIsi&lat=35.65161&lng=139.44845&dir=97)
 
 ぐねぐねした道がありました。こういう道、良いですよね
 
@@ -249,38 +250,38 @@ gotti: あ！これってもしかして近道ですか？
 
 ## 6:45 出発
 
-![カーシェアで借りた車の車内の様子。筆者は2列目右側に座っており、左にはアタリさん、助手席にはあずきバーさん、運転席にはgottiさんが座っている](/blog/9de019dfa857843c.jpg?w=4032&h=3024&th=GfgNFYKGd2d_hoeEeGeHiZeflflp "Ride on......")
+![カーシェアで借りた車の車内の様子。筆者は2列目右側に座っており、左にはアタリさん、助手席にはあずきバーさん、運転席にはgottiさんが座っている](/blog/9de019dfa857843c.jpg?w=4032&h=3024&th=GfgNFYKGd2d_hoeEeGeHiZeflflp&lat=35.65232&lng=139.44909&dir=156 "Ride on......")
 
 車に乗り込みました。まずは群馬の**こんにゃくパーク**を目指して走っていきます。
 
-![車内から撮影したビッグモーターの写真](/blog/05a7987f05f93c2f.jpg?w=4032&h=3024&th=HPgFDYBNcZ3PuFk4i4Z4iLqPyO9Y "草枯れとるねえ〜(満面の笑み)")
+![車内から撮影したビッグモーターの写真](/blog/05a7987f05f93c2f.jpg?w=4032&h=3024&th=HPgFDYBNcZ3PuFk4i4Z4iLqPyO9Y&lat=35.72940&lng=139.34266&dir=231 "草枯れとるねえ〜(満面の笑み)")
 
 テンションの高さは先ほどと変わらず、隣に座っていたアタリさんとオーバーにワイワイやっていました。**あまりにうるさいので、りんりんくんが終始キレていました。**
 
 ![横田基地の看板の写真](/blog/8f2a872f7192cac7.jpg?w=4032&h=3024&th=YucRHYaGmYiPd3iKd3eHd5iAkwgo "横田基地 taken-by: あずきバー")
 
-![車内から撮影した歩道橋の写真](/blog/8319ba0649f8e9f3.jpg?w=3359&h=2519&th=1vcJBYBMSodkeohgafpIhpoDjmr1 "米軍基地間を繋ぐ歩道橋")
+![車内から撮影した歩道橋の写真](/blog/8319ba0649f8e9f3.jpg?w=3359&h=2519&th=1vcJBYBMSodkeohgafpIhpoDjmr1&lat=35.75242&lng=139.33993&dir=24 "米軍基地間を繋ぐ歩道橋")
 
 ```conversation
 あずきバー: あの歩道橋、米軍基地から米軍基地にかかってるので**日本人は使えない歩道橋**ですね
 アタリ: **米軍は日本国民に歩道橋を解放しろ！**
 ```
 
-![Amazonロゴの入った建物の写真](/blog/890aeef7a7bfb970.jpg?w=2048&h=1536&th=3ucNDYBYeHd_h3d5h2iIhSA7CVOT "Amazon など")
+![Amazonロゴの入った建物の写真](/blog/890aeef7a7bfb970.jpg?w=2048&h=1536&th=3ucNDYBYeHd_h3d5h2iIhSA7CVOT&lat=35.96585&lng=139.38035&dir=22 "Amazon など")
 
 ## 8:10 高坂SA
 
-![NEXCO 東日本 高坂 TAKASAKA と書かれた高坂SAの看板の写真](/blog/4e18d60cbd54e7cf.jpg?w=4032&h=3024&th=o-cNFYKXiIh_hoi5iJeIZYyAuQbY)
+![NEXCO 東日本 高坂 TAKASAKA と書かれた高坂SAの看板の写真](/blog/4e18d60cbd54e7cf.jpg?w=4032&h=3024&th=o-cNFYKXiIh_hoi5iJeIZYyAuQbY&lat=35.98626&lng=139.38540&dir=205)
 
 高坂麗奈です。**<ruby>高坂<rp>(</rp><rt>たかさか</rt><rp>)</rp></ruby>SA** に来ました。こうさかではないです。
 
-![高坂SAの風景](/blog/9bf9a07c4021bbd4.jpg?w=4032&h=3024&th=4_cRFYJoiHdveId3eFiHiWNwKgW5)
+![高坂SAの風景](/blog/9bf9a07c4021bbd4.jpg?w=4032&h=3024&th=4_cRFYJoiHdveId3eFiHiWNwKgW5&lat=35.98624&lng=139.38508&dir=73)
 
-![サービスエリアの給水機の写真](/blog/318055923ff87f91.jpg?w=1024&h=768&th=ZAgKDYJ2CXVcaHhrdGiGaEZijyb2 "お茶が出る")
+![サービスエリアの給水機の写真](/blog/318055923ff87f91.jpg?w=1024&h=768&th=ZAgKDYJ2CXVcaHhrdGiGaEZijyb2&lat=35.98627&lng=139.38523&dir=121 "お茶が出る")
 
 無料で飲めるお茶を飲もうとしたのですが、かなり熱く**SAにいる間ずっと持ち歩く羽目になりました**。熱いお茶には気をつけましょう。
 
-![4台の自販機の裏に大きなウルトラマンのパネルが置かれている様子を撮影した写真](/blog/3be79f93fd7bdf66.jpg?w=2048&h=1536&th=3vcNDYJ4eIefd4d6d6eHdm6pv2L6)
+![4台の自販機の裏に大きなウルトラマンのパネルが置かれている様子を撮影した写真](/blog/3be79f93fd7bdf66.jpg?w=2048&h=1536&th=3vcNDYJ4eIefd4d6d6eHdm6pv2L6&lat=35.98615&lng=139.38498&dir=131)
 
 買うとウルトラマンの音が鳴る自販機もありました。
 
@@ -305,11 +306,11 @@ image: https://media.trpfrog.net/blog/1b2c1252d6efa750.jpg
 
 ## 9:05 群馬突入
 
-![FM群馬 86.3 MHz と書かれた看板を車内から撮影したもの](/blog/b2524fff370ab160.jpg?w=2048&h=1536&th=GvgNDYJcppRhiJZgiYeXepZ3b5n3 "群馬県")
+![FM群馬 86.3 MHz と書かれた看板を車内から撮影したもの](/blog/b2524fff370ab160.jpg?w=2048&h=1536&th=GvgNDYJcppRhiJZgiYeXepZ3b5n3&lat=36.25809&lng=139.11120&dir=40 "群馬県")
 
 **群馬県**に入りました。本当は県境の標識を撮りたかったのですが間に合わず
 
-![車内から撮影した田園風景の写真](/blog/c2761694adf4fd15.jpg?w=2048&h=1536&th=H-gRHYJnd3d5d3d0dwiHhGiQgwfJ)
+![車内から撮影した田園風景の写真](/blog/c2761694adf4fd15.jpg?w=2048&h=1536&th=H-gRHYJnd3d5d3d0dwiHhGiQgwfJ&lat=36.27256&lng=139.09376&dir=223)
 
 田園風景が広がっております。
 
@@ -330,17 +331,17 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 **なんでだよ** ([散歩・徒歩・苦行 Advent Calendar 2023](https://adventar.org/calendars/8696) 23日目参照)
 
-![寝ている淵野アタリの横でピースして自撮りをしている筆者の写真](/blog/b9f31a4c90071c00.jpg?w=4032&h=3024&th=HwgKDYJ9h8lPbIWot1d3d41f9IMW)
+![寝ている淵野アタリの横でピースして自撮りをしている筆者の写真](/blog/b9f31a4c90071c00.jpg?w=4032&h=3024&th=HwgKDYJ9h8lPbIWot1d3d41f9IMW&lat=36.24298&lng=139.00509&dir=24)
 
 出発から2時間近く経っているためか、**朝に散々車内で暴れまくってりんりんくんをキレさせていた**アタリさんも寝てしまいました。僕はまだ元気なので引き続きりんりんくんをキレさせています。
 
-![廃業して軽トラ置き場になっているガソリンスタンドの写真](/blog/02a4b835aee33c58.jpg?w=2048&h=1536&th=n9cNHYSMd3hvh3d3h4eHd4VgZQdn "廃ガソリンスタンド")
+![廃業して軽トラ置き場になっているガソリンスタンドの写真](/blog/02a4b835aee33c58.jpg?w=2048&h=1536&th=n9cNHYSMd3hvh3d3h4eHd4VgZQdn&lat=36.25210&lng=138.98571&dir=168 "廃ガソリンスタンド")
 
 ![非認知能力を高めよう！とA4コピー用に1文字ずつ書かれた張り紙が塾の窓に貼られている](/blog/6eb217d04d605cb7.jpg?w=1080&h=810&th=JQgGDYJpd3eSh4h_eOeXjohwghYH "良い標語 taken-by: りんりん")
 
-![田んぼに大きな車道の橋がかかっていて、橋の中央から歩行者用の階段が出ている](/blog/5e3393f21c28ddde.jpg?w=2048&h=1536&th=5dcRPYZ3d4iPiHiJh1iHdoeAiQeY "歩道橋っぽいもの (下は線路が走っているらしい)")
+![田んぼに大きな車道の橋がかかっていて、橋の中央から歩行者用の階段が出ている](/blog/5e3393f21c28ddde.jpg?w=2048&h=1536&th=5dcRPYZ3d4iPiHiJh1iHdoeAiQeY&lat=36.25420&lng=138.93766&dir=33 "歩道橋っぽいもの (下は線路が走っているらしい)")
 
-![IDKと書いてある看板の写真](/blog/5dba84266999820f.jpg?w=2048&h=1536&th=59cVJYSJl4h_iHdliHiJeZSQhwi3 "支配層")
+![IDKと書いてある看板の写真](/blog/5dba84266999820f.jpg?w=2048&h=1536&th=59cVJYSJl4h_iHdliHiJeZSQhwi3&lat=36.25419&lng=138.93565&dir=60 "支配層")
 
 車に乗っていると面白い物を撮るのが難しいです。
 せっかく見つけてもすぐ流れていってしまうので、毎秒悔しくなっています。
@@ -348,7 +349,7 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 あともう少しでこんにゃくパークに着きます。
 
-![狭い道の写真](/blog/69603ba7cb146ae2.jpg?w=3032&h=2274&th=3vcNDYKZW2l-iXZgiqeYWJuW8Dka)
+![狭い道の写真](/blog/69603ba7cb146ae2.jpg?w=3032&h=2274&th=3vcNDYKZW2l-iXZgiqeYWJuW8Dka&lat=36.25078&lng=138.92778&dir=192)
 
 ```conversation
 アタリ: あ！！！**ここの道歩いたことあるんですけど**、道がめちゃめちゃ狭くて最悪でした
@@ -361,7 +362,7 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 ## 9:30 こんにゃくパーク
 
-![こんにゃくパークの建物を撮影した写真。左手には南国風の木が数本と大きなウサギのキャラクターがいる。中央には大きく「無料バイキング」と書かれた看板が建物が貼られている。左手には観覧車が置いてある](/blog/a7593af346939897.jpg?w=1024&h=768&th=n_cJJYZ4d4h_eIeTiSeIdYhwlghG "こんにゃくパーク")
+![こんにゃくパークの建物を撮影した写真。左手には南国風の木が数本と大きなウサギのキャラクターがいる。中央には大きく「無料バイキング」と書かれた看板が建物が貼られている。左手には観覧車が置いてある](/blog/a7593af346939897.jpg?w=1024&h=768&th=n_cJJYZ4d4h_eIeTiSeIdYhwlghG&lat=36.24298&lng=138.92048&dir=3 "こんにゃくパーク")
 
 **こんにゃくパーク**につきました。**広い！！！！！！！！！！！！！！！！** 
 
@@ -369,22 +370,22 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 ![こんにゃくパークの門の写真。カラフルな積み木を組み合わせたような見た目で、ウサギのイラストがたくさん描かれている。門はアーチ状になっており、上には「こんにゃくパーク」と描かれている](/blog/788be6895973e9cc.jpg?w=4032&h=3024&th=oPcNHYSYiHifeIeId0h4hniQhweI "入口の門 taken-by: あずきバー")
 
-![先ほどの写真のウサギ側を写したもの](/blog/23321fbef36c34d0.jpg?w=1024&h=768&th=3wcGNYhSRJg-WHiVhwl4uYhwiAiH)
+![先ほどの写真のウサギ側を写したもの](/blog/23321fbef36c34d0.jpg?w=1024&h=768&th=3wcGNYhSRJg-WHiVhwl4uYhwiAiH&lat=36.24305&lng=138.92051&dir=313)
 
 電通大の入口もそうですけど、ヤシの木 (？) が生えているだけで南国感が急に出てくるのズルアイテムですよね。北海道をヤシの木で埋め尽くしたい……
 
 デカいうさちゃんの横を通って、もう少し奥へ進んでみます。
 
-![ボールプールからボールを掬うショベルカーの遊具、そのほか簡易的なゲーム機の置かれた遊園地みたいな場所の写真](/blog/a8db946c3a778fc0.jpg?w=1024&h=768&th=oPcNPYh3iHh_eHdoiCh3eHdwdQdX)
+![ボールプールからボールを掬うショベルカーの遊具、そのほか簡易的なゲーム機の置かれた遊園地みたいな場所の写真](/blog/a8db946c3a778fc0.jpg?w=1024&h=768&th=oPcNPYh3iHh_eHdoiCh3eHdwdQdX&lat=36.24316&lng=138.92038&dir=310)
 
 遊園地のゲームコーナーみたいな場所が出てきました。
 こんにゃく全然関係ない遊具がたくさんあります。
 
-![オーシャンブルー風呂と書かれた看板の周りに足湯がある](/blog/de3bc189e25ec481.jpg?w=1024&h=768&th=WggSDYKph3eQioiXiJiZepdSUHkG)
+![オーシャンブルー風呂と書かれた看板の周りに足湯がある](/blog/de3bc189e25ec481.jpg?w=1024&h=768&th=WggSDYKph3eQioiXiJiZepdSUHkG&lat=36.24331&lng=138.92010&dir=284)
 
 <span style="font-size: 1.5em">**足湯**………？？？？？？</span> 足湯が出てきました。こんにゃくパークとは？
 
-![サンセットリゾート風呂の写真。こちらも足湯で、前の足湯より若干落ち着いた印象がある](/blog/1333fb0acd8b6c29.jpg?w=1024&h=768&th=XQgOHYSYiHiMeHd_h7dniJiAlgmI "足湯2")
+![サンセットリゾート風呂の写真。こちらも足湯で、前の足湯より若干落ち着いた印象がある](/blog/1333fb0acd8b6c29.jpg?w=1024&h=768&th=XQgOHYSYiHiMeHd_h7dniJiAlgmI&lat=36.24334&lng=138.92010&dir=49 "足湯2")
 
 ？？？？？？？ 
 
@@ -401,7 +402,7 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 こんにゃくパークでは次の目的地**富岡製糸場**のチケットも売っています。
 まずはチケットが欲しいので、貼り紙に従って**出口から入場**します。**出口とは**
 
-![我々6人のチケットを代理で買ってくれるあずきバーさんの写真](/blog/eefcc942ee32a851.jpg?w=3531&h=2648&th=oxgGFYTtSmo7kJqqiKeWkvtvcesG "あずきバーさんチケット奢ってくれてありがとう😭")
+![我々6人のチケットを代理で買ってくれるあずきバーさんの写真](/blog/eefcc942ee32a851.jpg?w=3531&h=2648&th=oxgGFYTtSmo7kJqqiKeWkvtvcesG&lat=36.24337&lng=138.92001&dir=329 "あずきバーさんチケット奢ってくれてありがとう😭")
 
 ```conversation
 あずきバー: 大学生 6 枚でお願いします。
@@ -418,46 +419,46 @@ tweet: <b style="font-size: 1.5rem">車❓❓❓</b>
 
 ### 9:45 工場見学
 
-![工場見学ルートと書かれたゲートの写真](/blog/32a367429fb34474.jpg?w=2990&h=2242&th=ICkODYJwe4WJaXeodaiHmJCo88OZ)
+![工場見学ルートと書かれたゲートの写真](/blog/32a367429fb34474.jpg?w=2990&h=2242&th=ICkODYJwe4WJaXeodaiHmJCo88OZ&lat=36.24338&lng=138.92004&dir=36)
 
 実はここ こんにゃくパークではこんにゃくの**工場見学**ができます。こんにゃくパークですからね。やっとこんにゃくらしさが出てきました。見ていきましょう！
 
 
-![](/blog/e07b6385b924b40d.jpg?w=1024&h=768&th=IQgKBYDndWePeXZ5dqd4iJCHWqv3)
+![](/blog/e07b6385b924b40d.jpg?w=1024&h=768&th=IQgKBYDndWePeXZ5dqd4iJCHWqv3&lat=36.24330&lng=138.92004&dir=115)
 
-![](/blog/3c95606e555b2a73.jpg?w=1024&h=768&th=X_gNDYKHeJiPeHmMhodnePGS9ebi)
+![](/blog/3c95606e555b2a73.jpg?w=1024&h=768&th=X_gNDYKHeJiPeHmMhodnePGS9ebi&lat=36.24395&lng=138.92010&dir=131)
 
 工場っぽいです(語彙力皆無)。
 工場といえばもう少しギチギチに機械が配置されているイメージがあったので「だだっ広い空間に機械を配置するスタイルなんだあ……」いう謎の気付きがありました。
 
 上の写真には写っていませんが、ちらほら作業員の方が働いています。**今日は土曜日のはずでは……** 見学用に平日に休みを儲けているのか、交代制で毎日稼働しているのか……
 
-![](/blog/0f35b419839b105d.jpg?w=1024&h=768&th=3DgGFYaXuImfhodqaOhofI1A-ga2)
+![](/blog/0f35b419839b105d.jpg?w=1024&h=768&th=3DgGFYaXuImfhodqaOhofI1A-ga2&lat=36.24371&lng=138.92010&dir=116)
 
 > **ラッキーサタデー**<br>
 > 通常製造ラインお休みのところ本日稼働しています
 
 <b style="font-size:1.5rem">休日出勤だった………</b>
 
-![工場の写真](/blog/2154430ba7a40217.jpg?w=1024&h=768&th=HwgKDYKqqXePeXeMhrhmi35gugeX "こんにゃくを袋に入れているところ")
+![工場の写真](/blog/2154430ba7a40217.jpg?w=1024&h=768&th=HwgKDYKqqXePeXeMhrhmi35gugeX&lat=36.24436&lng=138.92137&dir=249 "こんにゃくを袋に入れているところ")
 
-![「バイキングで大人気！タコさんこんにゃくの唐揚げ」の張り紙](/blog/ab6e004befefe2b4.jpg?w=1024&h=768&th=3McFNY5GeYaEd4hweleYhhp1oEIH)
+![「バイキングで大人気！タコさんこんにゃくの唐揚げ」の張り紙](/blog/ab6e004befefe2b4.jpg?w=1024&h=768&th=3McFNY5GeYaEd4hweleYhhp1oEIH&lat=36.24503&lng=138.91952&dir=358)
 
 当たり前のように書いてるけど**タコさんこんにゃくって何…………**
 
-![広いスペースにたくさんベンチが置かれている](/blog/b2d26d0fbf4a24d9.jpg?w=1024&h=768&th=3xgKHYSIWYl7d2ifeYeZaElwWgKK "クソデカ休憩スペース")
+![広いスペースにたくさんベンチが置かれている](/blog/b2d26d0fbf4a24d9.jpg?w=1024&h=768&th=3xgKHYSIWYl7d2ifeYeZaElwWgKK&lat=36.24484&lng=138.91964&dir=315 "クソデカ休憩スペース")
 
 無駄に広い休憩スペースがありました。
 一応土曜日のはずですが、全然人がいないので心配になります。
 まだ午前中だから人がいないだけかもしれないですが
 
-![「生芋こんにゃくと豆乳の濃厚ソフトクリーム」の張り紙](/blog/b6bbf1f0ef5892c5.jpg?w=3370&h=2528&th=3SUBJZR_WG13iHaHh2p6dylqkFMH)
+![「生芋こんにゃくと豆乳の濃厚ソフトクリーム」の張り紙](/blog/b6bbf1f0ef5892c5.jpg?w=3370&h=2528&th=3SUBJZR_WG13iHaHh2p6dylqkFMH&lat=36.24402&lng=138.92205&dir=122)
 
 > 今までに無かった、生芋こんにゃくのソフトクリーム！！
 
 **そら無いだろ**
 
-![こんにゃくパーク無料 Wi-Fi エリアの張り紙。SSIDとパスワードが貼られている](/blog/8ee4ac3e7441069a.jpg?w=2860&h=2145&th=G-wGLYSAiHaGh4eId4d3htSGf3z2)
+![こんにゃくパーク無料 Wi-Fi エリアの張り紙。SSIDとパスワードが貼られている](/blog/8ee4ac3e7441069a.jpg?w=2860&h=2145&th=G-wGLYSAiHaGh4eId4d3htSGf3z2&lat=36.24329&lng=138.92011&dir=152)
 
 <b style="font-size:1.5rem">なんで無料 Wi-Fi があるんだよ</b>
 
@@ -472,7 +473,7 @@ WCBceBvp-YE
 
 ### 10:10 こんにゃくバイキング
 
-![こんにゃくバイキングの皿の写真](/blog/455cc9d854fe195f.jpg?w=1024&h=768&th=nxgGFYKi33mXtolUlrRqcS-JkaBV "全部こんにゃく")
+![こんにゃくバイキングの皿の写真](/blog/455cc9d854fe195f.jpg?w=1024&h=768&th=nxgGFYKi33mXtolUlrRqcS-JkaBV&lat=36.24331&lng=138.92002&dir=81 "全部こんにゃく")
 
 **こんにゃくバイキング**にやってきました。**無料**です。
 こんにゃくでできた料理がたくさん並んでいるので勝手に取って食べます。
@@ -508,7 +509,7 @@ image: https://media.trpfrog.net/blog/b10c0aeb5486dd2a.jpg
 
 戻ってくると「**ファストフードバカメニュー同好会様御一行**」と書かれた車がありました。まあ合宿ですからね
 
-![車内を撮影した写真](/blog/cb9aa2b5baefa39d.jpg?w=4032&h=3024&th=FfgJBYBHjIuPaIeCWodoaL-NpFj3)
+![車内を撮影した写真](/blog/cb9aa2b5baefa39d.jpg?w=4032&h=3024&th=FfgJBYBHjIuPaIeCWodoaL-NpFj3&lat=36.23323&lng=138.91745&dir=295)
 
 次の目的地を目指します。
 
@@ -524,18 +525,18 @@ image: https://media.trpfrog.net/blog/b10c0aeb5486dd2a.jpg
 
 こんにゃくパークから 1 km とちょっと離れたところに **道の駅 <ruby>甘楽<rp>(</rp><rt>かんら</rt><rp>)</rp></ruby>** があります。特に目的があって寄ったわけでは無いですが、とりあえず見てみます。
 
-![古民家のような場所の写真](/blog/a854050e38f043e0.jpg?w=2048&h=1536&th=mBgKDYKZeWqQaGlmh4eHmYysv_fp "古民家のような場所があった")
+![古民家のような場所の写真](/blog/a854050e38f043e0.jpg?w=2048&h=1536&th=mBgKDYKZeWqQaGlmh4eHmYysv_fp&lat=36.23368&lng=138.91691&dir=123 "古民家のような場所があった")
 
 ### 座繰り体験
 
-![アタリさんが座繰り機を回している写真](/blog/04cc42408349f082.jpg?w=2969&h=2227&th=nigGFYTWSGYLRWo7lGpnksWfAY1d "座繰り機")
+![アタリさんが座繰り機を回している写真](/blog/04cc42408349f082.jpg?w=2969&h=2227&th=nigGFYTWSGYLRWo7lGpnksWfAY1d&lat=36.23373&lng=138.91691&dir=178 "座繰り機")
 
 蚕の繭から糸を取る機械、**座繰り機**の体験コーナー(コーナー？)がありました。
 職員の方の説明を受けながら、糸を取る体験をします。
 
 近くに富岡製糸場があるように、この辺りは蚕で有名だそうです。私も小学校の社会科でやった記憶があります。何も覚えていませんが……
 
-![](/blog/e09ea6994ef58e50.jpg?w=4032&h=3024&th=lxgKDYK6iZWQWamauEioib8X_Uqh "別アングル")
+![](/blog/e09ea6994ef58e50.jpg?w=4032&h=3024&th=lxgKDYK6iZWQWamauEioib8X_Uqh&lat=36.23366&lng=138.91686&dir=73 "別アングル")
 
 <video src="https://media.trpfrog.net/blog/67063e92736fa067.mp4" controls></video>
 
@@ -545,17 +546,17 @@ image: https://media.trpfrog.net/blog/b10c0aeb5486dd2a.jpg
 
 腕がどのように左右に動いているかというと、箱に秘密があります。
 
-![](/blog/1ab68399d909c9e2.jpg?w=3381&h=2536&th=HDkKLYrPp6doZJaKgqanh0CpA2ds)
+![](/blog/1ab68399d909c9e2.jpg?w=3381&h=2536&th=HDkKLYrPp6doZJaKgqanh0CpA2ds&lat=36.23374&lng=138.91690&dir=223)
 
 腕の根っこの部分に**ぐねぐねしたレール**が付いていて、これに沿って動いています。おもしろからくりだ
 
-![黄色いシルクの布を持っている画像](/blog/741e4652b2ff9c0e.jpg?w=4032&h=3024&th=GzkKJYQJeJdJWIdmWImYageIc1BH)
+![黄色いシルクの布を持っている画像](/blog/741e4652b2ff9c0e.jpg?w=4032&h=3024&th=GzkKJYQJeJdJWIdmWImYageIc1BH&lat=36.23373&lng=138.91690&dir=88)
 
 最終的にこんな感じの布になります。つやつやしていて美しいです。
 
 ### 繭を使ったストラップ作り
 
-![](/blog/f907dc494632e2a8.jpg?w=3172&h=2379&th=JvgJDYKIRZiWVImQaCiZlSd_dvN3)
+![](/blog/f907dc494632e2a8.jpg?w=3172&h=2379&th=JvgJDYKIRZiWVImQaCiZlSd_dvN3&lat=36.23363&lng=138.91679&dir=107)
 
 **蚕の繭を使ったストラップ作り**も体験させていただきました。**無料でほいほいやらせるコンテンツ量ではない**
 
@@ -567,13 +568,13 @@ image: https://media.trpfrog.net/blog/b10c0aeb5486dd2a.jpg
 
 取り出せました。この切り込みの形には意味があって……
 
-![](/blog/34a68b1a615c7a96.jpg?w=4032&h=3024&th=G_kNFYh3iHl0iIlwd4l4h66AVqBX "ぐんまちゃん (になりたかったもの)")
+![](/blog/34a68b1a615c7a96.jpg?w=4032&h=3024&th=G_kNFYh3iHl0iIlwd4l4h66AVqBX&lat=36.23379&lng=138.91686&dir=120 "ぐんまちゃん (になりたかったもの)")
 
 帯状のものを畳むと**ぐんまちゃんらしきもの**ができます。**誰だお前！？** 絵心なし (切り込みの形はたてがみを表現するものでした)
 
 かなり軽い気持ちで寄ってみたらいろいろな体験ができて良かったです。ありがとうございました。
 
-![](/blog/ed63a5a663db0dc0.jpg?w=1024&h=768&th=XwgGDYKdS0zATTtCmhW2iBTASQSb "お土産コーナーでオタクが買ってくれたまんじゅう")
+![](/blog/ed63a5a663db0dc0.jpg?w=1024&h=768&th=XwgGDYKdS0zATTtCmhW2iBTASQSb&lat=36.23349&lng=138.91653&dir=214 "お土産コーナーでオタクが買ってくれたまんじゅう")
 
 ![運転をする筆者の写真](/blog/fe99862876791554.jpg?w=3024&h=2378&th=GAgKDoJ_dnqfi4VmhZZmqniaUJkIRjs "taken-by: りんりん")
 
@@ -594,13 +595,13 @@ image: https://media.trpfrog.net/blog/b10c0aeb5486dd2a.jpg
 
 ## 12:10 市営宮本町駐車場
 
-![](/blog/60dd201b271fe50a.jpg?w=1024&h=768&th=XwgKDYJjdZhKhHiKefd5i0kQpgOT "絹糸のランプがそこら中にある")
+![](/blog/60dd201b271fe50a.jpg?w=1024&h=768&th=XwgKDYJjdZhKhHiKefd5i0kQpgOT&lat=36.25660&lng=138.89189&dir=302 "絹糸のランプがそこら中にある")
 
 なんとか無事、何事もなく駐車場まで辿り着きました。
 
 駐車場の近くには**絹糸で作られたランプシェード** (？) がたくさん置いてあり、富岡製糸場の近くだなあという感じがします。
 
-![](/blog/d6271eba2c19a453.jpg?w=3761&h=2821&th=nucRDYJKhph_eIh4h1iYin7AuQms)
+![](/blog/d6271eba2c19a453.jpg?w=3761&h=2821&th=nucRDYJKhph_eIh4h1iYin7AuQms&lat=36.25633&lng=138.89137&dir=212)
 
 途中、めちゃくちゃ激しい呼び込みをしている店があったのですが、**歌舞伎町付近でキャッチを無視するのと同じノリで**無視したら驚かれました。歌舞伎町のキャッチと同じ扱いしてスマン
 
@@ -618,17 +619,17 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 
 ![世界遺産 国宝 重要文化財 史跡 旧富岡製糸場 と書かれた看板](/blog/1e86df6cc826846e.jpg?w=720&h=960&th=GhgKFQRvhql3t4qHiHdoduCCBxxr "富岡製糸場 taken-by: あずきバー")
 
-![](/blog/455ab50547f68f9a.jpg?w=1024&h=768&th=3PcJDYIQmHpbZZhtaHeJhtfgcQha)
+![](/blog/455ab50547f68f9a.jpg?w=1024&h=768&th=3PcJDYIQmHpbZZhtaHeJhtfgcQha&lat=36.25572&lng=138.88882&dir=282)
 
 確か小学生時代に校外学習で来たはずなのですが、何一つ覚えておらず老化を感じています。本当は校外学習で来ていないのかもしれない、きっとそうなんだ……
 
 ### 資料館
 
-![](/blog/99024d6508ba7b0d.jpg?w=1024&h=768&th=nwgKDYD_ioSdlnd2mMeYp3a_JKA3)
+![](/blog/99024d6508ba7b0d.jpg?w=1024&h=768&th=nwgKDYD_ioSdlnd2mMeYp3a_JKA3&lat=36.25580&lng=138.88830&dir=310)
 
 資料館に行きます。
 
-![](/blog/6e846b7d3e327c30.jpg?w=1024&h=768&th=ZQgKDYLXWpaPeHZ1iJhoio-I-lnp)
+![](/blog/6e846b7d3e327c30.jpg?w=1024&h=768&th=ZQgKDYLXWpaPeHZ1iJhoio-I-lnp&lat=36.25593&lng=138.88830&dir=108)
 
 ```conversation
 つまみ: チーズ巻き機⁉️
@@ -636,19 +637,19 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 つまみ: いいえ……😅
 ```
 
-![](/blog/5043df61a5703ad9.jpg?w=1024&h=768&th=oBgKDYL5kmeLd3dnl4eJeRl_ufOl "総合案内所として使われる応接室")
+![](/blog/5043df61a5703ad9.jpg?w=1024&h=768&th=oBgKDYL5kmeLd3dnl4eJeRl_ufOl&lat=36.25591&lng=138.88821&dir=92 "総合案内所として使われる応接室")
 
-![](/blog/cd1dc1dac20766fe.jpg?w=1024&h=768&th=IfgJHYTsfoXQmld7doamd0B2CGSH)
+![](/blog/cd1dc1dac20766fe.jpg?w=1024&h=768&th=IfgJHYTsfoXQmld7doamd0B2CGSH&lat=36.25586&lng=138.88818&dir=33)
 
 <video src="https://media.trpfrog.net/blog/c01153c714b26dc3.mp4" controls></video>
 
 夜に富岡製糸場の敷地内でライブイベントがやるらしく、リハーサルをやっていました。**クラブ並みに低音が効いている**
 
-![敷地内に生い茂る桑の写真](/blog/872b5a4906ad4954.jpg?w=1024&h=768&th=3OgRHYKKiHavh3eJd5d3eGZocPvZ "蚕は桑の葉を食べるので桑が植っている")
+![敷地内に生い茂る桑の写真](/blog/872b5a4906ad4954.jpg?w=1024&h=768&th=3OgRHYKKiHavh3eJd5d3eGZocPvZ&lat=36.25621&lng=138.88765&dir=235 "蚕は桑の葉を食べるので桑が植っている")
 
 ### ブリュナエンジン
 
-![ブリュナエンジンの解説が長文で綴られている](/blog/e8dada9bd8f76112.jpg?w=1024&h=768&th=4fcNBYBGiIdqeHdgeYiHeN93_lz4)
+![ブリュナエンジンの解説が長文で綴られている](/blog/e8dada9bd8f76112.jpg?w=1024&h=768&th=4fcNBYBGiIdqeHdgeYiHeN93_lz4&lat=36.25593&lng=138.88736&dir=270)
 
 ブリュナエンジンと呼ばれるエンジンの展示がありました。
 
@@ -665,15 +666,15 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 
 倉庫らしき場所に入っていきます。
 
-![おそらく荷物を積む用のエレベータ](/blog/b348bc7a9c807079.jpg?w=1024&h=768&th=mBgGDYJ8elmbhmqAhlephgSVqUH1 "人は絶対に乗るな 工場長")
+![おそらく荷物を積む用のエレベータ](/blog/b348bc7a9c807079.jpg?w=1024&h=768&th=mBgGDYJ8elmbhmqAhlephgSVqUH1&lat=36.25590&lng=138.88675&dir=204 "人は絶対に乗るな 工場長")
 
-![倉庫を復元したもの。薄暗い](/blog/b6cdbf8b1c403928.jpg?w=1024&h=768&th=CwgKDYBvl3d3ZodjeKaJeSdmoEQF "倉庫っぽい")
+![倉庫を復元したもの。薄暗い](/blog/b6cdbf8b1c403928.jpg?w=1024&h=768&th=CwgKDYBvl3d3ZodjeKaJeSdmoEQF&lat=36.25581&lng=138.88694&dir=278 "倉庫っぽい")
 
-![](/blog/dee6a6513ea410ff.jpg?w=1024&h=768&th=1BgOFYIGmXdziYiFeWeIdzhwmQmJ "エレベータはここに続いている")
+![](/blog/dee6a6513ea410ff.jpg?w=1024&h=768&th=1BgOFYIGmXdziYiFeWeIdzhwmQmJ&lat=36.25576&lng=138.88653&dir=242 "エレベータはここに続いている")
 
 ### 社宅
 
-![](/blog/758e2e8a4948ebf9.jpg?w=4032&h=3024&th=necJNYaZeYnLeWhvdkaWkYiQlghp)
+![](/blog/758e2e8a4948ebf9.jpg?w=4032&h=3024&th=necJNYaZeYnLeWhvdkaWkYiQlghp&lat=36.25635&lng=138.88824&dir=357)
 
 社宅も見ました。
 
@@ -681,35 +682,35 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 
 蚕が展示されていました。久しぶりに見ましたがかわいいですね。
 
-![インキュベーターの画像。冷蔵庫のような見た目で、庫内は23度から29度に保たれておりカイコの飼育に利用している](/blog/48d779a7039fb817.jpg?w=1024&h=768&th=XwgGDYJkRmUbTmdGSzgvuD4wyQWT "民家らしからぬ機械")
+![インキュベーターの画像。冷蔵庫のような見た目で、庫内は23度から29度に保たれておりカイコの飼育に利用している](/blog/48d779a7039fb817.jpg?w=1024&h=768&th=XwgGDYJkRmUbTmdGSzgvuD4wyQWT&lat=36.25611&lng=138.88828&dir=349 "民家らしからぬ機械")
 
 ```horizontal-images
-![](/blog/d095b2332135cfe3.jpg?w=1024&h=768&th=4igODYLPRYmFlnl3lVl6hyK6D7Dp)
-![](/blog/952ba2c5cac8d0cb.jpg?w=1024&h=768&th=mhgKFYKUdnmkiniwp1eXWz9V-lKk)
+![](/blog/d095b2332135cfe3.jpg?w=1024&h=768&th=4igODYLPRYmFlnl3lVl6hyK6D7Dp&lat=36.25605&lng=138.88815&dir=44)
+![](/blog/952ba2c5cac8d0cb.jpg?w=1024&h=768&th=mhgKFYKUdnmkiniwp1eXWz9V-lKk&lat=36.25642&lng=138.88815&dir=312)
 ```
 
-![](/blog/808175eb955269cf.jpg?w=4032&h=3024&th=YRgKDYLJeYmAdGhmiNiKk5CpCbZ6 "入口が低いので気をつけないと頭をぶつける")
+![](/blog/808175eb955269cf.jpg?w=4032&h=3024&th=YRgKDYLJeYmAdGhmiNiKk5CpCbZ6&lat=36.25631&lng=138.88821&dir=197 "入口が低いので気をつけないと頭をぶつける")
 
-![](/blog/8c00f7546418bd2f.jpg?w=2886&h=2164&th=mucNHYQFaIdthpWGiad3ePuCfT_H)
+![](/blog/8c00f7546418bd2f.jpg?w=2886&h=2164&th=mucNHYQFaIdthpWGiad3ePuCfT_H&lat=36.25581&lng=138.88839&dir=181)
 
 まだまだ行きます。**この施設、デカすぎる**
 
 ### 繰糸所
 
-![](/blog/9c199032ecdb14f7.jpg?w=1024&h=768&th=WwgKDYJ3eHePh4iYeYh4d5-L_ar4)
+![](/blog/9c199032ecdb14f7.jpg?w=1024&h=768&th=WwgKDYJ3eHePh4iYeYh4d5-L_ar4&lat=36.25508&lng=138.88821&dir=308)
 
 蚕の繭から絹糸を取り出す設備らしいです。**広い！**
 
-![](/blog/fc26cc0043cac0ee.jpg?w=1024&h=768&th=V_gFDYSmiHlcmXh_iZeHdG5gpQYo)
+![](/blog/fc26cc0043cac0ee.jpg?w=1024&h=768&th=V_gFDYSmiHlcmXh_iZeHdG5gpQYo&lat=36.25490&lng=138.88745&dir=327)
 
 ラップみたいなのが剥がれている方を拡大するとこんな感じ
 
 
-![一面に滑り台にあるようなローラーが敷かれている部屋の写真](/blog/734568ab57b3c4ab.jpg?w=1024&h=768&th=nSgKBYKtZ3hfh3d2h5h5dfN2WRv4 "荷物が運びやすくなっている")
+![一面に滑り台にあるようなローラーが敷かれている部屋の写真](/blog/734568ab57b3c4ab.jpg?w=1024&h=768&th=nSgKBYKtZ3hfh3d2h5h5dfN2WRv4&lat=36.25186&lng=138.88530&dir=256 "荷物が運びやすくなっている")
 
 ### 寄宿舎
 
-![](/blog/05f38e73c2622972.jpg?w=1024&h=768&th=YAgGDYL0lGe1OIhEhciYZguLvmDm "学校っぽい")
+![](/blog/05f38e73c2622972.jpg?w=1024&h=768&th=YAgGDYL0lGe1OIhEhciYZguLvmDm&lat=36.25491&lng=138.88810&dir=125 "学校っぽい")
 
 ### 首長館・診療所
 
@@ -719,20 +720,20 @@ tweet: キャッチを無視するようになっていたので<b>観光地の�
 
 どことなく体育館っぽい外見な気がしなくもないですが、中は体育館じゃないと思います。(どういう感想？)
 
-![](/blog/f25ad34b51deb85e.jpg?w=4032&h=3024&th=IPgNHYJpd3hfiIdshqiWeGVQageS "診療所付近")
+![](/blog/f25ad34b51deb85e.jpg?w=4032&h=3024&th=IPgNHYJpd3hfiIdshqiWeGVQageS&lat=36.25523&lng=138.88823&dir=157 "診療所付近")
 
 ```conversation
 gotti: ジャンプして写り込んで撮影を妨害します！ピース！ピース！
 筆者: (消しゴムマジックで消す)
 ```
 
-![木製の電柱が2本立っている](/blog/e67b1d1c14f86579.jpg?w=1024&h=768&th=4tYNFYKKVma_mYhohnh2mG9s9tNV "古い電柱")
+![木製の電柱が2本立っている](/blog/e67b1d1c14f86579.jpg?w=1024&h=768&th=4tYNFYKKVma_mYhohnh2mG9s9tNV&lat=36.25475&lng=138.88824&dir=335 "古い電柱")
 
 ということで90分程度かけてようやく全部見終わりました。**入場料250円のボリュームではない**
 
 車に戻ります。
 
-![カニのキャラクターの描かれたヘアサロンの看板と、まちなか周遊バスの写真。バスは小さく車一台分程度しかなく、窓のついていないカートのような外観をしている](/blog/ed2bc81bc63df23e.jpg?w=3127&h=2345&th=IggKFYJniZaPZXeEmZiHmFlQpQSF "かにとバス")
+![カニのキャラクターの描かれたヘアサロンの看板と、まちなか周遊バスの写真。バスは小さく車一台分程度しかなく、窓のついていないカートのような外観をしている](/blog/ed2bc81bc63df23e.jpg?w=3127&h=2345&th=IggKFYJniZaPZXeEmZiHmFlQpQSF&lat=36.25574&lng=138.88922&dir=81 "かにとバス")
 
 90分以上歩いたので、若干足が疲れてきました。
 
@@ -742,7 +743,7 @@ gotti: ジャンプして写り込んで撮影を妨害します！ピース！�
 : やめとくか〜……
 ```
 
-![「狭〜い県道 道の幅がたった1.65mしかない路地。実は、群馬県の土地です。明治中頃にはすでに県道としての記録があり、依頼まちの生活の道として変わらずに利用されています。」と書かれた張り紙の貼られている路地の写真](/blog/6973fd729a210128.jpg?w=1024&h=768&th=H_gJBYCj-75KZ4qIVXaIhwanG_TO "狭い県道")
+![「狭〜い県道 道の幅がたった1.65mしかない路地。実は、群馬県の土地です。明治中頃にはすでに県道としての記録があり、依頼まちの生活の道として変わらずに利用されています。」と書かれた張り紙の貼られている路地の写真](/blog/6973fd729a210128.jpg?w=1024&h=768&th=H_gJBYCj-75KZ4qIVXaIhwanG_TO&lat=36.25640&lng=138.89144&dir=272 "狭い県道")
 
 駐車場に着くと、**後ろから先ほどのバスがやってきて笑顔になりました**。
 
@@ -770,7 +771,7 @@ gotti: ジャンプして写り込んで撮影を妨害します！ピース！�
 
 店内に入ると**釜めしの顔はめパネル**があり、あずきバーさんがウキウキ吸い込まれていきました。釜めしの顔はめパネルってなんだよ
 
-![](/blog/cf0685db08e86ab7.jpg?w=4032&h=3024&th=nkkGFYK6xmp_Zphuh4ikeXp2MGoH)
+![](/blog/cf0685db08e86ab7.jpg?w=4032&h=3024&th=nkkGFYK6xmp_Zphuh4ikeXp2MGoH&lat=36.33500&lng=138.73921&dir=29)
 
 私は**峠の釜めしとなめこ汁**のセットを頼みました。おまけ程度に頼んだはずのなめこ汁が予想以上に美味しくてびっくりしました。<span style="display: none">やっぱりアメリカはすごい！</span>なめこ汁本当に良かったです。
 
@@ -791,7 +792,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 <span style="font-size: 1.3em">**杏子デザート枠だったのかよ**</span>
 
-![](/blog/4924b00f3af35203.jpg?w=1024&h=768&th=nSgGFYQvZpaIq2edeHZmmhVvU_Z3 "金の釜")
+![](/blog/4924b00f3af35203.jpg?w=1024&h=768&th=nSgGFYQvZpaIq2edeHZmmhVvU_Z3&lat=36.33497&lng=138.73916&dir=257 "金の釜")
 
 釜めしの釜は持ち帰って良いそうです。私は中学時代、**死ぬほど持ち帰りたかった**のですが、学校行事で行っているという都合上持ち帰ることができず、とても悔しい思いをしたことがあります。
 
@@ -813,33 +814,33 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 ## 15:10 碓氷峠鉄道文化むら
 
-![](/blog/8dee33a8be28292f.jpg?w=1024&h=768&th=4fcJJYZtd3d9iHefijiHcoiAhweI "碓氷峠鉄道文化むら")
+![](/blog/8dee33a8be28292f.jpg?w=1024&h=768&th=4fcJJYZtd3d9iHefijiHcoiAhweI&lat=36.33631&lng=138.73481&dir=296 "碓氷峠鉄道文化むら")
 
 車で走ること **1 分**、**<ruby>碓氷<rp>(</rp><rt>うすい</rt><rp>)</rp></ruby>峠鉄道文化むら** にやってきました。おぎのやのほぼ真向かいにあります。
 
-![](/blog/0e47f38814219bf0.jpg?w=1024&h=768&th=necNJYRoiImfeHh2iYdmdniAgwhY)
+![](/blog/0e47f38814219bf0.jpg?w=1024&h=768&th=necNJYRoiImfeHh2iYdmdniAgwhY&lat=36.33620&lng=138.73504&dir=357)
 
 入園すると運転中に一瞬だけ見えた珍しい形の電車が置いてありました。
 
 もう一度ゆっくり見られるとは思わなかったので<b>「あ！！！！！！さっきの変な電車！！！！！！」</b>とデカい声を出してはしゃいでしまいました。**成人男性がデカい声出してはしゃぐな**
 
-![](/blog/1660a778fba61537.jpg?w=4032&h=3024&th=IAgGDYCIpmy_ZkhHckmjl_qWOW9Y "修学旅行の貸切新幹線くらいでしか撮れなさそうな写真")
+![](/blog/1660a778fba61537.jpg?w=4032&h=3024&th=IAgGDYCIpmy_ZkhHckmjl_qWOW9Y&lat=36.33641&lng=138.73441&dir=245 "修学旅行の貸切新幹線くらいでしか撮れなさそうな写真")
 
 ここで展示されている電車の一部は、実際に中に入って席に座ることができます。
 
 今日は人がほとんどいなかったですし、せっかくなので**オタク集合写真**を撮りました。
 いやもちろん人が来たら申し訳ないので、そりゃあ**ｼｭﾊﾞﾊﾞ**と目にも止まらぬ速さで……
 
-![](/blog/8dee33a8be28292f.jpg?w=1024&h=768&th=4fcJJYZtd3d9iHefijiHcoiAhweI "鉄道展示館の方に行く (写真再掲)")
+![](/blog/8dee33a8be28292f.jpg?w=1024&h=768&th=4fcJJYZtd3d9iHefijiHcoiAhweI&lat=36.33631&lng=138.73481&dir=296 "鉄道展示館の方に行く (写真再掲)")
 
 奥の車庫のようなところ、**鉄道展示館**に行ってみます。
 
-![](/blog/e2b84243c56c33ae.jpg?w=4032&h=3024&th=XggGFYIwZlR-hodWl4dnZsV_bJ-K "かわいい")
+![](/blog/e2b84243c56c33ae.jpg?w=4032&h=3024&th=XggGFYIwZlR-hodWl4dnZsV_bJ-K&lat=36.33625&lng=138.73419&dir=307 "かわいい")
 
 この施設のオリジナルキャラクターの等身大？パネルがありました。
 かなりキャラデザが刺さっています。良かったです。**グッズ絶対欲しい**
 
-![](/blog/d5de0e055ae8ea75.jpg?w=3821&h=2866&th=XggKDYCZZ5aPhYhpeZh4duZPCu1A "嬉しそう")
+![](/blog/d5de0e055ae8ea75.jpg?w=3821&h=2866&th=XggKDYCZZ5aPhYhpeZh4duZPCu1A&lat=36.33635&lng=138.73443&dir=21 "嬉しそう")
 
 **ちなみにこのオタクは2人のアクスタを買って破産します。**
 
@@ -852,31 +853,31 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 ### 鉄道資料館屋上
 
-![](/blog/ac8c033b0f3cf131.jpg?w=1024&h=768&th=nOcRHYSHd3ivh3eYeGiWhpmglwia "屋上からの景色 (鉄道展示館側)")
+![](/blog/ac8c033b0f3cf131.jpg?w=1024&h=768&th=nOcRHYSHd3ivh3eYeGiWhpmglwia&lat=36.33597&lng=138.73419&dir=283 "屋上からの景色 (鉄道展示館側)")
 
 近くにあった鉄道資料館には屋上があったので上ってきました。**屋上があったら上りたくなるよね……**
 
-![](/blog/a19de0949ba275bb.jpg?w=1024&h=768&th=W_gJJYRWWHlfaHh5iNd5i3qIoDcH "屋上からの景色 (入口側)")
+![](/blog/a19de0949ba275bb.jpg?w=1024&h=768&th=W_gJJYRWWHlfaHh5iNd5i3qIoDcH&lat=36.33603&lng=138.73434&dir=60 "屋上からの景色 (入口側)")
 
 日が暮れそうなので屋上はこのへんで撤退します。
 
 ### 屋外展示場
 
-![](/blog/6d7684be153bdd84.jpg?w=1024&h=768&th=WvgNFYKAiZg4mIdZiKd3mH3agAkr)
+![](/blog/6d7684be153bdd84.jpg?w=1024&h=768&th=WvgNFYKAiZg4mIdZiKd3mH3agAkr&lat=36.33620&lng=138.73303&dir=308)
 
 この奥に進むと屋外展示場があり、たくさんの車両が展示されています。
 
 ```horizontal-images
-![](/blog/b05bcc36233d616a.jpg?w=1024&h=768&th=WwgKPYaMiHdvmHdreIZmWVdQggQG)
-![](/blog/5cc6c78dd3e01016.jpg?w=1024&h=768&th=4BcKHYa2d5mfaXegWJhol1EwBRZD)
+![](/blog/b05bcc36233d616a.jpg?w=1024&h=768&th=WwgKPYaMiHdvmHdreIZmWVdQggQG&lat=36.33671&lng=138.73272&dir=356)
+![](/blog/5cc6c78dd3e01016.jpg?w=1024&h=768&th=4BcKHYa2d5mfaXegWJhol1EwBRZD&lat=36.33691&lng=138.73252&dir=163)
 ```
 
 ```horizontal-images
-![](/blog/b6516b4a1b77825a.jpg?w=1024&h=768&th=3_cJHYSsdniNZ4dvZliFW3YwZQRV)
-![](/blog/90621a5ee1da0c7b.jpg?w=1024&h=768&th=XAgGNYhqbIb_kniMh7ahU6VwhQhF)
+![](/blog/b6516b4a1b77825a.jpg?w=1024&h=768&th=3_cJHYSsdniNZ4dvZliFW3YwZQRV&lat=36.33709&lng=138.73223&dir=203)
+![](/blog/90621a5ee1da0c7b.jpg?w=1024&h=768&th=XAgGNYhqbIb_kniMh7ahU6VwhQhF&lat=36.33691&lng=138.73233&dir=134)
 ```
 
-![車1台よりも小さいくらいの電車の写真](/blog/ad6162255cbdfea0.jpg?w=1024&h=768&th=nAgGDYB0Vql1h2eAiZl3aMZtnx75 "おもちゃっぽい車両")
+![車1台よりも小さいくらいの電車の写真](/blog/ad6162255cbdfea0.jpg?w=1024&h=768&th=nAgGDYB0Vql1h2eAiZl3aMZtnx75&lat=36.33651&lng=138.73245&dir=223 "おもちゃっぽい車両")
 
 ```conversation
 つまみ: 小さい電車だ！古い**遊具**的なやつなんかなあ
@@ -884,13 +885,13 @@ gotti: なめこ汁めちゃめちゃ美味しい
 つまみ: なるほど？
 ```
 
-![先ほどの車両の中に入った画像](/blog/77ee3a3057274ef9.jpg?w=1024&h=768&th=3vcFFYKQhuVvg2jVREN1YEt_6MCz "中に入ってみた")
+![先ほどの車両の中に入った画像](/blog/77ee3a3057274ef9.jpg?w=1024&h=768&th=3vcFFYKQhuVvg2jVREN1YEt_6MCz&lat=36.33650&lng=138.73242&dir=121 "中に入ってみた")
 
 ```conversation
 つまみ: そうかも、「JR東日本 高崎支社 **総合訓練センター**」って書いてある
 ```
 
-![](/blog/bd121400999b56bb.jpg?w=4032&h=3024&th=IwgGDYJP2XmjdoqLifZqqOufR2v4 "食堂")
+![](/blog/bd121400999b56bb.jpg?w=4032&h=3024&th=IwgGDYJP2XmjdoqLifZqqOufR2v4&lat=36.33715&lng=138.73179&dir=26 "食堂")
 
 ![](/blog/d7f7ca841bec5175.jpg?w=4032&h=3024&th=nOcJFYJXtXhfd4iFhIiHafuywi9b)
 
@@ -901,20 +902,20 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 園内全体をぐるっと一周する蒸気機関車、**あぷとくん**に乗ります。
 
-![あぷとくんの側面からの写真](/blog/77a113931e1a06d8.jpg?w=3396&h=2547&th=l_gRFYSViIlweXiGh3dneERzAIbp "乗り込む")
+![あぷとくんの側面からの写真](/blog/77a113931e1a06d8.jpg?w=3396&h=2547&th=l_gRFYSViIlweXiGh3dneERzAIbp&lat=36.33680&lng=138.73168&dir=326 "乗り込む")
 
-![](/blog/c566804a3f7f9b3e.jpg?w=1024&h=768&th=GhkGDYQBfG0oh3yAe1dkkroE2QuG "大人一人500円")
+![](/blog/c566804a3f7f9b3e.jpg?w=1024&h=768&th=GhkGDYQBfG0oh3yAe1dkkroE2QuG&lat=36.33697&lng=138.73149&dir=46 "大人一人500円")
 
-![](/blog/859162a4b39f56aa.jpg?w=3795&h=2846&th=2CgKDYK6iKpmeHmQhod1d31Dr0j1)
+![](/blog/859162a4b39f56aa.jpg?w=3795&h=2846&th=2CgKDYK6iKpmeHmQhod1d31Dr0j1&lat=36.33701&lng=138.73147&dir=135)
 
 車内の様子はこんな感じです。
 あぷとくんは3両編成の蒸気機関車で、我々は2両目に乗りました。
 
 <video src="https://media.trpfrog.net/blog/a7712af035b58ed7.mov" controls title="突然暴れ出してスマホを落とす男"></video>
 
-![](/blog/1255b997c3313112.jpg?w=3933&h=2950&th=HggOHYQveIaIh3eId6eIiINiABgG "あぷとくんの車窓から")
+![](/blog/1255b997c3313112.jpg?w=3933&h=2950&th=HggOHYQveIaIh3eId6eIiINiABgG&lat=36.33582&lng=138.73458&dir=60 "あぷとくんの車窓から")
 
-![](/blog/845eb3587bc31ec5.jpg?w=1024&h=768&th=XggKDYQtWlmdd3Z9p_h6mYFwBT1n "入口付近")
+![](/blog/845eb3587bc31ec5.jpg?w=1024&h=768&th=XggKDYQtWlmdd3Z9p_h6mYFwBT1n&lat=36.33625&lng=138.73493&dir=297 "入口付近")
 
 園内を一周するので入口の真上も走ります。
 
@@ -928,7 +929,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 **すごい**
 
-![](/blog/45b42649bbc49791.jpg?w=2614&h=1960&th=XvgJHYJPiGdZh3hUmWiod2tfymZQ "右端の車両が多分それ")
+![](/blog/45b42649bbc49791.jpg?w=2614&h=1960&th=XvgJHYJPiGdZh3hUmWiod2tfymZQ&lat=36.33656&lng=138.73443&dir=55 "右端の車両が多分それ")
 
 3万円の学科実技講習 (1日) を受けると体験できるようです。**ガチだ……**
 
@@ -951,7 +952,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 ### ミニSL 
 
-![](/blog/4f8feea5d5341955.jpg?w=1024&h=768&th=WwgKDYK6p3lvhneKeKZ4hgtUziP0 "ミニSL")
+![](/blog/4f8feea5d5341955.jpg?w=1024&h=768&th=WwgKDYK6p3lvhneKeKZ4hgtUziP0&lat=36.33676&lng=138.73173&dir=36 "ミニSL")
 
 次は**ミニSL** (300円) に乗ります。乗ると言っても当然SLの模型の上に乗るわけではなく
 
@@ -986,7 +987,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 あと**小さなSLにオタクが6人乗っている図、絶対変だったので写真撮りたかった……**(撮れなかった)
 
-![](/blog/9562567d4d4d3c49.jpg?w=1024&h=768&th=XAgGDYKFl2dQaHiSiIeJe6Zwdglm "公式キャラクターのマンホールと、奥にミニSLの線路")
+![](/blog/9562567d4d4d3c49.jpg?w=1024&h=768&th=XAgGDYKFl2dQaHiSiIeJe6Zwdglm&lat=36.33640&lng=138.73228&dir=214 "公式キャラクターのマンホールと、奥にミニSLの線路")
 
 このマンホール、全オタクが撮影していて良かったです。撮るよね
 
@@ -998,13 +999,13 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 さて、入口から見えた鉄道展示館には**裏側**にも展示物があります。**そんな隠し要素のような……** (ちなみに正面から入ることもできるようです)
 
-![](/blog/0d10f20b1b59525f.jpg?w=4032&h=3024&th=nhgOFYKWlYZldnd_lYd2nM-D9Wto)
+![](/blog/0d10f20b1b59525f.jpg?w=4032&h=3024&th=nhgOFYKWlYZldnd_lYd2nM-D9Wto&lat=36.33656&lng=138.72956&dir=39)
 
 **国産アプト式鉄道**の展示がありました。
 
 アプト式鉄道は線路と車両の両方に**歯車**がついていて、この**歯車を利用して急斜面を登れる**ようになっている鉄道です。写真の手前側に写っている歯車がそれですね。
 
-![](/blog/1505ed2f91f8c0b6.jpg?w=4032&h=3024&th=WRgKDYKwh4aXiYiOlneGd2iXv_fq)
+![](/blog/1505ed2f91f8c0b6.jpg?w=4032&h=3024&th=WRgKDYKwh4aXiYiOlneGd2iXv_fq&lat=36.33648&lng=138.73347&dir=67)
 
 下に潜って車両側のギアも見れます。
 
@@ -1012,13 +1013,13 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 ![](/blog/d20e524a84b7b85b.jpg?w=4032&h=3024&th=lwgKFYL3qdWNhneOh5aImIM_XvrF "taken-by: りんりん")
 
-![](/blog/eeaf0cde21a6d8ae.jpg?w=1024&h=768&th=G0kOLYyomHmUiHeQd2h4fFhweASX "liminal space")
+![](/blog/eeaf0cde21a6d8ae.jpg?w=1024&h=768&th=G0kOLYyomHmUiHeQd2h4fFhweASX&lat=36.33657&lng=138.72923&dir=231 "liminal space")
 
-![](/blog/334e25202a1e592a.jpg?w=4032&h=3024&th=oRgKDYIxh6KaeGZGufuGdqhv8exG "信号機に魂を吸い取られている男")
+![](/blog/334e25202a1e592a.jpg?w=4032&h=3024&th=oRgKDYIxh6KaeGZGufuGdqhv8exG&lat=36.33643&lng=138.73342&dir=357 "信号機に魂を吸い取られている男")
 
 怖いので外に出ます。
 
-![](/blog/f82f3eeefc83aeb1.jpg?w=1024&h=768&th=2ggGFYB3hpjKd5lPlymIrkuPchn5 "鯉がいる")
+![](/blog/f82f3eeefc83aeb1.jpg?w=1024&h=768&th=2ggGFYB3hpjKd5lPlymIrkuPchn5&lat=36.33652&lng=138.73330&dir=327 "鯉がいる")
 
 > 鯉のエサ<br>
 > 土日限定　各10個<br>
@@ -1027,7 +1028,7 @@ gotti: なめこ汁めちゃめちゃ美味しい
 
 **この施設、課金要素が多いな……**
 
-![柵の中に牛のパネルが置かれている写真](/blog/3f4a36a79dcd25ec.jpg?w=1024&h=768&th=nvgFDYBye3llmIZul_ZnZ5mfAQuD "牛がいる")
+![柵の中に牛のパネルが置かれている写真](/blog/3f4a36a79dcd25ec.jpg?w=1024&h=768&th=nvgFDYBye3llmIZul_ZnZ5mfAQuD&lat=36.33637&lng=138.73332&dir=212 "牛がいる")
 
 ### 手漕ぎトロッコ
 
@@ -1063,7 +1064,7 @@ date: 2023-10-14
 tweet: <b>行く施設全てで期待の倍を出してこられている</b>ので受容体がおかしくなってる #ファスト合宿
 ```
 
-![](/blog/58e2dc25b5e3832b.jpg?w=1024&h=768&th=nBcGFYLi4Vp1kERChXU4lPVcSPaS "お土産")
+![](/blog/58e2dc25b5e3832b.jpg?w=1024&h=768&th=nBcGFYLi4Vp1kERChXU4lPVcSPaS&lat=36.33591&lng=138.73556&dir=55 "お土産")
 
 閉園間際にクリアファイルと缶バッジを買って帰りました。この**キャラデザ、好きだ……**(オタク)<br>
 りんりんくんは**アクスタ×2**を買って破産していました。**課金要素の大きい怖い施設だ………**
@@ -1088,11 +1089,11 @@ tweet: <b>行く施設全てで期待の倍を出してこられている</b>の
 
 ## 17:10 (Day 1) めがね橋 碓氷第三橋梁
 
-![](/blog/77745e03e74a1b15.jpg?w=1024&h=768&th=F-gJHYA3indgiHiviJd3h3Z_pi8t)
+![](/blog/77745e03e74a1b15.jpg?w=1024&h=768&th=F-gJHYA3indgiHiviJd3h3Z_pi8t&lat=36.35612&lng=138.69987&dir=5)
 
 日が沈む前に今日最後の観光ポイント、**めがね橋 (碓氷第三橋梁)** を目指します。駐車場からめがね橋は少し離れています。(300mくらい)
 
-![](/blog/a4ebd2842373002c.jpg?w=1024&h=768&th=VvgJDYJAfGghh4hvephohYF_ZAXI)
+![](/blog/a4ebd2842373002c.jpg?w=1024&h=768&th=VvgJDYJAfGghh4hvephohYF_ZAXI&lat=36.35788&lng=138.69818&dir=345)
 
 ![](/blog/18a36e4421cd46bf.jpg?w=4032&h=3024&th=HPgJFYA7aJdedod_h6h1iJWQlQon "taken-by: あずきバー")
 
@@ -1100,20 +1101,20 @@ tweet: <b>行く施設全てで期待の倍を出してこられている</b>の
 
 橋の上にも上ってみましょう。
 
-![「この遊歩道「アプトの道」で自転車に乗ることは禁止されています」と書かれた張り紙。また、自転車のイラストのバツ印の書かれたマークが6つ並んでいる](/blog/c84afd09c83e4ce0.jpg?w=1024&h=768&th=TAgKDYAHlpeKdHmGeHiHiIWQvfcG "自転車禁止 ×6")
+![「この遊歩道「アプトの道」で自転車に乗ることは禁止されています」と書かれた張り紙。また、自転車のイラストのバツ印の書かれたマークが6つ並んでいる](/blog/c84afd09c83e4ce0.jpg?w=1024&h=768&th=TAgKDYAHlpeKdHmGeHiHiIWQvfcG&lat=36.35832&lng=138.69807&dir=223 "自転車禁止 ×6")
 
 ```conversation
 りんりん: つまみさん自転車だからここ登れなくないですか？ <small>(※自転車自認)</small>
 つまみ: **くやし〜〜〜〜〜**
 ```
 
-![](/blog/00f72b445c4336c1.jpg?w=1024&h=768&th=UfgFDYBgqnWIVZc2d4eoeECqrwIm)
+![](/blog/00f72b445c4336c1.jpg?w=1024&h=768&th=UfgFDYBgqnWIVZc2d4eoeECqrwIm&lat=36.35786&lng=138.69783&dir=55)
 
 上に登るとこんな感じです。**高い**
 
 ![](/blog/6c6cab95e1f061b4.jpg?w=4032&h=3024&th=nPcVHYJod4iPd3eKiHiHh4eAhgpX "橋からの景色 taken-by: ポ")
 
-![](/blog/511ccd5a4273bd75.jpg?w=1024&h=768&th=U_gFDYJ1eXhzaIVucEl1eElwZXAZ "トンネル")
+![](/blog/511ccd5a4273bd75.jpg?w=1024&h=768&th=U_gFDYJ1eXhzaIVucEl1eElwZXAZ&lat=36.35780&lng=138.69752&dir=240 "トンネル")
 
 **良い雰囲気のトンネル**がありました。
 
@@ -1128,7 +1129,7 @@ tweet: <b>行く施設全てで期待の倍を出してこられている</b>の
 
 ![](/blog/d2c5a6b2975db68a.jpg?w=4032&h=3024&th=DPgNDYJod3hwiXiLh2iHiPaVrfZH "taken-by: あずきバー")
 
-![](/blog/cd70877bfcfb1d9f.jpg?w=1024&h=768&th=UwgKDYA4SWuAfJViprhGhSOgONH4)
+![](/blog/cd70877bfcfb1d9f.jpg?w=1024&h=768&th=UwgKDYA4SWuAfJViprhGhSOgONH4&lat=36.35793&lng=138.69776&dir=233)
 
 奥へ進みます。
 
@@ -1145,7 +1146,7 @@ GNsN3sxFdcA
 
 無事オタクたちの元へ戻ってくることができました。
 
-![](/blog/a53fcdbc6f203571.jpg?w=1024&h=768&th=BggKFYBXpnaUhpdzavhYdplScBUI "宿へ向かう……")
+![](/blog/a53fcdbc6f203571.jpg?w=1024&h=768&th=BggKFYBXpnaUhpdzavhYdplScBUI&lat=36.32825&lng=138.66586&dir=240 "宿へ向かう……")
 
 あたりはすっかりと暗くなり、**18時**をまわろうとしています。このまま今夜お世話になる宿、**電気通信大学 菅平セミナーハウス**へ向かいます。
 
@@ -1157,11 +1158,11 @@ GNsN3sxFdcA
 
 この日は旧道が通行止めだったので、遠回りして新道の方から軽井沢方面へ抜けます。
 
-![](/blog/f2979326674d0cc3.jpg?w=1024&h=768&th=BQgGDYIIt5iKiHhwnWV3eomPnfPZ "くねくね……")
+![](/blog/f2979326674d0cc3.jpg?w=1024&h=768&th=BQgGDYIIt5iKiHhwnWV3eomPnfPZ&lat=36.31875&lng=138.65653&dir=159 "くねくね……")
 
 道中、セミナーハウスでやる花火を買おうと思いホームセンターに寄ったのですが、流石に時期が時期 (10月中旬) だからか売っていませんでした。しくしく
 
-![](/blog/d1867e0f98155faa.jpg?w=1024&h=768&th=DvgRFYQ2eGaIh3iQeZiGeX-cm5v4)
+![](/blog/d1867e0f98155faa.jpg?w=1024&h=768&th=DvgRFYQ2eGaIh3iQeZiGeX-cm5v4&lat=36.31936&lng=138.65013&dir=142)
 
 くねくねし続けると……
 
@@ -1169,19 +1170,19 @@ GNsN3sxFdcA
 
 ## 20:00 電気通信大学 菅平セミナーハウス
 
-![](/blog/bd5da5bfe489053d.jpg?w=1024&h=768&th=BPgFBYAmlghZiaVAnrR2fFt5YJAe "星のささやき 宇宙からのメッセージ")
+![](/blog/bd5da5bfe489053d.jpg?w=1024&h=768&th=BPgFBYAmlghZiaVAnrR2fFt5YJAe&lat=36.52417&lng=138.31800&dir=131 "星のささやき 宇宙からのメッセージ")
 
 **電気通信大学 菅平セミナーハウス**に着きました。写真にも書いてあるとおり、**菅平宇宙電波観測所**という研究施設でもあります。
 
-![](/blog/c82e00f85adb1f03.jpg?w=1024&h=768&th=R_gFDYImdphwmniSecdodjVwkv3Y "研究棟")
+![](/blog/c82e00f85adb1f03.jpg?w=1024&h=768&th=R_gFDYImdphwmniSecdodjVwkv3Y&lat=36.52335&lng=138.31813&dir=177 "研究棟")
 
 入って右手に**研究棟**があります。こちらは申請がないと使えないので、今回は**立入禁止**です。
 
-![](/blog/66f2dc0395b195c2.jpg?w=3923&h=2942&th=BPgFDYAmqHZ2eYeQe6ZoekZ1oJr4 "宿泊棟")
+![](/blog/66f2dc0395b195c2.jpg?w=3923&h=2942&th=BPgFDYAmqHZ2eYeQe6ZoekZ1oJr4&lat=36.52335&lng=138.31811&dir=23 "宿泊棟")
 
 ということで我々はこちらの**宿泊棟**に泊まります。
 
-![](/blog/f447bb820a842e12.jpg?w=3910&h=2932&th=TvgJBYIEmGlth3mTfXWnawd8ZPVG)
+![](/blog/f447bb820a842e12.jpg?w=3910&h=2932&th=TvgJBYIEmGlth3mTfXWnawd8ZPVG&lat=36.52336&lng=138.31813&dir=27)
 
 ```conversation
 管理人さん: <span style="opacity: 0.5">(gottiと私を見て困った素振りをし始める)</span>
@@ -1193,14 +1194,14 @@ gotti: **男性です……**
 
 ### 2F 寝室 (8人部屋)
 
-![宿泊する部屋の写真 (8人部屋)。中央には机とテレビが置いてあり、部屋の両サイドには緑色の鉄パイプで組まれた簡易的な二段ベッドが合計4つ置かれている。](/blog/a82339bdab2e7088.jpg?w=1024&h=768&th=HRkGFYSZiHmPh2d9dqpoXJV2cKBH "寝泊まりする部屋")
+![宿泊する部屋の写真 (8人部屋)。中央には机とテレビが置いてあり、部屋の両サイドには緑色の鉄パイプで組まれた簡易的な二段ベッドが合計4つ置かれている。](/blog/a82339bdab2e7088.jpg?w=1024&h=768&th=HRkGFYSZiHmPh2d9dqpoXJV2cKBH&lat=36.52349&lng=138.31791&dir=37 "寝泊まりする部屋")
 
 我々の泊まる部屋は2階にあります。
 室内には二段ベッドが4つと机、テレビがあります。
 
 一応机はありますが**6人が同時に座るのはしんどそう**なので、ご飯は1Fの**食堂**で食べることにします。
 
-![](/blog/4219bd3a3116fa42.jpg?w=1024&h=768&th=YQgKDYD8tIZxdplzdzeZh3-pygjs)
+![](/blog/4219bd3a3116fa42.jpg?w=1024&h=768&th=YQgKDYD8tIZxdplzdzeZh3-pygjs&lat=36.52349&lng=138.31791&dir=204)
 
 > 客室荒らし、車上狙いが多発しているそうです。現金・貴重品は薬室や車に置いたままにしないで下さい。
 
@@ -1208,7 +1209,7 @@ gotti: **男性です……**
 
 ### 1F 食堂
 
-![](/blog/544cde1b7f149196.jpg?w=4032&h=3024&th=IikGFYKhhQd-Y2Z9qkR2WOdzfz33 "食堂")
+![](/blog/544cde1b7f149196.jpg?w=4032&h=3024&th=IikGFYKhhQd-Y2Z9qkR2WOdzfz33&lat=36.52353&lng=138.31799&dir=92 "食堂")
 
 **食堂**にやってきました。
 
@@ -1216,16 +1217,16 @@ gotti: **男性です……**
 
 その代わりに菅平にある唯一のコンビニ、**セブンイレブン菅平高原店**で買ってきたものを各々食べます。
 
-![セブンイレブン菅平高原店の張り紙の写真。笑 〜信頼できる仲間と笑顔で夏合宿〜 と書かれている。](/blog/1adb8424c4c97601.jpg?w=1024&h=768&th=3RkGRYY5aZhWeIdFdwiHh1lkUAap "セブンイレブン菅平高原店<br>合宿で来る学生が客層の多くを占めるためか張り紙が運動部すぎる")
+![セブンイレブン菅平高原店の張り紙の写真。笑 〜信頼できる仲間と笑顔で夏合宿〜 と書かれている。](/blog/1adb8424c4c97601.jpg?w=1024&h=768&th=3RkGRYY5aZhWeIdFdwiHh1lkUAap&lat=36.52925&lng=138.33500&dir=39 "セブンイレブン菅平高原店<br>合宿で来る学生が客層の多くを占めるためか張り紙が運動部すぎる")
 
 でもやっぱりコンビニも **2km 先と遠い**ですし、そもそもコンビニも高いので**夕食オプションは付ければよかった**かなあとなっています。
 
-![](/blog/7dcac05ba7643563.jpg?w=1024&h=768&th=4hgODYLKeHZvhodph3iIhWWwTAfL "食堂の電子レンジ。はるか昔、筆者宅にあったのと同じやつでテンション上がった")
+![](/blog/7dcac05ba7643563.jpg?w=1024&h=768&th=4hgODYLKeHZvhodph3iIhWWwTAfL&lat=36.52351&lng=138.31796&dir=330 "食堂の電子レンジ。はるか昔、筆者宅にあったのと同じやつでテンション上がった")
 
 一応**電子レンジも置いてある**ので、コンビニで冷凍食品やらチルド麺やらを買ってくるのはアリだと思います。
 とはいえ1台しかないことは留意した方が良いです。**めちゃくちゃ混雑します**。
 
-![](/blog/b1575c7b29b31df5.jpg?w=1024&h=768&th=pggKDYLMpqageHh6lRaWdgdbuICV)
+![](/blog/b1575c7b29b31df5.jpg?w=1024&h=768&th=pggKDYLMpqageHh6lRaWdgdbuICV&lat=36.52365&lng=138.31820&dir=358)
 
 ラーメンを買ったのですが、温めるのに7分半かかるので後回しにして先に餃子をいただきます。
 
@@ -1234,7 +1235,7 @@ gotti: **男性です……**
 つまみ: え！？これ**肉入ってなくない！？**
 ```
 
-![](/blog/e5fdbc2d9d315139.jpg?w=1453&h=817&th=ICkGFISoJT31l7Xa2ANPuvaDSg)
+![](/blog/e5fdbc2d9d315139.jpg?w=1453&h=817&th=ICkGFISoJT31l7Xa2ANPuvaDSg&lat=36.52365&lng=138.31820&dir=358)
 
 > この商品は発芽豆由来のうま味を活かし、食感にこだわった植物肉を使用しています。
 
@@ -1277,7 +1278,7 @@ tweet: バカ
 </details>
 
 
-![](/blog/6be9c42ee39511b8.jpg?w=3807&h=2855&th=5AgGFYL66qSlg1t4eGaGiAyF8zOL "夕食 (2)")
+![](/blog/6be9c42ee39511b8.jpg?w=3807&h=2855&th=5AgGFYL66qSlg1t4eGaGiAyF8zOL&lat=36.52363&lng=138.31817&dir=39 "夕食 (2)")
 
 それではみそラーメン、失礼します……。
 
@@ -1289,7 +1290,7 @@ tweet: バカ
 
 ### B1F 浴室
 
-![](/blog/968c32f6021ae23e.jpg?w=1024&h=768&th=4RgGDYAD-syVV2ZpqFWIabxX4I8E)
+![](/blog/968c32f6021ae23e.jpg?w=1024&h=768&th=4RgGDYAD-syVV2ZpqFWIabxX4I8E&lat=36.52365&lng=138.31820&dir=95)
 
 **浴室**にやってきました。
 
@@ -1315,7 +1316,7 @@ tweet: バカ
 
 ### 2F 洗面所
 
-![](/blog/0aa8cb3a5cebea5f.jpg?w=1024&h=768&th=mxgKDYBoMGZaiYiEmFiGdzpQCFd1 "洗面所 (写真は翌朝撮影したもの)")
+![](/blog/0aa8cb3a5cebea5f.jpg?w=1024&h=768&th=mxgKDYBoMGZaiYiEmFiGdzpQCFd1&lat=36.52349&lng=138.31791&dir=249 "洗面所 (写真は翌朝撮影したもの)")
 
 **ドライヤー**は洗面所に置いてあります。あとゴミ箱とか汁物を捨てるバケツも置いてありました、確か
 
@@ -1331,27 +1332,27 @@ Day 2
 
 ## Day 2 10月15日 7:00 電気通信大学 菅平セミナーハウス
 
-![](/blog/d986173d2c1582e4.jpg?w=4032&h=3024&th=mwgKDYSri6V1e3hwRXl2ir1n0EgG "目覚まし_nil_a_")
+![](/blog/d986173d2c1582e4.jpg?w=4032&h=3024&th=mwgKDYSri6V1e3hwRXl2ir1n0EgG&lat=36.52349&lng=138.31791&dir=288 "目覚まし_nil_a_")
 
 おはようございます。昨晩は寝る前に部屋で**誰かがク☆MADを流したりと最悪でしたが**、なんとか寝れました。
 
-![](/blog/474613b62f7ba9ce.jpg?w=1024&h=768&th=nQgKDYJICWtrhph1h1qIeKGAVAlo "朝のセミナーハウス")
+![](/blog/474613b62f7ba9ce.jpg?w=1024&h=768&th=nQgKDYJICWtrhph1h1qIeKGAVAlo&lat=36.52349&lng=138.31791&dir=135 "朝のセミナーハウス")
 
-![](/blog/1469d8caef1f5edb.jpg?w=1024&h=768&th=m_gRHYAUeIlvhZh4iXiIiJeQtw2t)
+![](/blog/1469d8caef1f5edb.jpg?w=1024&h=768&th=m_gRHYAUeIlvhZh4iXiIiJeQtw2t&lat=36.52349&lng=138.31791&dir=73)
 
 遠くの方には雲海が見えました。雲がわ〜〜〜っと流れていてすごかったです。
 りんご時計情報では**高度 1237m** だそうですので、かなり高いですね。
 
 ## 7:30 1F 食堂
 
-![](/blog/7c5e76f18854a914.jpg?w=4032&h=3024&th=pAgGDYDdmXkJp5ezaOZ1k5rnIEhf "朝食")
+![](/blog/7c5e76f18854a914.jpg?w=4032&h=3024&th=pAgGDYDdmXkJp5ezaOZ1k5rnIEhf&lat=36.52349&lng=138.31791&dir=65 "朝食")
 
 オプションの朝食サービスです。**めちゃくちゃ多い**
 
 普段朝ごはんは食パン1枚とか、茶碗1杯のご飯とか、**ひどい時はコーヒー1杯**なので面食らっています。
 もともと高地トレーニングのためにやってくる運動部向けの量だと思うので、本当、全然食えんヒョロガリ集団でごめんなさい……となっています。
 
-![](/blog/20cb7b3d4f314c4a.jpg?w=1024&h=768&th=ZAgKDYIwe3Zyt3h6eLeGZ4-L-Nt4)
+![](/blog/20cb7b3d4f314c4a.jpg?w=1024&h=768&th=ZAgKDYIwe3Zyt3h6eLeGZ4-L-Nt4&lat=36.52349&lng=138.31791&dir=250)
 
 **ご飯と味噌汁はセルフサービス**でおかわりもできます。**おかわり！？！？** そんなに食えんて、ごめんなさい、ごめんなさい……
 
@@ -1362,7 +1363,7 @@ Day 2
 
 宿を出て、2日目を始めましょう！
 
-![](/blog/c72ce64a4264794b.jpg?w=1024&h=768&th=G_gVDYAGeZh7dYd6eHeHeepgdk95 "宇宙電波観測所")
+![](/blog/c72ce64a4264794b.jpg?w=1024&h=768&th=G_gVDYAGeZh7dYd6eHeHeepgdk95&lat=36.52356&lng=138.31790&dir=291 "宇宙電波観測所")
 
 昨日は暗くてよく見えませんでしたが、菅平セミナーハウスの入口には**宇宙電波観測所**があります。*星のささやき 宇宙からのメッセージ……*
 
@@ -1370,7 +1371,7 @@ Day 2
 
 今日はまず**標高2307m 横手山**を目指します。
 
-![](/blog/95dd3d2d127c2df1.jpg?w=4032&h=2268&th=FggOBIAFVqmLiXeUfHpVf4b42g)
+![](/blog/95dd3d2d127c2df1.jpg?w=4032&h=2268&th=FggOBIAFVqmLiXeUfHpVf4b42g&lat=36.55744&lng=138.32827&dir=52)
 
 ```centering-with-size-bold
 1.2em
@@ -1378,7 +1379,7 @@ Day 2
 ```
 
 
-![](/blog/6efbd3e66daef5c5.jpg?w=4032&h=3024&th=YvgVDYJaeHiPh4d3iHiHiEkwiAWZ)
+![](/blog/6efbd3e66daef5c5.jpg?w=4032&h=3024&th=YvgVDYJaeHiPh4d3iHiHiEkwiAWZ&lat=36.56272&lng=138.33039&dir=77)
 
 ```centering-with-size-bold
 1.5em
@@ -1387,21 +1388,21 @@ Day 2
 
 安全運転で行きましょう。僕はここ運転したくないですね……
 
-![](/blog/b52ebb624f0d644f.jpg?w=1024&h=768&th=JfgNFYJYiHh_h4eIeFiIiJpQVQeo)
+![](/blog/b52ebb624f0d644f.jpg?w=1024&h=768&th=JfgNFYJYiHh_h4eIeFiIiJpQVQeo&lat=36.62345&lng=138.33010&dir=252)
 
 だいぶ下まで降りてくるとすぐ視界が晴れました。雲の中を通っていたようですね。
 
-![](/blog/3b8a0e42cbb2b7d0.jpg?w=1024&h=768&th=pPgVJYJ4eHd_d4eGh2h4iHhwqgWm "コリジョンコース現象の起こりそうな場所")
+![](/blog/3b8a0e42cbb2b7d0.jpg?w=1024&h=768&th=pPgVJYJ4eHd_d4eGh2h4iHhwqgWm&lat=36.71793&lng=138.32576&dir=255 "コリジョンコース現象の起こりそうな場所")
 
 進みます。
 
 ## 10:00 道の駅 北信州やまのうち
 
-![](/blog/348e103fbde88152.jpg?w=2538&h=1904&th=IvgRBYB3d3iPd4iIh1eIhnWQVQfZ "道の駅 北信州やまのうち")
+![](/blog/348e103fbde88152.jpg?w=2538&h=1904&th=IvgRBYB3d3iPd4iIh1eIhnWQVQfZ&lat=36.74131&lng=138.40521&dir=356 "道の駅 北信州やまのうち")
 
 **道の駅 北信州やまのうち** に着きました。ここで一度休憩をしておきます。
 
-![](/blog/3086d19f68e137de.jpg?w=3198&h=2398&th=3igKDYKLplePh4aEh6Vnh6QGP3tw "猿不在 No Monkey")
+![](/blog/3086d19f68e137de.jpg?w=3198&h=2398&th=3igKDYKLplePh4aEh6Vnh6QGP3tw&lat=36.74129&lng=138.40492&dir=311 "猿不在 No Monkey")
 
 普段通りなら**温泉に出勤する猿**の様子を見ることができたようです。**温泉に出勤してえ……**
 
@@ -1433,11 +1434,11 @@ image: https://media.trpfrog.net/blog/7dbeaff5c5213411.jpg?w=3024&h=4032
 
 引き続き横手山の方へ向かいます。山を降りてきたとき同様、また霧が出てきました。
 
-![](/blog/5248c86652b5b7a6.jpg?w=3321&h=1868&th=5ucVBIKKh3dviHiEeIllgEgHuA "徐々に怪しくなってきた")
+![](/blog/5248c86652b5b7a6.jpg?w=3321&h=1868&th=5ucVBIKKh3dviHiEeIllgEgHuA&lat=36.71729&lng=138.49185&dir=35 "徐々に怪しくなってきた")
 
 待って、**霧出てきすぎでは？**
 
-![](/blog/ab92f191c5737714.jpg?w=1024&h=768&th=KfgNBYB4eIiPiIh2eIh3iGlwaEQH "駐車場らしき場所 (カメラ写りが悪いとかではなく本当に見えない)")
+![](/blog/ab92f191c5737714.jpg?w=1024&h=768&th=KfgNBYB4eIiPiIh2eIh3iGlwaEQH&lat=36.71729&lng=138.49185&dir=313 "駐車場らしき場所 (カメラ写りが悪いとかではなく本当に見えない)")
 
 ```centering-with-size-bold
 2em
@@ -1446,24 +1447,24 @@ image: https://media.trpfrog.net/blog/7dbeaff5c5213411.jpg?w=3024&h=4032
 
 駐車場に入ったら事故りそうだし、**降りても轢かれそう**だしで怖すぎる
 
-![](/blog/ed2fb3b06b04920e.jpg?w=4032&h=3024&th=GPgRBYBrWndgenmCd5hHePxICMqv)
+![](/blog/ed2fb3b06b04920e.jpg?w=4032&h=3024&th=GPgRBYBrWndgenmCd5hHePxICMqv&lat=36.72302&lng=138.46978&dir=273)
 
 もうしばらく走ると霧も徐々に晴れてきて (晴れているか？)、
 
-![](/blog/32e20bffe3f52422.jpg?w=1024&h=768&th=4PcNDYA4SVlrhodgiFiIhIiQiiv5 "志賀高原")
+![](/blog/32e20bffe3f52422.jpg?w=1024&h=768&th=4PcNDYA4SVlrhodgiFiIhIiQiiv5&lat=36.71816&lng=138.49211&dir=334 "志賀高原")
 
 段々と晴れてきて………**(晴れているか？)**
 
 ## 11:00 横手山ドライブイン
 
-![](/blog/79bfab3289128db8.jpg?w=1024&h=768&th=I_gRDYKkhniPhnebhpeYhjpgvQJ3 "横手山ドライブイン")
+![](/blog/79bfab3289128db8.jpg?w=1024&h=768&th=I_gRDYKkhniPhnebhpeYhjpgvQJ3&lat=36.66926&lng=138.51879&dir=241 "横手山ドライブイン")
 
 日本一高いところにあるドライブイン、**横手山ドライブイン**に着きました。
 
 標高**2100m**だそうです。高い〜〜〜、
 現在外気温は **8 度**です。**これが10月の気温！？** 山の上ですからね。
 
-![](/blog/ab1fad69d1e21363.jpg?w=4032&h=3024&th=3vcRDYIMeZetlneoeXh3d-VgVg6F)
+![](/blog/ab1fad69d1e21363.jpg?w=4032&h=3024&th=3vcRDYIMeZetlneoeXh3d-VgVg6F&lat=36.66920&lng=138.51867&dir=125)
 
 雨も傘がいるくらいには降っています。
 
@@ -1492,7 +1493,7 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 あずきバー: **くやし〜〜〜😭😭😭😭😭**
 ```
 
-![](/blog/cacb5d80d1058fba.gif?w=4032&h=3024&th=IvgRFYJ0qoiPiIiYZ3d4iFpgqQOI "熊笹ソフト")
+![](/blog/cacb5d80d1058fba.gif?w=4032&h=3024&th=IvgRFYJ0qoiPiIiYZ3d4iFpgqQOI&lat=36.66890&lng=138.51902&dir=203 "熊笹ソフト")
 
 ドライブインでは**熊笹ソフト**が売っていたので食べてみます。笹味、どんな味なんだ……
 
@@ -1507,9 +1508,9 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 
 味は**抹茶**みたいな感じでした。抹茶よりもう少し青々としていた気がする……わからない、美味しいです。
 
-![](/blog/ef53a29508b8ba9d.jpg?w=4032&h=3024&th=ZfgRNYR3eHiPiHeIeHd4hoeAaAeo "パソコンの壁紙とかでしか見ないような景色")
+![](/blog/ef53a29508b8ba9d.jpg?w=4032&h=3024&th=ZfgRNYR3eHiPiHeIeHd4hoeAaAeo&lat=36.66885&lng=138.51898&dir=183 "パソコンの壁紙とかでしか見ないような景色")
 
-![](/blog/4e881180cf373d2a.jpg?w=3482&h=2612&th=pecRDYJ4d4d_d4dneGiHh4aQZwmI)
+![](/blog/4e881180cf373d2a.jpg?w=3482&h=2612&th=pecRDYJ4d4d_d4dneGiHh4aQZwmI&lat=36.66925&lng=138.51879&dir=316)
 
 若干雨足が強まってきて悔しいですが、傘をさして**スカイレーター乗り場**に向かいたいと思います。
 
@@ -1517,7 +1518,7 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 
 ### スカイレーター
 
-![スカイレーターのチケット売り場の写真。写真ではgottiさんの傘に侵入する淵野アタリさんが写っている](/blog/7a2f6b5635e49e0e.jpg?w=1024&h=768&th=HggODYKfdJediHiKl5hpiTBGGAOH "自分の傘出すのをサボって gotti の傘に侵入する淵野アタリ")
+![スカイレーターのチケット売り場の写真。写真ではgottiさんの傘に侵入する淵野アタリさんが写っている](/blog/7a2f6b5635e49e0e.jpg?w=1024&h=768&th=HggODYKfdJediHiKl5hpiTBGGAOH&lat=36.67011&lng=138.51896&dir=66 "自分の傘出すのをサボって gotti の傘に侵入する淵野アタリ")
 
 **スカイレーター乗り場**にきました。
 
@@ -1527,47 +1528,47 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 
 スカイレーターは動く歩道、というより**ベルトコンベア**みたいな乗り物です。もうちょっと名前的にエスカレーターっぽいものを想像してたのですが違いました。
 
-![](/blog/e65dd0e78900d5d2.jpg?w=3024&h=3024&th=IwgKFwIJV5Zpd3h1eZiHOKd3xk-V71EF "レインコートをもらった")
+![](/blog/e65dd0e78900d5d2.jpg?w=3024&h=3024&th=IwgKFwIJV5Zpd3h1eZiHOKd3xk-V71EF&lat=36.67005&lng=138.51876&dir=241 "レインコートをもらった")
 
 なんとチケット売り場でポケットレインコートをいただきました。**ありがたすぎ！！！**
 傘をささずに済みました、**感謝……**
 
-![](/blog/c85852b161fe08b8.jpg?w=4032&h=3024&th=oecNHYRciHm_hWh5hod1aPk8gM8V "スカイレーターに乗った")
+![](/blog/c85852b161fe08b8.jpg?w=4032&h=3024&th=oecNHYRciHm_hWh5hod1aPk8gM8V&lat=36.67024&lng=138.51907&dir=2 "スカイレーターに乗った")
 
 ということで、係員さんの指示するタイミングで乗り込みます。というか**運ばれていきます**。
 
-![](/blog/4a6bb0ebb8883068.jpg?w=4032&h=3024&th=5OcVFYKIiIh_d3eGiFiIeCPQSUBc "スカイレーターからの景色")
+![](/blog/4a6bb0ebb8883068.jpg?w=4032&h=3024&th=5OcVFYKIiIh_d3eGiFiIeCPQSUBc&lat=36.67053&lng=138.51937&dir=264 "スカイレーターからの景色")
 
 **高い〜〜〜**
 
-![](/blog/23ebe21974b9cc39.jpg?w=4032&h=3024&th=4-cNFYJEdXdvd3epeFeJd-mws28Z "高い〜〜〜")
+![](/blog/23ebe21974b9cc39.jpg?w=4032&h=3024&th=4-cNFYJEdXdvd3epeFeJd-mws28Z&lat=36.67126&lng=138.52012&dir=207 "高い〜〜〜")
 
 ここでも十分に高い気もしますが、もっともっと上へ運ばれていきます。
 
-![](/blog/8dd60110ac3ecdad.jpg?w=1024&h=768&th=IPgNDYB5aGh6aXh5ePlomJtQ5waH "移動昆虫館")
+![](/blog/8dd60110ac3ecdad.jpg?w=1024&h=768&th=IPgNDYB5aGh6aXh5ePlomJtQ5waH&lat=36.67060&lng=138.51928&dir=124 "移動昆虫館")
 
 スカイレーターの上につくと**移動昆虫館**がありました。**なぜ**
 
 オタクがこんな場所に行くと無限に時間を溶かすことが知られているので、無視します。
 
-![](/blog/9ec5c4613409fb7c.gif?w=428&h=240&th=4PgFHIBkmYgvpJkLlz29gDRBTw "淵野アタリ騎手")
+![](/blog/9ec5c4613409fb7c.gif?w=428&h=240&th=4PgFHIBkmYgvpJkLlz29gDRBTw&lat=36.67177&lng=138.52024&dir=212 "淵野アタリ騎手")
 
 馬に乗ってる人がいました。
 
-![](/blog/d54f5f67ea883f1e.jpg?w=1024&h=768&th=4OcZFYKIeHePeIh1d2iIiHiAjAbI "かなり高い")
+![](/blog/d54f5f67ea883f1e.jpg?w=1024&h=768&th=4OcZFYKIeHePeIh1d2iIiHiAjAbI&lat=36.67186&lng=138.52011&dir=288 "かなり高い")
 
 ### スカイリフト
 
-![](/blog/0011d49592beecb2.jpg?w=1024&h=768&th=YPgNJYKHh4d_h4iOiKd4hnWghAhI "リフトに乗る")
+![](/blog/0011d49592beecb2.jpg?w=1024&h=768&th=YPgNJYKHh4d_h4iOiKd4hnWghAhI&lat=36.67184&lng=138.52029&dir=83 "リフトに乗る")
 
 次はリフトに乗って山頂を目指します。
 
-![](/blog/f753ba9e57ce3b26.jpg?w=1024&h=768&th=3vgNLYILiYdohXiPh7Z5Z4lw1gim)
+![](/blog/f753ba9e57ce3b26.jpg?w=1024&h=768&th=3vgNLYILiYdohXiPh7Z5Z4lw1gim&lat=36.67165&lng=138.52098&dir=110)
 
 スマホ落とすのが怖過ぎてこれしか撮ってません。
 これ落としたらどうなるんだろう……
 
-![](/blog/be0e233c384732c2.jpg?w=1024&h=768&th=GQgGDYL80zs4dYhiqWd2q89K97ul)
+![](/blog/be0e233c384732c2.jpg?w=1024&h=768&th=GQgGDYL80zs4dYhiqWd2q89K97ul&lat=36.67026&lng=138.52378&dir=150)
 
 山頂は **5.9度** です。**めちゃ寒い**、冬？
 
@@ -1580,24 +1581,24 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 
 ## 11:45 横手山
 
-![](/blog/35cb4284bd2b27ab.jpg?w=4032&h=3024&th=oecVDYKYhnd_h4eGh2iIh2eAeAaH)
+![](/blog/35cb4284bd2b27ab.jpg?w=4032&h=3024&th=oecVDYKYhnd_h4eGh2iIh2eAeAaH&lat=36.67040&lng=138.52366&dir=221)
 
 標高 2307m、**横手山**山頂に着きました。あずきバーさんが自撮りをしていますね。
 
-![](/blog/1c08742a520914c9.jpg?w=1024&h=768&th=n-cVFYKJiId_d3d0d1eIeGeAjAbY)
+![](/blog/1c08742a520914c9.jpg?w=1024&h=768&th=n-cVFYKJiId_d3d0d1eIeGeAjAbY&lat=36.67043&lng=138.52349&dir=294)
 
 オオオ、高い、車で通ってきた道が全部見えます。
 
 
-![](/blog/fb3f258fdda18442.jpg?w=4032&h=3024&th=G-gJBYRDeJdPZ5d5SWp5iCQFBcWb "学校によく置いてあるやつ")
+![](/blog/fb3f258fdda18442.jpg?w=4032&h=3024&th=G-gJBYRDeJdPZ5d5SWp5iCQFBcWb&lat=36.67045&lng=138.52368&dir=337 "学校によく置いてあるやつ")
 
-![](/blog/1689c31b58e917dc.jpg?w=3626&h=2719&th=4vcRDYKYeHh_doiKeGiIeGuT0AkZ "山頂のパン屋の送迎車、ゴツい")
+![](/blog/1689c31b58e917dc.jpg?w=3626&h=2719&th=4vcRDYKYeHh_doiKeGiIeGuT0AkZ&lat=36.67077&lng=138.52421&dir=247 "山頂のパン屋の送迎車、ゴツい")
 
 山頂にはパン屋さんがあるのですが、そこの送迎用の車がありました。めちゃくちゃゴツい、もしかして**雪がガンガン降ってても登れるようになっていますか？**
 
 ちなみにパン屋さんは送迎してもらった人だけ利用できるので、リフトで来た我々は行っていません。
 
-![地面に矢印とともに「四十八池 6k」と書かれている](/blog/734d84e1fe99e00f.jpg?w=1024&h=768&th=XAgOFYIJiYd6hXeNh8aJh-licA4E)
+![地面に矢印とともに「四十八池 6k」と書かれている](/blog/734d84e1fe99e00f.jpg?w=1024&h=768&th=XAgOFYIJiYd6hXeNh8aJh-licA4E&lat=36.67084&lng=138.52409&dir=313)
 
 ```conversation
 つまみ: お！あっちに池があるらしいですよ、行きませんか？
@@ -1605,14 +1606,14 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 つまみ: ひどい！なんでそんな……**6km先！？** 行けるわけないだろ！今日はもう帰ります。
 ```
 
-![](/blog/ec902a1d4dccbb34.jpg?w=1876&h=1407&th=4vcNDYKfdZh7h4mJeJeJhwNlAUNW)
+![](/blog/ec902a1d4dccbb34.jpg?w=1876&h=1407&th=4vcNDYKfdZh7h4mJeJeJhwNlAUNW&lat=36.67084&lng=138.52407&dir=185)
 
 ```conversation
 淵野アタリ: 激シブ峠！？
 ```
 
 ![横手山の解説の札。次のように書いてある: 横手山 （2304.9m）
-長野県と群馬の県境になっており岩菅山や笠ヶ岳などと共に旧志賀湖の壁をなしていた古い火山です。志賀高原では2番目に高く、シャクナゲやハイマツも生えていますが、……シラビ…はきびしい気象に伸び………観光庁・長野 (一部読み取れず)](/blog/fa2e7dd10ab10eed.jpg?w=1024&h=768)
+長野県と群馬の県境になっており岩菅山や笠ヶ岳などと共に旧志賀湖の壁をなしていた古い火山です。志賀高原では2番目に高く、シャクナゲやハイマツも生えていますが、……シラビ…はきびしい気象に伸び………観光庁・長野 (一部読み取れず)](/blog/fa2e7dd10ab10eed.jpg?w=1024&h=768&lat=36.67060&lng=138.52398&dir=118)
 
 横手山の説明文がありました。長野県と群馬県の県境らしいです。
 
@@ -1620,19 +1621,19 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 
 このセクション冒頭の展望台の反対側にもう一つ展望台がありました。
 
-![](/blog/8f358a54466ba6ff.jpg?w=4032&h=3024&th=5OcZJYJ3eHd_d3d1eHh3iHhwigeI "今まで登ってきた道、ドライブインも見える")
+![](/blog/8f358a54466ba6ff.jpg?w=4032&h=3024&th=5OcZJYJ3eHd_d3d1eHh3iHhwigeI&lat=36.67044&lng=138.52339&dir=285 "今まで登ってきた道、ドライブインも見える")
 
 リフトがない分こっちの方がよく見えますね。
 
-![](/blog/a315501d720e1349.jpg?w=4032&h=3024&th=5ecVHYKHiHePh4d0eIeHeHmAqwa4 "左側はもうちょっとモクモクしている")
+![](/blog/a315501d720e1349.jpg?w=4032&h=3024&th=5ecVHYKHiHePh4d0eIeHeHmAqwa4&lat=36.67043&lng=138.52337&dir=245 "左側はもうちょっとモクモクしている")
 
 相変わらず霧の人がモクモクしています。手前の建物は熊笹ソフトを食べたドライブインです。
 
-![](/blog/7aa20bc806d15dc4.jpg?w=4032&h=3024&th=4ecVJYJ5h3d_iId4d2eIh4aAdwZ3 "降ります")
+![](/blog/7aa20bc806d15dc4.jpg?w=4032&h=3024&th=4ecVJYJ5h3d_iId4d2eIh4aAdwZ3&lat=36.67056&lng=138.52334&dir=287 "降ります")
 
 ということで満足したので降ります。**下りのリフトめちゃ景色良い〜〜〜**
 
-![](/blog/48c4ebcdad585a60.jpg?w=1024&h=768&th=3-cJDYCaqFe9dnrwRMc7eoy88KWJ)
+![](/blog/48c4ebcdad585a60.jpg?w=1024&h=768&th=3-cJDYCaqFe9dnrwRMc7eoy88KWJ&lat=36.67213&lng=138.51541&dir=97)
 
 次の目的地、**毛無峠**へと向かいます。
 
@@ -1641,7 +1642,7 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 
 ## 12:35 渋峠ホテル
 
-![](/blog/8c32a0a5a5d195c8.jpg?w=1024&h=768&th=JQgSDYKXiIh_h4d4dod4h0mAo0QI "渋峠ホテル")
+![](/blog/8c32a0a5a5d195c8.jpg?w=1024&h=768&th=JQgSDYKXiIh_h4d4dod4h0mAo0QI&lat=36.66635&lng=138.53408&dir=177 "渋峠ホテル")
 
 **渋峠**にやってきました。標高2000m超えてますけど、こんなところに**ホテル**とかあるんですね……
 
@@ -1649,11 +1650,11 @@ image: https://media.trpfrog.net/blog/9679ce8e9326ef3c.jpg?w=680&h=510
 淵野アタリ: 激渋峠！？！？
 ```
 
-![](/blog/52879557b334aedb.jpg?w=1024&h=768&th=p-cRDYJ5iYifd4hmeIeHiJlQeQiF "視界△")
+![](/blog/52879557b334aedb.jpg?w=1024&h=768&th=p-cRDYJ5iYifd4hmeIeHiJlQeQiF&lat=36.66630&lng=138.53373&dir=273 "視界△")
 
 視界は相変わらず悪いです。
 
-![](/blog/3300d15de0165cee.jpg?w=1024&h=768&th=oecNFYJSqIp_h4iGd2eHmqxwyQqI)
+![](/blog/3300d15de0165cee.jpg?w=1024&h=768&th=oecNFYJSqIp_h4iGd2eHmqxwyQqI&lat=36.66631&lng=138.53373&dir=51)
 
 横手山の山頂にも書いてあったように、ここが**長野県と群馬県の県境**になっているようです。
 
@@ -1679,21 +1680,21 @@ https://prtimes.jp/main/html/rd/p/000006669.000014827.html
 
 渋峠ホテルから少し離れたところにあります。ここが正真正銘、国道の最高地点 **標高 2,172m** です。
 
-![](/blog/0d62ca6d55253912.jpg?w=1024&h=768&th=oggSHYJ4iHiPd3eJeLh4eHdwkwg3 "登山ルート？")
+![](/blog/0d62ca6d55253912.jpg?w=1024&h=768&th=oggSHYJ4iHiPd3eJeLh4eHdwkwg3&lat=36.66051&lng=138.53505&dir=101 "登山ルート？")
 
 国道の最高地点のまわりの風景はこんな感じです。
 
-![](/blog/2c34b652c0f32f37.jpg?w=1024&h=768&th=4tcRFYJnd3ePeIineHeGeJpwlwmX)
+![](/blog/2c34b652c0f32f37.jpg?w=1024&h=768&th=4tcRFYJnd3ePeIineHeGeJpwlwmX&lat=36.64753&lng=138.52525&dir=212)
 
 車に乗って毛無峠へ向かいます。
 
-![](/blog/4b3ad88a42f8a6e5.jpg?w=4032&h=3024&th=ovgNLYJ1d4duh3ePeHeZhYmAt1YJ "オオオ………")
+![](/blog/4b3ad88a42f8a6e5.jpg?w=4032&h=3024&th=ovgNLYJ1d4duh3ePeHeZhYmAt1YJ&lat=36.64281&lng=138.52317&dir=141 "オオオ………")
 
 **ぐねぐねの道の見える場所**にやってきました。すごい景色だったのでデカい声を出して駐車場 (らしき場所)　に車を停めてもらいました。肉眼で見ると**本当にここ走るの！？** という迫力があります。ありました。
 
 僕たち以外にも車を停めて写真を撮っている人がいたので *「やっぱここ写真撮りたくなるよね〜」* とウンウン頷いていました。(誰？)
 
-![](/blog/cf20bf963769c424.jpg?w=2305&h=1729&th=3wgKJYKGd3ddiId_h7d4mYmAlgdq)
+![](/blog/cf20bf963769c424.jpg?w=2305&h=1729&th=3wgKJYKGd3ddiId_h7d4mYmAlgdq&lat=36.64281&lng=138.52317&dir=141)
 
 ということで、こんな感じで進んでいきます。
 
@@ -1701,21 +1702,21 @@ https://prtimes.jp/main/html/rd/p/000006669.000014827.html
 	・<br>・<br>・
 </div>
 
-![](/blog/6d7d6583166ad2a6.jpg?w=3309&h=1861&th=HggSDIA9a5ePhYd1eYm_ieJfNw)
+![](/blog/6d7d6583166ad2a6.jpg?w=3309&h=1861&th=HggSDIA9a5ePhYd1eYm_ieJfNw&lat=36.64161&lng=138.48085&dir=164)
 
 ```centering-with-size-bold
 2em
 霧
 ```
 
-![](/blog/ed38d52602c70aa2.jpg?w=3760&h=2115&th=HPgVBIBbaniPhYdmeIe-vwN2yQ)
+![](/blog/ed38d52602c70aa2.jpg?w=3760&h=2115&th=HPgVBIBbaniPhYdmeIe-vwN2yQ&lat=36.64050&lng=138.47876&dir=247)
 
 ```centering-with-size-bold
 4em
 霧
 ```
 
-![](/blog/45c88abb1be1013c.jpg?w=1182&h=666&th=IvgVBIBrWGh_l4d0eYjxbTAKNw)
+![](/blog/45c88abb1be1013c.jpg?w=1182&h=666&th=IvgVBIBrWGh_l4d0eYjxbTAKNw&lat=36.64328&lng=138.48532&dir=25)
 
 ```centering-with-size-bold
 8em
@@ -1736,7 +1737,7 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 ## 13:35 毛無峠
 
-![](/blog/6da89a08b7ea7fd4.jpg?w=1024&h=768&th=ZQgSHYR4h3iPh4d2d3eIiHeAewi4)
+![](/blog/6da89a08b7ea7fd4.jpg?w=1024&h=768&th=ZQgSHYR4h3iPh4d2d3eIiHeAewi4&lat=36.61082&lng=138.45018&dir=24)
 
 **毛無峠**に着きました。
 
@@ -1745,13 +1746,13 @@ gotti: オイ〜〜**対向車来たんだけど**
 ちなみに、本当に天候が最悪で、**かなり強い風が吹いていて激寒い**です。**霧雨**もパラついています。
 目もまともに開けられない、というか**開けても何も見えません**、**視界終わってる**
 
-![](/blog/18e0c5395217bfd5.jpg?w=1024&h=768&th=6PcRHYR4eIiPd3h2iHd4eHdwegen)
+![](/blog/18e0c5395217bfd5.jpg?w=1024&h=768&th=6PcRHYR4eIiPd3h2iHd4eHdwegen&lat=36.61080&lng=138.45019&dir=2)
 
 一応ここには**あるもの**を探しに来たのですが、**視界が無すぎて全く見えません**。
 
 外で探すと**遭難者が出そう**なレベルなので、数十m範囲を車に乗って探します。**車最高！！**
 
-![](/blog/e6598c57eb371a67.jpg?w=1024&h=768&th=pggSLYh4eHd_d4iGeGh3iIlwmwen "群馬県 この先危険につき関係者以外立入禁止")
+![](/blog/e6598c57eb371a67.jpg?w=1024&h=768&th=pggSLYh4eHd_d4iGeGh3iIlwmwen&lat=36.61076&lng=138.44843&dir=194 "群馬県 この先危険につき関係者以外立入禁止")
 
 <div style="font-size: 2em">
 
@@ -1764,7 +1765,7 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 インターネットミームになってる画像、やっぱり実物を一度は見てみたいですよね。**今インターネットの世界にいます**、インターネット最高！
 
-![](/blog/20857269a55a6a48.jpg?w=720&h=540&th=IwgWFYKYiHd_h4h4d3doiJdweQmX "taken-by: あずきバー")
+![](/blog/20857269a55a6a48.jpg?w=720&h=540&th=IwgWFYKYiHd_h4h4d3doiJdweQmX&lat=36.61091&lng=138.44831 "taken-by: あずきバー")
 
 一緒に写真も撮ってもらいました。今群馬県で一番危険な鬼になっています。
 
@@ -1774,20 +1775,20 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 ## 13:42 草津温泉へ向かう
 
-![](/blog/c59e2e16c68f800a.jpg?w=1024&h=768&th=ZdgVJYJ4d3iPeHd3eGeIh4aAaQh4)
+![](/blog/c59e2e16c68f800a.jpg?w=1024&h=768&th=ZdgVJYJ4d3iPeHd3eGeIh4aAaQh4&lat=36.63480&lng=138.54356&dir=97)
 
 次の目的地、**草津温泉**を目指します。極寒・強風でドロドロになった我々にはぴったりな目的地ですね！ちなみに、毛無峠の土が粘土っぽかったせいで**車内もドロドロ**になっていて本当に終わりです。**大洗車祭りをして返却することが確定しました。**
 
-![](/blog/603729d6e3a86afc.jpg?w=1024&h=768&th=I-gNLYRod3hviHdliVeHiIdQeQiW "虹が見えた")
+![](/blog/603729d6e3a86afc.jpg?w=1024&h=768&th=I-gNLYRod3hviHdliVeHiIdQeQiW&lat=36.63284&lng=138.55259&dir=89 "虹が見えた")
 
 しばらく走ると**虹**が見えました。そういえばさっきは雨が降っていましたからね。
 良い景色と虹、ありがたい……。
 
-![](/blog/3eac433a3d638309.jpg?w=1024&h=768&th=3OcNFYSYiId_eHd4iGiXdbdwgwlI "火山性ガスの出ている地帯")
+![](/blog/3eac433a3d638309.jpg?w=1024&h=768&th=3OcNFYSYiId_eHd4iGiXdbdwgwlI&lat=36.62941&lng=138.55754&dir=238 "火山性ガスの出ている地帯")
 
 ここは火山なので、火山性ガスがモクモクと出ている場所があります。<b>「死ぬから停車するな！」</b>的な看板も立っていて良かったです。停車すると死ぬ火山ガスが出ているはずにも関わらず、このすぐ近くには**建設中のリフト**があって「？？？」になりました。
 
-![](/blog/0acb66bd77dda999.jpg?w=1024&h=768&th=3vcJHYJ7OXbPe4eHeCh2jGmQmge6 "やがて温泉街な雰囲気になっていき……")
+![](/blog/0acb66bd77dda999.jpg?w=1024&h=768&th=3vcJHYJ7OXbPe4eHeCh2jGmQmge6&lat=36.62087&lng=138.59226&dir=339 "やがて温泉街な雰囲気になっていき……")
 
 ```next-page
 草津温泉
@@ -1798,17 +1799,17 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 ## 15:00 (Day 2) 草津温泉 湯畑
 
-![](/blog/8dbeb7dbef9bbf06.jpg?w=4032&h=3024&th=WvgJDYJvp2b-ineDemaoWJ4IxUkG)
+![](/blog/8dbeb7dbef9bbf06.jpg?w=4032&h=3024&th=WvgJDYJvp2b-ineDemaoWJ4IxUkG&lat=36.62204&lng=138.59597&dir=284)
 
 **草津温泉 湯畑**に来ました。**うおー！温泉！** 私は初めて草津に来たので、インターネットで散々見た湯畑が目の前にあることに興奮を隠しきれません。この人さっきからインターネットの話ばっかりしてない？
 
-![](/blog/4e034b95a24a959a.jpg?w=1024&h=768&th=WwgSDYAJV4h9h4Z3iZh4iAh5eXDm "ステンレスが錆びている")
+![](/blog/4e034b95a24a959a.jpg?w=1024&h=768&th=WwgSDYAJV4h9h4Z3iZh4iAh5eXDm&lat=36.62184&lng=138.59629&dir=306 "ステンレスが錆びている")
 
 草津温泉は**強い酸性**の温泉だそうで、**ステンレス**の蛇口も錆びていました。
 
-![](/blog/15b613c6e009d168.jpg?w=4032&h=3024&th=ItgNJYRXd3hTh4eciPiIh4iQlHsK "湯畑")
+![](/blog/15b613c6e009d168.jpg?w=4032&h=3024&th=ItgNJYRXd3hTh4eciPiIh4iQlHsK&lat=36.62266&lng=138.59655&dir=342 "湯畑")
 
-![](/blog/ffa8a8435e8c3d06.jpg?w=3653&h=2740&th=HvgFDYLJZXQNZ3olZyuJOGbPd_V9)
+![](/blog/ffa8a8435e8c3d06.jpg?w=3653&h=2740&th=HvgFDYLJZXQNZ3olZyuJOGbPd_V9&lat=36.62283&lng=138.59669&dir=0)
 
 ```conversation
 つまみ: これコロナウイルス不活化するらしいですよ
@@ -1817,46 +1818,46 @@ gotti: オイ〜〜**対向車来たんだけど**
 
 ![](/blog/3040083ba8260071.jpg?w=4032&h=3024&th=HwgKDYBopZpciIePd0Z4VCeAlghY "パパラッチに殺菌の様子を撮影されていました taken-by: あずきバー")
 
-![](/blog/c11bffe991204ac9.jpg?w=1024&h=768&th=pecJFYR2mJdPeXeKhnd3d6dwQFcK "taken-by: 淵野アタリ か gotti")
+![](/blog/c11bffe991204ac9.jpg?w=1024&h=768&th=pecJFYR2mJdPeXeKhnd3d6dwQFcK&lat=36.62320&lng=138.59681&dir=162 "taken-by: 淵野アタリ か gotti")
 
 せっかくなので記念撮影しました。なんか観光客にジロジロ見られている気がしましたが、気にしないことにします。顔で差別するな！
 
-![](/blog/6bfdd12683ff8f1c.jpg?w=3126&h=2344&th=GfgNBYD2enhmaYiZhYeHiFcwzARx "座標のズレを指摘する面倒なオタク")
+![](/blog/6bfdd12683ff8f1c.jpg?w=3126&h=2344&th=GfgNBYD2enhmaYiZhYeHiFcwzARx&lat=36.62300&lng=138.59687&dir=250 "座標のズレを指摘する面倒なオタク")
 
 ![](/blog/41b971512db8802f.jpg?w=4032&h=3024&th=2vcNDYJrd3evd4d3iKeHioyw0Qgc "もくもく taken-by: あずきバー")
 
 ```horizontal-images
-![](/blog/ee941800fcd6ac1f.jpg?w=4032&h=3024&th=JAgKBYIqOHkzdoqQmGu3dwp2syEI)
-![](/blog/988d450ebd3ab340.jpg?w=4032&h=3024&th=nigKFYQtanVQrKeRa3ipiVFAIgIj)
+![](/blog/ee941800fcd6ac1f.jpg?w=4032&h=3024&th=JAgKBYIqOHkzdoqQmGu3dwp2syEI&lat=36.62288&lng=138.59675&dir=280)
+![](/blog/988d450ebd3ab340.jpg?w=4032&h=3024&th=nigKFYQtanVQrKeRa3ipiVFAIgIj&lat=36.62281&lng=138.59687&dir=261)
 温泉まんじゅう
 ```
 
 せっかく温泉街に来たのでいろいろ食べます。食べ歩きは楽しいですからね。
 
-![](/blog/6160aa99918378d2.jpg?w=4032&h=3024&th=oxgKDYKHiHdCdodwhliZmkCTJwVZ "温泉たまご")
+![](/blog/6160aa99918378d2.jpg?w=4032&h=3024&th=oxgKDYKHiHdCdodwhliZmkCTJwVZ&lat=36.62270&lng=138.59692&dir=60 "温泉たまご")
 
 温泉たまごもありました。温泉っぽい！
 
 カップに卵を割り入れ、付属のつゆをかけていただきます。
 こういうの食べたことないんですけど、**殻つき**で売ってるんですね。
 
-![](/blog/2dd03ba648f60857.jpg?w=1024&h=768&th=nxgKDYICiIhKcqWJa2h4eLRiQC0H "良い張り紙")
+![](/blog/2dd03ba648f60857.jpg?w=1024&h=768&th=nxgKDYICiIhKcqWJa2h4eLRiQC0H&lat=36.62276&lng=138.59687&dir=33 "良い張り紙")
 
 食べ歩きっぽいやつは満足したので温泉に向かいます。
 
 ```horizontal-images
-![](/blog/915fe93ea68ebfe7.jpg?w=3407&h=2555&th=WggKDYAJOHh8l5d5h3mmaTn-Z_dv)
-![](/blog/b8cca246f9ad8b4f.jpg?w=1024&h=768&th=3hgGFYIaw3ompeY16PZodU2g0xUL)
+![](/blog/915fe93ea68ebfe7.jpg?w=3407&h=2555&th=WggKDYAJOHh8l5d5h3mmaTn-Z_dv&lat=36.62269&lng=138.59701&dir=125)
+![](/blog/b8cca246f9ad8b4f.jpg?w=1024&h=768&th=3hgGFYIaw3ompeY16PZodU2g0xUL&lat=36.62258&lng=138.59724&dir=124)
 *裏草津*
 ```
 
 進みます。
 
-![](/blog/187621f2c0144332.jpg?w=1024&h=768&th=ohgKHYSJkkdilneQhll3mAeFhWBo "顔湯")
+![](/blog/187621f2c0144332.jpg?w=1024&h=768&th=ohgKHYSJkkdilneQhll3mAeFhWBo&lat=36.62260&lng=138.59831&dir=134 "顔湯")
 
 **顔湯**がありました。顔湯ってなんだよ
 
-![](/blog/866c631fa316e47f.jpg?w=4032&h=3024&th=JggSBYL4aGeJd4eMdIh3iHLdYIA5 "顔湯の中")
+![](/blog/866c631fa316e47f.jpg?w=4032&h=3024&th=JggSBYL4aGeJd4eMdIh3iHLdYIA5&lat=36.62261&lng=138.59832&dir=87 "顔湯の中")
 
 どうやら中にお湯が流れていて、この湯気を浴びるものみたいです。無料の謎温泉面白いですね、足湯・手湯・顔湯以外にもあるんですかね。
 
@@ -1882,9 +1883,9 @@ https://onsen.community2.fmworld.net/articles/1878/
 **素人の乞食記事じゃないのかよ**
 
 ```horizontal-images
-![](/blog/cae8943ed10a3130.jpg?w=1024&h=768&th=G_gJJYQEqnWah2eLdViHh8mAow4p)
+![](/blog/cae8943ed10a3130.jpg?w=1024&h=768&th=G_gJJYQEqnWah2eLdViHh8mAow4p&lat=36.62281&lng=138.59947&dir=52)
 
-![](/blog/e4c3c48d5da7c949.jpg?w=2628&h=1971&th=2_cJJYRUh4l6h3aPdneZeWmUgCcH)
+![](/blog/e4c3c48d5da7c949.jpg?w=2628&h=1971&th=2_cJJYRUh4l6h3aPdneZeWmUgCcH&lat=36.62307&lng=138.60011&dir=77)
 ```
 
 せっかく草津に来たので、我々は淵野アタリおすすめの**有料の温泉**に入ることにします。
@@ -1899,7 +1900,7 @@ https://onsen.community2.fmworld.net/articles/1878/
 
 朝食とシャインマスカットを食べて以来**何も食べていない**ので、先にご飯をいただこうと思います。
 
-![](/blog/0c6b194968c91dae.jpg?w=2098&h=1574&th=YxgKDYIvKUi1aIlnmYh3dlAqZyC0)
+![](/blog/0c6b194968c91dae.jpg?w=2098&h=1574&th=YxgKDYIvKUi1aIlnmYh3dlAqZyC0&lat=36.62295&lng=138.60128&dir=340)
 
 **ひもかわうどん**は単純に食べたことなくて気になりますが、†ファストフードバカメニュー同好会†としては**とんかつラーメン**も捨てがたいです。悩ましい……
 
@@ -1923,7 +1924,7 @@ gotti: つけひもかわうどんで
 つまみ: 逆張りオタク生きづらくない？
 ```
 
-![](/blog/1bfcc47cb2f0a130.jpg?w=3896&h=2922 "上州もち豚の \"つけ\" ひもかわうどん")
+![](/blog/1bfcc47cb2f0a130.jpg?w=3896&h=2922&lat=36.62291&lng=138.60128&dir=91 "上州もち豚の \"つけ\" ひもかわうどん")
 
 来ました、**つけひもかわうどん**です。うどんうどんうどんうどん
 
@@ -1960,11 +1961,11 @@ https://onsen-kusatsu.com/ohtakinoyu/hot-spring/
 
 **合わせ湯**という決められた順番で浴槽を回っていくやつが面白かったです。徐々に温度が上がっていくので身体を慣らしながら巡っていくのですが、最後のお湯がありえん熱くて10秒も入れませんでした。どれだけ慣らしても無理だろ！と**アチアチ**騒いでいました。静かに入ってね。バカタレアチアチ風呂
 
-![](/blog/5226f47aca50e113.jpg?w=3653&h=2740&th=ISkKDYJ7aGnQlGmZioi2mI-Q-Qqo)
+![](/blog/5226f47aca50e113.jpg?w=3653&h=2740&th=ISkKDYJ7aGnQlGmZioi2mI-Q-Qqo&lat=36.62283&lng=138.60162&dir=106)
 
 風呂上がりはコーヒー牛乳と相場が決まっています。最高！**生きてる〜〜〜**
 
-![](/blog/16898c518a2a8a83.jpg?w=1024&h=768&th=zPcFHYQHo4iPdXdimFiGacmQoQwZ)
+![](/blog/16898c518a2a8a83.jpg?w=1024&h=768&th=zPcFHYQHo4iPdXdimFiGacmQoQwZ&lat=36.62344&lng=138.59878&dir=269)
 
 <p style="font-family: serif">
 夜の帳が下り、星空が煌々と輝いている。湯から上がり、温もりを帯びた身体を優しく包み込むのは、そよぐように吹く夜風だ。私は足を進める、ふたたび湯畑の方向に向かって。歩むたびに湯の芳香がほのかによみがえり、肌を擽る風が心地よい。静かなる夜の律動に身を任せるが如く、ゆったり歩みを進める私。そうして湯畑へと戻りつつあるこの時、穏やかな安堵感がふんわりと胸を満たしていく。
@@ -1978,8 +1979,8 @@ GPT-4 Turbo: 自作発言やめてください
 
 ## 17:45 草津温泉 湯畑 (夜)
 
-![](/blog/410bb5d1d53fd234.jpg?w=3133&h=2350&th=GhgSLYJoeIeAmXiEh3h3h7iApXsG)
-![](/blog/0ae54f0e193e45c2.jpg?w=1024&h=768&th=1gYOLYBWd3eHiIeAeHh3l4BA7AU9)
+![](/blog/410bb5d1d53fd234.jpg?w=3133&h=2350&th=GhgSLYJoeIeAmXiEh3h3h7iApXsG&lat=36.62321&lng=138.59696&dir=241)
+![](/blog/0ae54f0e193e45c2.jpg?w=1024&h=768&th=1gYOLYBWd3eHiIeAeHh3l4BA7AU9&lat=36.62297&lng=138.59686&dir=247)
 
 **湯畑**に戻ってきました。
 昼間の湯畑とは一変して、立ち昇る湯気とライトアップで幻想的な雰囲気になっています。
@@ -1988,28 +1989,28 @@ GPT-4 Turbo: 自作発言やめてください
 
 どこを撮っても絵になるのズルいですよね。
 
-![](/blog/c0f1d91a2c8c3d59.jpg?w=4032&h=3024&th=nhgKHYQviYNzeoiKilmohRYwVQBT "揚げまんじゅう")
+![](/blog/c0f1d91a2c8c3d59.jpg?w=4032&h=3024&th=nhgKHYQviYNzeoiKilmohRYwVQBT&lat=36.62287&lng=138.59695&dir=212 "揚げまんじゅう")
 
 と思っていると今度は別の意味でズルいものが現れて、お金を取られてしまいました。
 **揚げまんじゅう**です。
 まんじゅうを揚げたら**美味しいカロリー爆弾**になるに決まってますからね。やめてね。美味しかったです。
 
-![](/blog/d50a7f53cadcb0be.jpg?w=3715&h=2786&th=UAgGFYKXhrmQdEejmbdocvSERE9Z)
+![](/blog/d50a7f53cadcb0be.jpg?w=3715&h=2786&th=UAgGFYKXhrmQdEejmbdocvSERE9Z&lat=36.62301&lng=138.59646&dir=301)
 
 まだ時間があるので**西の河原公園**に向かいます。
 
 
 ## 18:20 西の河原公園
 
-![](/blog/d0e55ffc23db51ea.jpg?w=1024&h=768&th=TwgGFYKIaGhDmmZQifSHiruR0C4I)
+![](/blog/d0e55ffc23db51ea.jpg?w=1024&h=768&th=TwgGFYKIaGhDmmZQifSHiruR0C4I&lat=36.62374&lng=138.59275&dir=338)
 
 湯畑から少し歩くと**西の河原公園**に着きます。
 
-![](/blog/f3d0c692bb8b1098.gif?w=480&h=270&th=UggODII5h3hQiIiJiIhGEIkCpA "温泉の川")
+![](/blog/f3d0c692bb8b1098.gif?w=480&h=270&th=UggODII5h3hQiIiJiIhGEIkCpA&lat=36.62400&lng=138.59175&dir=333 "温泉の川")
 
 公園には川が流れているのですが、**湯気がもくもくと**出ています。これも温泉なのか……！？
 
-![](/blog/af4303246022087d.jpg?w=1024&h=768&th=jkgSHYyIiHhwd4iHeZd3h4hweAmn)
+![](/blog/af4303246022087d.jpg?w=1024&h=768&th=jkgSHYyIiHhwd4iHeZd3h4hweAmn&lat=36.62390&lng=138.59155&dir=288)
 
 **これもお湯！？**
 
@@ -2017,13 +2018,13 @@ GPT-4 Turbo: 自作発言やめてください
 
 流れる水がすべて温泉のお湯であるというの、蛇口ひねったらオレンジジュースが出てくるみたいなものを感じてワクワクします。ちょっと違うかもしれん
 
-![](/blog/27a1dfd5436c7fc1.jpg?w=1024&h=768&th=yAcKDYIXiIh2iHeAi6doePeGl0YH)
+![](/blog/27a1dfd5436c7fc1.jpg?w=1024&h=768&th=yAcKDYIXiIh2iHeAi6doePeGl0YH&lat=36.62405&lng=138.59095&dir=100)
 
 この公園も**どこ撮っても非日常**という感じで楽しいです。**異界すぎる**
 
-![](/blog/de70f88515ac4380.jpg?w=1024&h=768&th=SAgKDYJqeXZ0eIhgebhniVhyYDQI)
+![](/blog/de70f88515ac4380.jpg?w=1024&h=768&th=SAgKDYJqeXZ0eIhgebhniVhyYDQI&lat=36.62416&lng=138.58973&dir=295)
 
-![](/blog/0070acc45667646c.jpg?w=1024&h=768&th=UAgSFYJniHiAiIiIeXd2iGeAaQlb "公園に生えている足湯")
+![](/blog/0070acc45667646c.jpg?w=1024&h=768&th=UAgSFYJniHiAiIiIeXd2iGeAaQlb&lat=36.62423&lng=138.58940&dir=302 "公園に生えている足湯")
 
 ```twitter-archived
 id: 1713540256866427094
@@ -2066,7 +2067,7 @@ gotti: 出ました、つまみさん交代しましょうか？
 
 ## 20:45 菅平セミナーハウス
 
-![](/blog/b8f0444e88e4c8ae.jpg?w=1024&h=768&th=YggGDYD6lJWacmqJeFaWdwuD0RAI "豚ラーメン")
+![](/blog/b8f0444e88e4c8ae.jpg?w=1024&h=768&th=YggGDYD6lJWacmqJeFaWdwuD0RAI&lat=36.52366&lng=138.31820&dir=34 "豚ラーメン")
 
 菅平に帰ってきました。これは菅平のセブンイレブンで買った豚ラーメンです。
 セブンイレブンで温めたので、帰りの車内がにんにくになりました。
@@ -2088,11 +2089,11 @@ gotti: 出ました、つまみさん交代しましょうか？
 
 とはいえ、温めに7分くらいかかるので、**電子レンジが一台しかないセミナーハウス**で取り合いにならず良かった、という考えもあります。たぶん最適解でした。**そういうことにしておきます。**
 
-![](/blog/2f631ba7c1cdea15.jpg?w=1024&h=768&th=HCkGFYKZlojUhJehlweYkleVoDUI "豚ラーメン乾杯 (with 淵野アタリ + あずきバー)")
+![](/blog/2f631ba7c1cdea15.jpg?w=1024&h=768&th=HCkGFYKZlojUhJehlweYkleVoDUI&lat=36.52320&lng=138.31860&dir=11 "豚ラーメン乾杯 (with 淵野アタリ + あずきバー)")
 
 それではいただきます。ちなみに3つも買ったので、**菅平のセブンイレブンの豚ラーメン在庫を全部枯らしてしまいました**。ガハハ
 
-![](/blog/f5bf0457777c42b4.jpg?w=3278&h=2458&th=3BkGDYQ2eUf3V4S6ujc4aBTgQQlX)
+![](/blog/f5bf0457777c42b4.jpg?w=3278&h=2458&th=3BkGDYQ2eUf3V4S6ujc4aBTgQQlX&lat=36.52363&lng=138.31819&dir=160)
 
 夕飯の後は、**りんごジュース飲み比べ会**をしました。
 朝に訪れた道の駅で売っていた、**それぞれ使っているりんごの違うりんごジュース6本セット**をあずきバーさんが買ってくれたので、みんなで飲み比べします。種類ごとに特徴が違うのがはっきり分かって面白かったです。
@@ -2107,7 +2108,7 @@ gotti: 出ました、つまみさん交代しましょうか？
 
 そうかも
 
-![](/blog/d96bf21838a9e558.jpg?w=1024&h=768&th=A_gFBYAHmHh5h4eDend4hwZ7cn_Y "菅平の夜空 (iPhone 14 Pro ナイトモード30秒)")
+![](/blog/d96bf21838a9e558.jpg?w=1024&h=768&th=A_gFBYAHmHh5h4eDend4hwZ7cn_Y&lat=36.52412&lng=138.31761&dir=275 "菅平の夜空 (iPhone 14 Pro ナイトモード30秒)")
 
 「そういえば東京とは違って明かりが少ないはずだから星がよく見えるのでは？」と外に出てみると、**たくさんの星が見えました**。
 
@@ -2163,7 +2164,7 @@ tweet: ファストフードバカメニュー同好会㊙内部告発<br/>消�
 
 おはようございます。3日目の朝を始めましょう。
 
-![](/blog/bec4aed21445ecd4.jpg?w=3633&h=2725&th=4wgKDYDLp5hfeGeEerdkplrAIgh9 "朝食")
+![](/blog/bec4aed21445ecd4.jpg?w=3633&h=2725&th=4wgKDYDLp5hfeGeEerdkplrAIgh9&lat=36.52363&lng=138.31819&dir=305 "朝食")
 
 今日の朝食はこれでした。味噌汁も具が変わっていました。
 
@@ -2179,41 +2180,41 @@ tweet: ファストフードバカメニュー同好会㊙内部告発<br/>消�
 
 ## 10:00 上田城跡公園
 
-![](/blog/5caaaae404dbfff9.jpg?w=1024&h=768&th=XscNZYp7hnaGh3hfiHeHZoZgVQhG)
+![](/blog/5caaaae404dbfff9.jpg?w=1024&h=768&th=XscNZYp7hnaGh3hfiHeHZoZgVQhG&lat=36.40227&lng=138.24476&dir=29)
 
 **上田城跡公園**です。ちゃんと駐車までやりました。本当です。
 
-![](/blog/3aa4011744afb30f.jpg?w=1024&h=768&th=WvgFJYZQOncCe3l9mWpHhjzgxgVq)
+![](/blog/3aa4011744afb30f.jpg?w=1024&h=768&th=WvgFJYZQOncCe3l9mWpHhjzgxgVq&lat=36.40308&lng=138.24342&dir=19)
 
 何があるのか分かりませんが、とりあえず中をお散歩します。
 
-![](/blog/c571aa0255f51fbe.jpg?w=1024&h=768&th=3AgODYJneIdwh3eEeKiJephmgAcH "階段")
+![](/blog/c571aa0255f51fbe.jpg?w=1024&h=768&th=3AgODYJneIdwh3eEeKiJephmgAcH&lat=36.40347&lng=138.24378&dir=339 "階段")
 
 ## 10:15 上田城櫓
 
-![](/blog/9e66952a039d389c.jpg?w=1024&h=768&th=necFHYTHeXJimyo3mfhJWmC7Coab)
+![](/blog/9e66952a039d389c.jpg?w=1024&h=768&th=necFHYTHeXJimyo3mfhJWmC7Coab&lat=36.40341&lng=138.24470&dir=206)
 
 <ruby>櫓<rp>(</rp><rt>やぐら</rt><rp>)</rp></ruby>の見学ができるようです。行ってみましょう！
 
-![](/blog/532143afcb6ecd9e.jpg?w=3992&h=2994&th=HdcNPYaKiIefd3eYiFiJiYmAmgip)
+![](/blog/532143afcb6ecd9e.jpg?w=3992&h=2994&th=HdcNPYaKiIefd3eYiFiJiYmAmgip&lat=36.40301&lng=138.24488&dir=209)
 
 櫓に上ると周辺一帯が見渡せました。空気が透き通っている
 
-![](/blog/16f575404499871e.jpg?w=1024&h=768&th=nAgGDYKUblZ_iYqMiIlWib9Z9Fs1)
+![](/blog/16f575404499871e.jpg?w=1024&h=768&th=nAgGDYKUblZ_iYqMiIlWib9Z9Fs1&lat=36.40296&lng=138.24490&dir=258)
 
 櫓なので、狙撃用の穴があったりします。
 
-![縦に長い長方形の隙間である、矢狭間の写真](/blog/e41bb9b5d477cd46.jpg?w=4032&h=3024&th=F_gJDYJkmpiPh4iBaYdmhxVgnwDW)
+![縦に長い長方形の隙間である、矢狭間の写真](/blog/e41bb9b5d477cd46.jpg?w=4032&h=3024&th=F_gJDYJkmpiPh4iBaYdmhxVgnwDW&lat=36.40228&lng=138.24351&dir=175)
 
 "矢狭間" の中を覗くと……
 
-![矢狭間を覗いた写真、公園の入り口が見える](/blog/2aaa338bca4aef3b.jpg?w=3752&h=2814&th=WTkOHYYCt4l7eHeIh4d4ePB1Q293)
+![矢狭間を覗いた写真、公園の入り口が見える](/blog/2aaa338bca4aef3b.jpg?w=3752&h=2814&th=WTkOHYYCt4l7eHeIh4d4ePB1Q293&lat=36.40274&lng=138.24441&dir=187)
 
 ちょうど公園に入ってくる人を狙い撃つことができます。
 
-![](/blog/02c450c56829c5be.jpg?w=1024&h=768&th=3vcFFYJ5eZhGdYcHlyd5hl__-fWd "SASUKE 1st Stage")
+![](/blog/02c450c56829c5be.jpg?w=1024&h=768&th=3vcFFYJ5eZhGdYcHlyd5hl__-fWd&lat=36.40305&lng=138.24498&dir=33 "SASUKE 1st Stage")
 
-![](/blog/d996b810fd09543e.jpg?w=1024&h=768&th=YNYJHYKqc2qvSomKZ1mJe3VVQCQC "石落とし場")
+![](/blog/d996b810fd09543e.jpg?w=1024&h=768&th=YNYJHYKqc2qvSomKZ1mJe3VVQCQC&lat=36.40302&lng=138.24499&dir=98 "石落とし場")
 
 石を落とす場所もありました。矢と違って効果範囲が狭すぎて微妙そうですが、効果あるんでしょうか……(別にこの下に入口があるわけでもなさそう)
 
@@ -2234,7 +2235,7 @@ https://www.chunichi.co.jp/article/479752
 
 さて、櫓を降りて周辺をお散歩します。
 
-![](/blog/98ab56b8f3b682ec.jpg?w=1024&h=768&th=W_gNFYJ5h5ZfZXeZiLh3hzhukHYG)
+![](/blog/98ab56b8f3b682ec.jpg?w=1024&h=768&th=W_gNFYJ5h5ZfZXeZiLh3hzhukHYG&lat=36.40301&lng=138.24395&dir=226)
 
 不思議な手水がありました。
 
@@ -2247,7 +2248,7 @@ https://www.chunichi.co.jp/article/479752
 > **果物・植物**<br>
 > 風船唐綿
 
-![](/blog/c0bd12ea1b7a4d75.jpg?w=1024&h=768&th=G-cNTYqEiFepiIiPhkeneHaAYwcn)
+![](/blog/c0bd12ea1b7a4d75.jpg?w=1024&h=768&th=G-cNTYqEiFepiIiPhkeneHaAYwcn&lat=36.40311&lng=138.24519&dir=287)
 
 あの正面の窓から観光客が銃を乱射してくるので気をつけましょう。
 オタクは**わざわざこの前で待ち構えて撃たれリアクションを取ろうとしていました**。
@@ -2256,7 +2257,7 @@ https://www.chunichi.co.jp/article/479752
 オタク: いま銃持ってる人なかなか撃ってくれねえな……  ←やかましい
 ```
 
-![](/blog/7e3d3d52bc301e45.jpg?w=2968&h=2226&th=n5UJbYxYhnePiodzmDh4i4eAeQmn)
+![](/blog/7e3d3d52bc301e45.jpg?w=2968&h=2226&th=n5UJbYxYhnePiodzmDh4i4eAeQmn&lat=36.40446&lng=138.24557&dir=286)
 
 もうちょっとお散歩してからちょっと上田駅に寄ります。
 
@@ -2264,7 +2265,7 @@ https://www.chunichi.co.jp/article/479752
 
 ## 10:55 上田駅
 
-![](/blog/f1a1775242834602.jpg?w=4032&h=3024&th=HQgOJYR5Z5d_d4l5iGeHdquAtQs3)
+![](/blog/f1a1775242834602.jpg?w=4032&h=3024&th=HQgOJYR5Z5d_d4l5iGeHdquAtQs3&lat=36.39662&lng=138.25003&dir=147)
 
 上田駅に来ました。ここで一旦あずきバーさんとはお別れです。研究室のゼミがあるらしいです。
 
@@ -2280,7 +2281,7 @@ tweet: <b>新幹線乗った</b>
 
 ## 11:05 再び上田城へ
 
-![](/blog/0f924245ac85cd95.jpg?w=1024&h=768&th=2tYJLYaG2a94mniAZqZ2iL6w-Qys)
+![](/blog/0f924245ac85cd95.jpg?w=1024&h=768&th=2tYJLYaG2a94mniAZqZ2iL6w-Qys&lat=36.39966&lng=138.25158&dir=42)
 
 ということで、我々はまた上田城に戻ります。
 
@@ -2288,7 +2289,7 @@ tweet: <b>新幹線乗った</b>
 
 そのまま車で戻れば良かったものを、なぜか**高くて城から遠い駅前駐車場に停めてしまった**ので (富豪徒歩部)、上田城まで少し歩きます。
 
-![](/blog/862ee4633629677f.jpg?w=1024&h=768&th=IPgJFYJzsbYAZZiJq5d5Rg6F6UCJ)
+![](/blog/862ee4633629677f.jpg?w=1024&h=768&th=IPgJFYJzsbYAZZiJq5d5Rg6F6UCJ&lat=36.40010&lng=138.25155&dir=8)
 
 ````ignore-read-count
 ```conversation
@@ -2300,7 +2301,7 @@ tweet: <b>新幹線乗った</b>
 ```
 ````
 
-![](/blog/22c362a5b45ee9ea.jpg?w=2632&h=1974&th=osYJVYx6eKdseHhpeAh3qYdwdwh4 "教会")
+![](/blog/22c362a5b45ee9ea.jpg?w=2632&h=1974&th=osYJVYx6eKdseHhpeAh3qYdwdwh4&lat=36.40219&lng=138.25129&dir=67 "教会")
 
 ```conversation
 つまみ: <span style="opacity: 0.3">(「リンガーハットがあります！」って言ったらウケるかな……)</span>
@@ -2313,7 +2314,7 @@ tweet: <b>新幹線乗った</b>
 
 アタリさんと暴れていたら呆れた他の3人に置いてかれてしまいました。トホホ〜
 
-![](/blog/8f05677c903d8f03.jpg?w=1024&h=768&th=HxgKHYZlcndvmGiNtpiKll-Y84V5)
+![](/blog/8f05677c903d8f03.jpg?w=1024&h=768&th=HxgKHYZlcndvmGiNtpiKll-Y84V5&lat=36.40241&lng=138.24821&dir=146)
 
 謎の無人販売店がありました。
 
@@ -2322,35 +2323,35 @@ tweet: <b>新幹線乗った</b>
 つまみ: 分かりました
 ```
 
-![](/blog/aa0c08a9d509b105.jpg?w=3409&h=2557&th=4xgKFYJPTGh5eXd0eUmXhsovnf3E)
+![](/blog/aa0c08a9d509b105.jpg?w=3409&h=2557&th=4xgKFYJPTGh5eXd0eUmXhsovnf3E&lat=36.40247&lng=138.24861&dir=164)
 
 賞味期限の近いものや**賞味期限の切れている**お土産類が100円200円くらいで売られていました。
 賞味期限が切れてるものが売られてることってあるんだ
 
-![](/blog/b30da5e95ef26a61.jpg?w=1024&h=768&th=XhgGDYIK6I6GjXe1g3egxx9xliB3)
+![](/blog/b30da5e95ef26a61.jpg?w=1024&h=768&th=XhgGDYIK6I6GjXe1g3egxx9xliB3&lat=36.40259&lng=138.24765&dir=305)
 
 お得なので1つ買いました。**野沢菜門前みそ**です。
 色がヤバかった (もともと？) 記憶がありましたが、あとで美味しく食べました。
 
 ## 11:30 上田市観光会館
 
-![](/blog/e02692eebda92ab8.jpg?w=1024&h=768&th=GugNHYSAd3h0iGeZdniHeE_xwwY8)
+![](/blog/e02692eebda92ab8.jpg?w=1024&h=768&th=GugNHYSAd3h0iGeZdniHeE_xwwY8&lat=36.40282&lng=138.24710&dir=43)
 
 **上田市観光会館**に来ました。
 
 僕らを置いていったオタクがこの建物に吸い込まれていくのを見たので追いかけます。
 
-![](/blog/90bdecc78ab0b20d.jpg?w=1024&h=768&th=HikKDYIshYh4hWiAemmleKDnBm_I "Sugadaira Premium Ice Cream<br>Enjoy natural!")
+![](/blog/90bdecc78ab0b20d.jpg?w=1024&h=768&th=HikKDYIshYh4hWiAemmleKDnBm_I&lat=36.40311&lng=138.24717&dir=1 "Sugadaira Premium Ice Cream<br>Enjoy natural!")
 
 観光会館では**レタスアイス**が売られていました。**レタスアイスって何**
 
 オタクに<b>「レタスアイス買いませんか？めちゃくちゃ気になる！気になりますよね？」</b>と言ったら<b>誰が買うんだよ……</b>みたいな目で見られてしまいました。僕が悪いんですか？少なくともあずきバーは<b>買うぞ！</b>と言うと思います。(死人に口なし)
 
-![](/blog/9a1e37a2bcde8313.jpg?w=1024&h=768&th=3igGHYRvyZeJqXiQi3Z5eGBmB1mm)
+![](/blog/9a1e37a2bcde8313.jpg?w=1024&h=768&th=3igGHYRvyZeJqXiQi3Z5eGBmB1mm&lat=36.40308&lng=138.24726&dir=1)
 
 ということで買いました。
 
-![](/blog/c84bc9fb9e4cbb2b.jpg?w=2674&h=2006&th=4CgGHYYW7pu9lmxnp_lUu1iAdgVY "taken-by: 私のiPhoneを勝手に使っているgotti")
+![](/blog/c84bc9fb9e4cbb2b.jpg?w=2674&h=2006&th=4CgGHYYW7pu9lmxnp_lUu1iAdgVY&lat=36.40305&lng=138.24731&dir=301 "taken-by: 私のiPhoneを勝手に使っているgotti")
 
 流石に「レタスアイス」とかいう**謎のアイスを一人前食える自信はない**ので、店員さんに土下座してスプーンを3つもらって3人で食べることにしました。
 
@@ -2368,19 +2369,19 @@ tweet: <b>新幹線乗った</b>
 
 ## 11:50 上田城跡公園 資料館
 
-![](/blog/0d0fbba70a0cc05b.jpg?w=3673&h=2755&th=WggOFYKKdGhsd4dwmbiIWaJfBux0 "刀")
+![](/blog/0d0fbba70a0cc05b.jpg?w=3673&h=2755&th=WggOFYKKdGhsd4dwmbiIWaJfBux0&lat=36.40335&lng=138.24629&dir=214 "刀")
 
 外観を撮り損ねました、**上田城跡公園 資料館**に来ました。駐車場から1kmちょいしかないはずなのに、なぜか45分もかかってしまいました、**なぜでしょう……**
 
-![](/blog/ff7346998dec7842.jpg?w=1182&h=666&th=YykKFIKWWYlguYlmqWd3T2P3JA "小判")
+![](/blog/ff7346998dec7842.jpg?w=1182&h=666&th=YykKFIKWWYlguYlmqWd3T2P3JA&lat=36.40329&lng=138.24632&dir=109 "小判")
 
 **写真撮影OKのものとNGのものが混ざって**撮影難易度が高くなっている展示があってウケました。
 
-![](/blog/5120cb538f3d392a.jpg?w=1024&h=768&th=m_gJHYJJiXePhoc6hniKd0pv95VY "飛び石")
+![](/blog/5120cb538f3d392a.jpg?w=1024&h=768&th=m_gJHYJJiXePhoc6hniKd0pv95VY&lat=36.40328&lng=138.24633&dir=79 "飛び石")
 
-![](/blog/14e3a7f1b19d7ecc.jpg?w=1024&h=768&th=YBgODYR3l5mfd5Z3iIeIic6v9b1K "池の水が抜かれるやつ")
+![](/blog/14e3a7f1b19d7ecc.jpg?w=1024&h=768&th=YBgODYR3l5mfd5Z3iIeIic6v9b1K&lat=36.40421&lng=138.24638&dir=208 "池の水が抜かれるやつ")
 
-![](/blog/71fdae987b72ebee.jpg?w=1024&h=768&th=WzkOHYILtoiKd4eEinZ4l6CHBXlZ "ラボ キタ")
+![](/blog/71fdae987b72ebee.jpg?w=1024&h=768&th=WzkOHYILtoiKd4eEinZ4l6CHBXlZ&lat=36.40331&lng=138.24630&dir=252 "ラボ キタ")
 
 ![](/blog/fb5eeda855f70df9.jpg?w=4624&h=3472&th=oigKDYaIenl_Z2hYVud1d2BIAJk2 "taken-by: gotti")
 
@@ -2404,25 +2405,25 @@ image: https://media.trpfrog.net/blog/00e7f4d58682254c.jpg?w=675&h=900
 
 ![](/blog/4f62fc06b29729e9.jpg?w=1151&h=1057&th=eAgCBoKVxngI9YdUNlqEeHN398sBFgg)
 
-![](/blog/c899794fce61c8a4.jpg?w=2960&h=2220&th=X_gNDYJVeHiAeIiHd3hoeYy_NASG)
+![](/blog/c899794fce61c8a4.jpg?w=2960&h=2220&th=X_gNDYJVeHiAeIiHd3hoeYy_NASG&lat=36.40320&lng=138.24641&dir=47)
 
 奥に**白いワンちゃんの集団**がいました。
 
-![](/blog/e8251d08ac92eac9.jpg?w=1024&h=768&th=nggKDYJShoeQeGaJiHeIlq-J-irz)
+![](/blog/e8251d08ac92eac9.jpg?w=1024&h=768&th=nggKDYJShoeQeGaJiHeIlq-J-irz&lat=36.40320&lng=138.24641&dir=42)
 
 あれ……？
 
-![](/blog/cb281232d3127e4f.jpg?w=1024&h=768&th=nAgGDYBfmUeFNZYSm6RWeK_D1glL)
+![](/blog/cb281232d3127e4f.jpg?w=1024&h=768&th=nAgGDYBfmUeFNZYSm6RWeK_D1glL&lat=36.40329&lng=138.24652&dir=42)
 
 **犬じゃなかった……**
 
 ```horizontal-images
-![](/blog/2282b13de41022d6.jpg?w=2656&h=1992&th=HOgFFYQ29ld8ZIpxnSLabMh0f_g4)
-![](/blog/72722d57fd1ebd7a.jpg?w=1024&h=768&th=G_gFBYLoNJdejJOnoMwmjkBOCMh5)
+![](/blog/2282b13de41022d6.jpg?w=2656&h=1992&th=HOgFFYQ29ld8ZIpxnSLabMh0f_g4&lat=36.40304&lng=138.24675&dir=289)
+![](/blog/72722d57fd1ebd7a.jpg?w=1024&h=768&th=G_gFBYLoNJdejJOnoMwmjkBOCMh5&lat=36.40303&lng=138.24676&dir=14)
 遊歩道になっているお堀
 ```
 
-![](/blog/77d95fd18ecd3e97.jpg?w=4032&h=3024&th=WecJHYQCfpZ-d4idZliYe8iQlw2Z)
+![](/blog/77d95fd18ecd3e97.jpg?w=4032&h=3024&th=WecJHYQCfpZ-d4idZliYe8iQlw2Z&lat=36.40188&lng=138.24603&dir=220)
 
 進みます。
 
@@ -2431,9 +2432,9 @@ image: https://media.trpfrog.net/blog/00e7f4d58682254c.jpg?w=675&h=900
 I9rJmnJq3BI
 ```
 
-![](/blog/926d761c1ab68285.jpg?w=2231&h=1673&th=mecNJYSImXiJeIefh4h4eJZwZAhH "線路を潜る道路")
+![](/blog/926d761c1ab68285.jpg?w=2231&h=1673&th=mecNJYSImXiJeIefh4h4eJZwZAhH&lat=36.39953&lng=138.24754&dir=310 "線路を潜る道路")
 
-![](/blog/a86e922950a73c61.jpg?w=1024&h=768&th=HNcFLYYpyHlwnoahZlhYfJiAhwl4)
+![](/blog/a86e922950a73c61.jpg?w=1024&h=768&th=HNcFLYYpyHlwnoahZlhYfJiAhwl4&lat=36.39686&lng=138.25088&dir=17)
 
 ```conversation
 淵野アタリ: 読み方を間違えている人「お城ロ⁉️」
@@ -2457,7 +2458,7 @@ I9rJmnJq3BI
 
 ## 13:45 道の駅 雷電くるみの里
 
-![](/blog/0839ea4e788d5346.jpg?w=1024&h=768&th=nucJHYRmeWWumIlpiAd4gneAdQd4)
+![](/blog/0839ea4e788d5346.jpg?w=1024&h=768&th=nucJHYRmeWWumIlpiAd4gneAdQd4&lat=36.35574&lng=138.37419&dir=21)
 
 **道の駅 雷電くるみの里**に着きました。ここでお昼を食べたいと思います。
 
@@ -2472,7 +2473,7 @@ image: https://media.trpfrog.net/blog/e99400588c8caf26.jpg?w=240&h=320
 
 手打ちそば、普段は「そうなんだ」くらいのありがたみしかありませんが、**目の前で打たれると心も打たれますよね**。グフフｗ
 
-![](/blog/91d0bece75184d59.jpg?w=1024&h=768&th=WhgKDYIZNkRounWQa5p7Z2y6sPxd "くるみだれ手打ちそば")
+![](/blog/91d0bece75184d59.jpg?w=1024&h=768&th=WhgKDYIZNkRounWQa5p7Z2y6sPxd&lat=36.35571&lng=138.37428&dir=37 "くるみだれ手打ちそば")
 
 ということで手打ちそばを注文しました。そして *くるみの里* なので**くるみだれ**でいただきます。
 
@@ -2483,7 +2484,7 @@ image: https://media.trpfrog.net/blog/e99400588c8caf26.jpg?w=240&h=320
 
 **食レポ難しくないか？** 食レポやめます。
 
-![](/blog/43ede3111709c72d.jpg?w=1024&h=768&th=3_cFDYJEmKhihne_WfamnAK8VIBq)
+![](/blog/43ede3111709c72d.jpg?w=1024&h=768&th=3_cFDYJEmKhihne_WfamnAK8VIBq&lat=36.35572&lng=138.37405&dir=311)
 
 くるみソフトです。**うまい！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！**
 
@@ -2493,13 +2494,13 @@ image: https://media.trpfrog.net/blog/e99400588c8caf26.jpg?w=240&h=320
 
 次の目的地を目指します。**遠い〜〜〜**
 
-![](/blog/0e11556ff1898952.jpg?w=1024&h=768&th=3xgKJYRnd3eud3ePiLh3Z3ZwZQdo)
+![](/blog/0e11556ff1898952.jpg?w=1024&h=768&th=3xgKJYRnd3eud3ePiLh3Z3ZwZQdo&lat=36.43050&lng=138.42213&dir=288)
 
 時間が押していたので、制限速度の半分でしか運転できない私はクビになりました。
 
-![](/blog/e1d58d8d00b803af.jpg?w=1024&h=768&th=nAgKLYZ7eIePh3dsh4d2ZXiAhAdY "崖")
+![](/blog/e1d58d8d00b803af.jpg?w=1024&h=768&th=nAgKLYZ7eIePh3dsh4d2ZXiAhAdY&lat=36.52161&lng=138.54138&dir=86 "崖")
 
-![](/blog/56e84fac191b01ff.jpg?w=4032&h=2268&th=mAkKLIKYd4ifeHedZ5R1b5X0aA "紅葉")
+![](/blog/56e84fac191b01ff.jpg?w=4032&h=2268&th=mAkKLIKYd4ifeHedZ5R1b5X0aA&lat=36.45096&lng=138.42628&dir=104 "紅葉")
 
 ```next-page
 お待ちかねイベント
@@ -2560,7 +2561,7 @@ gotti: うお ありがとうございます
 
 <div style="text-align: center; margin: 80px">・・・</div>
 
-![](/blog/fada6acd6d8cfdef.jpg?w=2048&h=1536&th=XdcJFYJhc4iQaolYl4h2h_hvy_61)
+![](/blog/fada6acd6d8cfdef.jpg?w=2048&h=1536&th=XdcJFYJhc4iQaolYl4h2h_hvy_61&lat=36.57302&lng=138.73454&dir=297)
 
 ということで乗り場の方までやってきました。**追いつきました。**
 
@@ -2583,24 +2584,24 @@ gotti: うお ありがとうございます
 つまみ: ……ていうことですよね？
 ```
 
-![](/blog/b38a3ca7f58f9fc1.jpg?w=1454&h=1494&th=4OcFHwL012lxdIRrVIa2t3iKSOb0J1cP "……")
+![](/blog/b38a3ca7f58f9fc1.jpg?w=1454&h=1494&th=4OcFHwL012lxdIRrVIa2t3iKSOb0J1cP&lat=36.57287&lng=138.73413&dir=43 "……")
 
 まあ、みんな乗りたかったし、誰か1人が犠牲になるんですよね、仕方ねえ……<b style="font-size: 1.2em">それよりこれ予約したオタク予約する前にこうなるよって言ってくれませんか！？ねえ、おい〜〜〜〜</b>
 
-![](/blog/4b7716b7f8f395cd.jpg?w=2048&h=1536&th=HegJFYJLdYjNVIibZvh3iquP8yTe)
+![](/blog/4b7716b7f8f395cd.jpg?w=2048&h=1536&th=HegJFYJLdYjNVIibZvh3iquP8yTe&lat=36.56742&lng=138.72810&dir=226)
 
 失礼しました、取り乱してしまいました。<br>
 アガッタンは線路の上を走るレールバイクです。こんな感じで走っていきます。線路が見えて面白いです！
 
-![](/blog/0ebdd2da3209ea2e.jpg?w=4032&h=3024&th=G_gFDYCPaFVjaIp3mlWYeFavkEBV)
+![](/blog/0ebdd2da3209ea2e.jpg?w=4032&h=3024&th=G_gFDYCPaFVjaIp3mlWYeFavkEBV&lat=36.56382&lng=138.72247&dir=62)
 
 楽しそうです！
 
-![](/blog/16772d0733432122.jpg?w=1024&h=768&th=zfcFFYIn15Oki5ekj7hYiAaCVQZ4)
+![](/blog/16772d0733432122.jpg?w=1024&h=768&th=zfcFFYIn15Oki5ekj7hYiAaCVQZ4&lat=36.56290&lng=138.72082&dir=245)
 
 トンネルの中も走ります！すごいぜ！
 
-![](/blog/dbbf9d38ec0554f2.jpg?w=1024&h=768&th=EAgKHYI5eGhwiYh1eYdneJeQiwbJ "イルミネーション")
+![](/blog/dbbf9d38ec0554f2.jpg?w=1024&h=768&th=EAgKHYI5eGhwiYh1eYdneJeQiwbJ&lat=36.56128&lng=138.72070&dir=237 "イルミネーション")
 
 ```conversation
 淵野アタリ: ウワ〜ッ！クリスマスだ！
@@ -2613,15 +2614,15 @@ CjXvoCUHTPg
 
 動画もあります！高評価とチャンネル登録もよろしくお願いします！
 
-![](/blog/97d6c94ab6fc0f21.jpg?w=1024&h=768&th=HNcJLYRShnhKdoiPZleLh6uSoAka)
+![](/blog/97d6c94ab6fc0f21.jpg?w=1024&h=768&th=HNcJLYRShnhKdoiPZleLh6uSoAka&lat=36.55852&lng=138.71513&dir=357)
 
 以上、レールバイクでした！
 
-![](/blog/b3412928e108bbb7.jpg?w=1024&h=768&th=m7YJPYZreHafh3dseCd2doRjMBgF "崖")
+![](/blog/b3412928e108bbb7.jpg?w=1024&h=768&th=m7YJPYZreHafh3dseCd2doRjMBgF&lat=36.55539&lng=138.71101&dir=73 "崖")
 
 ## 16:10 八ツ場ダム
 
-![](/blog/152e9d6e85a52791.jpg?w=4032&h=3024&th=o8YJDYKpdYafl4apeMhnaQUCQgRD)
+![](/blog/152e9d6e85a52791.jpg?w=4032&h=3024&th=o8YJDYKpdYafl4apeMhnaQUCQgRD&lat=36.55793&lng=138.71469&dir=188)
 
  <strong style="font-size: 1.8em">おい！！！！！！悔しすぎるだろ！！！！！！俺も漕ぎたかったんだけど！！！！！！！！！！！！！</strong>
 
@@ -2639,7 +2640,7 @@ gotti: **今日もう復路ないですよ**
 わし: <strong style="font-size: 1.8em"><span style="color: red">キーーーーーーーーーーーーーーーー！！！！！</span>許せね〜〜〜〜〜〜〜〜〜〜！！！！！おい！！！！！！！許せねえよ、サルもそう思うよな！！！！！！！！</strong>
 ```
 
-![近くにいた猿の画像](/blog/e6bd0fb3cda2b34b.jpg?w=2048&h=1536&th=WtkFDYJ3H3rcp5hmjDhVn4i_UQam)
+![近くにいた猿の画像](/blog/e6bd0fb3cda2b34b.jpg?w=2048&h=1536&th=WtkFDYJ3H3rcp5hmjDhVn4i_UQam&lat=36.55735&lng=138.71572&dir=151)
 
 ```conversation
 近くにいたサル: やめてね
@@ -2653,7 +2654,7 @@ gotti: **今日もう復路ないですよ**
 悔しすぎるのでアタリさんと2人で好き勝手寄り道しながら徒歩会をします。
 <span class="rainbow">徒歩会開始！</span>
 
-![](/blog/eea9db8d088aa251.jpg?w=1024&h=768&th=3icOFYiXh4eLiHd_d-d3iUZ_ksMI "八ツ場もみじ橋<br>奥の方が降り口、手前側にはサルがたくさんいる")
+![](/blog/eea9db8d088aa251.jpg?w=1024&h=768&th=3icOFYiXh4eLiHd_d-d3iUZ_ksMI&lat=36.55722&lng=138.71537&dir=322 "八ツ場もみじ橋<br>奥の方が降り口、手前側にはサルがたくさんいる")
 
 
 <!-- add-read-time-seconds 5 -->
@@ -2664,7 +2665,7 @@ gotti: **今日もう復路ないですよ**
 
 ## 16:20 歩いて駐車場まで戻る
 
-![](/blog/6d47ec35e679c3e9.jpg?w=1024&h=768&th=m-gFHYIYeoiAdYl-Zog3dpJ_AxPK)
+![](/blog/6d47ec35e679c3e9.jpg?w=1024&h=768&th=m-gFHYIYeoiAdYl-Zog3dpJ_AxPK&lat=36.55600&lng=138.71193&dir=357)
 
 本当に怒りました。こんなの全部**旅行の行程会議を全部ブッチしていた自分が悪いんです**。
 お前旅行降りろ
@@ -2673,25 +2674,25 @@ gotti: **今日もう復路ないですよ**
 
 道路なんて無視して川の方におりてしまいます！
 
-![](/blog/ce37e7e9ea05aa73.jpg?w=1024&h=768&th=nOgFFYIFa4WFdJeblcVYX6lvWvhK)
+![](/blog/ce37e7e9ea05aa73.jpg?w=1024&h=768&th=nOgFFYIFa4WFdJeblcVYX6lvWvhK&lat=36.55947&lng=138.71606&dir=46)
 
 ```conversation
 淵野アタリ: 滝の音が聞こえませんか？
 つまみ: 本当ですね、どこからか聞こえる
 ```
 
-![](/blog/8949eb47aa93ccf8.jpg?w=1024&h=768&th=WPgFFYJ2dohreHifhneYZ4WfWvek)
+![](/blog/8949eb47aa93ccf8.jpg?w=1024&h=768&th=WPgFFYJ2dohreHifhneYZ4WfWvek&lat=36.55941&lng=138.71605&dir=352)
 
 ```conversation
 つまみ: ありましたよ！あれじゃないですか？
 淵野アタリ: 本当だ！**しょぼすぎる**
 ```
 
-![](/blog/a55463367a0bd724.jpg?w=1024&h=768&th=G_gFDYLzaplnhKuGqIeXaJl_nL9m "崖")
+![](/blog/a55463367a0bd724.jpg?w=1024&h=768&th=G_gFDYLzaplnhKuGqIeXaJl_nL9m&lat=36.55909&lng=138.71588&dir=160 "崖")
 
 この大自然の一部っぽいものが、
 
-![](/blog/3e716915ed370eea.jpg?w=1024&h=768&th=HfgFFYIyiZishYNvlrmGR_3Px49r)
+![](/blog/3e716915ed370eea.jpg?w=1024&h=768&th=HfgFFYIyiZishYNvlrmGR_3Px49r&lat=36.55906&lng=138.71589&dir=193)
 
 巨大人工物のすぐそばにあるの頭がバグりそうになります。
 
@@ -2707,15 +2708,15 @@ gotti: **今日もう復路ないですよ**
 
 風景動画にオチは求めないでください。
 
-![](/blog/c3c978d376f5a338.jpg?w=1024&h=768&th=3AgKJYAZqmljhopPhclXiIZfhvmA)
+![](/blog/c3c978d376f5a338.jpg?w=1024&h=768&th=3AgKJYAZqmljhopPhclXiIZfhvmA&lat=36.55960&lng=138.71797&dir=97)
 
 進みます。
 
-![](/blog/e1bac66ed6bc496f.jpg?w=1024&h=768&th=XfgJFYA8Q5mGRoZvZtdXeLNfBhu1)
+![](/blog/e1bac66ed6bc496f.jpg?w=1024&h=768&th=XfgJFYA8Q5mGRoZvZtdXeLNfBhu1&lat=36.55961&lng=138.71833&dir=77)
 
 **歩道が急に車道になった……**
 
-![](/blog/5497393da1643651.jpg?w=1024&h=768&th=HegFFYIJaXptl4hblYdqaYaPOPa5)
+![](/blog/5497393da1643651.jpg?w=1024&h=768&th=HegFFYIJaXptl4hblYdqaYaPOPa5&lat=36.55970&lng=138.71893&dir=67)
 
 ```conversation
 淵野アタリ: 下の道行きませんか？
@@ -2724,7 +2725,7 @@ gotti: **今日もう復路ないですよ**
 つまみ: まあそうか……**行くぞ！**
 ```
 
-![](/blog/76d004be3c3cb320.jpg?w=2559&h=1919&th=HfgFDYJJ3WA4iIauV3eGePmrJvRK)
+![](/blog/76d004be3c3cb320.jpg?w=2559&h=1919&th=HfgFDYJJ3WA4iIauV3eGePmrJvRK&lat=36.55971&lng=138.71881&dir=63)
 
 ```conversation
 つまみ: **めちゃくちゃサルに占拠されてる**、やめましょう
@@ -2733,9 +2734,9 @@ gotti: **今日もう復路ないですよ**
 
 野生生物は怖いですからね。
 
-![](/blog/d978ca64dd5f015f.jpg?w=1024&h=768&th=XwgKDYBDqVovtXhrh5iHZpCKgQiS)
+![](/blog/d978ca64dd5f015f.jpg?w=1024&h=768&th=XwgKDYBDqVovtXhrh5iHZpCKgQiS&lat=36.56108&lng=138.71975&dir=26)
 
-![](/blog/e193f5a220d8bf44.jpg?w=1024&h=768&th=2_gFFYT4iIaJmYaZhXiHeFd_uwpm)
+![](/blog/e193f5a220d8bf44.jpg?w=1024&h=768&th=2_gFFYT4iIaJmYaZhXiHeFd_uwpm&lat=36.56190&lng=138.72094&dir=31)
 
 また下に続く階段がありました。
 
@@ -2744,7 +2745,7 @@ gotti: **今日もう復路ないですよ**
 つまみ: **行くぞ！**
 ```
 
-![](/blog/89e8451ea383cb18.jpg?w=1024&h=768&th=XPgJDYJLaHiPiHd5eIeIh0ePZwaH)
+![](/blog/89e8451ea383cb18.jpg?w=1024&h=768&th=XPgJDYJLaHiPiHd5eIeIh0ePZwaH&lat=36.56204&lng=138.72100&dir=139)
 
 今度はサルがいなさそうだったので降りてみます。
 
@@ -2766,41 +2767,41 @@ gotti: 向こうのチームで<b>「二手に分かれませんか？」</b>っ
 二手に分かれると迷うことが[知られています](https://trpfrog.net/blog/squirrel-walking)。<br>
 ということで、ここから つまみ + 淵野アタリ + gotti 視点です。
 
-![](/blog/a0081df60fc6c502.jpg?w=1024&h=768&th=nAgGHYQHyHlNrIWtlmh3dIePeQSF)
+![](/blog/a0081df60fc6c502.jpg?w=1024&h=768&th=nAgGHYQHyHlNrIWtlmh3dIePeQSF&lat=36.56191&lng=138.72116&dir=89)
 
 進みます。
 
-![](/blog/5a8705d630706e31.jpg?w=2048&h=1536&th=GQgKFYCId4d_eIdoiId4eKl_mPyJ)
+![](/blog/5a8705d630706e31.jpg?w=2048&h=1536&th=GQgKFYCId4d_eIdoiId4eKl_mPyJ&lat=36.56190&lng=138.72132&dir=191)
 
 ところであとでさっきの動画をりんりんくんに見せたら「人をそういうふうに言うのやめた方が良いですよ」と冷めた目で見られました。　🥶
 
-![](/blog/5744fe27198fe87c.jpg?w=2048&h=1536&th=WugFDYI0moV8gXdrdvd4mNWPS_RY)
+![](/blog/5744fe27198fe87c.jpg?w=2048&h=1536&th=WugFDYI0moV8gXdrdvd4mNWPS_RY&lat=36.56189&lng=138.72131&dir=5)
 
 うお〜〜〜〜自然！！！！！！
 
-![](/blog/f98ca990d4f58e74.jpg?w=4032&h=3024&th=GxkGHYIXLaT6bKp2abiFiIx_Wgp3)
+![](/blog/f98ca990d4f58e74.jpg?w=4032&h=3024&th=GxkGHYIXLaT6bKp2abiFiIx_Wgp3&lat=36.56168&lng=138.72154&dir=305)
 
 山登り！！！！
 
-![](/blog/4df080d31f820328.jpg?w=1024&h=768&th=mwgGFYLacIQoSGdda5iHmvA9ygfK "パーキング")
+![](/blog/4df080d31f820328.jpg?w=1024&h=768&th=mwgGFYLacIQoSGdda5iHmvA9ygfK&lat=36.56180&lng=138.72183&dir=174 "パーキング")
 
 **人工物**
 
 さっきまでいい感じに山道だったり渓谷だったりしてウキウキしていたのに、
 急にパーキングの看板が出てきて産業革命が始まってしまいました。
 
-![](/blog/b8f2a5ceb8fed89b.jpg?w=4032&h=3024&th=2vgBHYJcXrl_0aXWdJZVio2fCxln)
+![](/blog/b8f2a5ceb8fed89b.jpg?w=4032&h=3024&th=2vgBHYJcXrl_0aXWdJZVio2fCxln&lat=36.56181&lng=138.72184&dir=36)
 
 進みます。
 
-![](/blog/df61ec6ca08fa36b.jpg?w=4032&h=3024&th=FwkKHYQIVpd7iHejiIeIeFM_uQU4)
+![](/blog/df61ec6ca08fa36b.jpg?w=4032&h=3024&th=FwkKHYQIVpd7iHejiIeIeFM_uQU4&lat=36.56223&lng=138.72207&dir=116)
 
 ```conversation
 つまみ: [gotti さん、そろそろ頂上着きますか？](/blog/takao-full-search/2)
 gotti: バカ
 ```
 
-![](/blog/33e91d0ef7719605.jpg?w=4032&h=3024&th=mAgGDYKwh1txiJe3e7ZmWMmvKQk2)
+![](/blog/33e91d0ef7719605.jpg?w=4032&h=3024&th=mAgGDYKwh1txiJe3e7ZmWMmvKQk2&lat=36.56215&lng=138.72186&dir=78)
 
 ```conversation
 つまみ: クマ出ませんかね
@@ -2808,17 +2809,17 @@ gotti: バカ
 ```
 
 ```horizontal-images
-![](/blog/b2b1e2e46b9b3f46.jpg?w=1024&h=768&th=lfgFFYJuaHafaGdmd2iIm6uPBhdX)
-![](/blog/99e105c0f6ed2e55.jpg?w=1024&h=768&th=VQgGDYJAaXh8hoh-d7hmd1Cf_LZ2)
+![](/blog/b2b1e2e46b9b3f46.jpg?w=1024&h=768&th=lfgFFYJuaHafaGdmd2iIm6uPBhdX&lat=36.56250&lng=138.72392&dir=104)
+![](/blog/99e105c0f6ed2e55.jpg?w=1024&h=768&th=VQgGDYJAaXh8hoh-d7hmd1Cf_LZ2&lat=36.56222&lng=138.72413&dir=167)
 ```
 
 黙々と山を登っていきます。
 
-![](/blog/3a685793f3ba13e8.jpg?w=1024&h=768&th=nvgNFYIWZ4l6dYZvd4dnd5tosAc5)
+![](/blog/3a685793f3ba13e8.jpg?w=1024&h=768&th=nvgNFYIWZ4l6dYZvd4dnd5tosAc5&lat=36.56350&lng=138.72703&dir=99)
 
 道路に出ました。この画像の左側には……
 
-![](/blog/b0abeae9f399ce25.jpg?w=1024&h=768&th=mvgFHYRQiHh4mHmrh7d1aXeveAhZ)
+![](/blog/b0abeae9f399ce25.jpg?w=1024&h=768&th=mvgFHYRQiHh4mHmrh7d1aXeveAhZ&lat=36.56362&lng=138.72708&dir=346)
 
 別の道があります。道路に沿って歩けば駐車場に着くことは分かっているのですが、**よくわからん歩道を通ってみたい気持ちもあります。**
 
@@ -2831,9 +2832,9 @@ gotti: 😅
 
 ということで歩道の方に進んでみます。
 
-![](/blog/b0abeae9f399ce25.jpg?w=1024&h=768&th=mvgFHYRQiHh4mHmrh7d1aXeveAhZ "(再掲)")
+![](/blog/b0abeae9f399ce25.jpg?w=1024&h=768&th=mvgFHYRQiHh4mHmrh7d1aXeveAhZ&lat=36.56362&lng=138.72708&dir=346 "(再掲)")
 
-![](/blog/6b84f9c6563329ee.jpg?w=1024&h=768&th=XegNDYJpd3l8dnd_lseHe8_kmPNm)
+![](/blog/6b84f9c6563329ee.jpg?w=1024&h=768&th=XegNDYJpd3l8dnd_lseHe8_kmPNm&lat=36.56379&lng=138.72747&dir=133)
 
 ```centering-with-size-bold
 2em
@@ -2848,7 +2849,7 @@ gotti: こっち行こうって決めたのはつまみさんですよね？
 つまみ: そんな……
 ```
 
-![](/blog/9192046f9dda89a4.jpg?w=1024&h=768&th=XAgKDYIKl1ephXmKimeGZOMCNwmK)
+![](/blog/9192046f9dda89a4.jpg?w=1024&h=768&th=XAgKDYIKl1ephXmKimeGZOMCNwmK&lat=36.56376&lng=138.72805&dir=273)
 
 どうやら下をくぐって道路の反対側に出るだけみたいです。**高さマイナスの歩道橋！？**
 
@@ -2857,19 +2858,19 @@ gotti: こっち行こうって決めたのはつまみさんですよね？
 gotti: 😅
 ```
 
-![](/blog/cbe206abb0e2562c.jpg?w=1024&h=768&th=mwgGFYKUJKz3V2PWW9WKd4B2hQOY)
+![](/blog/cbe206abb0e2562c.jpg?w=1024&h=768&th=mwgGFYKUJKz3V2PWW9WKd4B2hQOY&lat=36.56413&lng=138.72824&dir=53)
 
 ```conversation
 つまみ: あれ、**これ道路に戻れなくないですか？**
 ```
 
-![](/blog/10aca644b16254f7.jpg?w=3207&h=2405&th=nPgJFYIJloh4c5m_d6dWZYB2RAqN)
+![](/blog/10aca644b16254f7.jpg?w=3207&h=2405&th=nPgJFYIJloh4c5m_d6dWZYB2RAqN&lat=36.56438&lng=138.72863&dir=41)
 
 ```conversation
 つまみ: **おや？** ちょっと！
 ```
 
-![](/blog/a87a9b3fa4f75358.jpg?w=1024&h=768&th=XQgKDYKPZ4fsemereZd4d4E_hkCW)
+![](/blog/a87a9b3fa4f75358.jpg?w=1024&h=768&th=XQgKDYKPZ4fsemereZd4d4E_hkCW&lat=36.56460&lng=138.72878&dir=74)
 
 
 ```conversation
@@ -2877,7 +2878,7 @@ gotti: 😅
 gotti: 黙ってね
 ```
 
-![](/blog/0a0de6324078a0a6.jpg?w=1024&h=768&th=nfgJHYIKp5fudXqseNeJY9BhQwRT)
+![](/blog/0a0de6324078a0a6.jpg?w=1024&h=768&th=nfgJHYIKp5fudXqseNeJY9BhQwRT&lat=36.56563&lng=138.72987&dir=21)
 
 ```conversation
 つまみ: いや〜<b>やっぱり僕の判断は正しかったんすね〜〜〜</b>爆笑爆笑爆笑
@@ -2885,7 +2886,7 @@ gotti: 黙ってね
 
 すみません。
 
-![](/blog/6eca5ce4aecb0e87.jpg?w=1024&h=768&th=XvgJFYJ5aHfLh3ePiOhXdnc1UBBC)
+![](/blog/6eca5ce4aecb0e87.jpg?w=1024&h=768&th=XvgJFYJ5aHfLh3ePiOhXdnc1UBBC&lat=36.56601&lng=138.73014&dir=35)
 
 あ！**分かれ道**が現れました。
 
@@ -2922,21 +2923,21 @@ gotti: 行くぞ！
 
 何か聞こえます。
 
-![](/blog/f36891653ed8b5da.jpg?w=4032&h=3024&th=X_gJDYB_doiWiIfOefd5dnQvASUx)
+![](/blog/f36891653ed8b5da.jpg?w=4032&h=3024&th=X_gJDYB_doiWiIfOefd5dnQvASUx&lat=36.56660&lng=138.72981&dir=112)
 
 ```centering
 ***ゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴ………***
 ```
 
 
-![](/blog/eee0f908776648b3.jpg?w=4032&h=3024&th=XQgGHYCueYZxh4m5qvmaeodvZ_LT)
+![](/blog/eee0f908776648b3.jpg?w=4032&h=3024&th=XQgGHYCueYZxh4m5qvmaeodvZ_LT&lat=36.56661&lng=138.72976&dir=126)
 
 ```centering-with-size
 2em
 ***ゴゴゴゴゴゴゴゴゴゴゴゴゴゴゴ………***
 ```
 
-![](/blog/ce2634d188d69295.jpg?w=4032&h=3024&th=X_gJFYBvh3hBh4iDecZ5nnd_WfbX)
+![](/blog/ce2634d188d69295.jpg?w=4032&h=3024&th=X_gJFYBvh3hBh4iDecZ5nnd_WfbX&lat=36.56668&lng=138.72963&dir=102)
 
 ```conversation
 gotti: <span style="font-size: 1.2em">**あっち橋全然ないじゃないですか！**</span>
@@ -2944,7 +2945,7 @@ gotti: <span style="font-size: 1.2em">**あっち橋全然ないじゃないで�
 gotti: バカ
 ```
 
-![](/blog/2814f0716b24aa73.jpg?w=4032&h=3024&th=3_cNFYI4d3eKh4dvmJd4laeEoAk2)
+![](/blog/2814f0716b24aa73.jpg?w=4032&h=3024&th=3_cNFYI4d3eKh4dvmJd4laeEoAk2&lat=36.56832&lng=138.73004&dir=132)
 
 **走ります。**
 
@@ -2954,7 +2955,7 @@ gotti: **オタクもう走るな**
 gotti: バカ
 ```
 
-![](/blog/fc9e14d3f0a5106f.jpg?w=4032&h=3024&th=oOcRJYRmZ3h_h4eKijmIeIhghgd2)
+![](/blog/fc9e14d3f0a5106f.jpg?w=4032&h=3024&th=oOcRJYRmZ3h_h4eKijmIeIhghgd2&lat=36.56947&lng=138.73113&dir=130)
 
 ```conversation
 つまみ: ハーッ、ハーッ、走りすぎた
@@ -2962,18 +2963,18 @@ gotti: **そういえば車の鍵持ってるのぼくじゃないですか？**
 つまみ: **おや？**
 ```
 
-![](/blog/7e1b9922ee86931b.jpg?w=4032&h=3024&th=H_gJFYJWhYerd2huiPeWiLkQYAc0)
+![](/blog/7e1b9922ee86931b.jpg?w=4032&h=3024&th=H_gJFYJWhYerd2huiPeWiLkQYAc0&lat=36.57033&lng=138.73205&dir=131)
 
 ```conversation
 gotti: **走って車に戻ってつまみさん置いていくぞ！**
 つまみ: キレそ〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜
 ```
 
-![](/blog/d6acfdd84ca85835.jpg?w=1024&h=768&th=3ucNHYJUhZh_hoeIiYd5l3dwRgQ2 "( (c ：; ]ミ")
+![](/blog/d6acfdd84ca85835.jpg?w=1024&h=768&th=3ucNHYJUhZh_hoeIiYd5l3dwRgQ2&lat=36.57111&lng=138.73274&dir=25 "( (c ：; ]ミ")
 
-![](/blog/2b285a188cf89e51.jpg?w=1024&h=768&th=H_gNFYJDeIdqh3d_d9dnl7-pcBUH "歩道が消えた")
+![](/blog/2b285a188cf89e51.jpg?w=1024&h=768&th=H_gNFYJDeIdqh3d_d9dnl7-pcBUH&lat=36.57248&lng=138.73448&dir=69 "歩道が消えた")
 
-![](/blog/a69ee84df8150ecd.jpg?w=4032&h=3024&th=HfgJDYCZd3igiYe0ibiLrIl_x_Il "ストリートビューのモザイク (trpfrog_net)")
+![](/blog/a69ee84df8150ecd.jpg?w=4032&h=3024&th=HfgJDYCZd3igiYe0ibiLrIl_x_Il&lat=36.57266&lng=138.73635&dir=338 "ストリートビューのモザイク (trpfrog_net)")
 
 頑張って走り、無事駐車場まで戻ってこれました。
 
@@ -2981,13 +2982,13 @@ gotti: **走って車に戻ってつまみさん置いていくぞ！**
 
 ## 17:20 (Day 3) 道の駅 あがつま峡
 
-![](/blog/faf1511d0df9651c.jpg?w=1024&h=768&th=GggOFYKDeHh_h4icd3iKlaYwgglU)
+![](/blog/faf1511d0df9651c.jpg?w=1024&h=768&th=GggOFYKDeHh_h4icd3iKlaYwgglU&lat=36.56995&lng=138.73527&dir=204)
 
 他の2人 + アタリさんは徒歩で駐車場近くの道の駅まで向かったそうなので、我々は車で**道の駅 あがつま峡**にやってきました。
 
-![](/blog/669c3ab4e6a530e4.jpg?w=1024&h=768&th=GCkKFYgneKduhohgjEiXeYd_fveX "駐車場の直売所ではない")
+![](/blog/669c3ab4e6a530e4.jpg?w=1024&h=768&th=GCkKFYgneKduhohgjEiXeYd_fveX&lat=36.57040&lng=138.73548&dir=96 "駐車場の直売所ではない")
 
-![](/blog/1a609e11d53ee8af.jpg?w=1024&h=768&th=1vcRFYJmdnh_d3eGiEiId4eCYBgH "日が暮れてきた")
+![](/blog/1a609e11d53ee8af.jpg?w=1024&h=768&th=1vcRFYJmdnh_d3eGiEiId4eCYBgH&lat=36.57035&lng=138.73545&dir=240 "日が暮れてきた")
 
 ![](/blog/25db92a9b669dc49.gif?w=285&h=160&th=XQgSJIRzd3hvd3ifd5Z4gIgHiA "バドミントンで遊ぶ人々")
 
@@ -2996,20 +2997,20 @@ gotti: **走って車に戻ってつまみさん置いていくぞ！**
 当然！キッズの我々はたくさん遊びました。
 こういう道具を使った遊び、たまにするとすごく楽しいですよね。
 
-![](/blog/8d4c22c230e570f4.jpg?w=1024&h=768&th=1SgOFYQHeYmch4d3ipaHeM_M-p6b "踏んだ力で開く自動ドア")
+![](/blog/8d4c22c230e570f4.jpg?w=1024&h=768&th=1SgOFYQHeYmch4d3ipaHeM_M-p6b&lat=36.56978&lng=138.73535&dir=160 "踏んだ力で開く自動ドア")
 
-![](/blog/0472582e3808f300.jpg?w=1024&h=768&th=S-cJHYIKlmeod2eHicdkceVgRS9m "帰路へ……")
+![](/blog/0472582e3808f300.jpg?w=1024&h=768&th=S-cJHYIKlmeod2eHicdkceVgRS9m&lat=36.57207&lng=138.73693&dir=105 "帰路へ……")
 
 すっかり暗くなってしまいました。東京へ帰りましょう。
 
 ## 18:15 コスモ石油 セルフ吾妻SS
 
-![](/blog/1541fb6c437db3f1.jpg?w=1024&h=768&th=UggKDYJfl5iaeYmplRiHm8qdUN8I)
+![](/blog/1541fb6c437db3f1.jpg?w=1024&h=768&th=UggKDYJfl5iaeYmplRiHm8qdUN8I&lat=36.57483&lng=138.82508&dir=336)
 
 2日目で車が汚れてしまったので洗いに来ました。
 ありえないぐらいどろどろになったので、借りた車で毛無峠に行くのはやめた方が良いと思います。
 
-![](/blog/5f629bc940ec802e.jpg?w=1024&h=768&th=FQgWBYBXloh_ZniFZ0iJiFl_Y_Lo)
+![](/blog/5f629bc940ec802e.jpg?w=1024&h=768&th=FQgWBYBXloh_ZniFZ0iJiFl_Y_Lo&lat=36.57482&lng=138.82498&dir=65)
 
 今回、タイムズカーシェアを使ったので洗車代は無料でした。
 (車内に備え付けられているの給油・洗車用クレジットカードで支払いができる)
@@ -3019,12 +3020,12 @@ gotti: **走って車に戻ってつまみさん置いていくぞ！**
 
 ## 20:10 上里SA
 
-![](/blog/c53ac8af6f86868a.jpg?w=1024&h=768&th=TQgKDYI4mJVQiHeWeoaIdTNweAKn)
+![](/blog/c53ac8af6f86868a.jpg?w=1024&h=768&th=TQgKDYI4mJVQiHeWeoaIdTNweAKn&lat=36.25588&lng=139.12031&dir=306)
 
 ギリギリの時間まで遊んでしまったため<b>「温泉なんか入ってる場合じゃねえ！終電が消える！」</b>とまっすぐ帰ってきています。
 ということで、夕飯は適当に発見したサービスエリアで食べました。
 
-![](/blog/9c64dbdc66b3312f.jpg?w=1024&h=768&th=W0kKDYTJl5efppWHWZh1is1q8EuF)
+![](/blog/9c64dbdc66b3312f.jpg?w=1024&h=768&th=W0kKDYTJl5efppWHWZh1is1q8EuF&lat=36.25616&lng=139.11993&dir=206)
 
 私は**ひれかつソース丼**を頼みました。味噌汁がついてきて嬉しい
 
@@ -3040,7 +3041,7 @@ tweet: 豚カツ㊙情報<br>米に乗せてソースをかけると美味しい
 
 2023年10月16日22時30分、スタート地点の聖蹟桜ヶ丘まで帰ってきました。
 
-![](/blog/97ca818d8a7fd367.jpg?w=2985&h=2239&th=0RgKDYIpaIeDZ4egaUeHdmqBkDMI)
+![](/blog/97ca818d8a7fd367.jpg?w=2985&h=2239&th=0RgKDYIpaIeDZ4egaUeHdmqBkDMI&lat=35.65246&lng=139.44880&dir=157)
 
 車を借りた駐車場に入ろうとすると、**なぜか先に帰ったはずのあずきバーさんが「ファストフードバカメニュー同好会 熱烈歓迎」の札を持って立っていました。**
 怖すぎる

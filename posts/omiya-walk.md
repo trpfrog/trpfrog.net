@@ -667,11 +667,11 @@ https://trpfrog.net/blog/entry/c2walker
 
 ところでなんで置いてあるんですかね
 
-![](/blog/0e37a1bb6b43f741.jpg?w=1024&h=768&th=HwgGDYAEyHdqd4iAjoR3iQh3cHAI "114 フレロビウム Fl")
+![](/blog/0e37a1bb6b43f741.jpg?w=1024&h=768&th=HwgGDYAEyHdqd4iAjoR3iQh3cHAI&lat=35.78152&lng=139.61048&dir=113 "114 フレロビウム Fl")
 
 フルート
 
-![](/blog/a5c2740930936ba1.jpg?w=1024&h=768&th=YAgGDYAEy3d5hoaBfKRniQmGkGAI "113 ニホニウム Nh")
+![](/blog/a5c2740930936ba1.jpg?w=1024&h=768&th=YAgGDYAEy3d5hoaBfKRniQmGkGAI&lat=35.78163&lng=139.61059&dir=201 "113 ニホニウム Nh")
 
 **ニホニウム！**
 
@@ -694,19 +694,19 @@ https://trpfrog.net/blog/entry/c2walker
 
 進みます。
 
-![](/blog/c4400f8020561c64.jpg?w=1024&h=768&th=YAgGDYAZxXlteYeAnqN4iwt4sYAX "111 レントゲニウム Rg")
+![](/blog/c4400f8020561c64.jpg?w=1024&h=768&th=YAgGDYAZxXlteYeAnqN4iwt4sYAX&lat=35.78174&lng=139.61062&dir=118 "111 レントゲニウム Rg")
 
 フォーじゃない方
 
-![](/blog/22974c521ba457d4.jpg?w=1024&h=768&th=YAgGDYAqtnl-eHhwnXSXiQqJoYAY "110 ダームスタチウム Ds")
+![](/blog/22974c521ba457d4.jpg?w=1024&h=768&th=YAgGDYAqtnl-eHhwnXSXiQqJoYAY&lat=35.78180&lng=139.61068&dir=111 "110 ダームスタチウム Ds")
 
 ディープステート！？
 
-![](/blog/f2f820809cf9cfc7.jpg?w=1024&h=768&th=YAgGDYA5x3hreHeAjZR3egp3kHAI "109 マイトネリウム Mt")
+![](/blog/f2f820809cf9cfc7.jpg?w=1024&h=768&th=YAgGDYA5x3hreHeAjZR3egp3kHAI&lat=35.78187&lng=139.61073&dir=124 "109 マイトネリウム Mt")
 
 山
 
-![](/blog/424a427262954062.jpg?w=1024&h=768&th=XwgGDYAquYlqindwjrRneQp3kHAH "108 ハッシウム Hs")
+![](/blog/424a427262954062.jpg?w=1024&h=768&th=XwgGDYAquYlqindwjrRneQp3kHAH&lat=35.78193&lng=139.61077&dir=129 "108 ハッシウム Hs")
 
 \#kawaii_onnanoko_hshs_sitai
 
@@ -714,11 +714,11 @@ https://trpfrog.net/blog/entry/c2walker
 
 ところでこれどこまで続いてるんですかね
 
-![](/blog/670a51b1e4f507ed.jpg?w=1024&h=768&th=XwgGDYAryHd6iXeAf4N3egqIoYAn "106 シーボーギウム Sg")
+![](/blog/670a51b1e4f507ed.jpg?w=1024&h=768&th=XwgGDYAryHd6iXeAf4N3egqIoYAn&lat=35.78206&lng=139.61085&dir=122 "106 シーボーギウム Sg")
 
 この写真撮るの地味に大変ですね
 
-![](/blog/343283b06809341b.jpg?w=1024&h=768&th=YAgCDYA7yXd4eYeBf7NXegp3kWAI "105 ドブニウム Db")
+![](/blog/343283b06809341b.jpg?w=1024&h=768&th=YAgCDYA7yXd4eYeBf7NXegp3kWAI&lat=35.78212&lng=139.61090&dir=118 "105 ドブニウム Db")
 
 データベース
 
@@ -726,7 +726,7 @@ https://trpfrog.net/blog/entry/c2walker
 
 らざほー
 
-![](/blog/c7372778e775dee4.jpg?w=1024&h=768&th=YQgCDYBOvVdpiYeCb6NnewuHwXAo "103 ローレンシウム Lr")
+![](/blog/c7372778e775dee4.jpg?w=1024&h=768&th=YQgCDYBOvVdpiYeCb6NnewuHwXAo&lat=35.78225&lng=139.61099&dir=127 "103 ローレンシウム Lr")
 
 ところで
 
@@ -738,7 +738,7 @@ https://trpfrog.net/blog/entry/c2walker
 
 Markdown
 
-![](/blog/fbb4f83d3eef01a4.jpg?w=1024&h=768&th=YQgGBYA_qGmId3dzi4V4igl4kIAH "100 フェルミウム Fm")
+![](/blog/fbb4f83d3eef01a4.jpg?w=1024&h=768&th=YQgGBYA_qGmId3dzi4V4igl4kIAH&lat=35.78240&lng=139.61117&dir=137 "100 フェルミウム Fm")
 
 ふみさん以外
 
@@ -756,11 +756,11 @@ Markdown
 
 ニホニウム通りらしいです。
 
-![](/blog/f9bec320a3b89559.jpg?w=1024&h=768&th=YQgGBYAOmFimhohzi2SYigiJoZAo "98 カリホルニウム Cf")
+![](/blog/f9bec320a3b89559.jpg?w=1024&h=768&th=YQgGBYAOmFimhohzi2SYigiJoZAo&lat=35.78279&lng=139.61161&dir=233 "98 カリホルニウム Cf")
 
 続き撮っていきます。
 
-![](/blog/1dbb8ddb0eb54ba1.jpg?w=1024&h=768&th=YQgGBYBPuWmHhoh0m1WXiSt54KEI "97 バークリウム Bk")
+![](/blog/1dbb8ddb0eb54ba1.jpg?w=1024&h=768&th=YQgGBYBPuWmHhoh0m1WXiSt54KEI&lat=35.78282&lng=139.61164&dir=235 "97 バークリウム Bk")
 
 罵倒元素
 
@@ -772,19 +772,19 @@ Markdown
 
 変な体勢で歩いています。
 
-![](/blog/c0d1dd064cf8d9d0.jpg?w=1024&h=768&th=YQgGBYA_mmmFh4iFimWHeQmJoJAY "94 プルトニウム Pu")
+![](/blog/c0d1dd064cf8d9d0.jpg?w=1024&h=768&th=YQgGBYA_mmmFh4iFimWHeQmJoJAY&lat=35.78295&lng=139.61181&dir=133 "94 プルトニウム Pu")
 
 ぷぷぷ
 
-![](/blog/03b79c139625938a.jpg?w=1024&h=768&th=YQgGDYA2qmeqh3iAbZV4egaJgIAn "93 ネプツニウム Np")
+![](/blog/03b79c139625938a.jpg?w=1024&h=768&th=YQgGDYA2qmeqh3iAbZV4egaJgIAn&lat=35.78302&lng=139.61186&dir=141 "93 ネプツニウム Np")
 
 なめこポイント
 
-![](/blog/dac875f4f8cb5f10.jpg?w=1024&h=768&th=YAgGDYAvyHiXh4dzm3R4ihmHoIAI "92 ウラン U")
+![](/blog/dac875f4f8cb5f10.jpg?w=1024&h=768&th=YAgGDYAvyHiXh4dzm3R4ihmHoIAI&lat=35.78305&lng=139.61190&dir=319 "92 ウラン U")
 
 音叉っぽいU
 
-![](/blog/f46863b2ffed630a.jpg?w=1024&h=768&th=IAgGDYAvqXeWh4eEi4V3iQeHgIAY "91 プロトアクチニウム Pa")
+![](/blog/f46863b2ffed630a.jpg?w=1024&h=768&th=IAgGDYAvqXeWh4eEi4V3iQeHgIAY&lat=35.78308&lng=139.61195&dir=317 "91 プロトアクチニウム Pa")
 
 ( ᐛ👐)
 
@@ -792,11 +792,11 @@ Markdown
 
 そういえば
 
-![](/blog/b5dc9b39c3c1f39e.jpg?w=1024&h=768&th=IAgGBYAP1nakhoaAfYNYihaGkHAY "89 アクチニウム Ac")
+![](/blog/b5dc9b39c3c1f39e.jpg?w=1024&h=768&th=IAgGBYAP1nakhoaAfYNYihaGkHAY&lat=35.78316&lng=139.61203&dir=311 "89 アクチニウム Ac")
 
 今になっても
 
-![](/blog/ec887cf1ecfbb54b.jpg?w=1024&h=768&th=IAgGDYA_p3eIhod1ioZ4iRaHkIAI "88 ラジウム Ra")
+![](/blog/ec887cf1ecfbb54b.jpg?w=1024&h=768&th=IAgGDYA_p3eIhod1ioZ4iRaHkIAI&lat=35.78321&lng=139.61209&dir=312 "88 ラジウム Ra")
 
 記号だけ見て
 
@@ -804,7 +804,7 @@ Markdown
 
 元素の名前を
 
-![](/blog/037b97bc34ed8614.jpg?w=1024&h=768&th=IQgGBYAfx3alhoeBnHN4ixeIkJAI "86 ラドン Rn")
+![](/blog/037b97bc34ed8614.jpg?w=1024&h=768&th=IQgGBYAfx3alhoeBnHN4ixeIkJAI&lat=35.78326&lng=139.61219&dir=315 "86 ラドン Rn")
 
 わりと当てることができて
 
@@ -820,7 +820,7 @@ Markdown
 
 周期表を暗記して
 
-![](/blog/0baa6fde00136679.jpg?w=1024&h=768&th=YQgCBYA5p2aWeHiQbVS4eQiJkZAo "82 鉛 Pb")
+![](/blog/0baa6fde00136679.jpg?w=1024&h=768&th=YQgCBYA5p2aWeHiQbVS4eQiJkZAo&lat=35.78348&lng=139.61244&dir=322 "82 鉛 Pb")
 
 毎日ソラで白紙に書いていました。
 
@@ -846,23 +846,23 @@ Markdown
 
 <!-- page break --->
 
-![](/blog/3c54284b00b05e60.jpg?w=1024&h=768&th=YggCBYASxmePiGdjjsR2ehV3UIEH "79 金 Au")
+![](/blog/3c54284b00b05e60.jpg?w=1024&h=768&th=YggCBYASxmePiGdjjsR2ehV3UIEH&lat=35.78389&lng=139.61282&dir=218 "79 金 Au")
 
 GOLD
 
-![](/blog/522af2d8c7560f1b.jpg?w=1024&h=768&th=IQgGBYBPqGh8iIZ3iaVIeAqD0UAY "78 白金 Pt")
+![](/blog/522af2d8c7560f1b.jpg?w=1024&h=768&th=IQgGBYBPqGh8iIZ3iaVIeAqD0UAY&lat=35.78391&lng=139.61283&dir=221 "78 白金 Pt")
 
 白金をハッキング
 
-![](/blog/f68e3e9582643cca.jpg?w=1024&h=768&th=YAgGBYCvbBhneYZ3epZnh3iEkEYI "77 イリジウム Ir")
+![](/blog/f68e3e9582643cca.jpg?w=1024&h=768&th=YAgGBYCvbBhneYZ3epZnh3iEkEYI&lat=35.78397&lng=139.61288&dir=214 "77 イリジウム Ir")
 
 神絵師
 
-![](/blog/a87276ed89d68e71.jpg?w=1024&h=768&th=YQgCBYBdj1dBioaCbnOYfEt5oJQH "76 オスミウム Os")
+![](/blog/a87276ed89d68e71.jpg?w=1024&h=768&th=YQgCBYBdj1dBioaCbnOYfEt5oJQH&lat=35.78400&lng=139.61293&dir=211 "76 オスミウム Os")
 
 オス
 
-![](/blog/e3787eb29cec72ee.jpg?w=1024&h=768&th=HwgGDYAHV-d5eIlyi4mXcwl3kXAX "75 レニウム Re")
+![](/blog/e3787eb29cec72ee.jpg?w=1024&h=768&th=HwgGDYAHV-d5eIlyi4mXcwl3kXAX&lat=35.78405&lng=139.61299&dir=210 "75 レニウム Re")
 
 [@Rhenium_umum](https://twitter.com/Rhenium_umum)
 
@@ -902,7 +902,7 @@ GOLD
 
 そんなことはないが……
 
-![](/blog/8f3ee9c438d8f114.jpg?w=1024&h=768&th=ohgGDYQ_VudfhpdkbHp3gq96-omY "65 テルビウム Tb")
+![](/blog/8f3ee9c438d8f114.jpg?w=1024&h=768&th=ohgGDYQ_VudfhpdkbHp3gq96-omY&lat=35.78473&lng=139.61378&dir=140 "65 テルビウム Tb")
 
 トロンボーン
 
@@ -946,19 +946,19 @@ Summerium
 
 ふー ひと休み
 
-![](/blog/1ae565d859a1ed5f.jpg?w=1024&h=768&th=ohgGBYINiXeEiYqGm4iId5AWCbpz "55 セシウム Cs")
+![](/blog/1ae565d859a1ed5f.jpg?w=1024&h=768&th=ohgGBYINiXeEiYqGm4iId5AWCbpz&lat=35.78540&lng=139.61442&dir=225 "55 セシウム Cs")
 
 怪しいお米！？
 
-![](/blog/1a56318357e13d48.jpg?w=1024&h=768&th=ohgGDYI_lVemdndU2ZZ4Vb_Y-IqL "54 キセノン Xe")
+![](/blog/1a56318357e13d48.jpg?w=1024&h=768&th=ohgGDYI_lVemdndU2ZZ4Vb_Y-IqL&lat=35.78546&lng=139.61445&dir=224 "54 キセノン Xe")
 
 かっこいい元素記号ランキング１位
 
-![](/blog/e48f7b27558370de.jpg?w=1024&h=768&th=YxgGBYIPZ3hZZ3dzmIZ2dsClBFp7 "53 ヨウ素 I")
+![](/blog/e48f7b27558370de.jpg?w=1024&h=768&th=YxgGBYIPZ3hZZ3dzmIZ2dsClBFp7&lat=35.78551&lng=139.61450&dir=222 "53 ヨウ素 I")
 
 棒
 
-![](/blog/8280031b2fe33f44.jpg?w=1024&h=768&th=ohgGDYIPZpiYnJeEbFR2mcDqCcqN "52 テルル Te")
+![](/blog/8280031b2fe33f44.jpg?w=1024&h=768&th=ohgGDYIPZpiYnJeEbFR2mcDqCcqN&lat=35.78556&lng=139.61454&dir=226 "52 テルル Te")
 
 テルル ←かわいい
 
@@ -966,7 +966,7 @@ Summerium
 
 **リン！？**
 
-![](/blog/99a61212a5b105d1.jpg?w=1024&h=768&th=YxgGDYIPaJV5eJd3eXh4d_pQ6Q6R "51 アンチモン Sb")
+![](/blog/99a61212a5b105d1.jpg?w=1024&h=768&th=YxgGDYIPaJV5eJd3eXh4d_pQ6Q6R&lat=35.78571&lng=139.61468&dir=219 "51 アンチモン Sb")
 
 アンチのドラえもん、アンチモン
 
@@ -986,27 +986,27 @@ Summerium
 
 気になる分野などは各自で
 
-![](/blog/8d2f2f5cf799e056.jpg?w=1024&h=768&th=oxgGDYQDZLuknpi3XSSFlLC3CpqL "46 パラジウム Pd")
+![](/blog/8d2f2f5cf799e056.jpg?w=1024&h=768&th=oxgGDYQDZLuknpi3XSSFlLC3CpqL&lat=35.78610&lng=139.61491&dir=215 "46 パラジウム Pd")
 
 文献を探して読んでください」
 
-![](/blog/7967f86e7846fd81.jpg?w=1024&h=768&th=pCgGDYQfa4hbaoikhniHdq9l-TqW "45 ロジウム Rh")
+![](/blog/7967f86e7846fd81.jpg?w=1024&h=768&th=pCgGDYQfa4hbaoikhniHdq9l-TqW&lat=35.78614&lng=139.61494&dir=223 "45 ロジウム Rh")
 
 的なメールが届きましたが
 
-![](/blog/b054f2e881ee7909.jpg?w=1024&h=768&th=IAgGDYAWemn8poSjuWdWWQiocpAa "44 ルテニウム Ru")
+![](/blog/b054f2e881ee7909.jpg?w=1024&h=768&th=IAgGDYAWemn8poSjuWdWWQiocpAa&lat=35.78652&lng=139.61503&dir=127 "44 ルテニウム Ru")
 
 何もしておらずヤバいです。
 
-![](/blog/e9f9776fa6e55433.jpg?w=1024&h=768&th=XwgGBYBAZGTMq4mWamZ3eQSaQpAZ "43 テクネチウム Tc")
+![](/blog/e9f9776fa6e55433.jpg?w=1024&h=768&th=XwgGBYBAZGTMq4mWamZ3eQSaQpAZ&lat=35.78655&lng=139.61497&dir=108 "43 テクネチウム Tc")
 
 手 クネクネ チーム
 
-![](/blog/7e52d6c20163669b.jpg?w=1024&h=768&th=XwgGDYCV7Gi-R2VQm6iaZyebkLEI "42 モリブデン Mo")
+![](/blog/7e52d6c20163669b.jpg?w=1024&h=768&th=XwgGDYCV7Gi-R2VQm6iaZyebkLEI&lat=35.78658&lng=139.61491&dir=110 "42 モリブデン Mo")
 
 でも
 
-![](/blog/366db3f82a6fcdac.jpg?w=1024&h=768&th=HwgGDYAwdHa8momHamZ2iQWaUqAp "41 ニオブ Nb")
+![](/blog/366db3f82a6fcdac.jpg?w=1024&h=768&th=HwgGDYAwdHa8momHamZ2iQWaUqAp&lat=35.78662&lng=139.61483&dir=109 "41 ニオブ Nb")
 
 イクわぶの方がヤバいよ
 
@@ -1029,95 +1029,95 @@ tweet: 鬼ホニウム
 
 ジルコサッカー
 
-![](/blog/bf64ac69c81c5d01.jpg?w=1024&h=768&th=JAgGBYAKqah7iHiQfZZohgl3oXAY "39 イットリウム Y")
+![](/blog/bf64ac69c81c5d01.jpg?w=1024&h=768&th=JAgGBYAKqah7iHiQfZZohgl3oXAY&lat=35.78669&lng=139.61468&dir=20 "39 イットリウム Y")
 
 [@negiissei](https://twitter.com/negiissei)
 
-![](/blog/48dc5e121b5fe8f2.jpg?w=1024&h=768&th=IAgGBYAnqJePmHhgbJWZZwiKgbAY "38 ストロンチウム Sr")
+![](/blog/48dc5e121b5fe8f2.jpg?w=1024&h=768&th=IAgGBYAnqJePmHhgbJWZZwiKgbAY&lat=35.78674&lng=139.61460&dir=109 "38 ストロンチウム Sr")
 
 `<strong>ストロンチウム</strong>`
 
-![](/blog/86f33aaa4206568f.jpg?w=1024&h=768&th=IAgGBYAIiXjLuIeBeYRomgiZkrAZ "37 ルビジウム Rb")
+![](/blog/86f33aaa4206568f.jpg?w=1024&h=768&th=IAgGBYAIiXjLuIeBeYRomgiZkrAZ&lat=35.78677&lng=139.61453&dir=114 "37 ルビジウム Rb")
 
 書くことがなくなってきた
 
-![](/blog/1a3bfb3e17a7b099.jpg?w=1024&h=768&th=JQgGBYDcc4mseXmpYV-ZlGlpkIcG "36 クリプトン Kr")
+![](/blog/1a3bfb3e17a7b099.jpg?w=1024&h=768&th=JQgGBYDcc4mseXmpYV-ZlGlpkIcG&lat=35.78683&lng=139.61436&dir=122 "36 クリプトン Kr")
 
 あと3つ元素番号が大きければ……
 
-![](/blog/52030c7c15d8630a.jpg?w=1024&h=768&th=JggGBYCoKXqfhnhcdGq3ZgRTUQIl "35 臭素 Br")
+![](/blog/52030c7c15d8630a.jpg?w=1024&h=768&th=JggGBYCoKXqfhnhcdGq3ZgRTUQIl&lat=35.78683&lng=139.61430&dir=118 "35 臭素 Br")
 
 んえー
 
-![](/blog/4ed44d51a31fa563.jpg?w=1024&h=768&th=IwgCBYCXWVzsdmR7kM2pcg6m8HIq "34 セレン Se")
+![](/blog/4ed44d51a31fa563.jpg?w=1024&h=768&th=IwgCBYCXWVzsdmR7kM2pcg6m8HIq&lat=35.78684&lng=139.61427&dir=108 "34 セレン Se")
 
 これなんの記事だっけ
 
-![](/blog/fe0df99b9b62ec06.jpg?w=1024&h=768&th=IggGBYBQNnnXuZh2c3iJmAWqULAL "33 ヒ素 As")
+![](/blog/fe0df99b9b62ec06.jpg?w=1024&h=768&th=IggGBYBQNnnXuZh2c3iJmAWqULAL&lat=35.78686&lng=139.61419&dir=100 "33 ヒ素 As")
 
 そういえば
 
-![](/blog/cd245ebd7eabec70.jpg?w=1024&h=768&th=IwgGBYBfLHhNW2qag3l5WA-H84A4 "32 ゲルマニウム Ge")
+![](/blog/cd245ebd7eabec70.jpg?w=1024&h=768&th=IwgGBYBfLHhNW2qag3l5WA-H84A4&lat=35.78688&lng=139.61415&dir=105 "32 ゲルマニウム Ge")
 
 外環道から
 
-![](/blog/eeaf09890d129a2b.jpg?w=1024&h=768&th=IggGBYAfLlzEoqZtdavEWQmKpLBJ "31 ガリウム Ga")
+![](/blog/eeaf09890d129a2b.jpg?w=1024&h=768&th=IggGBYAfLlzEoqZtdavEWQmKpLBJ&lat=35.78690&lng=139.61408&dir=117 "31 ガリウム Ga")
 
 外れてしまいました
 
-![](/blog/022f7f7e38441b3f.jpg?w=1024&h=768&th=JAgGBYCeGnl1ppeIgIp4lyt4wIMI "30 亜鉛 Zn")
+![](/blog/022f7f7e38441b3f.jpg?w=1024&h=768&th=JAgGBYCeGnl1ppeIgIp4lyt4wIMI&lat=35.78692&lng=139.61404&dir=115 "30 亜鉛 Zn")
 
 近くに和光市駅があるらしいので
 
-![](/blog/aaf294ec1319d6c9.jpg?w=1024&h=768&th=IggGBYB_O2q3paaapHiJZhyVwFAJ "29 銅 Cu")
+![](/blog/aaf294ec1319d6c9.jpg?w=1024&h=768&th=IggGBYB_O2q3paaapHiJZhyVwFAJ&lat=35.78693&lng=139.61401&dir=122 "29 銅 Cu")
 
 もしかしたら駅まで
 
-![](/blog/64c85628fd5c5cd7.jpg?w=1024&h=768&th=JAgGBYA_1Zd6mJZ0jIV4igx5gnII "28 ニッケル Ni")
+![](/blog/64c85628fd5c5cd7.jpg?w=1024&h=768&th=JAgGBYA_1Zd6mJZ0jIV4igx5gnII&lat=35.78703&lng=139.61380&dir=109 "28 ニッケル Ni")
 
 このプレートは
 
-![](/blog/d41ae7098b8bcf63.jpg?w=1024&h=768&th=JAgGBYB_HXmXhoeLdWmHdgqHwZAI "27 コバルト Co")
+![](/blog/d41ae7098b8bcf63.jpg?w=1024&h=768&th=JAgGBYB_HXmXhoeLdWmHdgqHwZAI&lat=35.78707&lng=139.61372&dir=105 "27 コバルト Co")
 
 続いているのかも
 
-![](/blog/0e99d2325435625c.jpg?w=1024&h=768&th=YggGBYBvTIeWloeKdZl3dgqZsJAZ "26 鉄 Fe")
+![](/blog/0e99d2325435625c.jpg?w=1024&h=768&th=YggGBYBvTIeWloeKdZl3dgqZsJAZ&lat=35.78709&lng=139.61363&dir=115 "26 鉄 Fe")
 
 しれません。
 
-![](/blog/6b9dcbf6f995cae3.jpg?w=1024&h=768&th=YggCBYCPHYqnlaaLZGqIdiaJYLII "25 マンガン Mn")
+![](/blog/6b9dcbf6f995cae3.jpg?w=1024&h=768&th=YggCBYCPHYqnlaaLZGqIdiaJYLII&lat=35.78712&lng=139.61355&dir=116 "25 マンガン Mn")
 
 ガンマン
 
-![](/blog/9d2ebeccf421ab4f.jpg?w=1024&h=768&th=YggGBYBoH2uXlZaMVZqmdgeHlKBJ "24 クロム Cr")
+![](/blog/9d2ebeccf421ab4f.jpg?w=1024&h=768&th=YggGBYBoH2uXlZaMVZqmdgeHlKBJ&lat=35.78714&lng=139.61345&dir=121 "24 クロム Cr")
 
 メモリバカ食いくん
 
-![](/blog/d78e23c4135fc5e1.jpg?w=1024&h=768&th=YwgCBYCfP3d4d5iOZEmIlBqZkKIJ "23 バナジウム V")
+![](/blog/d78e23c4135fc5e1.jpg?w=1024&h=768&th=YwgCBYCfP3d4d5iOZEmIlBqZkKIJ&lat=35.78718&lng=139.61337&dir=110 "23 バナジウム V")
 
 バナナ
 
-![](/blog/6f106091cfa1cbb3.jpg?w=1024&h=768&th=IggGBYAfH1qUpbV-ZZilWA6K9NJZ "22 チタン Ti")
+![](/blog/6f106091cfa1cbb3.jpg?w=1024&h=768&th=IggGBYAfH1qUpbV-ZZilWA6K9NJZ&lat=35.78724&lng=139.61332&dir=108 "22 チタン Ti")
 
 この人チタンです！
 
-![](/blog/179d1312e96de702.jpg?w=1024&h=768&th=YAgGBYBPTVimpaWbZIeHWA2V4ZAa "21 スカンジウム Sc")
+![](/blog/179d1312e96de702.jpg?w=1024&h=768&th=YAgGBYBPTVimpaWbZIeHWA2V4ZAa&lat=35.78726&lng=139.61328&dir=114 "21 スカンジウム Sc")
 
 スカンジウムは好かん😡
 
-![](/blog/1589c964ee5a7721.jpg?w=1024&h=768&th=HwgCBYAvLWvZwrOklcikWhyD0EEI "20 カルシウム Ca")
+![](/blog/1589c964ee5a7721.jpg?w=1024&h=768&th=HwgCBYAvLWvZwrOklcikWhyD0EEI&lat=35.78728&lng=139.61323&dir=117 "20 カルシウム Ca")
 
 カルシウムがあると助かるシウム
 
-![](/blog/4b058853feffa1a5.jpg?w=1024&h=768&th=IggGBYBPP3jysqSpklaIeA6W8nAp "19 カリウム K")
+![](/blog/4b058853feffa1a5.jpg?w=1024&h=768&th=IggGBYBPP3jysqSpklaIeA6W8nAp&lat=35.78729&lng=139.61314&dir=118 "19 カリウム K")
 
 カリーウム🍛
 
-![](/blog/cffe1679d4a0b1c7.jpg?w=1024&h=768&th=IwgGBYAdP2fXo5aYhXemaguEtFBI "18 アルゴン Ar")
+![](/blog/cffe1679d4a0b1c7.jpg?w=1024&h=768&th=IwgGBYAdP2fXo5aYhXemaguEtFBI&lat=35.78731&lng=139.61306&dir=114 "18 アルゴン Ar")
 
 アルゴンがあるゴン
 
-![](/blog/ff56d8e5bc70ae77.jpg?w=1024&h=768&th=IggGBYA_LFfEpKWohWaWah-U81RI "17 塩素 Cl")
+![](/blog/ff56d8e5bc70ae77.jpg?w=1024&h=768&th=IggGBYA_LFfEpKWohWaWah-U81RI&lat=35.78733&lng=139.61299&dir=107 "17 塩素 Cl")
 
 クラリネット
 
