@@ -8,8 +8,8 @@ import { createLocationEaser } from './motion'
 import { type CurrentLocation, isSameRoute, latLngAt } from './route'
 
 export interface WalkMinimapOptions extends Article {
-  /** 別のページにある写真が選ばれた */
-  onOtherPagePhotoSelect?: (photo: PostImageLocation) => void
+  /** 写真が選ばれた いまのページにある写真へは何もしなくてもスクロールする */
+  onPhotoSelect?: (photo: PostImageLocation, details: { isOnCurrentPage: boolean }) => void
   onMapMoveStart?: () => void
 }
 
@@ -28,7 +28,7 @@ export const walkMinimap = definePrimitive({
   options: {
     locations: 'value',
     page: 'value',
-    onOtherPagePhotoSelect: 'callback',
+    onPhotoSelect: 'callback',
     onMapMoveStart: 'callback',
   },
   live: ['current', 'nearestPhoto'],
@@ -83,20 +83,23 @@ export const walkMinimap = definePrimitive({
       },
       mountMap: mapView.mount,
       selectPhoto: (index: number) => {
-        const location = locations[index]
-        if (!location) return
-        // 同じページの写真へはスクロールし 別のページの写真は呼び出し側に任せる
-        if (page === 'all' || page === location.page) articlePhotos.scrollTo(index)
-        else options().onOtherPagePhotoSelect?.(location)
+        const photo = locations[index]
+        if (!photo) return
+        // 全ページ表示ではどの写真もいまのページにある
+        const isOnCurrentPage = page === 'all' || page === photo.page
+        if (isOnCurrentPage) articlePhotos.scrollTo(index)
+        options().onPhotoSelect?.(photo, { isOnCurrentPage })
       },
     }
   },
   slots: slot => ({
     root: slot({ bind: (_el, part) => part.api.track() }),
     direction: slot({
-      live: live(state => ({
-        // 45 度はアイコンのもともとの向き 分からないときは回さない
-        style: css({ '--direction': `${state.current?.direction ?? 45}deg` }),
+      live: live(({ current }) => ({
+        // 向きが分からないときは --direction を渡さない
+        style: css({
+          '--direction': current?.direction === undefined ? undefined : `${current.direction}deg`,
+        }),
       })),
     }),
     map: slot({ bind: (el, part) => part.api.mountMap(el) }),

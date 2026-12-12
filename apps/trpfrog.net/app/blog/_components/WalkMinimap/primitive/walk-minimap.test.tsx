@@ -6,11 +6,17 @@ import {
   BLOG_PAGE_NUMBER__ALL,
   type BlogPageNumber,
   BlogPageNumberSchema,
-  type PostImageLocation,
 } from '@trpfrog.net/posts'
 import { validate } from '@trpfrog.net/utils'
 
-import { WalkMinimapMap, WalkMinimapNearestPhoto, WalkMinimapPhoto, WalkMinimapRoot } from '.'
+import {
+  WalkMinimapDirection,
+  WalkMinimapMap,
+  WalkMinimapNearestPhoto,
+  type WalkMinimapOptions,
+  WalkMinimapPhoto,
+  WalkMinimapRoot,
+} from '.'
 import { photoLocation } from './photoLocation.fixture'
 
 const routeMap = vi.hoisted(() => ({
@@ -48,7 +54,7 @@ type Article = { page: BlogPageNumber; photoKeys: string[]; hiddenPhotoKeys?: st
 function renderMinimap(
   initial: Article = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] },
 ) {
-  const onOtherPagePhotoSelect = vi.fn<(photo: PostImageLocation) => void>()
+  const onPhotoSelect = vi.fn<NonNullable<WalkMinimapOptions['onPhotoSelect']>>()
   const tree = ({ page, photoKeys, hiddenPhotoKeys = [] }: Article, route = locations) => (
     <>
       <article>
@@ -61,11 +67,7 @@ function renderMinimap(
           <div key={i} data-geo-key={key} data-hidden />
         ))}
       </article>
-      <WalkMinimapRoot
-        locations={route}
-        page={page}
-        onOtherPagePhotoSelect={onOtherPagePhotoSelect}
-      >
+      <WalkMinimapRoot locations={route} page={page} onPhotoSelect={onPhotoSelect}>
         <WalkMinimapNearestPhoto
           render={(props, { location }) => (
             <span {...props} data-testid="nearest-photo">
@@ -73,6 +75,7 @@ function renderMinimap(
             </span>
           )}
         />
+        <WalkMinimapDirection data-testid="direction" />
         <WalkMinimapMap />
         {route.map((_location, index) => (
           <WalkMinimapPhoto key={index} value={index} href={`#${index}`}>
@@ -84,7 +87,7 @@ function renderMinimap(
   )
   const { rerender } = render(tree(initial))
   return {
-    onOtherPagePhotoSelect,
+    onPhotoSelect,
     show: (article: Article, route?: typeof locations) => rerender(tree(article, route)),
   }
 }
@@ -154,7 +157,7 @@ describe('WalkMinimap', () => {
     { index: 1, order: 2 },
     { index: 2, order: 3 },
   ])('同じページの写真 $index を選ぶと $order 番目の画像までスクロールする', ({ index, order }) => {
-    const { onOtherPagePhotoSelect } = renderMinimap()
+    const { onPhotoSelect } = renderMinimap()
     nextFrame()
 
     expect(fireEvent.click(screen.getByRole('link', { name: `写真 ${index}` }))).toBe(false)
@@ -162,34 +165,57 @@ describe('WalkMinimap', () => {
       top: centerOfPhoto(order),
       behavior: 'smooth',
     })
-    expect(onOtherPagePhotoSelect).not.toHaveBeenCalled()
+    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[index], {
+      isOnCurrentPage: true,
+    })
   })
 
   it('全ページ表示では別のページの写真にもスクロールする', () => {
-    const { onOtherPagePhotoSelect } = renderMinimap({
+    const { onPhotoSelect } = renderMinimap({
       page: BLOG_PAGE_NUMBER__ALL,
       photoKeys: ['a', 'b', 'a', 'c'],
     })
     nextFrame()
     fireEvent.click(screen.getByRole('link', { name: '写真 3' }))
     expect(scrollTo).toHaveBeenCalledExactlyOnceWith({ top: centerOfPhoto(4), behavior: 'smooth' })
-    expect(onOtherPagePhotoSelect).not.toHaveBeenCalled()
+    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[3], {
+      isOnCurrentPage: true,
+    })
   })
 
-  it('別のページの写真を選ぶとその写真を知らせる', () => {
-    const { onOtherPagePhotoSelect } = renderMinimap()
+  it('別のページの写真を選ぶとスクロールせずに知らせる', () => {
+    const { onPhotoSelect } = renderMinimap()
     fireEvent.click(screen.getByRole('link', { name: '写真 3' }))
-    expect(onOtherPagePhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[3])
+    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[3], {
+      isOnCurrentPage: false,
+    })
     expect(scrollTo).not.toHaveBeenCalled()
   })
 
+  it('写真の向きが分からなくなったら前の写真の向きを残さない', () => {
+    const article = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] }
+    const { show } = renderMinimap()
+    const direction = () => screen.getByTestId('direction').style.getPropertyValue('--direction')
+
+    show(
+      article,
+      locations.map(location => ({ ...location, direction: 90 })),
+    )
+    nextFrame()
+    expect(direction()).toBe('90deg')
+
+    show(article, locations)
+    nextFrame()
+    expect(direction()).toBe('')
+  })
+
   it('修飾キー付きのクリックはリンクに任せる', () => {
-    const { onOtherPagePhotoSelect } = renderMinimap()
+    const { onPhotoSelect } = renderMinimap()
     const isDefaultAllowed = fireEvent.click(screen.getByRole('link', { name: '写真 3' }), {
       metaKey: true,
     })
     expect(isDefaultAllowed).toBe(true)
-    expect(onOtherPagePhotoSelect).not.toHaveBeenCalled()
+    expect(onPhotoSelect).not.toHaveBeenCalled()
   })
 
   it('URL で指定された写真が後から描画されてもそこへ移る', () => {

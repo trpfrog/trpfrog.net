@@ -41,8 +41,10 @@ function Minimap({ slug, locations, placement }: Props) {
     <Frame
       locations={locations}
       page={page}
-      // 写真までのスクロールは WalkMinimapRoot がする
-      onOtherPagePhotoSelect={photo => router.push(photoHref(photo), { scroll: false })}
+      onPhotoSelect={(photo, { isOnCurrentPage }) => {
+        // ページを移った後の写真までのスクロールは WalkMinimapRoot がする
+        if (!isOnCurrentPage) router.push(photoHref(photo), { scroll: false })
+      }}
       onMapMoveStart={() => preview.close()}
     >
       <div className={styles.map_area}>
