@@ -9,9 +9,9 @@ import {
   HoverCardTrigger,
 } from '@ui-sdk/react/hover-card'
 
-import { articleImageUrl } from '@trpfrog.net/constants'
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
+import { articleImageUrl } from '@/lib/media'
 import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
 
 import { WalkMinimapPhoto } from '../primitive'

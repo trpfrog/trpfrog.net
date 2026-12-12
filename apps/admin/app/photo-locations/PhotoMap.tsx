@@ -6,8 +6,10 @@ import type { Map as LeafletMap } from 'leaflet'
 
 import 'leaflet/dist/leaflet.css'
 
-import { articleImageUrl } from '@trpfrog.net/constants'
+import { mediaImageUrl } from '@trpfrog.net/constants'
 import type { PostImageLocation, PostPhotoLocations } from '@trpfrog.net/posts'
+
+const POPUP_WIDTH = 220
 
 const blogPostPath = (slug: string, page: number) =>
   page === 1 ? `/blog/${slug}` : `/blog/${slug}/${page}`
@@ -19,10 +21,11 @@ function popupContent(
   websiteOrigin: string,
 ) {
   const root = document.createElement('div')
-  root.style.width = '220px'
+  root.style.width = `${POPUP_WIDTH}px`
 
   const image = document.createElement('img')
-  image.src = articleImageUrl(location)
+  // 高精細な画面でもぼやけないように 2 倍の大きさで読み込む
+  image.src = mediaImageUrl(location.key, { width: POPUP_WIDTH * 2 })
   image.alt = ''
   image.style.cssText = 'display:block;width:100%;border-radius:4px;margin-bottom:6px'
 

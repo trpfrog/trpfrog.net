@@ -1,9 +1,9 @@
 import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
-import { articleImageUrl } from '@trpfrog.net/constants'
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
+import { articleImageUrl } from '@/lib/media'
 import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
 
 import { WalkMinimapNearestPhoto } from '../primitive'
