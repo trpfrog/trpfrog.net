@@ -48,12 +48,18 @@ export async function fetchSlugs(): Promise<string[]> {
   return client.alpha.slugs.$get().then(parseResponse)
 }
 
+/** 地図がなくても記事は読めるので 取得に失敗したら空にする */
 export async function fetchPhotoLocations(slug: string): Promise<PostImageLocation[]> {
   'use cache'
   cacheLife('cache-if-production')
 
-  const { locations } = await client.alpha['photo-locations'][':slug']
-    .$get({ param: { slug } })
-    .then(parseResponse)
-  return locations
+  try {
+    const { locations } = await client.alpha['photo-locations'][':slug']
+      .$get({ param: { slug } })
+      .then(parseResponse)
+    return locations
+  } catch (error) {
+    console.error(`Failed to fetch photo locations of ${slug}.`, error)
+    return []
+  }
 }
