@@ -14,6 +14,10 @@ export const navigations = [
     displayName: 'Blog',
   },
   {
+    path: '/photo-locations',
+    displayName: 'Photo Locations',
+  },
+  {
     path: '/ai-demos/prompt',
     displayName: 'AI Prompt Demo',
   },

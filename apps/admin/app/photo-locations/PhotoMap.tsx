@@ -1,0 +1,88 @@
+'use client'
+
+import { useEffect, useRef } from 'react'
+
+import type { Map as LeafletMap } from 'leaflet'
+
+import 'leaflet/dist/leaflet.css'
+
+import { articleImageUrl } from '@trpfrog.net/constants'
+import type { PostImageLocation } from '@trpfrog.net/posts'
+
+import type { PostPhotoLocations } from './actions'
+
+const blogPostPath = (slug: string, page: number) =>
+  page === 1 ? `/blog/${slug}` : `/blog/${slug}/${page}`
+
+function popupContent(
+  post: PostPhotoLocations,
+  location: PostImageLocation,
+  websiteOrigin: string,
+) {
+  const root = document.createElement('div')
+  root.style.width = '220px'
+
+  const image = document.createElement('img')
+  image.src = articleImageUrl(location.key, location)
+  image.alt = ''
+  image.style.cssText = 'display:block;width:100%;border-radius:4px;margin-bottom:6px'
+
+  const link = document.createElement('a')
+  link.href = `${websiteOrigin}${blogPostPath(post.slug, location.page)}`
+  link.target = '_blank'
+  link.rel = 'noreferrer'
+  link.textContent = post.title
+
+  const coordinates = document.createElement('div')
+  coordinates.textContent = `${location.lat.toFixed(5)}, ${location.lng.toFixed(5)}`
+
+  root.append(image, link, coordinates)
+  return root
+}
+
+export function PhotoMap(props: { posts: PostPhotoLocations[]; websiteOrigin: string }) {
+  const containerRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const container = containerRef.current
+    if (!container) return
+    let map: LeafletMap | undefined
+    let cancelled = false
+
+    // Leaflet は読み込んだ時点で window を触るのでブラウザでだけ読む
+    void import('leaflet').then(({ default: L }) => {
+      if (cancelled) return
+      map = L.map(container, { preferCanvas: true })
+      L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
+        attribution:
+          '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">地理院タイル</a>',
+        maxZoom: 18,
+      }).addTo(map)
+
+      const markers = props.posts.flatMap(post =>
+        post.locations.map(location =>
+          L.circleMarker([location.lat, location.lng], {
+            radius: 5,
+            color: 'white',
+            weight: 1,
+            fillColor: '#e8590c',
+            fillOpacity: 0.9,
+          }).bindPopup(() => popupContent(post, location, props.websiteOrigin)),
+        ),
+      )
+      const group = L.featureGroup(markers).addTo(map)
+      if (markers.length > 0) {
+        map.fitBounds(group.getBounds(), { padding: [20, 20] })
+      } else {
+        map.setView([35.68, 139.76], 10)
+      }
+    })
+
+    return () => {
+      cancelled = true
+      map?.remove()
+    }
+  }, [props.posts, props.websiteOrigin])
+
+  return <div ref={containerRef} style={{ height: '75vh', borderRadius: 8 }} />
+}
