@@ -44,6 +44,7 @@
 - **足りない部品は ui-sdk の primitive として作る。** `useEffect` や `ref` で状態、イベント、DOM の操作をつなぎ始めたら、primitive にする合図と考える。例は `AnglePicker` と `WalkMinimap`。
 - **振る舞いは primitive に、見た目とルーティングは React に置く。**
 - **primitive の中でも、ui-sdk の behavior を先に探す。** フォーカスの移動は `createRovingFocus`、値の変更は `createChange`、操作の通知は `dispatch` に任せる。
+- **合う behavior がなければ、自前の behavior に切り出す。** 汎用の仕組みと機能固有の判断を分け、`primitive/behaviors/` に置く。共通の場所へ移すのは、2 つ目の使い道が出てからでよい。
 - **見せるだけの部品は primitive にしない。** ふつうの React コンポーネントで足りる。
 - **欲しい機能が新しい版にないか確かめる。** 更新するときは変更内容を読み、機能の追加とは PR を分ける。
 
