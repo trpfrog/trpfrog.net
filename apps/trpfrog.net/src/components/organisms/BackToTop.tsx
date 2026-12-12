@@ -12,6 +12,8 @@ const style = tv({
     'tw:bg-(--header-color) tw:text-[25px] tw:font-black tw:text-white',
     'tw:backdrop-blur-[5px] tw:opacity-30 tw:transition tw:duration-200 tw:hover:opacity-100',
     'tw:focus-visible:opacity-100',
+    // 上に重なった部品に隠れている間は Tab でも移れないようにする
+    'tw:in-[body:has([data-covers-page-corner])]:invisible',
     'tw:shadow-[0_2px_10px_-6px_rgba(0,0,0,0.5),0_3px_10px_-4px_rgba(0,0,0,0.4)]',
   ],
 })()
