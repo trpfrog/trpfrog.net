@@ -70,7 +70,7 @@ catalog:
   classnames: ^2.5.1
   clipboardy: ^5.3.2
   consola: ^3.4.2
-  cssnano: ^9.9.0
+  cssnano: ^10.0.2
   date-fns: ^4.4.0
   dayjs: ^1.11.23
   devicon: ^2.17.0

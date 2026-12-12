@@ -193,8 +193,8 @@ catalogs:
       specifier: ^3.4.2
       version: 3.4.2
     cssnano:
-      specifier: ^9.9.0
-      version: 9.9.0
+      specifier: ^10.0.2
+      version: 10.0.2
     date-fns:
       specifier: ^4.4.0
       version: 4.4.0
@@ -1075,13 +1075,13 @@ importers:
         version: 19.3.0(@types/react@19.3.0)
       '@vinext/cloudflare':
         specifier: 'catalog:'
-        version: 1.5.0(@cloudflare/vite-plugin@2.0.0-rc.7(@types/node@26.6.5)(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(bufferutil@4.1.0)(workerd@1.20261127.1))(cf@1.0.0-rc.7(@types/node@26.6.5)(bufferutil@4.1.0))(vinext@1.4.7(9247f12c4b562e36bea34d69b0526679))
+        version: 1.5.0(@cloudflare/vite-plugin@2.0.0-rc.7(@types/node@26.6.5)(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(bufferutil@4.1.0)(workerd@1.20261127.1))(cf@1.0.0-rc.7(@types/node@26.6.5)(bufferutil@4.1.0))(vinext@1.4.7(ebc23ed69fc5b587206acb05532e1dbd))
       '@vitejs/plugin-react':
         specifier: 'catalog:'
         version: 6.3.1(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.158.0)
       '@vitejs/plugin-rsc':
         specifier: 'catalog:'
-        version: 0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)
+        version: 0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)
       autoprefixer:
         specifier: 'catalog:'
         version: 10.6.1(postcss@8.5.31)
@@ -1093,7 +1093,7 @@ importers:
         version: 5.3.2
       cssnano:
         specifier: 'catalog:'
-        version: 9.9.0(postcss@8.5.31)
+        version: 10.0.2(postcss@8.5.31)
       oxc-transform-react:
         specifier: 'catalog:'
         version: 0.158.0
@@ -1102,7 +1102,7 @@ importers:
         version: 8.5.31
       react-server-dom-webpack:
         specifier: 'catalog:'
-        version: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
+        version: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
       shiki:
         specifier: 'catalog:'
         version: 4.5.0
@@ -1111,7 +1111,7 @@ importers:
         version: 4.3.3
       vinext:
         specifier: 'catalog:'
-        version: 1.4.7(9247f12c4b562e36bea34d69b0526679)
+        version: 1.4.7(ebc23ed69fc5b587206acb05532e1dbd)
       vite:
         specifier: 'catalog:'
         version: '@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1)'
@@ -1462,8 +1462,9 @@ packages:
   '@cloudflare/workers-types@5.20261024.1':
     resolution: {integrity: sha512-sNhbgBsuVvmumSurgCcIrXShqACPfRt/XlYFstBeANu5BHEJhXW+e7PmHxDNYRXxKYZV57toUfkLwFp8/0SZKA==}
 
-  '@colordx/core@7.3.0':
-    resolution: {integrity: sha512-LVzTTPhX7wpy7TkGjouA9zbbCBIw92RGm7ZQqSKFE0oYE3sMx2FGXz90eVpgw7k/+wrrY+qJ86nHXifZWMS5jA==}
+  '@colordx/core@7.5.0':
+    resolution: {integrity: sha512-RikRlLV2j5QR6Jj5NrJn/CxqZzuWgfya/OuDLng7ZG/ZYQ73drvDGjE0ad8oNk/02/E3W8kQv0hL5LjIK2H0/g==}
+    engines: {node: '>=18'}
 
   '@cspotcode/source-map-support@0.8.1':
     resolution: {integrity: sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw==}
@@ -1497,8 +1498,8 @@ packages:
     resolution: {integrity: sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw==}
     engines: {node: '>=18'}
 
-  '@csstools/css-tokenizer@4.0.2':
-    resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
+  '@csstools/css-tokenizer@4.0.3':
+    resolution: {integrity: sha512-gdkFe/Z4KU1q8Y5S3GYScXGcOnO56dgWwIs5+97Ij1VIKISItOIUlCXUq4VLbdnRclF+SSQ49sLsn3KeV111AA==}
     engines: {node: '>=20.19.0'}
 
   '@date-fns/tz@1.5.0':
@@ -4514,6 +4515,11 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
+  baseline-browser-mapping@2.11.43:
+    resolution: {integrity: sha512-eIcauK+vxL4+QPckplIkzxBlJtVec3UlcoOQJIDr43rq+SmUTdfw/qzGx7MqjBYoE5VbwyZU4QYP7qlm9wI+9w==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
   batch-cluster@19.6.0:
     resolution: {integrity: sha512-tibOaQDbkVOLYXDTfEodesAdalJfeE84+R79RcjMm0YcP+NWIKolfIOO6xvu65CVtQWnl3BOGuUDT1HVynExVQ==}
     engines: {node: '>=22'}
@@ -4554,6 +4560,11 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
+  browserslist@4.29.6:
+    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
+
   budoux@0.10.0:
     resolution: {integrity: sha512-jh9qIGuVLdeuc7z0jRyeSe7zEa7XthNu3QPTnzLpeMXbz4v7Lwx0j0rMK90jHSM/a8kVrTjXoLRHBhyVTfxk6w==}
     hasBin: true
@@ -4587,11 +4598,11 @@ packages:
   camelize@1.0.1:
     resolution: {integrity: sha512-dU+Tx2fsypxTgtLoE36npi3UqcjSSMNYfkqgmoEhtZrraP5VWq0K7FkWVTYa8eMPtnU/G2txVsfdCJTn9uzpuQ==}
 
-  caniuse-api@4.0.0:
-    resolution: {integrity: sha512-B0hQ1OLyJuHTQSOWXvwibWqM6DCoqJdvBA6X1S/53bd4XU7LJ1yurIPlrsouol3mw1jh9pGI4ivubSpmJeIqCA==}
-
   caniuse-lite@1.0.30001815:
     resolution: {integrity: sha512-uDybUEyfgbyJJ93J1vikTylBX31AkdVYeVPeffMQpf8XN7hSfr0oZOn4VFOIMNvtU5+rHvC5Udg2TgtJKHm23Q==}
+
+  caniuse-lite@1.0.30001832:
+    resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
 
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
@@ -4761,11 +4772,11 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  cssnano@9.9.0:
-    resolution: {integrity: sha512-JS914Th2NRk2979JHJvbE3UjPtLmyXtPnr23NNul9BOQwEt9r/A2aM1STrKtKHAPc3XRaUDwMoqkXnjEpgHkAw==}
+  cssnano@10.0.2:
+    resolution: {integrity: sha512-Vim337oR3Yj2bquHoyG1+lF2NRHsyFgqb3F7CwCEq6K6KJTCG/mtJyV462IZa8EoRe6ALqfVHLYskUjDwppA2A==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
-      postcss: ^8.5.29
+      postcss: ^8.5.34
 
   cssom@0.5.0:
     resolution: {integrity: sha512-iKuQcq+NdHqlAcwUY0o/HL69XQrUaQdMjmStJ8JFmUaiiQErlhrmuigkg/CU4E2J0IyUKUrMAgl36TvN67MqTw==}
@@ -5141,6 +5152,9 @@ packages:
   electron-to-chromium@1.5.452:
     resolution: {integrity: sha512-cVvk1YBSj6571VmV6hdJTqj94Y79xSu8cj6Y9t6ae4Y4431z8/7EJFvu3rVp90xhfuv9BpPKUmaLfTo4+FOGBg==}
 
+  electron-to-chromium@1.5.503:
+    resolution: {integrity: sha512-6HYhslZLU7eTAmH/tryVGBETKLZHzk/77enRp95NxDAeGPH4mnEAeVJkwo5gK67duALbzUSH6oG4Jdcq9W/GKw==}
+
   elkjs@0.11.1:
     resolution: {integrity: sha512-zxxR9k+rx5ktMwT/FwyLdPCrq7xN6e4VGGHH8hA01vVYKjTFik7nHOxBnAYtrgYUB1RpAiLvA1/U2YraWxyKKg==}
 
@@ -5408,6 +5422,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
@@ -6331,6 +6346,10 @@ packages:
     resolution: {integrity: sha512-BdiKAgbfRlvfMq/XzO/AF9NPmaA8a+YpLAyAFTVFBj3gARrAIfWvNq7Q7NE4se3KgFu0KkrvQMxTS0XVnsGzHg==}
     engines: {node: '>=18'}
 
+  node-releases@2.0.67:
+    resolution: {integrity: sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg==}
+    engines: {node: '>=18'}
+
   nostics@1.3.0:
     resolution: {integrity: sha512-wzRsrJwNlFbqIRQt8aCeL2WE8USip/uuvGSOZV1D02CxX8ABTMbw8IywKjH7yWHETMXbWJI4OBpihg9rmz2Vyg==}
 
@@ -6517,11 +6536,11 @@ packages:
     os: [darwin, linux, win32]
     hasBin: true
 
-  postcss-calc@11.2.3:
-    resolution: {integrity: sha512-pFW3MR2a4W7uHcSGUiyQGGXZWHon83ljbNwnUJ1mRKublWQbv+3o9NiqhlV4TJfNby+U+zLY2OgiywzhA5eFqw==}
+  postcss-calc@11.3.0:
+    resolution: {integrity: sha512-DjOpy9au57PK8MXPrjDbGIVjO6VN4CGy4ADzPGi1vEJ0XOpJ/MxoCB5FRgQ3Hnv58oobpBZtERS/qwQVT3WPWQ==}
     engines: {node: ^22.22.3 || ^24.15 || >=26.0}
     peerDependencies:
-      postcss: ^8.5.29
+      postcss: ^8.5.30
 
   postcss-js@4.1.0:
     resolution: {integrity: sha512-oIAOTqgIo7q2EOwbhb8UalYePMvYoIeRY2YKntdpFQXNosSu3vLrniGgmH9OKs/qAkfoj5oB3le/7mINW1LCfw==}
@@ -6790,7 +6809,7 @@ packages:
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
-      webpack: '>=5.104.1'
+      webpack: '>=5.104.0'
 
   react-string-replace@2.0.1:
     resolution: {integrity: sha512-J7y/IxZkwhOgCexu6GtkNH2FIa9f/z6ykvK1YXS8VLIdvcP8Vyx3LAUFsfIFvq3aQbmin2d+clFR1J50LnR2yA==}
@@ -7410,6 +7429,12 @@ packages:
 
   update-browserslist-db@1.3.4:
     resolution: {integrity: sha512-t8wonIOdQyOjtPd2VktlBu6QjTVTks6v8bSi7kd0r2Vll8TK1JYDZtRRdbmCHOAMphkZgrzK+L+vXK4pyZ8t4A==}
+    hasBin: true
+    peerDependencies:
+      browserslist: '>= 4.21.0'
+
+  update-browserslist-db@1.4.0:
+    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -8047,7 +8072,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261024.1': {}
 
-  '@colordx/core@7.3.0': {}
+  '@colordx/core@7.5.0': {}
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -8078,7 +8103,7 @@ snapshots:
   '@csstools/css-tokenizer@3.0.4':
     optional: true
 
-  '@csstools/css-tokenizer@4.0.2': {}
+  '@csstools/css-tokenizer@4.0.3': {}
 
   '@date-fns/tz@1.5.0': {}
 
@@ -9918,10 +9943,10 @@ snapshots:
 
   '@vercel/oidc@3.2.0': {}
 
-  '@vinext/cloudflare@1.5.0(@cloudflare/vite-plugin@2.0.0-rc.7(@types/node@26.6.5)(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(bufferutil@4.1.0)(workerd@1.20261127.1))(cf@1.0.0-rc.7(@types/node@26.6.5)(bufferutil@4.1.0))(vinext@1.4.7(9247f12c4b562e36bea34d69b0526679))':
+  '@vinext/cloudflare@1.5.0(@cloudflare/vite-plugin@2.0.0-rc.7(@types/node@26.6.5)(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(bufferutil@4.1.0)(workerd@1.20261127.1))(cf@1.0.0-rc.7(@types/node@26.6.5)(bufferutil@4.1.0))(vinext@1.4.7(ebc23ed69fc5b587206acb05532e1dbd))':
     dependencies:
       '@cloudflare/workers-response-store': 1.2.1
-      vinext: 1.4.7(9247f12c4b562e36bea34d69b0526679)
+      vinext: 1.4.7(ebc23ed69fc5b587206acb05532e1dbd)
     optionalDependencies:
       '@cloudflare/vite-plugin': 2.0.0-rc.7(@types/node@26.6.5)(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(bufferutil@4.1.0)(workerd@1.20261127.1)
       cf: 1.0.0-rc.7(@types/node@26.6.5)(bufferutil@4.1.0)
@@ -10013,7 +10038,7 @@ snapshots:
       babel-plugin-react-compiler: 1.0.0
       oxc-transform-react: 0.158.0
 
-  '@vitejs/plugin-rsc@0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)':
+  '@vitejs/plugin-rsc@0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
       es-module-lexer: 3.0.5
@@ -10028,7 +10053,7 @@ snapshots:
       vite: '@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1)'
       vitefu: 1.1.4(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))
     optionalDependencies:
-      react-server-dom-webpack: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
+      react-server-dom-webpack: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
 
   '@vitejs/plugin-rsc@0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)':
     dependencies:
@@ -10512,6 +10537,8 @@ snapshots:
 
   baseline-browser-mapping@2.11.28: {}
 
+  baseline-browser-mapping@2.11.43: {}
+
   batch-cluster@19.6.0: {}
 
   better-react-mathjax@3.0.3(react@19.3.1):
@@ -10568,6 +10595,14 @@ snapshots:
       node-releases: 2.0.58
       update-browserslist-db: 1.3.4(browserslist@4.29.3)
 
+  browserslist@4.29.6:
+    dependencies:
+      baseline-browser-mapping: 2.11.43
+      caniuse-lite: 1.0.30001832
+      electron-to-chromium: 1.5.503
+      node-releases: 2.0.67
+      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+
   budoux@0.10.0:
     dependencies:
       commander: 15.0.0
@@ -10609,12 +10644,9 @@ snapshots:
 
   camelize@1.0.1: {}
 
-  caniuse-api@4.0.0:
-    dependencies:
-      browserslist: 4.29.3
-      caniuse-lite: 1.0.30001815
-
   caniuse-lite@1.0.30001815: {}
+
+  caniuse-lite@1.0.30001832: {}
 
   ccount@2.0.1: {}
 
@@ -10771,14 +10803,14 @@ snapshots:
 
   cssesc@3.0.0: {}
 
-  cssnano@9.9.0(postcss@8.5.31):
+  cssnano@10.0.2(postcss@8.5.31):
     dependencies:
-      '@colordx/core': 7.3.0
-      '@csstools/css-tokenizer': 4.0.2
-      browserslist: 4.29.3
-      caniuse-api: 4.0.0
+      '@colordx/core': 7.5.0
+      '@csstools/css-tokenizer': 4.0.3
+      browserslist: 4.29.6
+      caniuse-lite: 1.0.30001832
       postcss: 8.5.31
-      postcss-calc: 11.2.3(postcss@8.5.31)
+      postcss-calc: 11.3.0(postcss@8.5.31)
 
   cssom@0.5.0: {}
 
@@ -11095,6 +11127,8 @@ snapshots:
       fast-check: 3.23.2
 
   electron-to-chromium@1.5.452: {}
+
+  electron-to-chromium@1.5.503: {}
 
   elkjs@0.11.1: {}
 
@@ -12519,15 +12553,15 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.2
 
-  minimizer-webpack-plugin@5.13.0(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)):
+  minimizer-webpack-plugin@5.13.0(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)
+      webpack: 5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)
     optionalDependencies:
-      cssnano: 9.9.0(postcss@8.5.31)
+      cssnano: 10.0.2(postcss@8.5.31)
       esbuild: 0.28.2
       postcss: 8.5.31
 
@@ -12641,6 +12675,8 @@ snapshots:
       entities: 8.0.0
 
   node-releases@2.0.58: {}
+
+  node-releases@2.0.67: {}
 
   nostics@1.3.0: {}
 
@@ -12909,9 +12945,9 @@ snapshots:
 
   portless@0.17.0: {}
 
-  postcss-calc@11.2.3(postcss@8.5.31):
+  postcss-calc@11.3.0(postcss@8.5.31):
     dependencies:
-      '@csstools/css-tokenizer': 4.0.2
+      '@csstools/css-tokenizer': 4.0.3
       postcss: 8.5.31
 
   postcss-js@4.1.0(postcss@8.5.31):
@@ -13113,13 +13149,13 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)):
+  react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)):
     dependencies:
       acorn-loose: 8.5.2
       neo-async: 2.6.2
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      webpack: 5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)
+      webpack: 5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)
       webpack-sources: 3.5.1
 
   react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(esbuild@0.28.2)(postcss@8.5.31)):
@@ -13928,6 +13964,12 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
+  update-browserslist-db@1.4.0(browserslist@4.29.6):
+    dependencies:
+      browserslist: 4.29.6
+      escalade: 3.2.0
+      picocolors: 1.1.1
+
   use-callback-ref@1.3.3(@types/react@19.3.0)(react@19.3.1):
     dependencies:
       react: 19.3.1
@@ -14003,27 +14045,6 @@ snapshots:
       d3-time: 3.1.0
       d3-timer: 3.0.1
 
-  vinext@1.4.7(9247f12c4b562e36bea34d69b0526679):
-    dependencies:
-      '@unpic/react': 1.0.2(next@16.4.6(@opentelemetry/api@1.9.0)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.83.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@vercel/og': 1.0.3(@types/node@26.6.5)
-      '@vinext/types': 1.0.2
-      '@vitejs/plugin-react': 6.3.1(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.158.0)
-      ipaddr.js: 2.5.0
-      magic-string: 0.30.21
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      vite: '@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1)'
-      vite-plugin-commonjs: 0.10.4
-      web-vitals: 4.2.4
-    optionalDependencies:
-      '@mdx-js/rollup': 3.1.1(rollup@4.70.0)
-      '@vitejs/plugin-rsc': 0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)
-      react-server-dom-webpack: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
-    transitivePeerDependencies:
-      - '@types/node'
-      - next
-
   vinext@1.4.7(c2cb3d5324f722e44875cf8c1649bbda):
     dependencies:
       '@unpic/react': 1.0.2(next@16.4.6(@opentelemetry/api@1.9.0)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.83.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -14041,6 +14062,27 @@ snapshots:
       '@mdx-js/rollup': 3.1.1(rollup@4.70.0)
       '@vitejs/plugin-rsc': 0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)
       react-server-dom-webpack: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(esbuild@0.28.2)(postcss@8.5.31))
+    transitivePeerDependencies:
+      - '@types/node'
+      - next
+
+  vinext@1.4.7(ebc23ed69fc5b587206acb05532e1dbd):
+    dependencies:
+      '@unpic/react': 1.0.2(next@16.4.6(@opentelemetry/api@1.9.0)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.83.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@vercel/og': 1.0.3(@types/node@26.6.5)
+      '@vinext/types': 1.0.2
+      '@vitejs/plugin-react': 6.3.1(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.158.0)
+      ipaddr.js: 2.5.0
+      magic-string: 0.30.21
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      vite: '@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1)'
+      vite-plugin-commonjs: 0.10.4
+      web-vitals: 4.2.4
+    optionalDependencies:
+      '@mdx-js/rollup': 3.1.1(rollup@4.70.0)
+      '@vitejs/plugin-rsc': 0.5.41(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.83.0)(sugarss@5.0.1(postcss@8.5.31))(terser@5.51.2)(tsx@4.23.12)(typescript@7.0.2)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)))(react@19.3.1)
+      react-server-dom-webpack: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
     transitivePeerDependencies:
       - '@types/node'
       - next
@@ -14334,7 +14376,7 @@ snapshots:
 
   webpack-sources@3.5.1: {}
 
-  webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31):
+  webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -14348,7 +14390,7 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.13.0(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)(webpack@5.111.1(cssnano@9.9.0(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
+      minimizer-webpack-plugin: 5.13.0(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31)(webpack@5.111.1(cssnano@10.0.2(postcss@8.5.31))(esbuild@0.28.2)(postcss@8.5.31))
       schema-utils: 4.5.0
       tapable: 2.3.3
       watchpack: 2.5.2
