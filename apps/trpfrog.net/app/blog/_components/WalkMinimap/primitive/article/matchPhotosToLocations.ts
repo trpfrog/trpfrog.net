@@ -1,9 +1,8 @@
 import type { BlogPageNumber, PostImageLocation } from '@trpfrog.net/posts'
 
-/** 本文中の画像の位置 ページ全体の座標で持つ */
-export interface ImageAnchor {
-  /** locations の添字 */
-  index: number
+/** 撮影地点と対応づいた本文の写真 top と bottom はページ全体の座標 */
+export interface MatchedPhoto {
+  locationIndex: number
   top: number
   bottom: number
   previousPhotoBottom: number
@@ -11,11 +10,11 @@ export interface ImageAnchor {
 }
 
 /** 本文の画像を記事内の順に地点と対応づける 同じ画像が 2 回出てきても順に割り当てる */
-export function matchAnchors(
+export function matchPhotosToLocations(
   locations: readonly PostImageLocation[],
   page: BlogPageNumber,
   photos: readonly { key: string; top: number; bottom: number }[],
-): ImageAnchor[] {
+): MatchedPhoto[] {
   // このページの最初の写真から探し始める
   let cursor = page === 'all' ? 0 : locations.findIndex(l => l.page === page)
   if (cursor < 0) return []
@@ -28,7 +27,7 @@ export function matchAnchors(
     nextPhotoTop = Math.min(nextPhotoTop, photos[i].top)
   }
 
-  const anchors: ImageAnchor[] = []
+  const matchedPhotos: MatchedPhoto[] = []
   let previousPhotoBottom = -Infinity
   for (const [photoIndex, { key, top, bottom }] of photos.entries()) {
     const previousBottom = previousPhotoBottom
@@ -36,20 +35,20 @@ export function matchAnchors(
     // 撮影地点のない写真は前後の写真との境目にだけ使う
     if (!key) continue
 
-    const index = locations.findIndex(
+    const locationIndex = locations.findIndex(
       (location, i) =>
         i >= cursor && location.key === key && (page === 'all' || location.page === page),
     )
-    if (index < 0) continue
-    anchors.push({
-      index,
+    if (locationIndex < 0) continue
+    matchedPhotos.push({
+      locationIndex,
       top,
       bottom,
       previousPhotoBottom: previousBottom,
       nextPhotoTop: nextPhotoTops[photoIndex],
     })
     // 割り当てた地点より前には戻らない
-    cursor = index + 1
+    cursor = locationIndex + 1
   }
-  return anchors
+  return matchedPhotos
 }

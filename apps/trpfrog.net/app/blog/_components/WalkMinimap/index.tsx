@@ -50,10 +50,10 @@ function Minimap({ slug, locations, placement }: Props) {
       <div className={styles.map_area}>
         <WalkMinimapMap className={styles.map} aria-label="写真の撮影地点" />
         <WalkMinimapPhotoPoints>
-          {({ photoPoints }) => (
+          {({ photoPointContainers }) => (
             <PhotoPoints
               locations={locations}
-              containers={photoPoints}
+              containers={photoPointContainers}
               preview={preview}
               photoHref={photoHref}
             />

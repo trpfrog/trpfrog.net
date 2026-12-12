@@ -1,1 +1,0 @@
-export { createLocationEaser } from './locationEaser'

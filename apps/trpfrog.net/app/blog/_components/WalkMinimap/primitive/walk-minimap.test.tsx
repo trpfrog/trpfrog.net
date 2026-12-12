@@ -21,10 +21,10 @@ import { photoLocation } from './photoLocation.fixture'
 
 const routeMap = vi.hoisted(() => ({
   create: vi.fn<(options: { locations: readonly unknown[] }) => void>(),
-  showCurrent: vi.fn<() => void>(),
+  showCurrentLocation: vi.fn<() => void>(),
   panTo: vi.fn<(location: unknown) => void>(),
   remove: vi.fn<() => void>(),
-  moveMap: (_visiblePhotos: number[]) => {},
+  moveMap: (_visiblePhotoIndexes: number[]) => {},
 }))
 vi.mock('./map/routeMap', () => ({
   createRouteMap: (
@@ -36,8 +36,8 @@ vi.mock('./map/routeMap', () => ({
   ) => {
     routeMap.create(options)
     routeMap.moveMap = options.onVisiblePhotosChange
-    const { showCurrent, panTo, remove } = routeMap
-    return { photoPoints: [], showCurrent, panTo, remove }
+    const { showCurrentLocation, panTo, remove } = routeMap
+    return { photoPointContainers: [], showCurrentLocation, panTo, remove }
   },
 }))
 
@@ -312,10 +312,10 @@ describe('WalkMinimap', () => {
     renderMinimap()
     nextFrame()
     await vi.waitFor(() => expect(routeMap.create).toHaveBeenCalledOnce())
-    routeMap.showCurrent.mockClear()
+    routeMap.showCurrentLocation.mockClear()
 
     act(() => routeMap.moveMap([1]))
-    expect(routeMap.showCurrent).not.toHaveBeenCalled()
+    expect(routeMap.showCurrentLocation).not.toHaveBeenCalled()
   })
 
   it('撮影地点が変わったときだけ地図を描き直す', async () => {

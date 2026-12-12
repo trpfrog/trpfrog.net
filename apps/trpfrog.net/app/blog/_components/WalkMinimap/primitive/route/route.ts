@@ -5,11 +5,11 @@ const MAX_INTERPOLATION_METERS = 3000
 
 /** 本文をどこまで読んだかを ルート上の進み具合で表す */
 export interface RouteProgress {
-  /** 添字 12 の写真から 13 の写真へ 3 割進んだところなら 12.3 */
-  position: number
+  /** 何枚目の写真か 12.3 なら添字 12 から 13 の写真へ 3 割進んだところ */
+  fractionalPhotoIndex: number
   direction?: number
-  /** 画像の位置そのものではなく前後から推定した */
-  estimated: boolean
+  /** 写真の撮影地点そのものではなく 前後の写真の間を補って出した */
+  isInterpolated: boolean
 }
 
 export interface CurrentLocation extends RouteProgress, LatLng {}
@@ -40,9 +40,12 @@ export function routeLength(locations: readonly LatLng[]): number {
 }
 
 /** 地点の間は直線で結ぶ */
-export function latLngAt(locations: readonly LatLng[], position: number): LatLng | undefined {
+export function latLngAt(
+  locations: readonly LatLng[],
+  fractionalPhotoIndex: number,
+): LatLng | undefined {
   // 整数部分が通り過ぎた写真の添字 小数部分が次の写真までの割合
-  const clamped = Math.min(Math.max(position, 0), locations.length - 1)
+  const clamped = Math.min(Math.max(fractionalPhotoIndex, 0), locations.length - 1)
   const i = Math.floor(clamped)
   const from = locations[i]
   const to = locations[i + 1]

@@ -1,29 +1,30 @@
 import type { PrimitiveContext } from '@ui-sdk/core'
 
-import { createEasedValue } from '../behaviors/easedValue'
+import { createEasedValue, type Easing } from '../behaviors/easedValue'
 import { distanceMeters, type LatLng, latLngAt, type RouteProgress } from '../route'
-import { easingFor, nearestAngle } from './ease'
 
 /** いま地図に表示している現在地 */
 type Shown = {
-  position: number
+  fractionalPhotoIndex: number
   /** 向きが分からない間は最後に分かった向き */
   direction: number
   hasDirection: boolean
-  estimated: boolean
+  isInterpolated: boolean
 }
 
 const interpolate = (from: Shown, to: Shown, ratio: number): Shown => ({
-  position: from.position + (to.position - from.position) * ratio,
+  fractionalPhotoIndex:
+    from.fractionalPhotoIndex + (to.fractionalPhotoIndex - from.fractionalPhotoIndex) * ratio,
   direction: from.direction + (to.direction - from.direction) * ratio,
   hasDirection: to.hasDirection,
-  estimated: to.estimated,
+  isInterpolated: to.isInterpolated,
 })
 
 /** 補完中のスクロールで少しだけ動いた */
 const isSmallStep = (from: Shown, to: Shown) =>
-  to.position === from.position ||
-  ((from.estimated || to.estimated) && Math.abs(to.position - from.position) < 1)
+  to.fractionalPhotoIndex === from.fractionalPhotoIndex ||
+  ((from.isInterpolated || to.isInterpolated) &&
+    Math.abs(to.fractionalPhotoIndex - from.fractionalPhotoIndex) < 1)
 
 /**
  * 現在地が写真から写真へ跳んだときに ルート上を ease-in-out で動かして見せる
@@ -31,18 +32,27 @@ const isSmallStep = (from: Shown, to: Shown) =>
  */
 export function createLocationEaser(
   context: Pick<PrimitiveContext<unknown, object, string>, 'onDestroy'>,
-  getRoute: () => readonly LatLng[],
-  onChange: (current: RouteProgress | undefined) => void,
+  {
+    getRoute,
+    onChange,
+  }: {
+    getRoute: () => readonly LatLng[]
+    onChange: (progress: RouteProgress | undefined) => void
+  },
 ) {
   const shown = createEasedValue<Shown>(context, {
     interpolate,
-    onChange: ({ position, direction, hasDirection, estimated }) =>
-      onChange({ position, direction: hasDirection ? direction : undefined, estimated }),
+    onChange: ({ fractionalPhotoIndex, direction, hasDirection, isInterpolated }) =>
+      onChange({
+        fractionalPhotoIndex,
+        direction: hasDirection ? direction : undefined,
+        isInterpolated,
+      }),
   })
 
   const distanceBetween = (from: Shown, to: Shown) => {
-    const start = latLngAt(getRoute(), from.position)
-    const end = latLngAt(getRoute(), to.position)
+    const start = latLngAt(getRoute(), from.fractionalPhotoIndex)
+    const end = latLngAt(getRoute(), to.fractionalPhotoIndex)
     return start && end ? distanceMeters(start, end) : 0
   }
 
@@ -56,11 +66,11 @@ export function createLocationEaser(
     const from = shown.get()
     const lastDirection = from?.direction ?? 0
     const to: Shown = {
-      position: next.position,
+      fractionalPhotoIndex: next.fractionalPhotoIndex,
       direction:
         next.direction === undefined ? lastDirection : nearestAngle(lastDirection, next.direction),
       hasDirection: next.direction !== undefined,
-      estimated: next.estimated,
+      isInterpolated: next.isInterpolated,
     }
     // 初めて表示するときと スクロールを追うだけのときは動かして見せない
     if (!from || (!shown.isMoving() && isSmallStep(from, to))) return shown.jumpTo(to)
@@ -68,4 +78,26 @@ export function createLocationEaser(
   }
 
   return { moveTo, clear }
+}
+
+/** 緩急の強さを決める距離の目安 これより短い移動はほぼ等速になる */
+const EASING_DISTANCE_METERS = 1000
+const MAX_EASING_STRENGTH = 3
+
+/** 距離の対数で強くするので どれだけ遠くても急に強くなりすぎない */
+function easingStrength(meters: number): number {
+  return Math.min(1 + Math.log10(1 + meters / EASING_DISTANCE_METERS), MAX_EASING_STRENGTH)
+}
+
+/** 遠くへ動くときほど緩急を強くし 少しだけ時間をかける */
+export function easingFor(meters: number): Easing {
+  const strength = easingStrength(meters)
+  return { strength, durationMs: 350 + 150 * (strength - 1) }
+}
+
+/** from から短い向きに回って to に着く角度 戻り値は 360 度を超えたり負になったりする */
+export function nearestAngle(from: number, to: number): number {
+  // 差を -180 度から 180 度に収める
+  const delta = ((((to - from) % 360) + 540) % 360) - 180
+  return from + delta
 }

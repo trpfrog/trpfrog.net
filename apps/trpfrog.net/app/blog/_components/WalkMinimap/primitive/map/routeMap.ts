@@ -36,7 +36,7 @@ interface RouteMapOptions {
 
 export type RouteMap = ReturnType<typeof createRouteMap>
 
-/** Leaflet の地図にルートと写真の点を置く 点の中身は photoPoints に描く */
+/** Leaflet の地図にルートと写真の点を置く 点の中身は photoPointContainers に描く */
 export function createRouteMap(
   container: HTMLElement,
   { locations, center, onMoveStart, onVisiblePhotosChange }: RouteMapOptions,
@@ -61,7 +61,7 @@ export function createRouteMap(
     ).addTo(map)
   }
 
-  const photoPoints = locations.flatMap(
+  const photoPointContainers = locations.flatMap(
     location =>
       L.marker([location.lat, location.lng], {
         icon: photoIcon(),
@@ -100,29 +100,29 @@ export function createRouteMap(
   })
 
   /** 地図の端に近づいたときだけ動かす 毎フレーム動かすと酔うし 動いている途中でやり直すとカクつく */
-  const follow = (current: LatLng) => {
-    pendingLocation = isMoving ? current : undefined
-    if (!isMoving && !map.getBounds().pad(-0.25).contains(current)) {
-      map.panTo(current, { animate: true, duration: PAN_DURATION_SECONDS })
+  const follow = (currentLocation: LatLng) => {
+    pendingLocation = isMoving ? currentLocation : undefined
+    if (!isMoving && !map.getBounds().pad(-0.25).contains(currentLocation)) {
+      map.panTo(currentLocation, { animate: true, duration: PAN_DURATION_SECONDS })
     }
   }
 
-  const showCurrent = (current: CurrentLocation | undefined) => {
-    if (!current) {
+  const showCurrentLocation = (currentLocation: CurrentLocation | undefined) => {
+    if (!currentLocation) {
       pendingLocation = undefined
       currentMarker.remove()
       return
     }
-    currentMarker.setLatLng(current).addTo(map)
+    currentMarker.setLatLng(currentLocation).addTo(map)
     const element = currentMarker.getElement()
-    element?.toggleAttribute('data-no-direction', current.direction === undefined)
-    element?.style.setProperty('--direction', `${current.direction ?? 0}deg`)
-    follow(current)
+    element?.toggleAttribute('data-no-direction', currentLocation.direction === undefined)
+    element?.style.setProperty('--direction', `${currentLocation.direction ?? 0}deg`)
+    follow(currentLocation)
   }
 
   return {
-    photoPoints,
-    showCurrent,
+    photoPointContainers,
+    showCurrentLocation,
     /** 1 画面に収まらない距離ならアニメーションせずに移る */
     panTo: (location: LatLng) => void map.panTo(location, { duration: PAN_DURATION_SECONDS }),
     remove: () => map.remove(),

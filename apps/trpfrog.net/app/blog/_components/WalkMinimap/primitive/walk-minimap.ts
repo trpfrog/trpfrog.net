@@ -2,10 +2,10 @@ import { type ChangeDetails, css, definePrimitive, dispatch, live, selects } fro
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { type Article, createArticlePhotos } from './article'
+import { type Article, createArticlePhotos } from './article/articlePhotos'
 import { createSequenceFocus } from './behaviors/sequenceFocus'
-import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from './map'
-import { createLocationEaser } from './motion'
+import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from './map/mapView'
+import { createLocationEaser } from './motion/locationEaser'
 import { type CurrentLocation, isSameRoute, latLngAt } from './route'
 
 type PhotoSelectReason = 'photo-press' | 'imperative'
@@ -19,7 +19,7 @@ export interface WalkMinimapOptions extends Article {
 }
 
 interface WalkMinimapState extends MapViewState {
-  current: CurrentLocation | undefined
+  currentLocation: CurrentLocation | undefined
   nearestPhoto: PostImageLocation | undefined
   /** Tab で地図に入ったときにフォーカスする写真の点 */
   focusedPhoto: string | null
@@ -38,9 +38,9 @@ export const walkMinimap = definePrimitive({
     onPhotoSelect: 'callback',
     onMapMoveStart: 'callback',
   },
-  live: ['current', 'nearestPhoto'],
+  live: ['currentLocation', 'nearestPhoto'],
   state: (_options: WalkMinimapOptions): WalkMinimapState => ({
-    current: undefined,
+    currentLocation: undefined,
     nearestPhoto: undefined,
     focusedPhoto: null,
     ...EMPTY_MAP_VIEW,
@@ -49,38 +49,42 @@ export const walkMinimap = definePrimitive({
     const { store, options } = context
     let { locations, page } = options()
 
-    // 本文のスクロール → articlePhotos → easer → mapView の順に現在地が伝わる
+    // 本文のスクロール → articlePhotos → locationEaser → mapView の順に現在地が伝わる
     const mapView = createMapView({
       getLocations: () => locations,
-      getCurrent: () => store.get().current,
+      getCurrentLocation: () => store.get().currentLocation,
       onMoveStart: () => options().onMapMoveStart?.(),
       onChange: change => store.set(change),
     })
-    const easer = createLocationEaser(
-      context,
-      () => locations,
-      progress => {
-        const latLng = progress && latLngAt(locations, progress.position)
-        const current = latLng && { ...latLng, ...progress }
+    const locationEaser = createLocationEaser(context, {
+      getRoute: () => locations,
+      onChange: progress => {
+        const latLng = progress && latLngAt(locations, progress.fractionalPhotoIndex)
+        const currentLocation = latLng && { ...latLng, ...progress }
         store.set({
-          current,
-          // 整数の position が写真そのものなので四捨五入で近い方になる
-          nearestPhoto: current && locations[Math.round(current.position)],
+          currentLocation,
+          nearestPhoto:
+            currentLocation && locations[Math.round(currentLocation.fractionalPhotoIndex)],
         })
-        mapView.showCurrent(current)
+        mapView.showCurrentLocation(currentLocation)
       },
-    )
-    const articlePhotos = createArticlePhotos(() => ({ locations, page }), easer.moveTo)
+    })
+    const articlePhotos = createArticlePhotos({
+      getArticle: () => ({ locations, page }),
+      onReadingProgress: locationEaser.moveTo,
+    })
 
-    // Tab では現在地の写真に入り 矢印キーで歩いた順に移る
+    // 地図の写真の点は Tab 1 回で入り 矢印キーで歩いた順に移る
     const photoFocus = createSequenceFocus(context, {
       slot: 'photo',
       key: 'focusedPhoto',
       count: () => locations.length,
+      // 前にフォーカスした写真は覚えず 毎回 preferred から入る
       remember: false,
+      // Tab で最初に入るのは現在地の写真
       preferred: ({ props }) => locations[props.value] === store.get().nearestPhoto,
       // 地図の外の点にフォーカスすると見えないうえにページがスクロールする
-      focusable: ({ props }) => store.get().visiblePhotos.includes(props.value),
+      focusable: ({ props }) => store.get().visiblePhotoIndexes.includes(props.value),
       // 見えていない点へは地図を動かしてからフォーカスが移る
       reveal: index => {
         const photo = locations[index]
@@ -93,14 +97,14 @@ export const walkMinimap = definePrimitive({
       const isRouteChanged = !isSameRoute(next.locations, locations)
       ;({ locations, page } = next)
       // 前のページの現在地から動かさない
-      easer.clear()
+      locationEaser.clear()
       if (isRouteChanged) mapView.redraw()
       articlePhotos.remeasure()
     })
 
     return {
-      bindPage: articlePhotos.bind,
-      mountMap: mapView.mount,
+      bindArticle: articlePhotos.bind,
+      bindMap: mapView.bind,
       photoFocus,
       selectPhoto: (
         index: number,
@@ -119,18 +123,21 @@ export const walkMinimap = definePrimitive({
     }
   },
   slots: slot => ({
-    root: slot({ bind: (_el, part) => part.api.bindPage() }),
+    root: slot({ bind: (_el, part) => part.api.bindArticle() }),
     direction: slot({
-      live: live(({ current }) => ({
+      live: live(({ currentLocation }) => ({
         // 向きが分からないときは --direction を渡さない
         style: css({
-          '--direction': current?.direction === undefined ? undefined : `${current.direction}deg`,
+          '--direction':
+            currentLocation?.direction === undefined
+              ? undefined
+              : `${currentLocation.direction}deg`,
         }),
       })),
     }),
-    map: slot({ role: 'group', bind: (el, part) => part.api.mountMap(el) }),
-    'photo-points': slot<{}, { photoPoints: readonly HTMLElement[] }>({
-      state: state => ({ photoPoints: state.photoPoints }),
+    map: slot({ role: 'group', bind: (el, part) => part.api.bindMap(el) }),
+    'photo-points': slot<{}, { photoPointContainers: readonly HTMLElement[] }>({
+      state: state => ({ photoPointContainers: state.photoPointContainers }),
     }),
     photo: slot<{ value: number }>({
       props: { value: 'number' },
