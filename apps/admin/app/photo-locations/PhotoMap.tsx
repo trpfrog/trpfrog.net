@@ -7,9 +7,7 @@ import type { Map as LeafletMap } from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 
 import { articleImageUrl } from '@trpfrog.net/constants'
-import type { PostImageLocation } from '@trpfrog.net/posts'
-
-import type { PostPhotoLocations } from './actions'
+import type { PostImageLocation, PostPhotoLocations } from '@trpfrog.net/posts'
 
 const blogPostPath = (slug: string, page: number) =>
   page === 1 ? `/blog/${slug}` : `/blog/${slug}/${page}`

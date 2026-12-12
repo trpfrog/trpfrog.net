@@ -12,7 +12,7 @@ import { PhotoMap } from './PhotoMap'
 export default function PhotoLocationsPage() {
   const { data, error } = useSWR('photo-locations', fetchAllPhotoLocations)
   const websiteOrigin = useAtomValue(websiteOriginAtom)
-  const postCount = data?.filter(post => post.locations.length > 0).length ?? 0
+  const postCount = data?.length ?? 0
   const photoCount = data?.reduce((sum, post) => sum + post.locations.length, 0) ?? 0
 
   return (

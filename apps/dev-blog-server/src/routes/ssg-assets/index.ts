@@ -2,14 +2,29 @@ import { Hono } from 'hono'
 import { ssgParams } from 'hono/ssg'
 
 import {
+  BLOG_PAGE_NUMBER__ALL,
+  extractImageLocations,
+  type PostPhotoLocations,
+} from '@trpfrog.net/posts'
+import {
   readAllBlogPosts,
   readAllSlugs,
+  readBlogPost,
   readMarkdownFromSlug,
   retrieveExistingAllTags,
 } from '@trpfrog.net/posts/fs'
 
 function isVisiblePostSlug(slug: string): boolean {
   return process.env.NODE_ENV === 'development' || !slug.startsWith('_')
+}
+
+async function readVisibleSlugs() {
+  return (await readAllSlugs()).filter(isVisiblePostSlug)
+}
+
+async function readPhotoLocations(slug: string): Promise<PostPhotoLocations> {
+  const { title, content } = await readBlogPost(slug, { pagePos1Indexed: BLOG_PAGE_NUMBER__ALL })
+  return { slug, title, locations: extractImageLocations(content) }
 }
 
 export const ssgAssetsRoute = new Hono()
@@ -31,10 +46,7 @@ export const ssgAssetsRoute = new Hono()
   })
   .get(
     '/posts/:slug',
-    ssgParams(async () => {
-      const slugs = await readAllSlugs()
-      return slugs.filter(s => isVisiblePostSlug(s)).map(slug => ({ slug }))
-    }),
+    ssgParams(async () => (await readVisibleSlugs()).map(slug => ({ slug }))),
     async c => {
       const slug = c.req.param('slug')
       try {
@@ -42,6 +54,21 @@ export const ssgAssetsRoute = new Hono()
         return c.json({
           content: fileContents,
         })
+      } catch {
+        return c.json({ error: 'Not found' }, { status: 404 })
+      }
+    },
+  )
+  .get('/photo-locations', async c => {
+    const posts = await Promise.all((await readVisibleSlugs()).map(readPhotoLocations))
+    return c.json(posts.filter(post => post.locations.length > 0))
+  })
+  .get(
+    '/photo-locations/:slug',
+    ssgParams(async () => (await readVisibleSlugs()).map(slug => ({ slug }))),
+    async c => {
+      try {
+        return c.json(await readPhotoLocations(c.req.param('slug')))
       } catch {
         return c.json({ error: 'Not found' }, { status: 404 })
       }

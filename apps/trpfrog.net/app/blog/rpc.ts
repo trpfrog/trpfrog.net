@@ -4,7 +4,12 @@ import { notFound } from 'next/navigation'
 import { DetailedError, parseResponse } from 'hono/client'
 
 import { createContentServerClient } from '@trpfrog.net/content-server'
-import { type BlogPost, BLOG_PAGE_NUMBER__1, BlogPageNumber } from '@trpfrog.net/posts'
+import {
+  type BlogPost,
+  BLOG_PAGE_NUMBER__1,
+  BlogPageNumber,
+  type PostImageLocation,
+} from '@trpfrog.net/posts'
 
 const client = createContentServerClient(process.env.NODE_ENV)
 
@@ -41,4 +46,14 @@ export async function fetchSlugs(): Promise<string[]> {
   cacheLife('cache-if-production')
 
   return client.alpha.slugs.$get().then(parseResponse)
+}
+
+export async function fetchPhotoLocations(slug: string): Promise<PostImageLocation[]> {
+  'use cache'
+  cacheLife('cache-if-production')
+
+  const { locations } = await client.alpha['photo-locations'][':slug']
+    .$get({ param: { slug } })
+    .then(parseResponse)
+  return locations
 }

@@ -58,3 +58,13 @@ export const alphaApp = new Hono<Env>()
       }
     },
   )
+  .get('/photo-locations', async c => {
+    return c.json(await createAssetsClient(c).fetchAllPhotoLocations())
+  })
+  .get('/photo-locations/:slug', async c => {
+    try {
+      return c.json(await createAssetsClient(c).fetchPhotoLocations(c.req.param('slug')))
+    } catch {
+      return c.json({ error: 'Not found' }, { status: 404 })
+    }
+  })
