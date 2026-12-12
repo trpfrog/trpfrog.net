@@ -1,4 +1,4 @@
-import type { BlogPageNumber, PostImageLocation } from '@trpfrog.net/posts'
+import type { BlogPageNumber, PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
 import { createPageScroll } from '../behaviors/pageScroll'
 import type { ReadingPosition, Route } from '../route/route'
@@ -47,7 +47,11 @@ export function createArticlePhotos({
   return {
     bind: pageScroll.bind,
     remeasure: pageScroll.refresh,
-    requestScrollTo: navigation.requestScrollTo,
+    requestScrollTo: (id: PostPhotoId) => {
+      navigation.requestScrollTo(id)
+      // 横並びの写真を選び直すとスクロールが起きないので 現在地を求め直す
+      pageScroll.refresh()
+    },
     awaitLinkedPhoto: navigation.awaitLinkedPhoto,
     resetNavigation: navigation.reset,
   }

@@ -256,8 +256,10 @@ describe('WalkMinimap', () => {
     }
     nextFrame()
     const select = (index: number) => {
+      const { scrollY } = window
       fireEvent.click(screen.getByRole('link', { name: `写真 ${index}` }))
-      fireEvent.scroll(window)
+      // 同じ高さの写真を選び直したときは ブラウザもスクロールを知らせない
+      if (window.scrollY !== scrollY) fireEvent.scroll(window)
       act(() => void vi.advanceTimersByTime(1000))
       return screen.getByTestId('nearest-photo').textContent
     }
