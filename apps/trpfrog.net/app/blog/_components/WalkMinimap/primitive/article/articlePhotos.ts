@@ -1,6 +1,5 @@
 import type { BlogPageNumber, PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
-import { clearFragment, photoFragment } from '../../photoFragment'
 import { createPageScroll } from '../behaviors/pageScroll'
 import type { RouteProgress } from '../route'
 import { locate } from './locate'
@@ -16,11 +15,15 @@ export interface Article {
 export function createArticlePhotos({
   getArticle,
   onReadingProgress,
+  onLinkedPhotoReach,
 }: {
   getArticle: () => Article
   onReadingProgress: (progress: RouteProgress | undefined) => void
+  onLinkedPhotoReach: () => void
 }) {
   let matchedPhotos: MatchedPhoto[] = []
+  /** リンクで指定されたが まだ中央に出していない写真 */
+  let pendingPhotoId: PostPhotoId | undefined
   /** 最後に画面中央へ合わせた写真と そのときのスクロール位置 */
   let centeredPhoto: { id: PostPhotoId; scrollY: number } | undefined
 
@@ -31,16 +34,15 @@ export function createArticlePhotos({
   /** リンクで指定された写真を 画像の読み込みなどでずれても読者がスクロールするまで中央に保つ */
   const keepLinkedPhotoCentered = () => {
     if (hasReaderScrolled()) centeredPhoto = undefined
-    const { hash } = window.location
     const { locations } = getArticle()
-    const hashPhoto = locations.find(photo => photoFragment(photo.id) === hash)
-    const id = hashPhoto?.id ?? centeredPhoto?.id
+    const id = pendingPhotoId ?? centeredPhoto?.id
     const target = matchedPhotos.find(({ locationIndex }) => locations[locationIndex]?.id === id)
     if (!id || !target) return
-    // 残しておくと読者がスクロールした後も引き戻してしまう
-    if (hashPhoto) clearFragment()
     scrollToCenter(target, 'instant')
     centeredPhoto = { id, scrollY: window.scrollY }
+    if (!pendingPhotoId) return
+    pendingPhotoId = undefined
+    onLinkedPhotoReach()
   }
 
   const pageScroll = createPageScroll({
@@ -57,6 +59,7 @@ export function createArticlePhotos({
   return {
     bind: pageScroll.bind,
     remeasure: pageScroll.refresh,
+    setLinkedPhoto: (id: PostPhotoId | undefined) => void (pendingPhotoId = id),
     scrollTo: (locationIndex: number) => {
       const photo = matchedPhotos.find(matched => matched.locationIndex === locationIndex)
       if (photo) scrollToCenter(photo, 'smooth')

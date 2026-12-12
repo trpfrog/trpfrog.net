@@ -6,6 +6,7 @@ import {
   BLOG_PAGE_NUMBER__ALL,
   type BlogPageNumber,
   BlogPageNumberSchema,
+  type PostPhotoId,
 } from '@trpfrog.net/posts'
 import { validate } from '@trpfrog.net/utils'
 
@@ -51,13 +52,22 @@ const locations = [
   photoLocation({ id: 'c', page: 2, lat: 35.02, lng: 139 }),
 ]
 
-type Article = { page: BlogPageNumber; photoKeys: string[]; hiddenPhotoKeys?: string[] }
+type Article = {
+  page: BlogPageNumber
+  photoKeys: string[]
+  hiddenPhotoKeys?: string[]
+  linkedPhotoId?: PostPhotoId
+}
 
 function renderMinimap(
   initial: Article = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] },
 ) {
   const onPhotoSelect = vi.fn<NonNullable<WalkMinimapOptions['onPhotoSelect']>>()
-  const tree = ({ page, photoKeys, hiddenPhotoKeys = [] }: Article, route = locations) => (
+  const onLinkedPhotoReach = vi.fn<() => void>()
+  const tree = (
+    { page, photoKeys, hiddenPhotoKeys = [], linkedPhotoId }: Article,
+    route = locations,
+  ) => (
     <>
       <article>
         {photoKeys.map((key, i) => (
@@ -69,7 +79,13 @@ function renderMinimap(
           <div key={i} data-geo-key={key} data-hidden />
         ))}
       </article>
-      <WalkMinimapRoot locations={route} page={page} onPhotoSelect={onPhotoSelect}>
+      <WalkMinimapRoot
+        locations={route}
+        page={page}
+        linkedPhotoId={linkedPhotoId}
+        onLinkedPhotoReach={onLinkedPhotoReach}
+        onPhotoSelect={onPhotoSelect}
+      >
         <WalkMinimapNearestPhoto
           render={(props, { location }) => (
             <span {...props} data-testid="nearest-photo">
@@ -90,6 +106,7 @@ function renderMinimap(
   const { rerender } = render(tree(initial))
   return {
     onPhotoSelect,
+    onLinkedPhotoReach,
     show: (article: Article, route?: typeof locations) => rerender(tree(article, route)),
   }
 }
@@ -128,7 +145,6 @@ describe('WalkMinimap', () => {
     })
   })
   afterEach(() => {
-    window.history.replaceState(null, '', '/')
     vi.useRealTimers()
     vi.unstubAllGlobals()
     vi.restoreAllMocks()
@@ -260,52 +276,85 @@ describe('WalkMinimap', () => {
     expect(onPhotoSelect).not.toHaveBeenCalled()
   })
 
-  it('URL で指定された写真が後から描画されてもそこへ移る', () => {
-    window.history.replaceState(null, '', '/blog/walk/2?a=b#photo-c')
-    const { show } = renderMinimap({ page: page2, photoKeys: [] })
-    nextFrame()
-    expect(scrollTo).not.toHaveBeenCalled()
+  describe('リンクで指定された写真', () => {
+    const [photoA, , secondPhotoA, photoC] = locations.map(location => location.id)
 
-    show({ page: page2, photoKeys: ['c'] }, [...locations])
-    nextFrame()
-    expect(scrollTo).toHaveBeenCalledExactlyOnceWith({ top: centerOfPhoto(1), behavior: 'instant' })
-    expect(window.location.href).toMatch(/\/blog\/walk\/2\?a=b$/)
-  })
+    it('後から描画されてもそこへ移り 着いたら知らせる', () => {
+      const linked = { page: page2, linkedPhotoId: photoC }
+      const { show, onLinkedPhotoReach } = renderMinimap({ ...linked, photoKeys: [] })
+      nextFrame()
+      expect(scrollTo).not.toHaveBeenCalled()
+      expect(onLinkedPhotoReach).not.toHaveBeenCalled()
 
-  it('URL で指定された写真が後からずれたら 読者がスクロールするまでは合わせ直す', () => {
-    window.history.replaceState(null, '', '/#photo-c')
-    const { show } = renderMinimap({ page: page2, photoKeys: ['c'] })
-    nextFrame()
+      show({ ...linked, photoKeys: ['c'] }, [...locations])
+      nextFrame()
+      expect(scrollTo).toHaveBeenCalledExactlyOnceWith({
+        top: centerOfPhoto(1),
+        behavior: 'instant',
+      })
+      expect(onLinkedPhotoReach).toHaveBeenCalledOnce()
+    })
 
-    show({ page: page2, photoKeys: ['', 'c'] }, [...locations])
-    nextFrame()
-    expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
+    it.each([{ linkedPhotoId: undefined }, { linkedPhotoId: photoC }])(
+      '着いた後の指定が $linkedPhotoId でも 読者がスクロールするまでだけ合わせ直す',
+      ({ linkedPhotoId }) => {
+        const { show } = renderMinimap({ page: page2, photoKeys: ['c'], linkedPhotoId: photoC })
+        nextFrame()
 
-    scrollTo.mockClear()
-    vi.stubGlobal('scrollY', 10)
-    fireEvent.scroll(window)
-    nextFrame()
-    show({ page: page2, photoKeys: ['', '', 'c'] }, [...locations])
-    nextFrame()
-    expect(scrollTo).not.toHaveBeenCalled()
-  })
+        show({ page: page2, photoKeys: ['', 'c'], linkedPhotoId }, [...locations])
+        nextFrame()
+        expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
 
-  it('URL で指定された写真より前に写真が増えても同じ写真に合わせ直す', () => {
-    window.history.replaceState(null, '', '/#photo-c')
-    const { show } = renderMinimap({ page: page2, photoKeys: ['c'] })
-    nextFrame()
+        scrollTo.mockClear()
+        vi.stubGlobal('scrollY', 10)
+        fireEvent.scroll(window)
+        nextFrame()
+        show({ page: page2, photoKeys: ['', '', 'c'], linkedPhotoId }, [...locations])
+        nextFrame()
+        expect(scrollTo).not.toHaveBeenCalled()
+      },
+    )
 
-    const added = photoLocation({ id: 'd', page: 2, lat: 35.03, lng: 139 })
-    show({ page: page2, photoKeys: ['d', 'c'] }, [...locations.slice(0, 3), added, locations[3]])
-    nextFrame()
-    expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
-  })
+    it('前に写真が増えても同じ写真に合わせ直す', () => {
+      const { show } = renderMinimap({ page: page2, photoKeys: ['c'], linkedPhotoId: photoC })
+      nextFrame()
 
-  it('URL で指定された写真へ移るときに記事の冒頭から現在地をアニメーションさせない', () => {
-    window.history.replaceState(null, '', '/#photo-a~2')
-    renderMinimap()
-    nextFrame()
-    expect(screen.getByTestId('nearest-photo').textContent).toBe('a~2')
+      const added = photoLocation({ id: 'd', page: 2, lat: 35.03, lng: 139 })
+      show({ page: page2, photoKeys: ['d', 'c'] }, [...locations.slice(0, 3), added, locations[3]])
+      nextFrame()
+      expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
+    })
+
+    it('記事の冒頭から現在地をアニメーションさせない', () => {
+      renderMinimap({
+        page: BLOG_PAGE_NUMBER__1,
+        photoKeys: ['a', 'b', 'a'],
+        linkedPhotoId: secondPhotoA,
+      })
+      nextFrame()
+      expect(screen.getByTestId('nearest-photo').textContent).toBe('a~2')
+    })
+
+    it('ページを表示した後に指定されても 現在地をアニメーションさせずに移る', () => {
+      const article = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] }
+      const { show } = renderMinimap(article)
+      nextFrame()
+      show({ ...article, linkedPhotoId: secondPhotoA })
+      nextFrame()
+      expect(scrollTo).toHaveBeenCalledExactlyOnceWith({
+        top: centerOfPhoto(3),
+        behavior: 'instant',
+      })
+      expect(screen.getByTestId('nearest-photo').textContent).toBe('a~2')
+    })
+
+    it('着く前に指定が消えたらスクロールしない', () => {
+      const { show } = renderMinimap({ page: page2, photoKeys: [], linkedPhotoId: photoA })
+      nextFrame()
+      show({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] })
+      nextFrame()
+      expect(scrollTo).not.toHaveBeenCalled()
+    })
   })
 
   it('地図を動かしただけでは現在地へ戻さない', async () => {

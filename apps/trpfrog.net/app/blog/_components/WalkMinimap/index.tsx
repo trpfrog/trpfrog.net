@@ -13,7 +13,7 @@ import { blogPostPagePath } from '@blog/paths'
 
 import { useCurrentBlogPage } from '../useCurrentBlogPage'
 import { FloatingFrame, GoogleMapsLink, PhotoPoints, SidebarFrame } from './components'
-import { photoFragment } from './photoFragment'
+import { clearFragment, photoFragment, useLinkedPhotoId } from './photoFragment'
 import { WalkMinimapMap, WalkMinimapPhotoPoints } from './primitive'
 
 import styles from './index.module.css'
@@ -30,6 +30,7 @@ type Props = {
 function Minimap({ slug, locations, placement }: Props) {
   const page = useCurrentBlogPage()
   const router = useRouter()
+  const linkedPhotoId = useLinkedPhotoId(locations)
   // 写真のプレビューを地図の操作からも閉じられるようにする
   const [preview] = useState(createHoverCardController<number>)
   // クリックしなくてもリンクとして開けるように写真のあるページの URL を渡す
@@ -41,8 +42,11 @@ function Minimap({ slug, locations, placement }: Props) {
     <Frame
       locations={locations}
       page={page}
+      linkedPhotoId={linkedPhotoId}
+      // 残しておくと再読み込みのたびに写真の位置へ戻される
+      onLinkedPhotoReach={clearFragment}
       onPhotoSelect={(photo, { isOnCurrentPage }) => {
-        // ページを移った後の写真までのスクロールは WalkMinimapRoot がする
+        // ページの先頭へは動かさず linkedPhotoId の写真へ直接移る
         if (!isOnCurrentPage) router.push(photoHref(photo), { scroll: false })
       }}
       onMapMoveStart={() => preview.close()}

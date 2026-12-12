@@ -1,6 +1,6 @@
 import { type ChangeDetails, css, definePrimitive, dispatch, live, selects } from '@ui-sdk/core'
 
-import type { PostImageLocation } from '@trpfrog.net/posts'
+import type { PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
 import { type Article, createArticlePhotos } from './article/articlePhotos'
 import { createSequenceFocus } from './behaviors/sequenceFocus'
@@ -13,6 +13,9 @@ type PhotoSelectReason = 'photo-press' | 'imperative'
 type PhotoSelectDetails = ChangeDetails<PhotoSelectReason> & { isOnCurrentPage: boolean }
 
 export interface WalkMinimapOptions extends Article {
+  /** リンクで指定された写真 本文に現れたら画面の中央に出す */
+  linkedPhotoId?: PostPhotoId
+  onLinkedPhotoReach?: () => void
   /** 写真が選ばれた いまのページにある写真へは details.cancel() を呼ばない限りスクロールする */
   onPhotoSelect?: (photo: PostImageLocation, details: PhotoSelectDetails) => void
   onMapMoveStart?: () => void
@@ -35,6 +38,8 @@ export const walkMinimap = definePrimitive({
   options: {
     locations: 'value',
     page: 'value',
+    linkedPhotoId: 'value',
+    onLinkedPhotoReach: 'callback',
     onPhotoSelect: 'callback',
     onMapMoveStart: 'callback',
   },
@@ -47,7 +52,7 @@ export const walkMinimap = definePrimitive({
   }),
   api: context => {
     const { store, options } = context
-    let { locations, page } = options()
+    let { locations, page, linkedPhotoId } = options()
 
     // 本文のスクロール → articlePhotos → locationEaser → mapView の順に現在地が伝わる
     const mapView = createMapView({
@@ -72,7 +77,9 @@ export const walkMinimap = definePrimitive({
     const articlePhotos = createArticlePhotos({
       getArticle: () => ({ locations, page }),
       onReadingProgress: locationEaser.moveTo,
+      onLinkedPhotoReach: () => options().onLinkedPhotoReach?.(),
     })
+    articlePhotos.setLinkedPhoto(linkedPhotoId)
 
     // 地図の写真の点は Tab 1 回で入り 矢印キーで歩いた順に移る
     const photoFocus = createSequenceFocus(context, {
@@ -93,10 +100,17 @@ export const walkMinimap = definePrimitive({
     })
 
     context.onOptions(next => {
-      if (next.locations === locations && next.page === page) return
+      const isLinkChanged = next.linkedPhotoId !== linkedPhotoId
+      if (isLinkChanged) {
+        linkedPhotoId = next.linkedPhotoId
+        articlePhotos.setLinkedPhoto(linkedPhotoId)
+      }
+      const isArticleChanged = next.locations !== locations || next.page !== page
+      // リンクの指定が消えただけなら現在地は変わらない
+      if (!isArticleChanged && !(isLinkChanged && linkedPhotoId)) return
       const isRouteChanged = !isSameRoute(next.locations, locations)
       ;({ locations, page } = next)
-      // 前のページの現在地から動かさない
+      // 前に見ていた場所から動かして見せない
       locationEaser.clear()
       if (isRouteChanged) mapView.redraw()
       articlePhotos.remeasure()
