@@ -15,7 +15,7 @@ const atPhoto = (index: number, direction?: number): RouteProgress => ({
 
 function setup() {
   const onChange = vi.fn<(current: RouteProgress | undefined) => void>()
-  return { easer: createLocationEaser(() => route, onChange), onChange }
+  return { easer: createLocationEaser({ onDestroy: () => {} }, () => route, onChange), onChange }
 }
 
 describe('createLocationEaser', () => {

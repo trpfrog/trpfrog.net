@@ -57,6 +57,7 @@ export const walkMinimap = definePrimitive({
       onChange: change => store.set(change),
     })
     const easer = createLocationEaser(
+      context,
       () => locations,
       progress => {
         const latLng = progress && latLngAt(locations, progress.position)
@@ -98,13 +99,7 @@ export const walkMinimap = definePrimitive({
     })
 
     return {
-      track: () => {
-        const stopTracking = articlePhotos.track()
-        return () => {
-          stopTracking()
-          easer.stop()
-        }
-      },
+      bindPage: articlePhotos.bind,
       mountMap: mapView.mount,
       photoFocus,
       selectPhoto: (
@@ -124,7 +119,7 @@ export const walkMinimap = definePrimitive({
     }
   },
   slots: slot => ({
-    root: slot({ bind: (_el, part) => part.api.track() }),
+    root: slot({ bind: (_el, part) => part.api.bindPage() }),
     direction: slot({
       live: live(({ current }) => ({
         // 向きが分からないときは --direction を渡さない

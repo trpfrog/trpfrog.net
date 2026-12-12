@@ -1,3 +1,5 @@
+import type { PrimitiveContext } from '@ui-sdk/core'
+
 export interface Easing {
   durationMs: number
   /** 1 なら等速 大きいほど出だしと止まり際がゆっくりになる */
@@ -17,13 +19,16 @@ export function easeInOut(t: number, strength: number): number {
 const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /** 値を ease-in-out で動かし 動くたびに onChange で知らせる */
-export function createEasedValue<Value>({
-  interpolate,
-  onChange,
-}: {
-  interpolate: (from: Value, to: Value, ratio: number) => Value
-  onChange: (value: Value) => void
-}) {
+export function createEasedValue<Value>(
+  context: Pick<PrimitiveContext<unknown, object, string>, 'onDestroy'>,
+  {
+    interpolate,
+    onChange,
+  }: {
+    interpolate: (from: Value, to: Value, ratio: number) => Value
+    onChange: (value: Value) => void
+  },
+) {
   let current: Value | undefined
   let animation: Animation<Value> | undefined
   let frame = 0
@@ -47,6 +52,8 @@ export function createEasedValue<Value>({
     animation = undefined
   }
 
+  context.onDestroy(stop)
+
   const jumpTo = (value: Value) => {
     stop()
     set(value)
@@ -66,7 +73,6 @@ export function createEasedValue<Value>({
       animation = { from: current, to, start: performance.now(), ...easing }
       frame = requestAnimationFrame(tick)
     },
-    stop,
     /** 次に動かすときに前の値から続けない */
     reset: () => {
       stop()

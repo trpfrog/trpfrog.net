@@ -1,3 +1,5 @@
+import type { PrimitiveContext } from '@ui-sdk/core'
+
 import { createEasedValue } from '../behaviors/easedValue'
 import { distanceMeters, type LatLng, latLngAt, type RouteProgress } from '../route'
 import { easingFor, nearestAngle } from './ease'
@@ -28,10 +30,11 @@ const isSmallStep = (from: Shown, to: Shown) =>
  * 補完中のスクロールで少しずつ動くときはそのまま追う
  */
 export function createLocationEaser(
+  context: Pick<PrimitiveContext<unknown, object, string>, 'onDestroy'>,
   getRoute: () => readonly LatLng[],
   onChange: (current: RouteProgress | undefined) => void,
 ) {
-  const shown = createEasedValue<Shown>({
+  const shown = createEasedValue<Shown>(context, {
     interpolate,
     onChange: ({ position, direction, hasDirection, estimated }) =>
       onChange({ position, direction: hasDirection ? direction : undefined, estimated }),
@@ -64,5 +67,5 @@ export function createLocationEaser(
     shown.easeTo(to, easingFor(distanceBetween(from, to)))
   }
 
-  return { moveTo, clear, stop: shown.stop }
+  return { moveTo, clear }
 }

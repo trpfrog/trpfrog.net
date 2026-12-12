@@ -8,10 +8,11 @@ export interface Viewport {
  * ページのスクロールと高さの変化を 1 フレームに 1 回にまとめて知らせる
  * 高さが変わったときは onLayout の後に onScroll を呼ぶ
  */
-export function bindPageScroll(handlers: {
+export function createPageScroll(handlers: {
   onLayout: () => void
   onScroll: (viewport: Viewport) => void
 }) {
+  let isBound = false
   let frame = 0
   let isLayoutChanged = false
   const schedule = () => {
@@ -25,22 +26,28 @@ export function bindPageScroll(handlers: {
     })
   }
   const refresh = () => {
+    if (!isBound) return
     isLayoutChanged = true
     schedule()
   }
 
-  const observer = new ResizeObserver(refresh)
-  observer.observe(document.body)
-  window.addEventListener('scroll', schedule, { passive: true })
-  refresh()
-
   return {
+    /** slot の bind から呼ぶと その部品が表示されている間だけ知らせる */
+    bind: () => {
+      const observer = new ResizeObserver(refresh)
+      observer.observe(document.body)
+      window.addEventListener('scroll', schedule, { passive: true })
+      isBound = true
+      refresh()
+      return () => {
+        isBound = false
+        observer.disconnect()
+        window.removeEventListener('scroll', schedule)
+        cancelAnimationFrame(frame)
+        frame = 0
+      }
+    },
     /** 高さが変わらなくても onLayout から呼び直す */
     refresh,
-    stop: () => {
-      observer.disconnect()
-      window.removeEventListener('scroll', schedule)
-      cancelAnimationFrame(frame)
-    },
   }
 }

@@ -6,7 +6,7 @@ type SequenceItemProps = { value: number }
 
 /** 矢印キーなら前後 Home と End なら両端の番号 */
 function indexAfterKey(event: KeyboardEvent, index: number, count: number) {
-  if (event.ctrlKey || event.metaKey || event.altKey) return undefined
+  if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return undefined
   switch (event.key) {
     case 'ArrowRight':
     case 'ArrowDown':
@@ -47,11 +47,13 @@ export function createSequenceFocus<State extends object>(
   })
   return {
     ...roving,
-    keydown: (event: KeyboardEvent, index: number) => {
+    /** 移動先と移動元のキーを createRovingFocus と同じ形で返す */
+    keydown: (event: KeyboardEvent, index: number): ReturnType<typeof roving.keydown> => {
       const next = indexAfterKey(event, index, count())
-      if (next === undefined) return
+      if (next === undefined) return undefined
       event.preventDefault()
       roving.focus(String(next))
+      return { key: String(next), from: String(index), shift: event.shiftKey }
     },
   }
 }

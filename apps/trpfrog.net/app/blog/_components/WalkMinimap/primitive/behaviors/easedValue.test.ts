@@ -18,12 +18,14 @@ describe('createEasedValue', () => {
   const linear = { durationMs: 100, strength: 1 }
   const setup = () => {
     const onChange = vi.fn<(value: number) => void>()
-    const value = createEasedValue<number>({
+    let destroy = () => {}
+    const context = { onDestroy: (cleanup: () => void) => void (destroy = cleanup) }
+    const value = createEasedValue<number>(context, {
       interpolate: (from, to, ratio) => from + (to - from) * ratio,
       onChange,
     })
     value.jumpTo(0)
-    return { value, onChange }
+    return { value, onChange, destroy }
   }
 
   beforeEach(() => {
@@ -61,11 +63,11 @@ describe('createEasedValue', () => {
     expect(value.get()).toBe(10)
   })
 
-  it('止めた後は動かない', () => {
-    const { value } = setup()
+  it('primitive が破棄されたら止まる', () => {
+    const { value, destroy } = setup()
     value.easeTo(10, linear)
     vi.advanceTimersByTime(60)
-    value.stop()
+    destroy()
     const stopped = value.get()
     vi.advanceTimersByTime(100)
     expect(value.get()).toBe(stopped)
