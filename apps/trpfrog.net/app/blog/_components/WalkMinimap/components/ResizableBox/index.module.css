@@ -1,10 +1,10 @@
 .box {
-  --edge: 14px;
+  --edge: 8px;
   /* 指でもつかめるように 箱の外まで当たり判定を広げる 中の操作は邪魔しない */
-  --overhang: 12px;
+  --overhang: 16px;
   position: relative;
   box-sizing: border-box;
-  padding: var(--edge) 6px 6px var(--edge);
+  padding: var(--edge);
 }
 
 .top,
@@ -40,8 +40,8 @@
   place-items: center;
 
   &::before {
-    width: 36px;
-    height: 4px;
+    width: 32px;
+    height: 3px;
   }
 }
 
@@ -52,8 +52,8 @@
   place-items: center;
 
   &::before {
-    width: 4px;
-    height: 36px;
+    width: 3px;
+    height: 32px;
   }
 }
 

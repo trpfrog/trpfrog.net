@@ -31,7 +31,8 @@
   place-items: center;
   width: 50px;
   height: 50px;
-  margin: 0 var(--margin) var(--margin);
+  /* 地図の縁をつかめる範囲と重ならないように離す */
+  margin: 0 var(--margin) 1rem;
   border-radius: 50%;
   background: var(--header-color);
   color: white;
@@ -40,11 +41,11 @@
   cursor: pointer;
   transition: margin var(--duration) ease-out;
 
-  /* PC ではトップへ戻るボタン (bottom 1.75rem, 50px) の上に積む */
-  @media (width >= 800px) {
-    margin-bottom: 1rem;
+  &[data-closed] {
+    margin-bottom: var(--margin);
 
-    &[data-closed] {
+    /* PC ではトップへ戻るボタン (bottom 1.75rem, 50px) の上に積む */
+    @media (width >= 800px) {
       margin-bottom: calc(var(--margin) + 50px + 0.75rem);
     }
   }
@@ -71,7 +72,7 @@
   /* ヘッダーと開閉ボタンを隠さない */
   max-height: calc(100dvh - 10rem - var(--margin));
   margin: 0 var(--margin) var(--margin);
-  border-radius: 14px;
+  border-radius: 16px;
   background: var(--window-bkg-color);
   box-shadow: 0 2px 12px rgb(0 0 0 / 0.25);
 }
