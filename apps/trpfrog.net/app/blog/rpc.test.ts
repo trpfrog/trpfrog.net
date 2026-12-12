@@ -14,7 +14,7 @@ const unreachable = async () => {
 }
 
 describe('fetchPhotoLocations', () => {
-  const fetchMock = vi.fn<() => Promise<Response>>()
+  const fetchMock = vi.fn<typeof fetch>()
   const fetchWalk = async () => {
     const result = fetchPhotoLocations('walk')
     await vi.runAllTimersAsync()
@@ -54,5 +54,17 @@ describe('fetchPhotoLocations', () => {
     expect(await fetchWalk()).toEqual([])
     expect(fetchMock).toHaveBeenCalledTimes(calls)
     expect(console.error).toHaveBeenCalledOnce()
+  })
+
+  it('API が応答しなければ 打ち切って取得し直す', async () => {
+    const timeout = vi.spyOn(AbortSignal, 'timeout').mockReturnValue(AbortSignal.abort())
+    fetchMock.mockImplementationOnce(async (_input, init) => {
+      init?.signal?.throwIfAborted()
+      return success()
+    })
+    fetchMock.mockImplementation(success)
+    expect(await fetchWalk()).toEqual([location])
+    expect(fetchMock).toHaveBeenCalledTimes(2)
+    expect(timeout).toHaveBeenCalled()
   })
 })

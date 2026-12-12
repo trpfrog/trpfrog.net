@@ -52,15 +52,25 @@ export async function fetchSlugs(): Promise<string[]> {
 /** 記事がないだけなら再試行しても結果は変わらない */
 const isNotFound = (error: unknown) => error instanceof DetailedError && error.statusCode === 404
 
-/** 地図がなくても記事は読めるので 取得に失敗し続けたら空にする */
+const PHOTO_LOCATIONS_TIMEOUT_MS = 3000
+
+/**
+ * 地図がなくても記事は読めるので 取得できなければ空にする。
+ * ここで例外を投げると 本文のないページがビルドで保存される。
+ */
 export async function fetchPhotoLocations(slug: string): Promise<PostImageLocation[]> {
   'use cache'
   cacheLife('cache-if-production')
 
   try {
     const { locations } = await pRetry(
-      () => client.alpha['photo-locations'][':slug'].$get({ param: { slug } }).then(parseResponse),
-      // 失敗した結果は次のデプロイまでキャッシュに残る
+      () =>
+        client.alpha['photo-locations'][':slug']
+          .$get(
+            { param: { slug } },
+            { init: { signal: AbortSignal.timeout(PHOTO_LOCATIONS_TIMEOUT_MS) } },
+          )
+          .then(parseResponse),
       { retries: 2, minTimeout: 500, shouldRetry: ({ error }) => !isNotFound(error) },
     )
     return locations

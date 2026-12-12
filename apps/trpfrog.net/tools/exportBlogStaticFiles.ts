@@ -11,7 +11,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 
-import { parseResponse } from 'hono/client'
+import { DetailedError, parseResponse } from 'hono/client'
 
 import { createContentServerClient } from '@trpfrog.net/content-server'
 import type { BlogPost } from '@trpfrog.net/posts'
@@ -29,6 +29,20 @@ async function fetchPost(slug: string, page: string): Promise<BlogPost> {
     .then(parseResponse)
     .catch((error: unknown) => {
       throw new Error(`Failed to fetch ${slug} (page ${page})`, { cause: error })
+    })
+}
+
+/**
+ * 撮影地点を取得できるかを描画の前に確かめる。
+ * 描画中の失敗ではビルドが止まらず 地図のないページが次のデプロイまで残る。
+ */
+async function assertPhotoLocationsAvailable(slug: string) {
+  await client.alpha['photo-locations'][':slug']
+    .$get({ param: { slug } })
+    .then(parseResponse)
+    .catch((error: unknown) => {
+      if (error instanceof DetailedError && error.statusCode === 404) return
+      throw new Error(`Failed to fetch photo locations of ${slug}`, { cause: error })
     })
 }
 
@@ -52,6 +66,9 @@ async function forEachLimited<T>(items: T[], limit: number, fn: (item: T) => Pro
 
 export async function exportBlogStaticFiles(options: { googleFontsApiKey: string | undefined }) {
   const posts = await client.alpha.posts.$get({ query: {} }).then(parseResponse)
+
+  const postsWithMinimap = posts.filter(post => post.minimap === 'enabled')
+  await forEachLimited(postsWithMinimap, 8, post => assertPhotoLocationsAvailable(post.slug))
 
   const fonts = await loadOgFonts(options.googleFontsApiKey)
 

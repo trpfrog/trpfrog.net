@@ -2,8 +2,6 @@ import * as React from 'react'
 
 import { cacheLife } from 'next/cache'
 
-import { BlogPost } from '@trpfrog.net/posts'
-
 import { gridLayoutStyle, MainWrapper } from '@/components/atoms/MainWrapper'
 import { Block } from '@/components/molecules/Block'
 import { ArticleHeader } from '@blog/_components/ArticleHeader'
@@ -23,12 +21,13 @@ export default async function Layout(props: LayoutProps<'/blog/[slug]'>) {
   cacheLife('cache-if-production')
 
   const entry = await fetchPost(slug)
-  // 地図を出す記事でだけ撮影地点を取得する
-  const imageLocations = entry.minimap === 'enabled' ? await fetchPhotoLocations(slug) : []
-  const tags = entry.tags
-  const relatedPosts: BlogPost[] = tags[0]
-    ? await fetchPostList(tags[0]).then(posts => posts.filter(post => post.slug !== slug))
-    : []
+  const [tag] = entry.tags
+  const [imageLocations, postsWithSameTag] = await Promise.all([
+    // 地図を出す記事でだけ撮影地点を取得する
+    entry.minimap === 'enabled' ? fetchPhotoLocations(slug) : [],
+    tag ? fetchPostList(tag) : [],
+  ])
+  const relatedPosts = postsWithSameTag.filter(post => post.slug !== slug)
 
   return (
     <MainWrapper gridLayout className={styles.layout}>
@@ -44,7 +43,7 @@ export default async function Layout(props: LayoutProps<'/blog/[slug]'>) {
       <Block id={styles.entry_bottom_buttons}>
         <EntryButtons post={entry} />
       </Block>
-      <RelatedPosts tag={entry.tags[0]} relatedPosts={relatedPosts} />
+      <RelatedPosts tag={tag} relatedPosts={relatedPosts} />
       {/* サイドバーの地図とは画面の幅で出し分ける */}
       <WalkMinimap placement="floating" slug={slug} locations={imageLocations} />
     </MainWrapper>
