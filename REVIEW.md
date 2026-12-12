@@ -42,7 +42,7 @@
 
 - **操作のある部品は、まず ui-sdk で作れないか調べる。** 自前の実装や別のライブラリを足すのは、その後にする。
 - **足りない部品は ui-sdk の primitive として作る。** `useEffect` や `ref` で状態、イベント、DOM の操作をつなぎ始めたら、primitive にする合図と考える。例は `AnglePicker` と `WalkMinimap`。
-- **振る舞いは primitive に、見た目とルーティングは React に置く。**
+- **振る舞いは primitive に、見た目とルーティングは React に置く。** URL の読み書きもルーティングに含める。primitive が `window.location` を直接読むと、使う側とのつながりが props に現れない。
 - **primitive の中でも、ui-sdk の behavior を先に探す。** フォーカスの移動は `createRovingFocus`、値の変更は `createChange`、操作の通知は `dispatch` に任せる。
 - **合う behavior がなければ、自前の behavior に切り出す。** 汎用の仕組みと機能固有の判断を分け、`primitive/behaviors/` に置く。共通の場所へ移すのは、2 つ目の使い道が出てからでよい。
 - **自前の behavior も、形は ui-sdk にそろえる。** 近い behavior があれば包み、戻り値の形を変えない。後始末は `context.onDestroy` か、`bind` が返す関数に任せ、使う側に `stop` を呼ばせない。`context` は、state や `onDestroy` を使うときだけ、使うメンバーに絞って最初の引数で受け取る。
