@@ -114,6 +114,9 @@ catalogs:
     '@types/katex':
       specifier: ^0.16.8
       version: 0.16.8
+    '@types/leaflet':
+      specifier: ^1.9.23
+      version: 1.9.23
     '@types/mdx':
       specifier: ^2.0.14
       version: 2.0.14
@@ -237,6 +240,9 @@ catalogs:
     katex:
       specifier: ^0.19.1
       version: 0.19.1
+    leaflet:
+      specifier: 1.9.4
+      version: 1.9.4
     mermaid:
       specifier: ^12.2.0
       version: 12.2.0
@@ -943,6 +949,9 @@ importers:
       katex:
         specifier: 'catalog:'
         version: 0.19.1
+      leaflet:
+        specifier: 'catalog:'
+        version: 1.9.4
       mermaid:
         specifier: 'catalog:'
         version: 12.2.0
@@ -1061,6 +1070,9 @@ importers:
       '@trpfrog.net/dev-blog-server':
         specifier: workspace:*
         version: link:../dev-blog-server
+      '@types/leaflet':
+        specifier: 'catalog:'
+        version: 1.9.23
       '@types/mdx':
         specifier: 'catalog:'
         version: 2.0.14
@@ -3801,6 +3813,9 @@ packages:
   '@types/katex@0.16.8':
     resolution: {integrity: sha512-trgaNyfU+Xh2Tc+ABIb44a5AYUpicB3uwirOioeOkNPPbmgRNtcWyDeeFRzjPZENO9Vq8gvVqfhaaXWLlevVwg==}
 
+  '@types/leaflet@1.9.23':
+    resolution: {integrity: sha512-rpvCoR7fQ2I4tFGIDjuyRAXl25e9YiJ9eE7AdJY5aJF8tkgg4ph3fRb9zafM6ZB1YO5LYziZQwh/vW3IOat/+Q==}
+
   '@types/lodash@4.17.25':
     resolution: {integrity: sha512-+K1NIO8I+F9/wNulfVvu23QYd0Pe9/OCqRrim4NoYIf1VoEDL90Ve4ClzpyqBLc7NpGGWRvYNCKZ1BE/Jpf8dQ==}
 
@@ -5733,6 +5748,9 @@ packages:
 
   layout-base@2.0.1:
     resolution: {integrity: sha512-dp3s92+uNI1hWIpPGH3jK2kxE2lMjdXdr+DH8ynZHpd6PUlH6x6cbuXnoMmiNumznqaNO31xu9e79F0uuZ0JFg==}
+
+  leaflet@1.9.4:
+    resolution: {integrity: sha512-nxS1ynzJOmOlHp+iL3FyWqK89GtNL8U8rvlMOsQdTTssxZwCXh8N2NB3GDQOL+YR3XnWyZAxwQixURb+FA74PA==}
 
   libheif-js@1.23.7:
     resolution: {integrity: sha512-jX25Uc3WYfIG3w3FJAMOIsW+H1mbnjcTA9S0E+a272o4WKQNgUBXMhWpPFijvwzHU2D0nKVuNx0zJY4qYk0dwg==}
@@ -9766,6 +9784,10 @@ snapshots:
 
   '@types/katex@0.16.8': {}
 
+  '@types/leaflet@1.9.23':
+    dependencies:
+      '@types/geojson': 7946.0.16
+
   '@types/lodash@4.17.25': {}
 
   '@types/luxon@3.7.6': {}
@@ -11815,6 +11837,8 @@ snapshots:
   layout-base@1.0.2: {}
 
   layout-base@2.0.1: {}
+
+  leaflet@1.9.4: {}
 
   libheif-js@1.23.7: {}
 

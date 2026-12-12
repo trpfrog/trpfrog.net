@@ -3,6 +3,7 @@ title: たくさん展望台に登りたい！
 date: 2022-12-16
 held: 2022-12-04
 tags: 徒歩, 長編記事
+minimap: enabled
 description: 展望台攻略とウォーキングイベントを同時にやったらまさかの結果に！？
 thumbnail: https://media.trpfrog.net/blog/96a9769bf2414a2e.jpg
 ---

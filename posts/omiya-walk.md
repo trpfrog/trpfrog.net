@@ -3,6 +3,7 @@ title: 調布から彩湖までと決めたのにオタクが勝手に大宮ま�
 date: 2022-04-24
 held: 2022-03-29
 tags: 徒歩, 長編記事
+minimap: enabled
 thumbnail: https://media.trpfrog.net/blog/a9237f39d2985dab.webp
 description: オタクもう本当に歩くな
 ---

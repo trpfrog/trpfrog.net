@@ -4,6 +4,7 @@ description: 夢の大橋の近くには面白いものがあった
 date: 2022-03-06
 held: 2022-03-06
 tags: 徒歩
+minimap: enabled
 thumbnail: https://media.trpfrog.net/blog/22f8d618952042db.jpg
 ---
 

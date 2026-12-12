@@ -74,6 +74,7 @@ export async function RichImage({
           <VideoPlayer src={src} label={alt || caption || '動画'} className={styles.video} />
         ) : (
           <Image
+            data-geo-key={image.location ? image.key : ''}
             src={image.key}
             alt={alt}
             width={width}

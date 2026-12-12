@@ -4,6 +4,7 @@ description: もう新デザイン作るな (わがまま)
 date: 2022-03-18
 held: 2022-03-14
 tags: 徒歩, 長編記事
+minimap: enabled
 thumbnail: https://media.trpfrog.net/blog/d7714c7d24af1e65.jpg
 ---
 

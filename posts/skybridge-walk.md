@@ -3,6 +3,7 @@ title: 開通直前の多摩川スカイブリッジを渡ってきた
 date: 2022-02-27
 held: 2022-02-26
 tags: 徒歩
+minimap: enabled
 description: ウォーキングイベントに参加して開通前の橋を渡ってきました。横浜観光もあるぞ！
 thumbnail: https://media.trpfrog.net/blog/2c3fa417b2adad76.jpg
 ---

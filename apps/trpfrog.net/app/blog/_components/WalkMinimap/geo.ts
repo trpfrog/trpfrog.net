@@ -1,0 +1,32 @@
+export interface LatLng {
+  lat: number
+  lng: number
+}
+
+const EARTH_RADIUS_METERS = 6_371_000
+const toRadians = (degrees: number) => (degrees * Math.PI) / 180
+
+export function distanceMeters(a: LatLng, b: LatLng): number {
+  const dLat = toRadians(b.lat - a.lat)
+  const dLng = toRadians(b.lng - a.lng)
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRadians(a.lat)) * Math.cos(toRadians(b.lat)) * Math.sin(dLng / 2) ** 2
+  return 2 * EARTH_RADIUS_METERS * Math.asin(Math.sqrt(h))
+}
+
+/** 方角を近い向きへ回りながら補間する どちらかが分からなければ分からないままにする */
+export function interpolateDirection(
+  a: number | undefined,
+  b: number | undefined,
+  t: number,
+): number | undefined {
+  if (a === undefined || b === undefined) return undefined
+  const delta = ((b - a + 540) % 360) - 180
+  return (a + delta * t + 360) % 360
+}
+
+/** 徒歩の範囲なら平面とみなして線形補間で足りる */
+export function interpolate(a: LatLng, b: LatLng, t: number): LatLng {
+  return { lat: a.lat + (b.lat - a.lat) * t, lng: a.lng + (b.lng - a.lng) * t }
+}

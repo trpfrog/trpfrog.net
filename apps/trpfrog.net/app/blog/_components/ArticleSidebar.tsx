@@ -1,33 +1,23 @@
 'use client'
 
-import { usePathname } from 'next/navigation'
-
-import { BLOG_PAGE_NUMBER__1, BlogPageNumberSchema, BlogPost } from '@trpfrog.net/posts'
-import { tryOr, validateUnknown } from '@trpfrog.net/utils'
+import { BlogPost, PostImageLocation } from '@trpfrog.net/posts'
 
 import { Block } from '@/components/molecules/Block'
 import { StickToTop } from '@/components/organisms/Header'
 import { ArticleCard } from '@blog/_components/ArticleCard'
 import { PageNavigation } from '@blog/_components/PageNavigation'
+import { useCurrentBlogPage } from '@blog/_components/useCurrentBlogPage'
+import { WalkMinimap } from '@blog/_components/WalkMinimap'
 
 import { RichEntryButtons } from './EntryButtons'
 
 type Props = {
   post: BlogPost
+  imageLocations: PostImageLocation[]
 }
 
-function usePageNumberFromPathname() {
-  const p = usePathname()
-  return p.split('/').pop()
-}
-
-export function ArticleSidebar({ post }: Props) {
-  // ページ番号を反映させるためだけに fetch すると時間がかかるのでパスから取得する
-  const rawPageNumber = usePageNumberFromPathname()
-  const currentPage = tryOr(
-    () => validateUnknown(BlogPageNumberSchema, rawPageNumber),
-    BLOG_PAGE_NUMBER__1,
-  )
+export function ArticleSidebar({ post, imageLocations }: Props) {
+  const currentPage = useCurrentBlogPage()
 
   const postForPageNavigation = {
     ...post,
@@ -36,13 +26,16 @@ export function ArticleSidebar({ post }: Props) {
 
   return (
     <StickToTop top="1em">
-      <ArticleCard
-        entry={post}
-        style={{
-          pointerEvents: 'none',
-          marginBottom: '1em',
-        }}
-      />
+      {/* 地図を画面に収めるため 地図があるときは記事カードを出さない */}
+      {imageLocations.length === 0 && (
+        <ArticleCard
+          entry={post}
+          style={{
+            pointerEvents: 'none',
+            marginBottom: '1em',
+          }}
+        />
+      )}
       <Block className="tw:h-fit tw:sticky tw:top-4" style={{ padding: '1.5em 0.5em' }}>
         <div style={{ transform: 'scale(0.9)', transformOrigin: 'top' }}>
           <RichEntryButtons post={post} extended={false} />
@@ -50,6 +43,7 @@ export function ArticleSidebar({ post }: Props) {
           <PageNavigation entry={postForPageNavigation} />
         </div>
       </Block>
+      <WalkMinimap placement="sidebar" slug={post.slug} locations={imageLocations} />
     </StickToTop>
   )
 }
