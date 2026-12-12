@@ -1,13 +1,16 @@
-import type { PostImageLocation } from '@trpfrog.net/posts'
+import type { PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
 import type { Viewport } from '../behaviors/pageScroll'
-import { interpolateDirection, routeLength, type RouteProgress, splitRoute } from '../route'
+import { interpolateDirection } from '../route/geo'
+import type { ReadingPosition, Route } from '../route/route'
 import type { MatchedPhoto } from './matchPhotosToLocations'
 
 /** 写真の近くで 1 画面分スクロールしたときに進む距離 */
 const SCROLL_METERS_PER_VIEWPORT = 200
 /** スクロール位置の端数で写真に着いたり離れたりしないための余裕 */
 const PHOTO_CENTER_TOLERANCE_PX = 1
+
+type ArticleRoute = Route<PostImageLocation>
 
 const photoCenter = ({ top, bottom }: MatchedPhoto) => (top + bottom) / 2
 
@@ -22,59 +25,73 @@ function arrivalRange(photo: MatchedPhoto, halfHeight: number) {
     : { start: center, end: center }
 }
 
-/** 画面中央の前後にある写真から いまルートのどこにいるかを求める */
+/** 画面中央の前後にある写真から いまルートのどこを読んでいるかを求める */
 export function locate(
-  locations: readonly PostImageLocation[],
+  route: ArticleRoute,
   matchedPhotos: readonly MatchedPhoto[],
   viewport: Viewport,
-): RouteProgress | undefined {
-  const last = matchedPhotos.at(-1)
-  if (!last) return undefined
-
+  { preferredPhotoId }: { preferredPhotoId?: PostPhotoId } = {},
+): ReadingPosition | undefined {
   const center = (viewport.top + viewport.bottom) / 2
-  const halfHeight = (viewport.bottom - viewport.top) / 2
-  // 画面中央より下にある最初の写真を次の目的地にする
-  const nextOrder = matchedPhotos.findIndex(
+  // 横に並んだ写真はスクロール位置では区別できないので 読者が選んだ写真を優先する
+  const preferred = matchedPhotos.find(
+    photo =>
+      photo.id === preferredPhotoId &&
+      Math.abs(photoCenter(photo) - center) <= PHOTO_CENTER_TOLERANCE_PX,
+  )
+  if (preferred) return atPhoto(route, preferred)
+
+  const { previous, next } = findSurroundingPhotos(matchedPhotos, center)
+  if (previous && next) return locateBetween(route, previous, next, viewport)
+  // 最初の写真より前と 最後の写真より後では その写真に留まる
+  const only = next ?? previous
+  return only && atPhoto(route, only)
+}
+
+/** 画面中央を挟む 2 枚 ちょうど中央にある写真は next にする */
+function findSurroundingPhotos(matchedPhotos: readonly MatchedPhoto[], center: number) {
+  const nextIndex = matchedPhotos.findIndex(
     photo => photoCenter(photo) >= center - PHOTO_CENTER_TOLERANCE_PX,
   )
-  const next = matchedPhotos[nextOrder]
-  const previous = matchedPhotos[nextOrder - 1]
+  return nextIndex < 0
+    ? { previous: matchedPhotos.at(-1), next: undefined }
+    : { previous: matchedPhotos[nextIndex - 1], next: matchedPhotos[nextIndex] }
+}
 
-  // 最後の写真を過ぎたらそこに留まる
-  if (!next) return atPhoto(locations, last.locationIndex)
+/** 2 枚のどちらかに留まっているか その間のどこまで進んだかを求める */
+function locateBetween(
+  route: ArticleRoute,
+  previous: MatchedPhoto,
+  next: MatchedPhoto,
+  viewport: Viewport,
+): ReadingPosition {
+  const center = (viewport.top + viewport.bottom) / 2
+  const viewportHeightPx = viewport.bottom - viewport.top
+  const departure = arrivalRange(previous, viewportHeightPx / 2).end
+  const arrival = arrivalRange(next, viewportHeightPx / 2).start
 
-  // 最初の写真より前にいるか 次の写真に着いている
-  const arrivalAtNext = arrivalRange(next, halfHeight).start
-  if (!previous || center >= arrivalAtNext - PHOTO_CENTER_TOLERANCE_PX) {
-    return atPhoto(locations, next.locationIndex)
-  }
-
-  const from = locations[previous.locationIndex]
-  const to = locations[next.locationIndex]
-  if (!from) return atPhoto(locations, next.locationIndex)
-
-  // まだ前の写真に留まっている
-  const departureFromPrevious = arrivalRange(previous, halfHeight).end
-  if (!to || center <= departureFromPrevious + PHOTO_CENTER_TOLERANCE_PX) {
-    return atPhoto(locations, previous.locationIndex)
-  }
-
+  const hasArrived = center >= arrival - PHOTO_CENTER_TOLERANCE_PX
+  if (hasArrived) return atPhoto(route, next)
+  const hasDeparted = center > departure + PHOTO_CENTER_TOLERANCE_PX
   // 本文に見つからない写真が間にあっても ルートの線に沿って進める
-  const locationsOnTheWay = locations.slice(previous.locationIndex, next.locationIndex + 1)
-  if (splitRoute(locationsOnTheWay).length > 1) return atPhoto(locations, previous.locationIndex)
+  const section = route.sectionBetween(previous.locationIndex, next.locationIndex)
+  if (!hasDeparted || !section.isConnected) return atPhoto(route, previous)
 
-  // ここからは 2 枚の間を移動中
   const ratio = walkedRatio({
-    scrolledPx: center - departureFromPrevious,
-    scrollLengthPx: arrivalAtNext - departureFromPrevious,
-    viewportHeightPx: 2 * halfHeight,
-    routeMeters: routeLength(locationsOnTheWay),
+    scrolledPx: center - departure,
+    scrollLengthPx: arrival - departure,
+    viewportHeightPx,
+    routeMeters: section.distanceMeters,
   })
   return {
     fractionalPhotoIndex:
       previous.locationIndex + (next.locationIndex - previous.locationIndex) * ratio,
-    direction: interpolateDirection(from.direction, to.direction, ratio),
-    isInterpolated: true,
+    direction: interpolateDirection(
+      route.photos[previous.locationIndex]?.direction,
+      route.photos[next.locationIndex]?.direction,
+      ratio,
+    ),
+    source: 'between-photos',
   }
 }
 
@@ -100,16 +117,10 @@ function walkedRatio({
 }
 
 /** 写真の撮影地点にちょうどいる */
-function atPhoto(
-  locations: readonly PostImageLocation[],
-  index: number,
-): RouteProgress | undefined {
-  const location = locations[index]
-  return (
-    location && {
-      fractionalPhotoIndex: index,
-      direction: location.direction,
-      isInterpolated: false,
-    }
-  )
+function atPhoto(route: ArticleRoute, { locationIndex }: MatchedPhoto): ReadingPosition {
+  return {
+    fractionalPhotoIndex: locationIndex,
+    direction: route.photos[locationIndex]?.direction,
+    source: 'photo',
+  }
 }

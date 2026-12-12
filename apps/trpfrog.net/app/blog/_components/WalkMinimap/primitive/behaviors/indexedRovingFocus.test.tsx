@@ -3,21 +3,21 @@ import { definePrimitive } from '@ui-sdk/core'
 import { createParts } from '@ui-sdk/react/primitive'
 import { beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
-import { createSequenceFocus } from './sequenceFocus'
+import { createIndexedRovingFocus } from './indexedRovingFocus'
 
 const COUNT = 5
 const onReveal = vi.fn<(index: number) => void>()
 const onKeydown = vi.fn<(moved: unknown) => void>()
-/** 部品が createSequenceFocus より先にキーを使う処理 */
+/** 部品が createIndexedRovingFocus より先にキーを使う処理 */
 const beforeKeydown = vi.fn<(event: Event) => void>()
 
 /** 最初は 1 から 3 番目だけが見えていて reveal した項目だけに切り替わる一覧 */
 const list = definePrimitive({
-  name: 'sequence-focus-test',
+  name: 'indexed-roving-focus-test',
   options: {},
   state: (_options: {}) => ({ focused: null as string | null, visible: [1, 2, 3] }),
   api: context => ({
-    focus: createSequenceFocus(context, {
+    focus: createIndexedRovingFocus(context, {
       slot: 'item',
       key: 'focused',
       count: () => COUNT,
@@ -58,7 +58,7 @@ function renderFocusedOn(index: number) {
   act(() => item(index).focus())
 }
 
-describe('createSequenceFocus', () => {
+describe('createIndexedRovingFocus', () => {
   beforeEach(() => {
     vi.clearAllMocks()
   })

@@ -1,4 +1,3 @@
-import { useMemo } from 'react'
 import { createPortal } from 'react-dom'
 
 import {
@@ -11,76 +10,64 @@ import {
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { articleImageUrl } from '@/lib/media'
-import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
-
-import { WalkMinimapPhoto } from '../primitive'
+import { WalkMinimapPhoto, WalkMinimapPhotoPoints } from '../primitive'
+import { photoBlurStyle, PhotoThumbnail } from './PhotoThumbnail'
 
 import styles from './PhotoPoints.module.css'
 
 type Props = {
-  locations: readonly PostImageLocation[]
-  /** 点を描く場所 locations と同じ順 */
-  containers: readonly HTMLElement[]
-  preview: HoverCardController<number>
+  preview: HoverCardController<PostImageLocation>
   photoHref: (photo: PostImageLocation) => string
 }
 
 /** 地図上の写真の点と カーソルを合わせたときのプレビュー */
-export function PhotoPoints({ locations, containers, preview, photoHref }: Props) {
-  // ThumbHash の復号は重いので写真が変わったときだけにする
-  const photos = useMemo(
-    () =>
-      locations.map(location => {
-        const blur = thumbHashToBlurDataURL(location.thumbHash)
-        return { location, backgroundImage: blur ? `url(${blur})` : undefined }
-      }),
-    [locations],
-  )
-
+export function PhotoPoints({ preview, photoHref }: Props) {
   return (
     <>
-      {containers.map((container, index) => {
-        const photo = photos[index]
-        if (!photo) return null
-        // Leaflet が作ったマーカーの中に React の部品を描く
-        return createPortal(
-          <WalkMinimapPhoto
-            value={index}
-            className={styles.photo_point}
-            aria-label={`${index + 1} 枚目の写真へ移動`}
-            style={{ backgroundImage: photo.backgroundImage }}
-            render={
-              <HoverCardTrigger
-                controller={preview}
-                payload={index}
-                href={photoHref(photo.location)}
-              />
-            }
-          />,
-          container,
-          index,
-        )
-      })}
+      <WalkMinimapPhotoPoints>
+        {({ photoPoints }) =>
+          // Leaflet が作ったマーカーの中に React の部品を描く
+          photoPoints.map(({ index, photo, container }) =>
+            createPortal(
+              <PhotoPoint index={index} photo={photo} preview={preview} href={photoHref(photo)} />,
+              container,
+              photo.id,
+            ),
+          )
+        }
+      </WalkMinimapPhotoPoints>
       {/* プレビューは 1 つだけ用意して 指している点の写真に差し替える */}
       <HoverCard controller={preview} delay={100} closeDelay={100}>
-        <HoverCardContent<number> side="top" sideOffset={10} className={styles.preview}>
-          {({ payload }) => {
-            const photo = payload === undefined ? undefined : photos[payload]
-            if (!photo) return null
-            return (
+        <HoverCardContent<PostImageLocation> side="top" sideOffset={10} className={styles.preview}>
+          {({ payload: photo }) =>
+            photo && (
               <>
-                <img
-                  src={articleImageUrl(photo.location)}
-                  alt=""
-                  style={{ backgroundImage: photo.backgroundImage }}
-                />
+                <PhotoThumbnail photo={photo} />
                 <HoverCardArrow className={styles.preview_arrow} />
               </>
             )
-          }}
+          }
         </HoverCardContent>
       </HoverCard>
     </>
+  )
+}
+
+type PhotoPointProps = {
+  index: number
+  photo: PostImageLocation
+  preview: HoverCardController<PostImageLocation>
+  href: string
+}
+
+function PhotoPoint({ index, photo, preview, href }: PhotoPointProps) {
+  return (
+    <WalkMinimapPhoto
+      value={index}
+      className={styles.photo_point}
+      aria-label={`${index + 1} 枚目の写真へ移動`}
+      style={photoBlurStyle(photo)}
+      render={<HoverCardTrigger controller={preview} payload={photo} href={href} />}
+    />
   )
 }

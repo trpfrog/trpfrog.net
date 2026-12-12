@@ -16,29 +16,38 @@ import {
   WalkMinimapNearestPhoto,
   type WalkMinimapOptions,
   WalkMinimapPhoto,
+  WalkMinimapPhotoPoints,
   WalkMinimapRoot,
 } from '.'
 import { photoLocation } from './photoLocation.fixture'
 
 const routeMap = vi.hoisted(() => ({
-  create: vi.fn<(options: { locations: readonly unknown[] }) => void>(),
-  showCurrentLocation: vi.fn<() => void>(),
+  create: vi.fn<(options: { route: { photos: readonly unknown[] } }) => void>(),
+  setCurrentLocation: vi.fn<(location: unknown) => void>(),
   panTo: vi.fn<(location: unknown) => void>(),
   remove: vi.fn<() => void>(),
+  markers: [] as { index: number; container: HTMLElement }[],
   moveMap: (_visiblePhotoIndexes: number[]) => {},
 }))
-vi.mock('./map/routeMap', () => ({
-  createRouteMap: (
+vi.mock('./map/leafletRouteMap', () => ({
+  createLeafletRouteMap: (
     _container: HTMLElement,
     options: {
-      locations: readonly unknown[]
+      route: { photos: readonly unknown[] }
       onVisiblePhotosChange: (indexes: number[]) => void
     },
   ) => {
     routeMap.create(options)
     routeMap.moveMap = options.onVisiblePhotosChange
-    const { showCurrentLocation, panTo, remove } = routeMap
-    return { photoPointContainers: [], showCurrentLocation, panTo, remove }
+    const { setCurrentLocation, panTo, remove } = routeMap
+    return {
+      photoMarkers: routeMap.markers,
+      isMoving: () => false,
+      isInside: () => true,
+      setCurrentLocation,
+      panTo,
+      remove,
+    }
   },
 }))
 
@@ -95,6 +104,9 @@ function renderMinimap(
         />
         <WalkMinimapDirection data-testid="direction" />
         <WalkMinimapMap />
+        <WalkMinimapPhotoPoints data-testid="photo-points">
+          {({ photoPoints }) => photoPoints.map(({ photo }) => photo.id).join(' ')}
+        </WalkMinimapPhotoPoints>
         {route.map((_location, index) => (
           <WalkMinimapPhoto key={index} value={index} href={`#${index}`}>
             {`写真 ${index}`}
@@ -124,8 +136,9 @@ describe('WalkMinimap', () => {
   const scrollTo = vi.fn<(options: ScrollToOptions) => void>()
 
   beforeEach(() => {
-    vi.useFakeTimers({ toFake: ['requestAnimationFrame', 'cancelAnimationFrame'] })
+    vi.useFakeTimers({ toFake: ['requestAnimationFrame', 'cancelAnimationFrame', 'performance'] })
     vi.clearAllMocks()
+    routeMap.markers = []
     vi.stubGlobal('scrollY', 0)
     vi.stubGlobal('scrollTo', scrollTo)
     scrollTo.mockImplementation(({ top }) => void vi.stubGlobal('scrollY', top))
@@ -187,6 +200,98 @@ describe('WalkMinimap', () => {
       locations[index],
       expect.objectContaining({ isOnCurrentPage: true, reason: 'photo-press' }),
     )
+  })
+
+  it('動きを減らす設定なら 選んだ写真へ一度に移る', () => {
+    vi.spyOn(window, 'matchMedia').mockReturnValue({ matches: true } as MediaQueryList)
+    renderMinimap()
+    nextFrame()
+    fireEvent.click(screen.getByRole('link', { name: '写真 1' }))
+    expect(scrollTo).toHaveBeenCalledExactlyOnceWith({ top: centerOfPhoto(2), behavior: 'instant' })
+  })
+
+  it('選んだ写真がまだ本文になければ 現れてから移る', () => {
+    const { show, onLinkedPhotoReach } = renderMinimap({
+      page: BLOG_PAGE_NUMBER__1,
+      photoKeys: ['a'],
+    })
+    nextFrame()
+    fireEvent.click(screen.getByRole('link', { name: '写真 1' }))
+    expect(scrollTo).not.toHaveBeenCalled()
+
+    show({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] }, [...locations])
+    nextFrame()
+    expect(scrollTo).toHaveBeenCalledExactlyOnceWith({ top: centerOfPhoto(2), behavior: 'instant' })
+    expect(onLinkedPhotoReach).not.toHaveBeenCalled()
+  })
+
+  it('選んだ写真が現れる前に読み進めたら 引き戻さない', () => {
+    const { show } = renderMinimap({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a'] })
+    nextFrame()
+    fireEvent.click(screen.getByRole('link', { name: '写真 1' }))
+    vi.stubGlobal('scrollY', 10)
+    fireEvent.scroll(window)
+    nextFrame()
+
+    show({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] }, [...locations])
+    nextFrame()
+    expect(scrollTo).not.toHaveBeenCalled()
+  })
+
+  it('選んだ写真が現れる前にページを移ったら 戻ってきても移らない', () => {
+    const { show } = renderMinimap({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a'] })
+    nextFrame()
+    fireEvent.click(screen.getByRole('link', { name: '写真 1' }))
+    show({ page: page2, photoKeys: ['c'] })
+    nextFrame()
+    show({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] })
+    nextFrame()
+    expect(scrollTo).not.toHaveBeenCalled()
+  })
+
+  it('横に並んだ写真の 2 枚目を選ぶと その撮影地点を表示する', () => {
+    renderMinimap({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] })
+    for (const photo of document.querySelectorAll<HTMLElement>('[data-top]')) {
+      photo.dataset.top = String(PHOTO_INTERVAL)
+    }
+    nextFrame()
+    const select = (index: number) => {
+      fireEvent.click(screen.getByRole('link', { name: `写真 ${index}` }))
+      fireEvent.scroll(window)
+      act(() => void vi.advanceTimersByTime(1000))
+      return screen.getByTestId('nearest-photo').textContent
+    }
+    expect(select(1)).toBe('b')
+    expect(select(0)).toBe('a')
+  })
+
+  it('ページを移ったら 前のページで中央に合わせた写真へ引き戻さない', () => {
+    const [photoA] = locations
+    const page1 = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] }
+    const { show } = renderMinimap({ ...page1, linkedPhotoId: photoA.id })
+    nextFrame()
+    show({ page: page2, photoKeys: ['c'] })
+    nextFrame()
+    scrollTo.mockClear()
+
+    show(page1)
+    nextFrame()
+    expect(scrollTo).not.toHaveBeenCalled()
+  })
+
+  it('歩いていない区間を挟む写真へ移るとき 地図に途中の場所を渡さない', async () => {
+    const far = photoLocation({ id: 'far', key: 'b', lat: 36, lng: 139 })
+    const { show } = renderMinimap({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] })
+    show({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] }, [locations[0], far])
+    nextFrame()
+    await vi.waitFor(() => expect(routeMap.create).toHaveBeenCalled())
+    routeMap.setCurrentLocation.mockClear()
+
+    fireEvent.click(screen.getByRole('link', { name: '写真 1' }))
+    fireEvent.scroll(window)
+    act(() => void vi.advanceTimersByTime(1000))
+    const latitudes = routeMap.setCurrentLocation.mock.calls.map(([location]) => location)
+    expect(latitudes).toEqual([expect.objectContaining({ lat: 36 })])
   })
 
   it('全ページ表示では別のページの写真にもスクロールする', () => {
@@ -361,10 +466,22 @@ describe('WalkMinimap', () => {
     renderMinimap()
     nextFrame()
     await vi.waitFor(() => expect(routeMap.create).toHaveBeenCalledOnce())
-    routeMap.showCurrentLocation.mockClear()
+    routeMap.setCurrentLocation.mockClear()
 
     act(() => routeMap.moveMap([1]))
-    expect(routeMap.showCurrentLocation).not.toHaveBeenCalled()
+    expect(routeMap.setCurrentLocation).not.toHaveBeenCalled()
+  })
+
+  it('同じ地点のまま写真だけが変わったら 地図を作り直さずに点の写真を差し替える', async () => {
+    routeMap.markers = [0, 2].map(index => ({ index, container: document.createElement('div') }))
+    const { show } = renderMinimap()
+    const points = () => screen.getByTestId('photo-points').textContent
+    await vi.waitFor(() => expect(points()).toBe('a a~2'))
+
+    const renamed = [photoLocation({ id: 'new', lat: 35, lng: 139 }), ...locations.slice(1)]
+    show({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] }, renamed)
+    expect(points()).toBe('new a~2')
+    expect(routeMap.create).toHaveBeenCalledOnce()
   })
 
   it('撮影地点が変わったときだけ地図を描き直す', async () => {
@@ -378,7 +495,7 @@ describe('WalkMinimap', () => {
     show({ page: page2, photoKeys: ['c', 'd'] }, extended)
     expect(routeMap.remove).toHaveBeenCalledOnce()
     expect(routeMap.create).toHaveBeenLastCalledWith(
-      expect.objectContaining({ locations: extended }),
+      expect.objectContaining({ route: expect.objectContaining({ photos: extended }) }),
     )
   })
 })

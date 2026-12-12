@@ -43,7 +43,7 @@ describe('createPageScroll', () => {
     const events: ('layout' | Viewport)[] = []
     const pageScroll = createPageScroll({
       onLayout: () => events.push('layout'),
-      onScroll: viewport => events.push(viewport),
+      onViewportChange: viewport => events.push(viewport),
     })
     const bind = () => {
       const cleanup = pageScroll.bind()

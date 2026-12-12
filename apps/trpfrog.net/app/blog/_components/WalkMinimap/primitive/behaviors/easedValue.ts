@@ -1,5 +1,7 @@
 import type { PrimitiveContext } from '@ui-sdk/core'
 
+import { prefersReducedMotion } from './prefersReducedMotion'
+
 export interface Easing {
   durationMs: number
   /** 1 なら等速 大きいほど出だしと止まり際がゆっくりになる */
@@ -15,8 +17,6 @@ interface Animation<Value> extends Easing {
 function easeInOut(t: number, strength: number): number {
   return t < 0.5 ? (2 * t) ** strength / 2 : 1 - (2 - 2 * t) ** strength / 2
 }
-
-const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /** 値を ease-in-out で動かし 動くたびに onChange で知らせる */
 export function createEasedValue<Value>(

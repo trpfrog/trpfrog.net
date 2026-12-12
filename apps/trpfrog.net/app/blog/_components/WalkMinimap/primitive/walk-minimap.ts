@@ -3,16 +3,21 @@ import { type ChangeDetails, css, definePrimitive, dispatch, live, selects } fro
 import type { PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
 import { type Article, createArticlePhotos } from './article/articlePhotos'
-import { createSequenceFocus } from './behaviors/sequenceFocus'
-import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from './map/mapView'
+import { createIndexedRovingFocus } from './behaviors/indexedRovingFocus'
+import type { PhotoMarker } from './map/leafletRouteMap'
+import { createMapController } from './map/mapController'
 import { createLocationEaser } from './motion/locationEaser'
-import { type CurrentLocation, isSameRoute, latLngAt } from './route'
+import { createRoute, type CurrentLocation, type DisplayedPosition } from './route/route'
 
 type PhotoSelectReason = 'photo-press' | 'imperative'
 
 type PhotoSelectDetails = ChangeDetails<PhotoSelectReason> & { isOnCurrentPage: boolean }
 
-export interface WalkMinimapOptions extends Article {
+export interface WalkMinimapOptions {
+  /** 撮影地点のある写真 歩いた順 */
+  locations: readonly PostImageLocation[]
+  /** いま読んでいるページ */
+  page: Article['page']
   /** リンクで指定された写真 本文に現れたら画面の中央に出す */
   linkedPhotoId?: PostPhotoId
   onLinkedPhotoReach?: () => void
@@ -21,7 +26,14 @@ export interface WalkMinimapOptions extends Article {
   onMapMoveStart?: () => void
 }
 
-interface WalkMinimapState extends MapViewState {
+/** 地図の上に描く写真の点 */
+interface PhotoPoint extends PhotoMarker {
+  photo: PostImageLocation
+}
+
+interface WalkMinimapState {
+  photoPoints: readonly PhotoPoint[]
+  visiblePhotoIndexes: readonly number[]
   currentLocation: CurrentLocation | undefined
   nearestPhoto: PostImageLocation | undefined
   /** Tab で地図に入ったときにフォーカスする写真の点 */
@@ -48,91 +60,111 @@ export const walkMinimap = definePrimitive({
     currentLocation: undefined,
     nearestPhoto: undefined,
     focusedPhoto: null,
-    ...EMPTY_MAP_VIEW,
+    photoPoints: [],
+    visiblePhotoIndexes: [],
   }),
   api: context => {
     const { store, options } = context
-    let { locations, page, linkedPhotoId } = options()
+    let { linkedPhotoId } = options()
+    let article: Article = {
+      route: createRoute(options().locations),
+      page: options().page,
+    }
 
-    // 本文のスクロール → articlePhotos → locationEaser → mapView の順に現在地が伝わる
-    const mapView = createMapView({
-      getLocations: () => locations,
+    // 本文のスクロール → articlePhotos → locationEaser → mapController の順に現在地が伝わる
+    const mapController = createMapController({
+      getRoute: () => article.route,
       getCurrentLocation: () => store.get().currentLocation,
       onMoveStart: () => options().onMapMoveStart?.(),
-      onChange: change => store.set(change),
+      onPhotoMarkersChange: updatePhotoPoints,
+      onVisiblePhotosChange: visiblePhotoIndexes => store.set({ visiblePhotoIndexes }),
     })
     const locationEaser = createLocationEaser(context, {
-      getRoute: () => locations,
-      onChange: progress => {
-        const latLng = progress && latLngAt(locations, progress.fractionalPhotoIndex)
-        const currentLocation = latLng && { ...latLng, ...progress }
-        store.set({
-          currentLocation,
-          nearestPhoto:
-            currentLocation && locations[Math.round(currentLocation.fractionalPhotoIndex)],
-        })
-        mapView.showCurrentLocation(currentLocation)
-      },
+      getRoute: () => article.route,
+      onChange: updateDisplayedPosition,
     })
     const articlePhotos = createArticlePhotos({
-      getArticle: () => ({ locations, page }),
-      onReadingProgress: locationEaser.moveTo,
+      getArticle: () => article,
+      onReadingPositionChange: locationEaser.moveTo,
       onLinkedPhotoReach: () => options().onLinkedPhotoReach?.(),
     })
-    articlePhotos.setLinkedPhoto(linkedPhotoId)
+    articlePhotos.awaitLinkedPhoto(linkedPhotoId)
+
+    function updateDisplayedPosition(position: DisplayedPosition | undefined) {
+      const resolved = position && article.route.resolve(position)
+      store.set({ currentLocation: resolved?.location, nearestPhoto: resolved?.nearestPhoto })
+      mapController.showCurrentLocation(resolved?.location)
+    }
+
+    function updatePhotoPoints(markers: readonly PhotoMarker[]) {
+      const { photos } = article.route
+      store.set({
+        photoPoints: markers.flatMap(({ index, container }) => {
+          const photo = photos[index]
+          return photo ? [{ index, photo, container }] : []
+        }),
+      })
+    }
 
     // 地図の写真の点は Tab 1 回で入り 矢印キーで歩いた順に移る
-    const photoFocus = createSequenceFocus(context, {
+    const photoFocus = createIndexedRovingFocus(context, {
       slot: 'photo',
       key: 'focusedPhoto',
-      count: () => locations.length,
+      count: () => article.route.photos.length,
       // 前にフォーカスした写真は覚えず 毎回 preferred から入る
       remember: false,
       // Tab で最初に入るのは現在地の写真
-      preferred: ({ props }) => locations[props.value] === store.get().nearestPhoto,
+      preferred: ({ props }) => article.route.photos[props.value] === store.get().nearestPhoto,
       // 地図の外の点にフォーカスすると見えないうえにページがスクロールする
       focusable: ({ props }) => store.get().visiblePhotoIndexes.includes(props.value),
       // 見えていない点へは地図を動かしてからフォーカスが移る
       reveal: index => {
-        const photo = locations[index]
-        if (photo) mapView.panTo(photo)
+        const photo = article.route.photos[index]
+        if (photo) mapController.revealPhoto(photo)
       },
     })
 
     context.onOptions(next => {
+      const { route } = article
       const isLinkChanged = next.linkedPhotoId !== linkedPhotoId
-      if (isLinkChanged) {
-        linkedPhotoId = next.linkedPhotoId
-        articlePhotos.setLinkedPhoto(linkedPhotoId)
-      }
-      const isArticleChanged = next.locations !== locations || next.page !== page
+      const isPageChanged = next.page !== article.page
+      const isLocationsChanged = next.locations !== route.photos
+      const isRouteChanged = !route.isSameAs(next.locations)
+
+      linkedPhotoId = next.linkedPhotoId
+      if (isPageChanged) articlePhotos.resetNavigation()
+      if (isPageChanged || isLinkChanged) articlePhotos.awaitLinkedPhoto(linkedPhotoId)
       // リンクの指定が消えただけなら現在地は変わらない
-      if (!isArticleChanged && !(isLinkChanged && linkedPhotoId)) return
-      const isRouteChanged = !isSameRoute(next.locations, locations)
-      ;({ locations, page } = next)
+      if (!isPageChanged && !isLocationsChanged && !(isLinkChanged && linkedPhotoId)) return
+
+      article = {
+        route: isLocationsChanged ? createRoute(next.locations) : route,
+        page: next.page,
+      }
       // 前に見ていた場所から動かして見せない
       locationEaser.clear()
-      if (isRouteChanged) mapView.redraw()
+      if (isRouteChanged) mapController.recreateMap()
+      else if (isLocationsChanged) updatePhotoPoints(store.get().photoPoints)
       articlePhotos.remeasure()
     })
 
     return {
       bindArticle: articlePhotos.bind,
-      bindMap: mapView.bind,
+      bindMap: mapController.bind,
       photoFocus,
       selectPhoto: (
         index: number,
         details: { reason: PhotoSelectReason; event?: Event } = { reason: 'imperative' },
       ) => {
-        const photo = locations[index]
+        const photo = article.route.photos[index]
         if (!photo) return
         // 全ページ表示ではどの写真もいまのページにある
-        const isOnCurrentPage = page === 'all' || page === photo.page
+        const isOnCurrentPage = article.page === 'all' || article.page === photo.page
         const isCanceled = dispatch(context, 'onPhotoSelect', photo, {
           ...details,
           isOnCurrentPage,
         })
-        if (isOnCurrentPage && !isCanceled) articlePhotos.scrollTo(index)
+        if (isOnCurrentPage && !isCanceled) articlePhotos.requestScrollTo(photo.id)
       },
     }
   },
@@ -150,8 +182,8 @@ export const walkMinimap = definePrimitive({
       })),
     }),
     map: slot({ role: 'group', bind: (el, part) => part.api.bindMap(el) }),
-    'photo-points': slot<{}, { photoPointContainers: readonly HTMLElement[] }>({
-      state: state => ({ photoPointContainers: state.photoPointContainers }),
+    'photo-points': slot<{}, Pick<WalkMinimapState, 'photoPoints'>>({
+      state: ({ photoPoints }) => ({ photoPoints }),
     }),
     photo: slot<{ value: number }>({
       props: { value: 'number' },

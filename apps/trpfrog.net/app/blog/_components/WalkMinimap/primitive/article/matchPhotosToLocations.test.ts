@@ -22,7 +22,7 @@ describe('matchPhotosToLocations', () => {
   it('そのページの地点から順に対応づける', () => {
     const paged = [point('a', 35), point('b', 35, undefined, 2)]
     expect(matchPhotosToLocations(paged, page2, [figure('b', 100)])).toEqual([
-      expect.objectContaining({ locationIndex: 1, top: 100, bottom: 110 }),
+      expect.objectContaining({ id: 'b', locationIndex: 1, top: 100, bottom: 110 }),
     ])
     expect(
       matchPhotosToLocations(paged, BLOG_PAGE_NUMBER__1, [figure('a', 0), figure('b', 100)]).map(

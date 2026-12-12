@@ -3,10 +3,8 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { articleImageUrl } from '@/lib/media'
-import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
-
 import { WalkMinimapNearestPhoto } from '../primitive'
+import { PhotoThumbnail } from './PhotoThumbnail'
 
 import styles from './GoogleMapsLink.module.css'
 
@@ -23,15 +21,9 @@ export function GoogleMapsLink() {
       className={styles.google_maps_link}
       render={(props, { location }) => {
         if (!location) return <></>
-        // 写真が読み込まれるまでは ThumbHash のぼかし画像を見せる
-        const blur = thumbHashToBlurDataURL(location.thumbHash)
         return (
           <a {...props} href={googleMapsUrl(location)}>
-            <img
-              src={articleImageUrl(location)}
-              alt=""
-              style={{ backgroundImage: blur ? `url(${blur})` : undefined }}
-            />
+            <PhotoThumbnail photo={location} />
             <span className={styles.google_maps_label}>Googleマップで表示</span>
             <FontAwesomeIcon icon={faArrowUpRightFromSquare} />
           </a>

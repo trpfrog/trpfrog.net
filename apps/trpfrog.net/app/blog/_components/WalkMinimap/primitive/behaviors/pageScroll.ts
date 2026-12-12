@@ -6,11 +6,11 @@ export interface Viewport {
 
 /**
  * ページのスクロールと高さの変化を 1 フレームに 1 回にまとめて知らせる
- * 高さが変わったときは onLayout の後に onScroll を呼ぶ
+ * 高さが変わったときは onLayout の後に onViewportChange を呼ぶ
  */
 export function createPageScroll(handlers: {
   onLayout: () => void
-  onScroll: (viewport: Viewport) => void
+  onViewportChange: (viewport: Viewport) => void
 }) {
   let isBound = false
   let frame = 0
@@ -22,7 +22,10 @@ export function createPageScroll(handlers: {
         isLayoutChanged = false
         handlers.onLayout()
       }
-      handlers.onScroll({ top: window.scrollY, bottom: window.scrollY + window.innerHeight })
+      handlers.onViewportChange({
+        top: window.scrollY,
+        bottom: window.scrollY + window.innerHeight,
+      })
     })
   }
   const refresh = () => {

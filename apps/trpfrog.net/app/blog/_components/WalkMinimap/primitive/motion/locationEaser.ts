@@ -1,15 +1,17 @@
 import type { PrimitiveContext } from '@ui-sdk/core'
 
 import { createEasedValue, type Easing } from '../behaviors/easedValue'
-import { distanceMeters, type LatLng, latLngAt, type RouteProgress, shortestTurn } from '../route'
+import { shortestTurn } from '../route/geo'
+import type { DisplayedPosition, ReadingPosition, Route } from '../route/route'
 
-/** いま地図に表示している現在地 */
+/** 動かしている値 DisplayedPosition に 次の動かし方を決める情報を足したもの */
 type Shown = {
   fractionalPhotoIndex: number
   /** 向きが分からない間は最後に分かった向き */
   direction: number
   hasDirection: boolean
-  isInterpolated: boolean
+  /** 目標位置の求め方 動いている途中でも変わらない */
+  source: ReadingPosition['source']
 }
 
 const interpolate = (from: Shown, to: Shown, ratio: number): Shown => ({
@@ -17,18 +19,19 @@ const interpolate = (from: Shown, to: Shown, ratio: number): Shown => ({
     from.fractionalPhotoIndex + (to.fractionalPhotoIndex - from.fractionalPhotoIndex) * ratio,
   direction: from.direction + (to.direction - from.direction) * ratio,
   hasDirection: to.hasDirection,
-  isInterpolated: to.isInterpolated,
+  source: to.source,
 })
 
 /** 補完中のスクロールで少しだけ動いた */
 const isSmallStep = (from: Shown, to: Shown) =>
   to.fractionalPhotoIndex === from.fractionalPhotoIndex ||
-  ((from.isInterpolated || to.isInterpolated) &&
+  ((from.source === 'between-photos' || to.source === 'between-photos') &&
     Math.abs(to.fractionalPhotoIndex - from.fractionalPhotoIndex) < 1)
 
 /**
- * 現在地が写真から写真へ跳んだときに ルート上を ease-in-out で動かして見せる
- * 補完中のスクロールで少しずつ動くときはそのまま追う
+ * 本文から求めた目標位置を 地図に見せる位置へ変える
+ * スクロールで少しずつ動くときはそのまま追い 写真から写真へ跳んだときだけ ease-in-out で動かして見せる
+ * 歩いていない区間を挟むときは 途中を見せずに移る
  */
 export function createLocationEaser(
   context: Pick<PrimitiveContext<unknown, object, string>, 'onDestroy'>,
@@ -36,32 +39,22 @@ export function createLocationEaser(
     getRoute,
     onChange,
   }: {
-    getRoute: () => readonly LatLng[]
-    onChange: (progress: RouteProgress | undefined) => void
+    getRoute: () => Route
+    onChange: (position: DisplayedPosition | undefined) => void
   },
 ) {
   const shown = createEasedValue<Shown>(context, {
     interpolate,
-    onChange: ({ fractionalPhotoIndex, direction, hasDirection, isInterpolated }) =>
-      onChange({
-        fractionalPhotoIndex,
-        direction: hasDirection ? direction : undefined,
-        isInterpolated,
-      }),
+    onChange: ({ fractionalPhotoIndex, direction, hasDirection }) =>
+      onChange({ fractionalPhotoIndex, direction: hasDirection ? direction : undefined }),
   })
-
-  const distanceBetween = (from: Shown, to: Shown) => {
-    const start = latLngAt(getRoute(), from.fractionalPhotoIndex)
-    const end = latLngAt(getRoute(), to.fractionalPhotoIndex)
-    return start && end ? distanceMeters(start, end) : 0
-  }
 
   const clear = () => {
     shown.reset()
     onChange(undefined)
   }
 
-  const moveTo = (next: RouteProgress | undefined) => {
+  const moveTo = (next: ReadingPosition | undefined) => {
     if (!next) return clear()
     const from = shown.get()
     const lastDirection = from?.direction ?? 0
@@ -70,11 +63,13 @@ export function createLocationEaser(
       direction:
         next.direction === undefined ? lastDirection : nearestAngle(lastDirection, next.direction),
       hasDirection: next.direction !== undefined,
-      isInterpolated: next.isInterpolated,
+      source: next.source,
     }
     // 初めて表示するときと スクロールを追うだけのときは動かして見せない
     if (!from || (!shown.isMoving() && isSmallStep(from, to))) return shown.jumpTo(to)
-    shown.easeTo(to, easingFor(distanceBetween(from, to)))
+    const section = getRoute().sectionBetween(from.fractionalPhotoIndex, to.fractionalPhotoIndex)
+    if (!section.isConnected) return shown.jumpTo(to)
+    shown.easeTo(to, easingFor(section.distanceMeters))
   }
 
   return { moveTo, clear }

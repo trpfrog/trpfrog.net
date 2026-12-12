@@ -1,26 +1,27 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
-import type { RouteProgress } from '../route'
+import { createRoute, type DisplayedPosition, type ReadingPosition } from '../route/route'
 import { createLocationEaser } from './locationEaser'
 
-const route = [
+const route = createRoute([
   { lat: 35, lng: 139 },
   { lat: 35.001, lng: 139 },
-]
-const atPhoto = (index: number, direction?: number): RouteProgress => ({
+])
+const atPhoto = (index: number, direction?: number): ReadingPosition => ({
   direction,
   fractionalPhotoIndex: index,
-  isInterpolated: false,
+  source: 'photo',
 })
 
 /** 2 地点が北へ meters だけ離れたルート */
-const routeOf = (meters: number) => [
-  { lat: 0, lng: 139 },
-  { lat: meters / 111_195, lng: 139 },
-]
+const routeOf = (meters: number) =>
+  createRoute([
+    { lat: 0, lng: 139 },
+    { lat: meters / 111_195, lng: 139 },
+  ])
 
 function setup(getRoute = () => route) {
-  const onChange = vi.fn<(current: RouteProgress | undefined) => void>()
+  const onChange = vi.fn<(current: DisplayedPosition | undefined) => void>()
   return {
     easer: createLocationEaser({ onDestroy: () => {} }, { getRoute, onChange }),
     onChange,
@@ -51,23 +52,17 @@ describe('createLocationEaser', () => {
 
   it('スクロールで補完中の位置から写真に着いたらすぐその地点を表示する', () => {
     const { easer, onChange } = setup()
-    easer.moveTo({ fractionalPhotoIndex: 0.99, isInterpolated: true })
+    easer.moveTo({ fractionalPhotoIndex: 0.99, source: 'between-photos' })
     easer.moveTo(atPhoto(1))
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({
-      fractionalPhotoIndex: 1,
-      isInterpolated: false,
-    })
+    expect(onChange.mock.lastCall?.[0]).toMatchObject({ fractionalPhotoIndex: 1 })
   })
 
   it('同じ写真の地点に留まった後もスクロールにすぐ追従する', () => {
     const { easer, onChange } = setup()
     easer.moveTo(atPhoto(0))
     easer.moveTo(atPhoto(0))
-    easer.moveTo({ fractionalPhotoIndex: 0.01, isInterpolated: true })
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({
-      fractionalPhotoIndex: 0.01,
-      isInterpolated: true,
-    })
+    easer.moveTo({ fractionalPhotoIndex: 0.01, source: 'between-photos' })
+    expect(onChange.mock.lastCall?.[0]).toMatchObject({ fractionalPhotoIndex: 0.01 })
   })
 
   it('向きのない写真に着いたら向きを渡さない', () => {
@@ -108,14 +103,31 @@ describe('createLocationEaser', () => {
     expect(progressOf(far)).toBeLessThan(1)
   })
 
-  it('どれだけ遠くても 650 ミリ秒ほどで着く', () => {
-    const { easer, onChange } = setup(() => routeOf(1_000_000))
+  it('どれだけ遠くまで歩いても 650 ミリ秒ほどで着く', () => {
+    const photoCount = 100
+    const longWalk = createRoute(
+      Array.from({ length: photoCount }, (_, i) => ({ lat: i * 0.02, lng: 139 })),
+    )
+    const { easer, onChange } = setup(() => longWalk)
     easer.moveTo(atPhoto(0))
-    easer.moveTo(atPhoto(1))
-    vi.advanceTimersByTime(640)
-    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBeLessThan(1)
-    vi.advanceTimersByTime(30)
-    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBe(1)
+    easer.moveTo(atPhoto(photoCount - 1))
+    vi.advanceTimersByTime(630)
+    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBeLessThan(photoCount - 1)
+    vi.advanceTimersByTime(40)
+    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBe(photoCount - 1)
+  })
+
+  it('歩いていない区間を挟むときは 途中の位置を見せずに移る', () => {
+    const far = { lat: 35.5, lng: 139 }
+    const { easer, onChange } = setup(() =>
+      createRoute([...route.photos, far, { ...far, lat: 35.501 }]),
+    )
+    easer.moveTo(atPhoto(0))
+    onChange.mockClear()
+
+    easer.moveTo(atPhoto(3))
+    vi.advanceTimersByTime(1000)
+    expect(onChange.mock.calls.map(([position]) => position?.fractionalPhotoIndex)).toEqual([3])
   })
 
   it.each([

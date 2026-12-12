@@ -1,8 +1,8 @@
 import { createRovingFocus, type RovingFocusOptions } from '@ui-sdk/core'
 import type { Except } from 'type-fest'
 
-/** 項目が並びの何番目かを value で受け取る */
-type SequenceItemProps = { value: number }
+/** slot のキーは 0 からの連番にし 並びの何番目かを value で受け取る */
+type IndexedItemProps = { value: number }
 
 /** 矢印キーなら前後 Home と End なら両端の番号 */
 function indexAfterKey(event: KeyboardEvent, index: number, count: number) {
@@ -27,21 +27,21 @@ function indexAfterKey(event: KeyboardEvent, index: number, count: number) {
  * Tab 1 回で入り 矢印キーで並び順に移る createRovingFocus
  * focusable でない項目へは reveal で見えるようにしてから移る
  */
-export function createSequenceFocus<State extends object>(
+export function createIndexedRovingFocus<State extends object>(
   context: Parameters<typeof createRovingFocus<State>>[0],
   {
     count,
     reveal,
     ...options
   }: Except<
-    RovingFocusOptions<State, SequenceItemProps>,
+    RovingFocusOptions<State, IndexedItemProps>,
     'orientation' | 'loop' | 'move' | 'reveal'
   > & {
     count: () => number
     reveal: (index: number) => void
   },
 ) {
-  const roving = createRovingFocus<State, SequenceItemProps>(context, {
+  const roving = createRovingFocus<State, IndexedItemProps>(context, {
     ...options,
     reveal: key => reveal(Number(key)),
   })
