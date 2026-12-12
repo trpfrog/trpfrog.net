@@ -96,7 +96,8 @@ function useMinimap({ slug, locations }: Props) {
   const rootProps = {
     locations,
     page,
-    onOtherPagePhotoSelect: (index: number) => router.push(photoHref(index)),
+    // 写真までのスクロールは WalkMinimapRoot がする
+    onOtherPagePhotoSelect: (index: number) => router.push(photoHref(index), { scroll: false }),
     onMapMoveStart: () => preview.close(),
   }
   const map = (

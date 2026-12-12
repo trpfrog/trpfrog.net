@@ -13,7 +13,7 @@ import {
 } from './locate'
 import { createLocationEaser } from './locationEaser'
 import { photoFragment } from './photoFragment'
-import { scrollToCenter, trackPhotos } from './photoTracker'
+import { currentViewport, scrollToCenter, trackPhotos } from './photoTracker'
 import type { RouteMap } from './routeMap'
 
 export interface WalkMinimapOptions {
@@ -116,9 +116,9 @@ export const walkMinimap = definePrimitive({
           onMeasure: photos => {
             anchors = matchAnchors(locations, page, photos)
           },
-          onScroll: viewport => {
+          onScroll: () => {
             followPhotoLink()
-            easer.moveTo(locate(locations, anchors, viewport))
+            easer.moveTo(locate(locations, anchors, currentViewport()))
           },
         })
         return () => {

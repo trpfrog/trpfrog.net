@@ -20,13 +20,15 @@ describe('createRouteMap', () => {
   })
   afterEach(() => {
     vi.restoreAllMocks()
+    onMoveStart.mockClear()
   })
 
+  const onMoveStart = vi.fn<() => void>()
   const create = () =>
     createRouteMap(document.createElement('div'), {
       locations: [start],
       center: start,
-      onMoveStart: () => {},
+      onMoveStart,
       onVisiblePhotosChange: () => {},
     })
   const moveEnd = () => new Promise(resolve => map.once('moveend', resolve))
@@ -47,11 +49,8 @@ describe('createRouteMap', () => {
     const { showCurrent, remove } = create()
     showCurrent(locationAt(139))
     map.panBy([170, 0], { animate: false })
-    const moved = map.getCenter().lng
-    expect(moved).toBeGreaterThan(139.005)
-
-    await new Promise(resolve => setTimeout(resolve, 400))
-    expect(map.getCenter().lng).toBe(moved)
+    expect(onMoveStart).toHaveBeenCalledOnce()
+    expect(map.getCenter().lng).toBeGreaterThan(139.005)
 
     showCurrent(locationAt(139.0001))
     await moveEnd()

@@ -212,6 +212,13 @@ describe('WalkMinimap', () => {
     expect(scrollTo).not.toHaveBeenCalled()
   })
 
+  it('URL で指定された写真へ移るときに記事の冒頭から現在地をアニメーションさせない', () => {
+    window.history.replaceState(null, '', '/#photo-2')
+    renderMinimap()
+    nextFrame()
+    expect(screen.getByTestId('distance')).toHaveTextContent('1.1km')
+  })
+
   it('地図を動かしただけでは現在地へ戻さない', async () => {
     renderMinimap()
     nextFrame()
