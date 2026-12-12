@@ -28,7 +28,7 @@ thumbnail: https://media.trpfrog.net/blog/1f0db8a0090cc864.webp
 
 それまでチーム電通大はゲームセンターで遊びました。楽しかったです。
 
-![IMG_4090](/blog/6f29a3fd0c72e6a2.webp?w=1080&h=1440&th=m8YJFQhoWJl3KbaGdnmP6DH5aHf7)
+![IMG_4090](/blog/6f29a3fd0c72e6a2.webp?w=1080&h=1440&th=m8YJFQhoWJl3KbaGdnmP6DH5aHf7&lat=35.63189&lng=139.44808&dir=281)
 
 
 
@@ -44,7 +44,7 @@ thumbnail: https://media.trpfrog.net/blog/1f0db8a0090cc864.webp
 
 
 
-![IMG_4091](/blog/71bd45bb84ba5317.webp?w=1080&h=810&th=XNcJHYJQeGgul5epZXhnhKiQpgt4)
+![IMG_4091](/blog/71bd45bb84ba5317.webp?w=1080&h=810&th=XNcJHYJQeGgul5epZXhnhKiQpgt4&lat=35.61910&lng=139.45461&dir=228)
 
 **尾根幹線道路**です。オリンピックのロードレースで走ってたかもしれない
 
@@ -52,21 +52,21 @@ thumbnail: https://media.trpfrog.net/blog/1f0db8a0090cc864.webp
 
 
 
-![IMG_4093](/blog/9730d44bfa628fe5.webp?w=1080&h=810&th=W_gJFYJfhnaYWWZ6iWaId6mfVwa3)
+![IMG_4093](/blog/9730d44bfa628fe5.webp?w=1080&h=810&th=W_gJFYJfhnaYWWZ6iWaId6mfVwa3&lat=35.61782&lng=139.45506&dir=96)
 
 さて、山道に入りました。ここも進んでいきます。すると
 
 
 
-![IMG_4095](/blog/1fe8dea313e74baf.webp?w=1080&h=810&th=G8cNNYZ1eYiNiIifZ1ibZpmApQh4)
+![IMG_4095](/blog/1fe8dea313e74baf.webp?w=1080&h=810&th=G8cNNYZ1eYiNiIifZ1ibZpmApQh4&lat=35.61430&lng=139.46279&dir=294)
 
-![IMG_4097](/blog/1f0db8a0090cc864.webp?w=1080&h=810&th=XNcJPYZCWoiPd3iLfDeKc5hQRwl2)
+![IMG_4097](/blog/1f0db8a0090cc864.webp?w=1080&h=810&th=XNcJPYZCWoiPd3iLfDeKc5hQRwl2&lat=35.61264&lng=139.46463&dir=240)
 
 **黒川東営農団地**につきました！**農業やってる！**
 
 
 
-![IMG_4098](/blog/3d13f7ac831f2c7a.webp?w=1080&h=810&th=KegFFYB_iIeISJgql1imgYeA9G77)
+![IMG_4098](/blog/3d13f7ac831f2c7a.webp?w=1080&h=810&th=KegFFYB_iIeISJgql1imgYeA9G77&lat=35.61264&lng=139.46450&dir=309)
 
 地図とか
 

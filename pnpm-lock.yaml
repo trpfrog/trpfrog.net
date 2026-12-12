@@ -130,11 +130,11 @@ catalogs:
       specifier: ^3.0.8
       version: 3.0.8
     '@ui-sdk/core':
-      specifier: 0.1.0-beta.2
-      version: 0.1.0-beta.2
+      specifier: 0.1.0-beta.25
+      version: 0.1.0-beta.25
     '@ui-sdk/react':
-      specifier: 0.1.0-beta.2
-      version: 0.1.0-beta.2
+      specifier: 0.1.0-beta.25
+      version: 0.1.0-beta.25
     '@valibot/to-json-schema':
       specifier: 1.8.0
       version: 1.8.0
@@ -888,10 +888,10 @@ importers:
         version: 3.0.8
       '@ui-sdk/core':
         specifier: 'catalog:'
-        version: 0.1.0-beta.2
+        version: 0.1.0-beta.25
       '@ui-sdk/react':
         specifier: 'catalog:'
-        version: 0.1.0-beta.2(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.1.0-beta.25(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.25)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@valibot/to-json-schema':
         specifier: 'catalog:'
         version: 1.8.0(valibot@1.5.0(typescript@7.0.2))
@@ -3971,14 +3971,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@ui-sdk/core@0.1.0-beta.2':
-    resolution: {integrity: sha512-y89M4OKL2Oy1IvFS8FEozn/44BJD9FoRjfecWA4XwFhkSuQADcEcI+eoLdfRK1hkrJZhKkHvhJf4Jtfp1y7aJw==}
+  '@ui-sdk/core@0.1.0-beta.25':
+    resolution: {integrity: sha512-hKF2mFYdD+nzW8j6M38wXeLPWz/EP1D3DsoXN0XEjnRxTXNgTJvoAiL+MOl7xoqMPqMGQAeKx2shNeRB0xh7yg==}
 
-  '@ui-sdk/react@0.1.0-beta.2':
-    resolution: {integrity: sha512-OVOECM3PYGEF69/iOSZ1U0zxv6O6aTWmZuCt88R6c2Ql2ZQxAy+DjFK8o8hyVkRNlYE5nEm357UMOI6bchn70w==}
+  '@ui-sdk/react@0.1.0-beta.25':
+    resolution: {integrity: sha512-v6gJ/VvMJRU0ZjKA6NJ5tqICrembZ4WC8VMY+Yzc+SbnWAZvM3WqKs8v1Q9/UqnWdTaGE4Gfdm8OcgPdfJS+cw==}
     peerDependencies:
       '@types/react': '>=19.2.10'
-      '@ui-sdk/core': ^0.1.0-beta.2
+      '@ui-sdk/core': ^0.1.0-beta.25
       react: '>=19'
       react-dom: '>=19'
     peerDependenciesMeta:
@@ -9869,11 +9869,11 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@ui-sdk/core@0.1.0-beta.2': {}
+  '@ui-sdk/core@0.1.0-beta.25': {}
 
-  '@ui-sdk/react@0.1.0-beta.2(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@ui-sdk/react@0.1.0-beta.25(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.25)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@ui-sdk/core': 0.1.0-beta.2
+      '@ui-sdk/core': 0.1.0-beta.25
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:

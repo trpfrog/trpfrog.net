@@ -3,6 +3,7 @@ title: 開通直前の多摩川スカイブリッジを渡ってきた
 date: 2022-02-27
 held: 2022-02-26
 tags: 徒歩
+minimap: enabled
 description: ウォーキングイベントに参加して開通前の橋を渡ってきました。横浜観光もあるぞ！
 thumbnail: https://media.trpfrog.net/blog/2c3fa417b2adad76.jpg
 ---
@@ -266,7 +267,7 @@ b75_oqXZhR0
 **<span style="font-size: 3em">は？</span>**
 ```
 
-![](/blog/8f521e6e915621ee.jpg?w=2048&h=1536&th=n8YJRYqMd4h_h4hniVh1ioZwVgh3)
+![](/blog/8f521e6e915621ee.jpg?w=2048&h=1536&th=n8YJRYqMd4h_h4hniVh1ioZwVgh3&lat=35.53752&lng=139.74864&dir=267)
 
 **もしかして、全人類歩いてますか？**
 
@@ -310,32 +311,32 @@ tweet: 用紙が切れたよ、うっしっし
 
 先に進みます。
 
-![](/blog/6de74e7e1a42326c.jpg?w=2048&h=1536&th=3vcJDYADY4WAhmiCiEeodFWxUBYL "歩道にまでかかる横断歩道")
+![](/blog/6de74e7e1a42326c.jpg?w=2048&h=1536&th=3vcJDYADY4WAhmiCiEeodFWxUBYL&lat=35.53754&lng=139.74922&dir=166 "歩道にまでかかる横断歩道")
 
-![](/blog/b29c8c2f845d0727.jpg?w=2048&h=1536&th=39YJRYgJaVd8iYiNijZ4aJlwlQlX)
+![](/blog/b29c8c2f845d0727.jpg?w=2048&h=1536&th=39YJRYgJaVd8iYiNijZ4aJlwlQlX&lat=35.54006&lng=139.74991&dir=343)
 
 **車道は歩道橋しかなくて最悪だった**ので川沿いの道を目指します。
 
-![](/blog/9d08547ed26f8a0f.jpg?w=2048&h=1536&th=HvgJFYSPnGeRl3htaLeHh1qQlgh4 "小便禁止")
+![](/blog/9d08547ed26f8a0f.jpg?w=2048&h=1536&th=HvgJFYSPnGeRl3htaLeHh1qQlgh4&lat=35.54028&lng=139.74991&dir=4 "小便禁止")
 
 
 ## 10:50 多摩川
 
-![](/blog/bbd2d036aa04e3e6.jpg?w=2048&h=1536&th=osYFTYhra2ovanhgaGl7aYaAeAiY "人が多すぎる")
+![](/blog/bbd2d036aa04e3e6.jpg?w=2048&h=1536&th=osYFTYhra2ovanhgaGl7aYaAeAiY&lat=35.54078&lng=139.74988&dir=45 "人が多すぎる")
 
 **徒歩人間が多すぎる**、川沿いは歩きやすいですからね。
 
-![](/blog/f15391d14f681bb8.jpg?w=2048&h=1536&th=4MYJZY5oiIeDeXdgiUh4ioeAeAiI "ブチギレポイント")
+![](/blog/f15391d14f681bb8.jpg?w=2048&h=1536&th=4MYJZY5oiIeDeXdgiUh4ioeAeAiI&lat=35.54103&lng=139.75093&dir=334 "ブチギレポイント")
 
 川の向こう側は懐かしの[ブチ切れウォークポイント](https://trpfrog.net/blog/entry/haneda-walking#%E5%8D%88%E5%BE%8C2%E6%99%82-255km%E5%9C%B0%E7%82%B9)です。懐かしいですね。
 
-![](/blog/6703fc410583ebb8.jpg?w=2048&h=1536&th=ItcJTYr6RYhbaZdtkzlYmWZweAaI "[既視感](https://trpfrog.net/blog/entry/haneda-walking#%E5%8D%88%E5%BE%8C2%E6%99%82-255km%E5%9C%B0%E7%82%B9)")
+![](/blog/6703fc410583ebb8.jpg?w=2048&h=1536&th=ItcJTYr6RYhbaZdtkzlYmWZweAaI&lat=35.54102&lng=139.75221&dir=88 "[既視感](https://trpfrog.net/blog/entry/haneda-walking#%E5%8D%88%E5%BE%8C2%E6%99%82-255km%E5%9C%B0%E7%82%B9)")
 
-![](/blog/333d47da91006756.jpg?w=2048&h=1536&th=Y-cJVY52d4ePiIh2eCiIdXeAdgd4 "眺め、良し")
+![](/blog/333d47da91006756.jpg?w=2048&h=1536&th=Y-cJVY52d4ePiIh2eCiIdXeAdgd4&lat=35.54102&lng=139.75249&dir=312 "眺め、良し")
 
 羽田徒歩ラストの虚無地帯にはかなりキレていましたが、川の反対側にはこんな面白公園があったのですね。**ムキー！** スカイブリッジは3月中旬に開通するそうなので、**多摩川を歩いて羽田空港に行きたい人**は今度からこちら側を歩いた方が良いです。
 
-![](/blog/771a28494554afe5.jpg?w=2048&h=1536&th=osYNTYqFeXmPd3dTeVh5e4eAaQip)
+![](/blog/771a28494554afe5.jpg?w=2048&h=1536&th=osYNTYqFeXmPd3dTeVh5e4eAaQip&lat=35.54077&lng=139.75697&dir=86)
 
 進みます。
 
@@ -382,9 +383,9 @@ tweet: @sirominogame 歩け❗️
 
 <div style="height: 5em"></div>
 
-![](/blog/211fc9598a75be74.jpg?w=2048&h=1536&th=YLYJPYh2iIdfeIdkeGh4h4dweAeH "行き止まり")
+![](/blog/211fc9598a75be74.jpg?w=2048&h=1536&th=YLYJPYh2iIdfeIdkeGh4h4dweAeH&lat=35.53989&lng=139.75970&dir=97 "行き止まり")
 
-![](/blog/d2dc9c029386b220.jpg?w=2048&h=1536&th=HvcNNYp3eIZveJiHiGd3dYhwlQlX)
+![](/blog/d2dc9c029386b220.jpg?w=2048&h=1536&th=HvcNNYp3eIZveJiHiGd3dYhwlQlX&lat=35.53992&lng=139.75969&dir=87)
 
 ```centering
 **<span style="font-size: 2em">行き止まり面白すぎ！！！</span>**
@@ -396,43 +397,43 @@ tweet: @sirominogame 歩け❗️
 
 ところで鬼の写真の背景に映るのが**多摩川スカイブリッジ**です。え？**人が多すぎませんか？**
 
-![](/blog/5bbe091658c9e52a.jpg?w=2048&h=1536&th=ocYNPYiHh4l_iHdZdziIl4dwhwiH)
+![](/blog/5bbe091658c9e52a.jpg?w=2048&h=1536&th=ocYNPYiHh4l_iHdZdziIl4dwhwiH&lat=35.53915&lng=139.75858&dir=122)
 
 ```centering
 **<span style="font-size: 1.9em">人多いなあ</span>**
 ```
 
-![](/blog/58c3075d4529ae5d.jpg?w=2622&h=1966&th=4NYNJYaJd3d_h4eOh0iIdXhwdgdX "TeX")
+![](/blog/58c3075d4529ae5d.jpg?w=2622&h=1966&th=4NYNJYaJd3d_h4eOh0iIdXhwdgdX&lat=35.53894&lng=139.75908&dir=204 "TeX")
 
 ## 11:20 多摩川スカイブリッジ
 
-![](/blog/95947c16c4114334.jpg?w=2048&h=1536&th=oMYFRYh9iYdQeYdneRhqeYhwiQio "多摩川スカイブリッジ")
+![](/blog/95947c16c4114334.jpg?w=2048&h=1536&th=oMYFRYh9iYdQeYdneRhqeYhwiQio&lat=35.53890&lng=139.75941&dir=42 "多摩川スカイブリッジ")
 
-![](/blog/ff049d7cb4560c9f.jpg?w=4032&h=3024&th=XcYJNYaLd4dfd4c3iFiaiIaAaAiZ "多摩川スカイブリッジ入口")
+![](/blog/ff049d7cb4560c9f.jpg?w=4032&h=3024&th=XcYJNYaLd4dfd4c3iFiaiIaAaAiZ&lat=35.53874&lng=139.75969 "多摩川スカイブリッジ入口")
 
 **多摩川スカイブリッジ**です。もうウォーキングイベント参加用のパンフレットを貰うのは諦めました。**人が多すぎる**
 
 幸いウォーキングイベントに参加しなくても橋を歩くことはできるみたいなので、そのまま歩こうと思います。
 
-![](/blog/09a01a746df2435d.jpg?w=4032&h=3024&th=IcYJPYqad4hoh3iAeJd4eYeAawjJ)
+![](/blog/09a01a746df2435d.jpg?w=4032&h=3024&th=IcYJPYqad4hoh3iAeJd4eYeAawjJ&lat=35.53911&lng=139.76013)
 
 開通前なので車道を通ることができました。**楽しい！**
 
-![](/blog/4582c2bfaf13c09d.jpg?w=4032&h=3024&th=YcYJPYiHeIh3eHiAh2d3i4iAiAio)
+![](/blog/4582c2bfaf13c09d.jpg?w=4032&h=3024&th=YcYJPYiHeIh3eHiAh2d3i4iAiAio&lat=35.54084&lng=139.76114)
 
 歩道側には自転車用レーンもありました。自転車レーンは一方通行っぽいです。
 
-![](/blog/06fb2d98040c2a9a.jpg?w=3837&h=2877&th=YcYJRYqJeId_d4dwiGh4inhwhweX "人多め")
+![](/blog/06fb2d98040c2a9a.jpg?w=3837&h=2877&th=YcYJRYqJeId_d4dwiGh4inhwhweX&lat=35.54319&lng=139.76257 "人多め")
 
-![](/blog/2ad1e6e9a790ef7e.jpg?w=4032&h=3024&th=n8YJNYaGa2drWImQiId3iXiAmQep)
+![](/blog/2ad1e6e9a790ef7e.jpg?w=4032&h=3024&th=n8YJNYaGa2drWImQiId3iXiAmQep&lat=35.54430&lng=139.76318)
 
 今日は羽田空港側が締め切られていたので向こう側に出ることはできませんでした。
 
-![](/blog/8ac5fbf32fe115c5.jpg?w=4032&h=3024&th=pMYJNYh9h4dviIeVd1iIjIiAeAeY "羽田側から橋を見る")
+![](/blog/8ac5fbf32fe115c5.jpg?w=4032&h=3024&th=pMYJNYh9h4dviIeVd1iIjIiAeAeY&lat=35.54434&lng=139.76327 "羽田側から橋を見る")
 
-![](/blog/56b83326c7fea03c.jpg?w=4032&h=3024&th=WvcJPYyJh3ePeHeDiEiHeYhwhgiX "「第3」のコントラスト大丈夫なんですかね")
+![](/blog/56b83326c7fea03c.jpg?w=4032&h=3024&th=WvcJPYyJh3ePeHeDiEiHeYhwhgiX&lat=35.54388&lng=139.76305 "「第3」のコントラスト大丈夫なんですかね")
 
-![](/blog/2c3fa417b2adad76.jpg?w=2048&h=1536&th=nvcFFYREyXJPZqdrfESZav9S915H "記念撮影")
+![](/blog/2c3fa417b2adad76.jpg?w=2048&h=1536&th=nvcFFYREyXJPZqdrfESZav9S915H&lat=35.53891&lng=139.76010&dir=138 "記念撮影")
 
 ということで多摩川スカイブリッジでした。**面白かった〜**
 
@@ -450,29 +451,29 @@ tweet: @sirominogame 歩け❗️
 
 ということで最寄駅 **京急小島新田駅** へ向かいます。
 
-![](/blog/146dd3b39fb9e84e.jpg?w=3713&h=2785&th=H9cJJYZdqHifhnfZeDeJgJdQdwmG "京浜工業団地")
+![](/blog/146dd3b39fb9e84e.jpg?w=3713&h=2785&th=H9cJJYZdqHifhnfZeDeJgJdQdwmG&lat=35.53767&lng=139.75241&dir=204 "京浜工業団地")
 
 スカイブリッジを渡ったことにより十分満足してしまった一行は「歩くの面白くなすぎ！」になってしまいました。
 
-![](/blog/e33a85313192a60b.jpg?w=2048&h=1536&th=YecJLYZXaIhmdoaPdceIdYiAhAlI "？？？「あ！単線があります！」")
+![](/blog/e33a85313192a60b.jpg?w=2048&h=1536&th=YecJLYZXaIhmdoaPdceIdYiAhAlI&lat=35.53759&lng=139.75275&dir=239 "？？？「あ！単線があります！」")
 
 きゅ〜「**単線！？！？** ウオ〜〜〜〜歩くの面白すぎ！！！！」
 
 **？**
 
-![](/blog/cb30a267b6c72e9b.jpg?w=4032&h=3024&th=H-cJNYhFaojvlHeeaVi3dZdwdglm "進みます")
+![](/blog/cb30a267b6c72e9b.jpg?w=4032&h=3024&th=H-cJNYhFaojvlHeeaVi3dZdwdglm&lat=35.53757&lng=139.75206 "進みます")
 
-![](/blog/2f3616c4542e13fd.jpg?w=4032&h=3024&th=HOcJLYZniIZfiYe5d1iIdmuQswQq "ミニセブンイレブン")
+![](/blog/2f3616c4542e13fd.jpg?w=4032&h=3024&th=HOcJLYZniIZfiYe5d1iIdmuQswQq&lat=35.53476&lng=139.74812 "ミニセブンイレブン")
 
 ## 12:10 京急小島新田駅
 
-![](/blog/14275188bda8bf07.jpg?w=2048&h=1536&th=H9cRJYZvhVaIeIdoh4mIeaCvFflL)
+![](/blog/14275188bda8bf07.jpg?w=2048&h=1536&th=H9cRJYZvhVaIeIdoh4mIeaCvFflL&lat=35.53480&lng=139.74808&dir=243)
 
 ということですぐに着いてしまいました。**京急小島新田駅**です。電車で横浜までワープするぞ！
 
 ## 12:40 横浜駅
 
-![](/blog/ac2b33ad69eccc30.jpg?w=4032&h=3024&th=WxgKDYKSdYaZmYdvljd5eKmPFfoo "横浜駅")
+![](/blog/ac2b33ad69eccc30.jpg?w=4032&h=3024&th=WxgKDYKSdYaZmYdvljd5eKmPFfoo&lat=35.46532&lng=139.62329 "横浜駅")
 
 ということで一瞬でワープしてしまいました。現代技術すごすぎ！**もう歩くな**
 
@@ -480,7 +481,7 @@ tweet: @sirominogame 歩け❗️
 
 ## 13:45 崎陽軒中華食堂
 
-![](/blog/1c67c072e4ba8188.jpg?w=4032&h=2893&th=YikGDYKa7Gk2dpdmefdbdEibb7f4 "シウマイ定食 (牛肉とピーマンの炒め定食)")
+![](/blog/1c67c072e4ba8188.jpg?w=4032&h=2893&th=YikGDYKa7Gk2dpdmefdbdEibb7f4&lat=35.46473&lng=139.62338&dir=351 "シウマイ定食 (牛肉とピーマンの炒め定食)")
 
 横浜に詳しい電通大生、ふみさんに連れられ崎陽軒中華食堂にやってきました。20分くらい並びました。
 
@@ -543,7 +544,7 @@ tweet: trpfrogに奢られたすぎ!
 
 横浜のプロ・Bさん ([@uec19b](https://twitter.com/uec19b)) と待ち合わせをしているので横ラにやってきました。
 
-![](/blog/e23c9053f6715be0.jpg?w=2048&h=1536&th=nMYNJYZ6mYiPmIhnh2eIechwgw03 "道中で見つけた面白橋")
+![](/blog/e23c9053f6715be0.jpg?w=2048&h=1536&th=nMYNJYZ6mYiPmIhnh2eIechwgw03&lat=35.46466&lng=139.61905&dir=159 "道中で見つけた面白橋")
 
 ![](/blog/860e139abb0132d2.png?w=532&h=442&th=0fcFDoBvdkd5mHd2iGd2l3mWv4m0W_Y "オタクなので待ち合わせの連絡はDiscord")
 
@@ -556,9 +557,9 @@ color: dodgerblue
 tweet: 徒歩組が横浜に来るって言うから横浜に来たのに、もう帰るらしくて鬱
 ```
 
-![](/blog/231918d28cb6e58e.jpg?w=2048&h=1536&th=FzgGLYYGWSu8X2gXmIY2eGeQpwap "Chrono Circle 初めて見た")
+![](/blog/231918d28cb6e58e.jpg?w=2048&h=1536&th=FzgGLYYGWSu8X2gXmIY2eGeQpwap&lat=35.46419&lng=139.61806&dir=67 "Chrono Circle 初めて見た")
 
-![](/blog/6cdf7f3508c4f47b.jpg?w=2048&h=1536&th=mCYGLYRKBNeVd2dih0iHdIuGry9o "テトテコネクト 初めて見た")
+![](/blog/6cdf7f3508c4f47b.jpg?w=2048&h=1536&th=mCYGLYRKBNeVd2dih0iHdIuGry9o&lat=35.46415&lng=139.61800&dir=133 "テトテコネクト 初めて見た")
 
 ![](/blog/d44534734abb3a6d.png?w=1766&h=1366&th=kCgKDYJwm0loeoeWa4iWittwU09X "Bアラート発令！")
 
@@ -566,39 +567,39 @@ BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
 
 Bさんを発見したので**徒歩を再開**します。
 
-![](/blog/20d5228840a7ed44.jpg?w=2048&h=1536&th=XBgGFYIp2zGpZ4hnkNZ3VFhssPUo "モルカー")
+![](/blog/20d5228840a7ed44.jpg?w=2048&h=1536&th=XBgGFYIp2zGpZ4hnkNZ3VFhssPUo&lat=35.46410&lng=139.61792&dir=207 "モルカー")
 
 ## 14:40 横浜駅
 
-![](/blog/4090069099bd3468.jpg?w=1536&h=2048&th=XcYFJQa4Ih9R-AMmmqSceHqglgdp "偏在スネ夫")
+![](/blog/4090069099bd3468.jpg?w=1536&h=2048&th=XcYFJQa4Ih9R-AMmmqSceHqglgdp&lat=35.46716&lng=139.62126&dir=107 "偏在スネ夫")
 
 横浜駅に戻ってきました。この辺を適当に歩きます。
 
-![](/blog/9c953723ad240157.jpg?w=1536&h=2048&th=n_cJFQKreH-I2FVnaJqpR6uVsEoI)
+![](/blog/9c953723ad240157.jpg?w=1536&h=2048&th=n_cJFQKreH-I2FVnaJqpR6uVsEoI&lat=35.46945&lng=139.62096&dir=357)
 
 **<span style="font-size: 1.5em">あ！面白そうな階段があります！</span>**
 
-![](/blog/a94b4e629aea3cca.jpg?w=1536&h=2048&th=HwgODQJniX-HuHineJqXiBavV_Bp "傾斜デカめ")
+![](/blog/a94b4e629aea3cca.jpg?w=1536&h=2048&th=HwgODQJniX-HuHineJqXiBavV_Bp&lat=35.46962&lng=139.62097&dir=7 "傾斜デカめ")
 
 ```conversation
 B: この階段キツくない？なんでそんな軽々のぼれるの？？？
 バカ: そんなんじゃ東京タワー10往復できませんよ😁
 ```
 
-![](/blog/9f0e25027cf524d4.jpg?w=4032&h=3024&th=3AgGHYJlaoZdiYdfSFdaS_6p-M7J)
+![](/blog/9f0e25027cf524d4.jpg?w=4032&h=3024&th=3AgGHYJlaoZdiYdfSFdaS_6p-M7J&lat=35.47026&lng=139.62198)
 
 
-![](/blog/c8e66e2bc262e24e.jpg?w=1024&h=768&th=HwgGDYA-nkt-tJpcd795pqlv959T)
+![](/blog/c8e66e2bc262e24e.jpg?w=1024&h=768&th=HwgGDYA-nkt-tJpcd795pqlv959T&lat=35.47038&lng=139.62195&dir=279)
 
-![](/blog/14388297ddcec202.jpg?w=3711&h=2783&th=2tYNHYRUeIefd3ebeHiZdslQcAsm)
+![](/blog/14388297ddcec202.jpg?w=3711&h=2783&th=2tYNHYRUeIefd3ebeHiZdslQcAsm&lat=35.47131&lng=139.62230&dir=80)
 
 **特に何もありませんでした。**
 
-![](/blog/2ec7dd335beab631.jpg?w=1024&h=768&th=4PcFHYQXephrk3dPZfh2h4h_WPeV)
+![](/blog/2ec7dd335beab631.jpg?w=1024&h=768&th=4PcFHYQXephrk3dPZfh2h4h_WPeV&lat=35.47057&lng=139.62445&dir=190)
 
 ウオ！**一部分だけ傾斜がめちゃくちゃ急な坂が**ありました。
 
-![](/blog/4926afdb1ec6c553.jpg?w=1024&h=768&th=4PcFFYKEWZmAlolnd7d3m3aPK_jJ "近くから見るとこう")
+![](/blog/4926afdb1ec6c553.jpg?w=1024&h=768&th=4PcFFYKEWZmAlolnd7d3m3aPK_jJ&lat=35.47057&lng=139.62444&dir=183 "近くから見るとこう")
 
 面白スポットですね！Bさんの観光案内助かるな〜😄
 
@@ -606,13 +607,13 @@ B: この階段キツくない？なんでそんな軽々のぼれるの？？�
 
 ## 15:15 横浜駅
 
-![](/blog/78fe05fab9b845dc.jpg?w=1024&h=768&th=n_cJFYJdiIfNWId_apNphZZvhfw1)
+![](/blog/78fe05fab9b845dc.jpg?w=1024&h=768&th=n_cJFYJdiIfNWId_apNphZZvhfw1&lat=35.46747&lng=139.62309&dir=291)
 
 戻ってきました。ここから**みなとみらい**近辺を歩きます。
 
-![](/blog/5a987a41b3b70653.jpg?w=1024&h=768&th=2-cJFYKsRYd_doZWdkmYhn3k0EcN "水位高くない？")
+![](/blog/5a987a41b3b70653.jpg?w=1024&h=768&th=2-cJFYKsRYd_doZWdkmYhn3k0EcN&lat=35.46718&lng=139.62433&dir=93 "水位高くない？")
 
-![](/blog/2b7a1bff71a24738.jpg?w=1024&h=768&th=3ecFDYJT3FdpkIg6isaliN-y8w0s)
+![](/blog/2b7a1bff71a24738.jpg?w=1024&h=768&th=3ecFDYJT3FdpkIg6isaliN-y8w0s&lat=35.46661&lng=139.62508&dir=145)
 
 ```twitter-archived
 id: 1497454856377798656
@@ -659,32 +660,32 @@ tweet: @sirominogame 歩け❗️
 ```
 
 
-![](/blog/821003a8d9e84519.jpg?w=1024&h=768&th=nPcNFYKfhWeKd1dqiHZ3eQMpAnIh "歩くの楽しすぎ！")
+![](/blog/821003a8d9e84519.jpg?w=1024&h=768&th=nPcNFYKfhWeKd1dqiHZ3eQMpAnIh&lat=35.46634&lng=139.62620&dir=235 "歩くの楽しすぎ！")
 
-![](/blog/814dafed3a1b2ce4.jpg?w=1024&h=768&th=HLYJJYRKZniPmIh4iFeEl8txsC0H)
+![](/blog/814dafed3a1b2ce4.jpg?w=1024&h=768&th=HLYJJYRKZniPmIh4iFeEl8txsC0H&lat=35.46598&lng=139.62605&dir=117)
 
-![](/blog/00fd4d1eebc15b2a.jpg?w=1024&h=768&th=IOcRJYSwjGZ6h2iHh3d3h5-l92l6 "[👹](https://twitter.com/ebioishii_u)")
+![](/blog/00fd4d1eebc15b2a.jpg?w=1024&h=768&th=IOcRJYSwjGZ6h2iHh3d3h5-l92l6&lat=35.46567&lng=139.62602&dir=176 "[👹](https://twitter.com/ebioishii_u)")
 
-![](/blog/f7e0ffd2170314fa.jpg?w=768&h=1024&th=3_cJDQB3hpB314hpdoSXmZyd8GsJ "uec24b")
+![](/blog/f7e0ffd2170314fa.jpg?w=768&h=1024&th=3_cJDQB3hpB314hpdoSXmZyd8GsJ&lat=35.46224&lng=139.62692&dir=133 "uec24b")
 
-![](/blog/963adda714be4da3.jpg?w=1024&h=768&th=HdcJRYidh2ZbdodwmHeHl3dgdgd3)
+![](/blog/963adda714be4da3.jpg?w=1024&h=768&th=HdcJRYidh2ZbdodwmHeHl3dgdgd3&lat=35.46194&lng=139.62915&dir=102)
 
 穴あき歩道橋がありました。向こう側からも渡って来られるみたいです。
 
-![](/blog/f7bdd1924d39899d.jpg?w=1024&h=768&th=HdcJPYhbiId5enlgiGaHl4VgVghm "高島中央公園")
+![](/blog/f7bdd1924d39899d.jpg?w=1024&h=768&th=HdcJPYhbiId5enlgiGaHl4VgVghm&lat=35.46206&lng=139.63008&dir=78 "高島中央公園")
 
 ## 15:55 クイーンズスクエア
 
-![](/blog/a6db501c313d6339.jpg?w=1024&h=768&th=WwgKFYJGZodvl4hpmHiHaDB6BmBH "クイーンズスクエア")
+![](/blog/a6db501c313d6339.jpg?w=1024&h=768&th=WwgKFYJGZodvl4hpmHiHaDB6BmBH&lat=35.45685&lng=139.63356&dir=254 "クイーンズスクエア")
 
 **クイーンズスクエア**に来ました。クソデカい吹き抜けとエスカレーターがありました。
 
-![](/blog/2112ac0150f93278.jpg?w=1024&h=768&th=HLYJJYRbeXhviYdAaah5iLJQKQvF)
+![](/blog/2112ac0150f93278.jpg?w=1024&h=768&th=HLYJJYRbeXhviYdAaah5iLJQKQvF&lat=35.45739&lng=139.63557&dir=75)
 
 
-![](/blog/2477428ec5dfbcf1.jpg?w=1024&h=768&th=WwgGFYCPBaF6h4pFfGiHrICdBNkY "おもしろ信号機")
+![](/blog/2477428ec5dfbcf1.jpg?w=1024&h=768&th=WwgGFYCPBaF6h4pFfGiHrICdBNkY&lat=35.45788&lng=139.63635&dir=217 "おもしろ信号機")
 
-![](/blog/437f8b76d3641169.jpg?w=4032&h=3024&th=WwgGDYK6OgJoZ5hwdAhpbUCtKPOI)
+![](/blog/437f8b76d3641169.jpg?w=4032&h=3024&th=WwgGDYK6OgJoZ5hwdAhpbUCtKPOI&lat=35.45790&lng=139.63661)
 
 ```conversation
 B: (カメラ目線でピース)
@@ -693,41 +694,41 @@ B: でもそっち向いたらモザイク編集が大変になるでしょ？�
 おれ: バカ
 ```
 
-![](/blog/ee0c832a77fdf7a8.jpg?w=1024&h=768&th=mLYRJYaJmIhfd4hoh1iIhpagZQdq "二手に別れませんか？で下に行った3人と上に行ったきゅ〜さん")
+![](/blog/ee0c832a77fdf7a8.jpg?w=1024&h=768&th=mLYRJYaJmIhfd4hoh1iIhpagZQdq&lat=35.45710&lng=139.63634&dir=187 "二手に別れませんか？で下に行った3人と上に行ったきゅ〜さん")
 
-![](/blog/05f7e6874c4c530f.jpg?w=1024&h=768&th=H7YNHYRXZ3ePiIiGiXiHhup0sC8I "女神橋")
+![](/blog/05f7e6874c4c530f.jpg?w=1024&h=768&th=H7YNHYRXZ3ePiIiGiXiHhup0sC8I&lat=35.45658&lng=139.63682&dir=85 "女神橋")
 
 ## 16:00 カップヌードルミュージアム
 
-![](/blog/2c245650d126087d.jpg?w=1024&h=768&th=YEkGDYSpSJhliHh_dhmIh06_pfZ5 "カップヌードルミュージアム")
+![](/blog/2c245650d126087d.jpg?w=1024&h=768&th=YEkGDYSpSJhliHh_dhmIh06_pfZ5&lat=35.45544&lng=139.63837&dir=95 "カップヌードルミュージアム")
 
 ![](/blog/71e8faa5339a2904.png?w=1938&h=1340&th=XAgGJYawqohOl4l4hYhlX5VvWfi3)
 
 壁にピタゴラ装置みたいなのがあって良かったです。
 
-![](/blog/ef9612d5f089a60a.jpg?w=1024&h=768&th=XQgGFYK3l4evpZeZebiJZ2CXBDVJ)
+![](/blog/ef9612d5f089a60a.jpg?w=1024&h=768&th=XQgGFYK3l4evpZeZebiJZ2CXBDVJ&lat=35.45499&lng=139.63849&dir=63)
 
 小学生なのでずっと見てオタクを待たせてしまいました😅
 
 中も面白そうでしたが、今回は行かず……今度行って見たいですね。
 
-![](/blog/06aab9dd8c855b73.jpg?w=1024&h=768&th=HqYNNYaIh4dveIdyh3eIi4ZwaQe4 "ぐるぐる歩道橋")
+![](/blog/06aab9dd8c855b73.jpg?w=1024&h=768&th=HqYNNYaIh4dveIdyh3eIi4ZwaQe4&lat=35.45423&lng=139.64061&dir=163 "ぐるぐる歩道橋")
 
 ぐるぐる歩道橋がありました。歩いて一周できます。**一周しました。**
 
 **一周回る動画撮るぞ！** と撮ろうとしたのですが、ちょうど女子中学生集団がカメラの前に来て**撮影してる俺が通報されそうだった**のでやめました。
 
-![](/blog/c5d0ba668def845b.jpg?w=1024&h=768&th=38YNTYp5iHd_eId1eFh4doeAdwd4 "赤レンガ倉庫")
+![](/blog/c5d0ba668def845b.jpg?w=1024&h=768&th=38YNTYp5iHd_eId1eFh4doeAdwd4&lat=35.45375&lng=139.64084&dir=140 "赤レンガ倉庫")
 
 ## 16:25 汽車道
 
-![](/blog/89c0896e295676f8.jpg?w=1024&h=768&th=WucJFYSSWFZpiXmQd3pojISAOwjI "YOKOHAMA AIR CABIN")
+![](/blog/89c0896e295676f8.jpg?w=1024&h=768&th=WucJFYSSWFZpiXmQd3pojISAOwjI&lat=35.45353&lng=139.63817&dir=220 "YOKOHAMA AIR CABIN")
 
 上空を飛んでいるのが **YOKOHAMA AIR CABIN** です。大人は片道1000円するらしいので大人しく下の汽車道を歩きます。
 
-![](/blog/42aefd5f98043ddd.jpg?w=1024&h=768&th=HucNRYp3eIifeIiFeDiHeYeAdgh4 "よこはまコスモワールド")
+![](/blog/42aefd5f98043ddd.jpg?w=1024&h=768&th=HucNRYp3eIifeIiFeDiHeYeAdgh4&lat=35.45314&lng=139.63744&dir=348 "よこはまコスモワールド")
 
-![](/blog/1fd099dd726a6b7b.jpg?w=1024&h=768&th=HNcNJYRbiIePiHhkeXd4iXiQlgd5 "汽車道を進む")
+![](/blog/1fd099dd726a6b7b.jpg?w=1024&h=768&th=HNcNJYRbiIePiHhkeXd4iXiQlgd5&lat=35.45315&lng=139.63739&dir=259 "汽車道を進む")
 
 **汽車道**は廃線の上を通る遊歩道らしいです。両サイドが川(？)だったので、歩いててとても良かったです。こういうところ珍しいですよね。
 

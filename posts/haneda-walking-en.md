@@ -3,6 +3,7 @@ title: I walked from Chofu to Haneda
 date: 2020-11-24
 updated: 2022-05-12
 tags: walking, feature-length articles
+minimap: enabled
 description: The first rehashing article of a huge walk
 thumbnail: https://media.trpfrog.net/blog/9b113f800767c09a.jpg
 ---
@@ -13,7 +14,7 @@ The other day, a group of **3 stupid** 2nd graders (UEC19) and **6 energetic stu
 
 ## November 22, midnight Somewhere in Tokyo
 
-![](/blog/596296522e38ecbb.jpg?w=1200&h=900&th=FAgSFYJ3eHeAiXiGiKh4aGaAXAmq "Chofu Station, 4 HOURS TO FIGHT")
+![](/blog/596296522e38ecbb.jpg?w=1200&h=900&th=FAgSFYJ3eHeAiXiGiKh4aGaAXAmq&lat=35.65183&lng=139.54417&dir=104 "Chofu Station, 4 HOURS TO FIGHT")
 
 I arrived in Chofu. I don't want to arrive. **The meeting is at 4 o'clock**, but it came at **0 o'clock**. Yes, there is no train in time for **4 o'clock**. Are planners stupid?????
 
@@ -37,7 +38,7 @@ tweet: Shit ~ <b>I got myself into harassment......</b>
 
 ## 1:00 am
 
-![](/blog/210795e209e47c15.jpg?w=1200&h=900&th=BggGDYAhXHmQioaGaVlqhliACGpL "Midnight wandering is fun!")
+![](/blog/210795e209e47c15.jpg?w=1200&h=900&th=BggGDYAhXHmQioaGaVlqhliACGpL&lat=35.65207&lng=139.54248&dir=293 "Midnight wandering is fun!")
 
 I enjoyed reading books and wandering around the station. **Why am I WALKING AROUND before the WALKING party?**
 
@@ -86,7 +87,7 @@ This is also unimportant, but one of the most badass tweeters at UEC20, Rupisia,
 
 ## 4am
 
-![](/blog/838f470caf334d46.jpg?w=1200&h=900&th=iygGFYS8CAfWNjWTaadzZInMkLkM "Be proficient")
+![](/blog/838f470caf334d46.jpg?w=1200&h=900&th=iygGFYS8CAfWNjWTaadzZInMkLkM&lat=35.63935&lng=139.54570&dir=36 "Be proficient")
 
 Nerds gathered at the meeting place. It was really scary because there were UEC20. **Why are you coming?**
 
@@ -101,11 +102,11 @@ I was going to leave ......, but I felt a little sorry to leave them behind beca
 
 ## 5 am 2.3km point
 
-![](/blog/fe39d6a56a5a4260.jpg?w=1200&h=900&th=jBgKFYIFqXhMeIlneHdolUpjwAdW "I'm glad that a tunnel that goes under the bridge suddenly came out")
+![](/blog/fe39d6a56a5a4260.jpg?w=1200&h=900&th=jBgKFYIFqXhMeIlneHdolUpjwAdW&lat=35.62672&lng=139.57013&dir=133 "I'm glad that a tunnel that goes under the bridge suddenly came out")
 
 I arrived at **Tama Suidobashi**. It looked quite far, but this is 2.3km. The destination is long.
 
-![](/blog/dfc9fda7bcb43c24.jpg?w=1200&h=900&th=iBgKFYJYmXeLh3hweEaHi4mfVdwJ "I like the road closure so I took a picture.")
+![](/blog/dfc9fda7bcb43c24.jpg?w=1200&h=900&th=iBgKFYJYmXeLh3hweEaHi4mfVdwJ&lat=35.62530&lng=139.57203&dir=89 "I like the road closure so I took a picture.")
 
 ![](/blog/bf4991ae5a089e19.jpg?w=1200&h=651&th=i-YFHIJUh3iUiHdwiIzKcLoLuA "I got a good photo and got excited")
 
@@ -115,11 +116,11 @@ By the way, there was a **path around the pond(?)** along the river that looked 
 
 ## 5:30 am 5.5km point
 
-![](/blog/08cc0b53b7036f0a.jpg?w=900&h=1200&th=0AgGHQBDeO91OnfJN6VmZsKSACqc "Nikaryō Waterway")
+![](/blog/08cc0b53b7036f0a.jpg?w=900&h=1200&th=0AgGHQBDeO91OnfJN6VmZsKSACqc&lat=35.61922&lng=139.57519&dir=187 "Nikaryō Waterway")
 
 A little off the Tama River and follow **Nikaryō Waterway**. Detour \#1. I feel that the water is clean.
 
-![](/blog/eb6640373acd7514.jpg?w=900&h=1200&th=UAgOFQJKh4BpR2eIp3eHaOiAdwlp "UEC19 Crossing the Stepping Stones")
+![](/blog/eb6640373acd7514.jpg?w=900&h=1200&th=UAgOFQJKh4BpR2eIp3eHaOiAdwlp&lat=35.61832&lng=139.57534&dir=165 "UEC19 Crossing the Stepping Stones")
 
 Because **we were playing across the stepping stones**, UEC20 gave us a cold stare. **That's enough!** 
 
@@ -134,26 +135,26 @@ tweet: Left behind by UEC20......
 
 By the way, it seems that the word **"fall"** was *a forbidden phrase* because **there was an otaku who was in danger of earning credits** on that day. I was messing up.
 
-![](/blog/1f9a4c1c2940bf71.jpg?w=1200&h=900&th=kggKFYA2ZmfKWHePdYeHZ2KAI6YI "The road under a fairly low railroad track")
+![](/blog/1f9a4c1c2940bf71.jpg?w=1200&h=900&th=kggKFYA2ZmfKWHePdYeHZ2KAI6YI&lat=35.61701&lng=139.57554&dir=328 "The road under a fairly low railroad track")
 
 **There was a rare type of bridge that passed under the railroad track insanely**. Since the ceiling is a net, it seems that you can see the back of the train when the train passes. I wanted to see it, but I gave up because the train would come 10 minutes later.
 
-![](/blog/ab638d763e801dfa.jpg?w=1200&h=900&th=1AgKNYIJd1heh4Z6h6Z4dGlgY3kH "This track was nice, I think it's normal now")
+![](/blog/ab638d763e801dfa.jpg?w=1200&h=900&th=1AgKNYIJd1heh4Z6h6Z4dGlgY3kH&lat=35.61453&lng=139.58146&dir=12 "This track was nice, I think it's normal now")
 
-![](/blog/7148b50f1626c44d.jpg?w=1200&h=900&th=lggGDYIzhomNinZwZmd3mcS_uPV3 "Waterway grade separation! This is good")
+![](/blog/7148b50f1626c44d.jpg?w=1200&h=900&th=lggGDYIzhomNinZwZmd3mcS_uPV3&lat=35.61358&lng=139.58361&dir=274 "Waterway grade separation! This is good")
 
-![](/blog/3f49bda944e85f7c.jpg?w=900&h=1200&th=EQgKDQIrZs91V5uHeYiIh1zPism_ "eaten")
+![](/blog/3f49bda944e85f7c.jpg?w=900&h=1200&th=EQgKDQIrZs91V5uHeYiIh1zPism_&lat=35.61416&lng=139.58273&dir=119 "eaten")
 
-![](/blog/c1129c67fef0fa44.jpg?w=1200&h=900&th=3wcONYhFd4h_eHeMeId4hXmAhAVJ "Maybe this pigeon says Welcome to humans!")
+![](/blog/c1129c67fef0fa44.jpg?w=1200&h=900&th=3wcONYhFd4h_eHeMeId4hXmAhAVJ&lat=35.61092&lng=139.59080&dir=214 "Maybe this pigeon says Welcome to humans!")
 
-![](/blog/ccecb4fa17451ec9.jpg?w=1200&h=900&th=VggWDYIHeKiIeIeFeXiHdoN0f6Bn "But I don't feed")
+![](/blog/ccecb4fa17451ec9.jpg?w=1200&h=900&th=VggWDYIHeKiIeIeFeXiHdoN0f6Bn&lat=35.61386&lng=139.58305&dir=202 "But I don't feed")
 
 
 ## 7:00 am 7.2km point
 
 Huh? You may have thought. **Yes, I played too much in the canal and only progressed about 2 km in 90 minutes.** Hmmm, but I had fun with the stepping stones, so what the heck!
 
-![](/blog/7c34a1ac7a18fab5.jpg?w=900&h=1200&th=nQgKHQC_aGWZZ4eGZ3iXZ_E__Nr_ "People who can relax at all")
+![](/blog/7c34a1ac7a18fab5.jpg?w=900&h=1200&th=nQgKHQC_aGWZZ4eGZ3iXZ_E__Nr_&lat=35.60958&lng=139.60032&dir=324 "People who can relax at all")
 
 As the sun rises, I get a little impatient. **UEC20 got angry at us, the unhurried 19 trio...**
 
@@ -161,7 +162,7 @@ As the sun rises, I get a little impatient. **UEC20 got angry at us, the unhurri
 
 ## 7:30 am 7.6km point Kuji Cylindrical diversion
 
-![](/blog/4251b1952c070f49.jpg?w=1200&h=900&th=IPgRHYR4h3ePiIiJh7eHdLiDgDsJ "Kuji Cylindrical Diversion")
+![](/blog/4251b1952c070f49.jpg?w=1200&h=900&th=IPgRHYR4h3ePiIiJh7eHdLiDgDsJ&lat=35.60737&lng=139.60572&dir=208 "Kuji Cylindrical Diversion")
 
 **While squeezing my ass** As I proceeded, I finally arrived at the detour. **Kuji Cylindrical diversion**.
 
@@ -169,7 +170,7 @@ Circular diversion is a device that "passes water underground, pumps it up, and 
 
  
 
-![](/blog/7a10517ee52fa6ae.jpg?w=1200&h=900&th=YggSHYJ2d3d_eIh3iYhXh6hQVQg3 "Explanatory sign")
+![](/blog/7a10517ee52fa6ae.jpg?w=1200&h=900&th=YggSHYJ2d3d_eIh3iYhXh6hQVQg3&lat=35.60746&lng=139.60562&dir=107 "Explanatory sign")
 
 **Can I arrive at the place I'm looking for and go home?**
 
@@ -177,7 +178,7 @@ Circular diversion is a device that "passes water underground, pumps it up, and 
 
 ## 7:30 am 8.2km point
 
-![](/blog/e9206ebe74bad06b.jpg?w=900&h=1200&th=IvgJDQRFZ49pd3moeHSoaPmI-G9I "Sake Vending Machine")
+![](/blog/e9206ebe74bad06b.jpg?w=900&h=1200&th=IvgJDQRFZ49pd3moeHSoaPmI-G9I&lat=35.60962&lng=139.61055&dir=272 "Sake Vending Machine")
 
 There was a **liquor vending machine**. **I'm an adult so I'll buy it! I thought** but I couldn't buy it because I don't have a driver's license. Tohoho
 
@@ -185,7 +186,7 @@ If my number card becomes insanely popular in the future, will this also corresp
 
  
 
-![](/blog/d2d34a2db6ff0bbf.jpg?w=1200&h=900&th=XOgRHYJ1hniPdod4iHeYlolwRXsL "There is no river but only the bank")
+![](/blog/d2d34a2db6ff0bbf.jpg?w=1200&h=900&th=XOgRHYJ1hniPdod4iHeYlolwRXsL&lat=35.61011&lng=139.61302&dir=88 "There is no river but only the bank")
 
 I came to a mysterious area with only a bank. The river is not flowing. **Huh?**
 
@@ -194,7 +195,7 @@ It seems that it was made for water control in the Edo period called "Kuji Kasum
 
 ## 8 am 9km point
 
-![](/blog/1bbbbab3a4c85f70.jpg?w=1200&h=900&th=48YNPYh3d3h_iIhyh3iId5ZwZQln "View from Shin Futako Bridge")
+![](/blog/1bbbbab3a4c85f70.jpg?w=1200&h=900&th=48YNPYh3d3h_iIhyh3iId5ZwZQln&lat=35.61142&lng=139.62089&dir=312 "View from Shin Futako Bridge")
 
 I arrived at Shin Futako Bridge. There was **something like a pedestrian bridge** at Shin Futako Bridge, so **the men who absolutely must cross when they see the pedestrian bridge** crossed something like a pedestrian bridge.
 
@@ -206,20 +207,20 @@ In such a situation, 20 who was surprised by 19 became almost a different action
 
 By the way, "shit" is also a forbidden phrase. I said it about once every 10 seconds, so it was banned. But no one was protecting it. what do you mean?
 
-![](/blog/9fc1fe9bbf212f0f.jpg?w=1200&h=900&th=IbYJJYT1lnZsg4d2d2eYh0WAaQOY "Setagaya Ward!")
+![](/blog/9fc1fe9bbf212f0f.jpg?w=1200&h=900&th=IbYJJYT1lnZsg4d2d2eYh0WAaQOY&lat=35.61189&lng=139.62162&dir=26 "Setagaya Ward!")
 
-![](/blog/b6af653a246650c4.jpg?w=1200&h=900&th=HNcVDYKIiIePh3d5h3eHd2-Atgi4 "Because it's a bad guy, I'm walking in the middle of the road. (Actually a blocked road)")
+![](/blog/b6af653a246650c4.jpg?w=1200&h=900&th=HNcVDYKIiIePh3d5h3eHd2-Atgi4&lat=35.61313&lng=139.62359&dir=25 "Because it's a bad guy, I'm walking in the middle of the road. (Actually a blocked road)")
 
-![](/blog/cdaa85113ed5042b.jpg?w=1200&h=900&th=XSgKDYRy9UpzaWmZilV2mKCLoIA5 "[Negissei](https://twitter.com/negiissei) 3 people who came by bicycle before")
+![](/blog/cdaa85113ed5042b.jpg?w=1200&h=900&th=XSgKDYRy9UpzaWmZilV2mKCLoIA5&lat=35.61395&lng=139.62551&dir=244 "[Negissei](https://twitter.com/negiissei) 3 people who came by bicycle before")
 
 
-![](/blog/1ba353c3d029f288.jpg?w=900&h=1200&th=4vcJDQB_aId3eHiYl2qYeLk_95tX "Watch out for stew")
+![](/blog/1ba353c3d029f288.jpg?w=900&h=1200&th=4vcJDQB_aId3eHiYl2qYeLk_95tX&lat=35.61359&lng=139.62681&dir=124 "Watch out for stew")
 
-![](/blog/f8f2de16bf7816b9.jpg?w=1200&h=900&th=XwgKDYD-mnmkiXZYmUeohwSIdXBI "Futakotamagawa Station")
+![](/blog/f8f2de16bf7816b9.jpg?w=1200&h=900&th=XwgKDYD-mnmkiXZYmUeohwSIdXBI&lat=35.61281&lng=139.62703&dir=155 "Futakotamagawa Station")
 
 ## 8:30 am 10km point
 
-![](/blog/391c540869ce369e.jpg?w=1200&h=900&th=IAgGFYDEiphiaJjRdHZ5_Dh7cAWo "Famima !! Famima, not Famima !!")
+![](/blog/391c540869ce369e.jpg?w=1200&h=900&th=IAgGFYDEiphiaJjRdHZ5_Dh7cAWo&lat=35.61116&lng=139.62905&dir=93 "Famima !! Famima, not Famima !!")
 
 FamilyMart <b> !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! I came to !!!! </b>. What is !!
 
@@ -266,7 +267,7 @@ I received a mysterious **coffee insert** from an otaku who didn't come on foot 
 
  
 
-![](/blog/52a5ebb5a5f6f05b.jpg?w=1200&h=900&th=3vcFFYTAWaQmlKxFiGllh4-m83op "Why did everyone bring dolls?")
+![](/blog/52a5ebb5a5f6f05b.jpg?w=1200&h=900&th=3vcFFYTAWaQmlKxFiGllh4-m83op&lat=35.61131&lng=139.62870&dir=238 "Why did everyone bring dolls?")
 
 But **I ordered iced coffee and drank it outside.** why?
 
@@ -286,22 +287,22 @@ On the other hand, the team on the other side of the division was at **Tamagawad
 
 ## 9am 10.5km point
 
-![](/blog/a33fc52964cf348d.jpg?w=1200&h=900&th=oPcJJYQphmhseYePiKhodWlwlAZH "I was shaken by my smartphone and made all the attacks despite being peace-attacked in front of the lens. Sheet")
+![](/blog/a33fc52964cf348d.jpg?w=1200&h=900&th=oPcJJYQphmhseYePiKhodWlwlAZH&lat=35.60860&lng=139.63131&dir=143 "I was shaken by my smartphone and made all the attacks despite being peace-attacked in front of the lens. Sheet")
 
 I came to Futakotamagawa Park.
 
-![](/blog/410b24c9abc8d63f.jpg?w=1200&h=900&th=H9cFVYr3hYeMh4dtkwh4g3iAhgZo "Why don't Jiro ramen also open in the park?")
+![](/blog/410b24c9abc8d63f.jpg?w=1200&h=900&th=H9cFVYr3hYeMh4dtkwh4g3iAhgZo&lat=35.60733&lng=139.63305&dir=271 "Why don't Jiro ramen also open in the park?")
 
 There was Starbucks in the park. Seeing this kind of thing makes me feel like I'm in the city. Cheeky
 
 
-![](/blog/6157d62313ab5ab6.jpg?w=1200&h=900&th=INcNVYp5h4d_iIeWiEiHd4mAlwiI "Amazon")
+![](/blog/6157d62313ab5ab6.jpg?w=1200&h=900&th=INcNVYp5h4d_iIeWiEiHd4mAlwiI&lat=35.60315&lng=139.63780&dir=210 "Amazon")
 
 I returned to the route along the Tama River.
 
-![](/blog/008ec1d37a5db00b.jpg?w=900&h=1200&th=oAgGFQKYd4BoCRtqd6CXt9dqr1_o "Whale (the design of the handle is good)")
+![](/blog/008ec1d37a5db00b.jpg?w=900&h=1200&th=oAgGFQKYd4BoCRtqd6CXt9dqr1_o&lat=35.59495&lng=139.65020&dir=284 "Whale (the design of the handle is good)")
 
-![](/blog/dcd041540ce223ee.jpg?w=1200&h=900&th=YOcJNYRrZ4iPd4eVd0d3i3mQqga5 "Sudden skyscrapers")
+![](/blog/dcd041540ce223ee.jpg?w=1200&h=900&th=YOcJNYRrZ4iPd4eVd0d3i3mQqga5&lat=35.59302&lng=139.65492&dir=166 "Sudden skyscrapers")
 
 Around this time, I play baseball insanely along the Tama River. No matter where you look, baseball was a baseball boy, and the group running from the other side was also a baseball boy. Did you come from Haneda?
 
@@ -314,7 +315,7 @@ tweet: Rupishia-san ran with a baseball boy, but ...
 
 ## 10am 14km point
 
-![](/blog/284196696bb7cac9.jpg?w=1200&h=900&th=2ggKFYJHaIh3eYlweql3eKZMzwrZ "Tamagawadai Park, there seems to be an old burial mound, but I didn't understand")
+![](/blog/284196696bb7cac9.jpg?w=1200&h=900&th=2ggKFYJHaIh3eYlweql3eKZMzwrZ&lat=35.59146&lng=139.66497&dir=126 "Tamagawadai Park, there seems to be an old burial mound, but I didn't understand")
 
 I came to **Tamagawadai Park**. Beyond this, it was Tamagawa station, so we talked about eating something.
 
@@ -326,15 +327,15 @@ I came to **Tamagawadai Park**. Beyond this, it was Tamagawa station, so we talk
 
 So I sadly decided to go to Lawson. I'm glad there was Lawson. ((Because it is pushed by the time, it is not even if you are eating ramen or guts))
 
-![](/blog/2a34973022728d48.jpg?w=1200&h=900&th=necFRYgbiWxtfWVfh9hoeohwgwc3 "Aquatic Botanical Garden, good atmosphere")
+![](/blog/2a34973022728d48.jpg?w=1200&h=900&th=necFRYgbiWxtfWVfh9hoeohwgwc3&lat=35.58889&lng=139.66723&dir=81 "Aquatic Botanical Garden, good atmosphere")
 
 At the aquatic botanical garden, there was a person who said something strange like **"Why don't you close your eyes?"**
 
-![](/blog/d3349b23a17106d0.jpg?w=1200&h=900&th=3-cJNYhTmYeIenhveadnmHdgcgZG "Mysterious Garden")
+![](/blog/d3349b23a17106d0.jpg?w=1200&h=900&th=3-cJNYhTmYeIenhveadnmHdgcgZG&lat=35.58861&lng=139.66772&dir=124 "Mysterious Garden")
 
-![](/blog/6bf43490999eae2f.jpg?w=1200&h=900&th=HNcJPYiZiId_h3eNhyiGfYdwYwg3 "Tamagawa Station")
+![](/blog/6bf43490999eae2f.jpg?w=1200&h=900&th=HNcJPYiZiId_h3eNhyiGfYdwYwg3&lat=35.58871&lng=139.66863&dir=43 "Tamagawa Station")
 
-![](/blog/347121805514d910.jpg?w=900&h=1200&th=pBgGHQSqbDho6Fv0Wncod0x44GQH "L Chiki Otaku <br> (Supplement: I'm spicy, Kyu-san and Atari-san are delicious salt, Rupishia I'm sure you're a meat bun? I forgot because I didn't pay, but no one asked for this information) ")
+![](/blog/347121805514d910.jpg?w=900&h=1200&th=pBgGHQSqbDho6Fv0Wncod0x44GQH&lat=35.58861&lng=139.66897&dir=284 "L Chiki Otaku <br> (Supplement: I'm spicy, Kyu-san and Atari-san are delicious salt, Rupishia I'm sure you're a meat bun? I forgot because I didn't pay, but no one asked for this information) ")
 
 ## 11:00 am 15.5km point
 
@@ -348,7 +349,7 @@ tweet: Shit ~ Google Maps arrived 5 hours or a lie, I've been walking for almost
 ```
 
 
-![](/blog/7d541775b99f856f.jpg?w=1200&h=900&th=4sYFVYq8iIe_iIhjhhiHt4iAiAiI "Return to the Tama River. I like the guy who connects buildings")
+![](/blog/7d541775b99f856f.jpg?w=1200&h=900&th=4sYFVYq8iIe_iIhjhhiHt4iAiAiI&lat=35.57690&lng=139.67428&dir=239 "Return to the Tama River. I like the guy who connects buildings")
 
 ## 12 am 19km point
 
@@ -357,7 +358,7 @@ However, it is proceeding smoothly along the Tama River. However, it has become 
 
 When I returned to the river after stopping at FamilyMart to buy a drink, the nerdy enemy here **Are** appeared.
 
-![](/blog/b8ae1dbb653843e7.jpg?w=900&h=1200&th=2rYJDQSoTF-KV4R4eHiWd4CiADmG "Pedestrian bridge with complicated structure")
+![](/blog/b8ae1dbb653843e7.jpg?w=900&h=1200&th=2rYJDQSoTF-KV4R4eHiWd4CiADmG&lat=35.55962&lng=139.68882&dir=200 "Pedestrian bridge with complicated structure")
 
 **Pedestrian bridge**. When I saw the pedestrian bridge, they were geeks who had to cross (why?), But I was relieved that this pedestrian bridge had to go through to return to the river and <b> the structure was interesting </b>. ..
 
@@ -402,7 +403,7 @@ My legs and legs are starting to hurt.
 
 ## 1: 2 pm 22.8km point
 
-![](/blog/497ed344058e20d9.jpg?w=1200&h=900&th=osYFRYh6mZmviIiSeTd2ZoiAhwiI "There was a rare soccer player along the river when I thought there was a baseball team forever")
+![](/blog/497ed344058e20d9.jpg?w=1200&h=900&th=osYFRYh6mZmviIiSeTd2ZoiAhwiI&lat=35.54417&lng=139.70216&dir=278 "There was a rare soccer player along the river when I thought there was a baseball team forever")
 
 
 <span style = "font-size: 2em; font-weight: bold;">
@@ -423,7 +424,7 @@ date: 2020-11-22
 tweet: Shit ~
 ```
 
-![](/blog/141cd285de0cdd89.jpg?w=1200&h=900&th=HscFXYojZoiTemigegaJaJlwhgl4 "The sidewalk continues forever")
+![](/blog/141cd285de0cdd89.jpg?w=1200&h=900&th=HscFXYojZoiTemigegaJaJlwhgl4&lat=35.54148&lng=139.71644&dir=74 "The sidewalk continues forever")
 
 Looking at the straight course, I started to get really tired. What's really this, **is it stupid?** When I was too tired to walk on the road, a foreigner shouted and passed by, but my head was stupid, so **"I'm a taunting robot!"** I laughed and walked. I did. **It's a hindrance to spread and walk, so let's stop**
 
@@ -444,7 +445,7 @@ https://youtu.be/jksshGslrdA
 ```
 ## 2: 25.5km point
 
-![](/blog/e544558127338c06.jpg?w=1200&h=900&th=ncYJJYZ4mId7iHhshjeJgHMwRgZ0 "It should have been the final point of Tama River 50km")
+![](/blog/e544558127338c06.jpg?w=1200&h=900&th=ncYJJYZ4mId7iHhshjeJgHMwRgZ0&lat=35.54560&lng=139.73741&dir=152 "It should have been the final point of Tama River 50km")
 
 That's why I passed through a mysterious section called **Tama River 50km**. The nerd said **"Is there a guy who walks 50km? Isn't he stupid?"**, but I think it's usually a bicycle. You walked too much and said something strange. I thought, but the full marathon is 42.195km, so it wouldn't be strange for some people to run 50km. Bakemon too
 
@@ -454,7 +455,7 @@ I was so tired that I took a break for a while, and when I finished the break an
 
 The **mysterious observatory** stood out. The pain in the nerd's leg lost his curiosity, and he decided to climb the stairs while squeezing.
 
-![](/blog/28f75b69ad15d6ca.jpg?w=1200&h=476&th=3tYNE4KIiHd_dXeIICECI2E "View from above")
+![](/blog/28f75b69ad15d6ca.jpg?w=1200&h=476&th=3tYNE4KIiHd_dXeIICECI2E&lat=35.54560&lng=139.73873&dir=210 "View from above")
 
 What is this even though it's not such a big view? Looking behind me, I saw a tennis court. I see……
 
@@ -462,7 +463,7 @@ What is this even though it's not such a big view? Looking behind me, I saw a te
 
 ## 2:30 pm 27km point
 
-![](/blog/01ff49f15c91969e.jpg?w=1200&h=900&th=4cYJTYyDeIePeIeodxh3ZYeAZQlp "End of riverside route")
+![](/blog/01ff49f15c91969e.jpg?w=1200&h=900&th=4cYJTYyDeIePeIeodxh3ZYeAZQlp&lat=35.54586&lng=139.75187&dir=354 "End of riverside route")
 
 
 
@@ -474,7 +475,7 @@ I felt it was a long time from the previous place, but it seems that it came at 
 
 ## 2:50 pm 27.6km point Haneda Airport
 
-![](/blog/bd26deef9f887e81.jpg?w=1200&h=900&th=YLYJRYqGiIh-h3eAiFiHjHiAiAeI "Haneda Airport")
+![](/blog/bd26deef9f887e81.jpg?w=1200&h=900&th=YLYJRYqGiIh-h3eAiFiHjHiAiAeI&lat=35.54619&lng=139.75837&dir=31 "Haneda Airport")
 
 <span style = "font-size: 2em; font-weight: bold"> Great! !! !! !! !! Really at Haneda Airport! !! !! !! On foot! !! !! arrived! !! !! !! </span>
 
@@ -485,24 +486,24 @@ Did it! !! !! !! Uhohoi Uhohoi ((https://ainu-upopoy.jp))
 
 ## 3:10 pm 28.8km point Haneda Airport Terminal 3
 
-![](/blog/71ff8ea6889f4613.jpg?w=1200&h=900&th=H7YFNYa1ZoiviHmHhWh1dHZwZgd3 "Terminal 3")
+![](/blog/71ff8ea6889f4613.jpg?w=1200&h=900&th=H7YFNYa1ZoiviHmHhWh1dHZwZgd3&lat=35.54613&lng=139.76725&dir=127 "Terminal 3")
 
 It seems to be a **international terminal**. The characters are cool. How nice! I'm tired, so let's sit down! So I was sleeping in a chair even though I wasn't a passenger. Hmmm, is that okay? I thought, but I suffered from a land trip, so I want you to take a rest. However, I have to go to Terminals 1 and 2 **, so I will leave the chair early.
 
  
 
-![](/blog/6053686c6f4122d8.jpg?w=1200&h=900&th=nQgGFYSFh4R_hpmDd2hmAFV_Z_SI "3F Departure Lobby")
+![](/blog/6053686c6f4122d8.jpg?w=1200&h=900&th=nQgGFYSFh4R_hpmDd2hmAFV_Z_SI&lat=35.54444&lng=139.76873&dir=135 "3F Departure Lobby")
 
 I also went to the top. It was a time, so it was a rattle. It's an international flight.
 
 
-![](/blog/64ed210283ac6da3.jpg?w=1200&h=900&th=XQgKDYINaZaXl3eLmHZmd3OwBi2M "4F Souvenir / Restaurant Street (1)")
+![](/blog/64ed210283ac6da3.jpg?w=1200&h=900&th=XQgKDYINaZaXl3eLmHZmd3OwBi2M&lat=35.54490&lng=139.76916&dir=312 "4F Souvenir / Restaurant Street (1)")
 
-![](/blog/6b880082137c4250.jpg?w=1200&h=900&th=mxgOHYZXmGZyl3iPmId2d9hycDwH "4F Souvenir / Restaurant Street (2)")
+![](/blog/6b880082137c4250.jpg?w=1200&h=900&th=mxgOHYZXmGZyl3iPmId2d9hycDwH&lat=35.54511&lng=139.76946&dir=346 "4F Souvenir / Restaurant Street (2)")
 
-![](/blog/9b113f800767c09a.jpg?w=1200&h=900&th=YbYNLYaFh4iPeHdyh2h4ioiAgwhI "View from the observation deck (1)")
+![](/blog/9b113f800767c09a.jpg?w=1200&h=900&th=YbYNLYaFh4iPeHdyh2h4ioiAgwhI&lat=35.54549&lng=139.76950&dir=38 "View from the observation deck (1)")
 
-![](/blog/f88713bddfc98b35.jpg?w=1200&h=900&th=obYRLYZ3eId_eIiGiEh4d4hzgBgI "View from the observation deck (2)")
+![](/blog/f88713bddfc98b35.jpg?w=1200&h=900&th=obYRLYZ3eId_eIiGiEh4d4hzgBgI&lat=35.54533&lng=139.76940&dir=75 "View from the observation deck (2)")
 
 
 
@@ -540,7 +541,7 @@ Is it a kid?
 
  
 
-![](/blog/a871991927c6ae5c.jpg?w=900&h=1200&th=3PcJLQa3oZ6QmKeaqoVpeLVgYAsW "I like the road closure so I took a picture.")
+![](/blog/a871991927c6ae5c.jpg?w=900&h=1200&th=3PcJLQa3oZ6QmKeaqoVpeLVgYAsW&lat=35.54733&lng=139.76649&dir=46 "I like the road closure so I took a picture.")
 
 There was a place that seemed to be a shortcut, so when I went there, it was closed. **Is it harassment?**
 
@@ -548,7 +549,7 @@ But usually I go by train, so I think it means don't walk. I don't know.
 
  
 
-![](/blog/fe485b3783339230.jpg?w=1200&h=900&th=EykKJYLVenbXeHeAd2eHh8bAYh8d "Long tunnel, about 700m, I thought it would be the most painful in the last few years")
+![](/blog/fe485b3783339230.jpg?w=1200&h=900&th=EykKJYLVenbXeHeAd2eHh8bAYh8d&lat=35.53873&lng=139.78114&dir=63 "Long tunnel, about 700m, I thought it would be the most painful in the last few years")
 
 <Span style = "font-size: 1.5em; font-weight: bold"> 3km </span> I was frustrated and bent on such a really long, shit-long, deadly straight road. After walking <span style = "font-size: 1.5em; font-weight: bold"> 2.5km </span> on a long road and a long tunnel, I finally arrived at Terminal 1. **What's really going on at this airport?**
 
@@ -556,7 +557,7 @@ But usually I go by train, so I think it means don't walk. I don't know.
 
 ## 17:47 33.6km point Haneda Airport Terminal 1
 
-![](/blog/1246ece2477b4698.jpg?w=1200&h=900&th=nRgKBYAGSmdEaHldeBZ5ia8o_JzS "I got it !!!!!!!!!!!!")
+![](/blog/1246ece2477b4698.jpg?w=1200&h=900&th=nRgKBYAGSmdEaHldeBZ5ia8o_JzS&lat=35.54704&lng=139.78639&dir=337 "I got it !!!!!!!!!!!!")
 
 <span style = "font-size: 1.8em; font-weight: bold"> I did it! Too far! fool! </span>
 
@@ -572,7 +573,7 @@ Then, proceed through the **underground passage** while squeezing the last force
 
 Woooooooooo Marugame Seimen! !! !! !! !! !! !! !! !! !! !! !!
 
-![](/blog/9cde5f16f27196ab.jpg?w=1200&h=900&th=GSkGHYJYxldgd3ibiHiJdjJwHyDm "Marugame Seimen")
+![](/blog/9cde5f16f27196ab.jpg?w=1200&h=900&th=GSkGHYJYxldgd3ibiHiJdjJwHyDm&lat=35.55054&lng=139.78855&dir=169 "Marugame Seimen")
 
 <div style = "font-weight: bold; font-size: 4em; text-align: center">
 teeth?
@@ -583,7 +584,7 @@ So today's plan was **Marugame Seimen pilgrimage Haneda Airport edition**. (???)
 **What to eat at the airport?** <ruby> Inadazutsumi <rp> (</rp> <rt> Near Chofu </rt> <rp>) </rp> </ruby> also <ruby> Fuchu <rp> (</rp> <rt> Near Chofu </rt> <rp>) </rp> </ruby>, I'm afraid. **Shit ~~~~** But where are you going? I can't think of it, so this may be peaceful. that's right.
 
 
-![](/blog/df342109a1f529a2.jpg?w=1200&h=900&th=20kKJYQQsbXIppdqebuYeAh3dZB4 "Taru Chicken Ten Udon")
+![](/blog/df342109a1f529a2.jpg?w=1200&h=900&th=20kKJYQQsbXIppdqebuYeAh3dZB4&lat=35.55009&lng=139.78889&dir=124 "Taru Chicken Ten Udon")
 
 It was delicious. ((Although some haze remains ...))
 
