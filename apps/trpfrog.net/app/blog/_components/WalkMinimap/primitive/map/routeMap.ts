@@ -9,6 +9,7 @@ import styles from './routeMap.module.css'
 const INITIAL_ZOOM = 15
 const PHOTO_POINT_SIZE = 14
 const CURRENT_MARKER_SIZE = 56
+const PAN_DURATION_SECONDS = 0.3
 
 /** 現在地のアイコン 向きの扇形の上に絵を重ねる */
 const currentIcon = () =>
@@ -102,7 +103,7 @@ export function createRouteMap(
   const follow = (current: LatLng) => {
     pendingLocation = isMoving ? current : undefined
     if (!isMoving && !map.getBounds().pad(-0.25).contains(current)) {
-      map.panTo(current, { animate: true, duration: 0.3 })
+      map.panTo(current, { animate: true, duration: PAN_DURATION_SECONDS })
     }
   }
 
@@ -119,5 +120,11 @@ export function createRouteMap(
     follow(current)
   }
 
-  return { photoPoints, showCurrent, remove: () => map.remove() }
+  return {
+    photoPoints,
+    showCurrent,
+    /** 1 画面に収まらない距離ならアニメーションせずに移る */
+    panTo: (location: LatLng) => void map.panTo(location, { duration: PAN_DURATION_SECONDS }),
+    remove: () => map.remove(),
+  }
 }

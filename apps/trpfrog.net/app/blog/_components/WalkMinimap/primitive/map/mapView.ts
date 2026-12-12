@@ -62,5 +62,6 @@ export function createMapView({
     },
     redraw: () => redraw?.(),
     showCurrent: (current: CurrentLocation | undefined) => map?.showCurrent(current),
+    panTo: (location: LatLng) => map?.panTo(location),
   }
 }

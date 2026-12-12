@@ -48,7 +48,7 @@ function Minimap({ slug, locations, placement }: Props) {
       onMapMoveStart={() => preview.close()}
     >
       <div className={styles.map_area}>
-        <WalkMinimapMap className={styles.map} />
+        <WalkMinimapMap className={styles.map} aria-label="写真の撮影地点" />
         <WalkMinimapPhotoPoints>
           {({ photoPoints }) => (
             <PhotoPoints

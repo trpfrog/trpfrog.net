@@ -22,6 +22,7 @@ import { photoLocation } from './photoLocation.fixture'
 const routeMap = vi.hoisted(() => ({
   create: vi.fn<(options: { locations: readonly unknown[] }) => void>(),
   showCurrent: vi.fn<() => void>(),
+  panTo: vi.fn<(location: unknown) => void>(),
   remove: vi.fn<() => void>(),
   moveMap: (_visiblePhotos: number[]) => {},
 }))
@@ -35,7 +36,8 @@ vi.mock('./map/routeMap', () => ({
   ) => {
     routeMap.create(options)
     routeMap.moveMap = options.onVisiblePhotosChange
-    return { photoPoints: [], showCurrent: routeMap.showCurrent, remove: routeMap.remove }
+    const { showCurrent, panTo, remove } = routeMap
+    return { photoPoints: [], showCurrent, panTo, remove }
   },
 }))
 
@@ -165,9 +167,10 @@ describe('WalkMinimap', () => {
       top: centerOfPhoto(order),
       behavior: 'smooth',
     })
-    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[index], {
-      isOnCurrentPage: true,
-    })
+    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(
+      locations[index],
+      expect.objectContaining({ isOnCurrentPage: true, reason: 'photo-press' }),
+    )
   })
 
   it('全ページ表示では別のページの写真にもスクロールする', () => {
@@ -178,18 +181,57 @@ describe('WalkMinimap', () => {
     nextFrame()
     fireEvent.click(screen.getByRole('link', { name: '写真 3' }))
     expect(scrollTo).toHaveBeenCalledExactlyOnceWith({ top: centerOfPhoto(4), behavior: 'smooth' })
-    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[3], {
-      isOnCurrentPage: true,
-    })
+    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(
+      locations[3],
+      expect.objectContaining({ isOnCurrentPage: true, reason: 'photo-press' }),
+    )
   })
 
   it('別のページの写真を選ぶとスクロールせずに知らせる', () => {
     const { onPhotoSelect } = renderMinimap()
     fireEvent.click(screen.getByRole('link', { name: '写真 3' }))
-    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[3], {
-      isOnCurrentPage: false,
-    })
+    expect(onPhotoSelect).toHaveBeenCalledExactlyOnceWith(
+      locations[3],
+      expect.objectContaining({ isOnCurrentPage: false, reason: 'photo-press' }),
+    )
     expect(scrollTo).not.toHaveBeenCalled()
+  })
+
+  it('onPhotoSelect で cancel すると同じページの写真へもスクロールしない', () => {
+    const { onPhotoSelect } = renderMinimap()
+    onPhotoSelect.mockImplementation((_photo, details) => details.cancel())
+    nextFrame()
+    fireEvent.click(screen.getByRole('link', { name: '写真 1' }))
+    expect(onPhotoSelect).toHaveBeenCalledOnce()
+    expect(scrollTo).not.toHaveBeenCalled()
+  })
+
+  it('Tab では現在地の写真だけに止まり 矢印キーで隣の写真へ移る', async () => {
+    const photo = (index: number) => screen.getByRole('link', { name: `写真 ${index}` })
+    const tabStops = () =>
+      screen.getAllByRole('link').filter(element => element.getAttribute('tabindex') === '0')
+    vi.stubGlobal('scrollY', centerOfPhoto(2))
+    renderMinimap()
+    await vi.waitFor(() => expect(routeMap.create).toHaveBeenCalledOnce())
+    act(() => routeMap.moveMap([0, 1]))
+    nextFrame()
+    await vi.waitFor(() => expect(tabStops()).toEqual([photo(1)]))
+
+    act(() => photo(1).focus())
+    fireEvent.keyDown(photo(1), { key: 'ArrowLeft' })
+    expect(photo(0)).toHaveFocus()
+    expect(routeMap.panTo).not.toHaveBeenCalled()
+
+    fireEvent.keyDown(photo(0), { key: 'End' })
+    expect(photo(0)).toHaveFocus()
+    expect(routeMap.panTo).toHaveBeenCalledExactlyOnceWith(locations[3])
+    act(() => routeMap.moveMap([3]))
+    await vi.waitFor(() => expect(photo(3)).toHaveFocus())
+
+    // 地図を動かして見えなくなった写真からも移れる
+    act(() => routeMap.moveMap([0]))
+    fireEvent.keyDown(photo(3), { key: 'Home' })
+    expect(photo(0)).toHaveFocus()
   })
 
   it('写真の向きが分からなくなったら前の写真の向きを残さない', () => {
