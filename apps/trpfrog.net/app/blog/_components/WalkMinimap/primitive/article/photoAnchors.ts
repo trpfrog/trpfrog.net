@@ -16,9 +16,11 @@ export function matchAnchors(
   page: BlogPageNumber,
   photos: readonly { key: string; top: number; bottom: number }[],
 ): ImageAnchor[] {
+  // このページの最初の写真から探し始める
   let cursor = page === 'all' ? 0 : locations.findIndex(l => l.page === page)
   if (cursor < 0) return []
 
+  // 下から順にたどって それぞれの写真より後ろで一番上にある写真の位置を求める
   const nextPhotoTops: number[] = []
   let nextPhotoTop = Infinity
   for (let i = photos.length - 1; i >= 0; i--) {
@@ -31,6 +33,7 @@ export function matchAnchors(
   for (const [photoIndex, { key, top, bottom }] of photos.entries()) {
     const previousBottom = previousPhotoBottom
     previousPhotoBottom = Math.max(previousPhotoBottom, bottom)
+    // 撮影地点のない写真は前後の写真との境目にだけ使う
     if (!key) continue
 
     const index = locations.findIndex(
@@ -45,6 +48,7 @@ export function matchAnchors(
       previousPhotoBottom: previousBottom,
       nextPhotoTop: nextPhotoTops[photoIndex],
     })
+    // 割り当てた地点より前には戻らない
     cursor = index + 1
   }
   return anchors

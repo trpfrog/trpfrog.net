@@ -46,6 +46,7 @@ export const DEFAULT_ARTICLE_IMAGE_SIZE = { width: 1000, height: 750 }
 const ARTICLE_IMAGE_MIN_WIDTH = 1000
 const ARTICLE_IMAGE_MAX_HEIGHT = 700
 
+/** 小さい画像は広げ 縦に長い画像は縮めて 本文に表示する大きさにする */
 export function fitArticleImageSize(width: number, height: number) {
   if (width < ARTICLE_IMAGE_MIN_WIDTH) {
     height = Math.round(ARTICLE_IMAGE_MIN_WIDTH * (height / width))

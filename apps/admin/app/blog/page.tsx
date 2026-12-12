@@ -7,6 +7,7 @@ import { JSONModal } from './JSONModal'
 
 export default function BlogPage() {
   // const posts = await fetchPostList()
+  // デプロイするまで変わらないので取得し直さない
   const res = useSWRImmutable('blog', () => fetchPostList())
   const posts = res.data ?? []
 

@@ -19,6 +19,7 @@
   }
 }
 
+/* 開いたときに出る地図 */
 .floating_panel {
   width: min(300px, calc(100vw - 2rem));
   border-radius: 10px;
@@ -27,6 +28,7 @@
   padding: 6px;
 }
 
+/* 地図を開閉する丸いボタン */
 .tag {
   display: grid;
   place-items: center;

@@ -14,6 +14,7 @@ import {
   retrieveExistingAllTags,
 } from '@trpfrog.net/posts/fs'
 
+/** _ で始まる下書きは開発中だけ見せる */
 function isVisiblePostSlug(slug: string): boolean {
   return process.env.NODE_ENV === 'development' || !slug.startsWith('_')
 }
@@ -22,6 +23,7 @@ async function readVisibleSlugs() {
   return (await readAllSlugs()).filter(isVisiblePostSlug)
 }
 
+/** 記事の全ページから撮影地点を集める */
 async function readPhotoLocations(slug: string): Promise<PostPhotoLocations> {
   const { title, content } = await readBlogPost(slug, { pagePos1Indexed: BLOG_PAGE_NUMBER__ALL })
   return { slug, title, locations: extractImageLocations(content) }

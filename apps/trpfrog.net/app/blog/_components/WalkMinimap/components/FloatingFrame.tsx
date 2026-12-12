@@ -11,6 +11,7 @@ import styles from './FloatingFrame.module.css'
 
 type Props = WalkMinimapOptions & { children: ReactNode }
 
+/** 狭い画面で右下のタグから開く地図の枠 */
 export function FloatingFrame({ children, ...options }: Props) {
   const [open, setOpen] = useState(false)
   return (

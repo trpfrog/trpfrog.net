@@ -1,6 +1,7 @@
 import { distanceMeters, type LatLng, latLngAt, type RouteProgress } from '../route'
 import { easeInOut, easingFor, nearestAngle } from './ease'
 
+/** いま地図に表示している現在地 */
 type Shown = {
   position: number
   /** 向きが分からない間は最後に分かった向き */
@@ -29,6 +30,7 @@ export function createLocationEaser(
   getRoute: () => readonly LatLng[],
   onChange: (current: RouteProgress | undefined) => void,
 ) {
+  // animation がある間は shown を毎フレーム to に近づける
   let shown: Shown | undefined
   let animation: Animation | undefined
   let frame = 0
@@ -78,6 +80,7 @@ export function createLocationEaser(
       hasDirection: next.direction !== undefined,
       estimated: next.estimated,
     }
+    // 初めて表示するときは動かさずに置く
     if (!shown) return show(to)
     if (animation) {
       // 動いている途中で次の目標が来たら 時間はそのままで行き先だけ変える
@@ -85,11 +88,13 @@ export function createLocationEaser(
       return
     }
 
+    // 補完中の小さな動きはスクロールに遅れないようにそのまま表示する
     const isSmallStep =
       to.position === shown.position ||
       ((shown.estimated || to.estimated) && Math.abs(to.position - shown.position) < 1)
     if (isSmallStep || prefersReducedMotion()) return show(to)
 
+    // 移動距離に応じて緩急と時間を決める
     const from = latLngAt(getRoute(), shown.position)
     const destination = latLngAt(getRoute(), to.position)
     const distance = from && destination ? distanceMeters(from, destination) : 0

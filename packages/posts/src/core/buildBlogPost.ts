@@ -46,6 +46,7 @@ export function buildBlogPost(
   const { attrs, body } = parseFrontMatter(markdownString)
 
   const frontMatter = validateUnknown(BlogFrontMatterSchema, attrs)
+  // 地図のある記事をタグから探せるようにする
   const tags =
     frontMatter.minimap === 'enabled' && !frontMatter.tags.includes('ミニマップ')
       ? [...frontMatter.tags, 'ミニマップ']

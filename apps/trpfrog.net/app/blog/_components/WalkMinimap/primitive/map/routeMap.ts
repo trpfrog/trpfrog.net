@@ -10,6 +10,7 @@ const INITIAL_ZOOM = 15
 const PHOTO_POINT_SIZE = 14
 const CURRENT_MARKER_SIZE = 56
 
+/** 現在地のアイコン 向きの扇形の上に絵を重ねる */
 const currentIcon = () =>
   L.divIcon({
     className: styles.current_marker,
@@ -17,6 +18,7 @@ const currentIcon = () =>
     iconSize: [CURRENT_MARKER_SIZE, CURRENT_MARKER_SIZE],
   })
 
+/** 写真の点を描くための空の入れ物 */
 const photoIcon = () =>
   L.divIcon({
     className: '',
@@ -50,6 +52,7 @@ export function createRouteMap(
     maxZoom: 18,
   }).addTo(map)
 
+  // 電車などで離れた区間は線でつながない
   for (const segment of splitRoute(locations)) {
     L.polyline(
       segment.map((p): L.LatLngTuple => [p.lat, p.lng]),
@@ -72,6 +75,7 @@ export function createRouteMap(
   /** 動き終わったら追う現在地 */
   let pendingLocation: LatLng | undefined
   const reportVisiblePhotos = () => {
+    // 端で欠けている点は見えていないとみなす
     const bounds = map.getBounds().pad(-0.05)
     onVisiblePhotosChange(locations.flatMap((l, index) => (bounds.contains(l) ? index : [])))
   }
@@ -90,6 +94,7 @@ export function createRouteMap(
     icon: currentIcon(),
     interactive: false,
     keyboard: false,
+    // 写真の点より手前に出す
     zIndexOffset: 1000,
   })
 

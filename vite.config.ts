@@ -181,6 +181,7 @@ export default defineConfig({
         },
       },
       {
+        // 手元でしか動かないので localOnlyImports を許す
         files: ['apps/dev-blog-server/**/*.{js,jsx,ts,tsx}', 'update-tour.ts'],
         rules: {
           'eslint/no-restricted-imports': ['error', { patterns: [noDistImports] }],

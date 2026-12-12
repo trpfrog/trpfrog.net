@@ -40,6 +40,7 @@ export interface PostPhotoLocations {
   locations: PostImageLocation[]
 }
 
+/** ページの境目の目印か Markdown の画像 */
 const tokenRegex = /<span id="original-page-(\d+)"\s*\/>|!\[[^\]]*\]\(([^)\s]+)/g
 
 /** 全ページを連結した本文から 撮影地点を持つ画像を記事内の順に取り出す */
@@ -49,6 +50,7 @@ export function extractImageLocations(content: string[]): PostImageLocation[] {
   let page = BLOG_PAGE_NUMBER__1
   for (const match of removeCodeSamples(content.join('\n')).matchAll(tokenRegex)) {
     const [, pageMarker, src] = match
+    // 境目を越えたら それより後の画像は次のページのもの
     if (pageMarker) {
       page = validate(BlogSinglePageNumberSchema, pageMarker)
       continue
@@ -57,6 +59,7 @@ export function extractImageLocations(content: string[]): PostImageLocation[] {
     if (!location) continue
 
     const fileName = image.key.split('/').at(-1) ?? image.key
+    // 同じファイルが何回目に出てきたか
     const occurrence = (occurrences.get(fileName) ?? 0) + 1
     occurrences.set(fileName, occurrence)
     const id = createPostPhotoId(fileName, occurrence)

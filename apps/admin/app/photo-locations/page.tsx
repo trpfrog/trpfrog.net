@@ -10,6 +10,7 @@ import { fetchAllPhotoLocations } from './actions'
 import { PhotoMap } from './PhotoMap'
 
 export default function PhotoLocationsPage() {
+  // デプロイするまで変わらないので取得し直さない
   const { data, error } = useSWRImmutable('photo-locations', fetchAllPhotoLocations)
   const websiteOrigin = useAtomValue(websiteOriginAtom)
   const postCount = data?.length ?? 0

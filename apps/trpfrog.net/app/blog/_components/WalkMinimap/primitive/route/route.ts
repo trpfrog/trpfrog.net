@@ -14,8 +14,10 @@ export interface RouteProgress {
 
 export interface CurrentLocation extends RouteProgress, LatLng {}
 
+/** 歩いてつながっているとみなせる距離か */
 const isLinked = (a: LatLng, b: LatLng) => distanceMeters(a, b) <= MAX_INTERPOLATION_METERS
 
+/** 配列が作り直されただけなら同じルートとみなす */
 export const isSameRoute = (a: readonly LatLng[], b: readonly LatLng[]) =>
   a.length === b.length && a.every((p, i) => p.lat === b[i]?.lat && p.lng === b[i]?.lng)
 
@@ -30,6 +32,7 @@ export function splitRoute(locations: readonly LatLng[]): LatLng[][] {
   return segments
 }
 
+/** ルートの線に沿った長さ (メートル) */
 export function routeLength(locations: readonly LatLng[]): number {
   return locations
     .slice(1)
@@ -38,6 +41,7 @@ export function routeLength(locations: readonly LatLng[]): number {
 
 /** 地点の間は直線で結ぶ */
 export function latLngAt(locations: readonly LatLng[], position: number): LatLng | undefined {
+  // 整数部分が通り過ぎた写真の添字 小数部分が次の写真までの割合
   const clamped = Math.min(Math.max(position, 0), locations.length - 1)
   const i = Math.floor(clamped)
   const from = locations[i]

@@ -12,6 +12,7 @@ import type { PostImageLocation, PostPhotoLocations } from '@trpfrog.net/posts'
 const blogPostPath = (slug: string, page: number) =>
   page === 1 ? `/blog/${slug}` : `/blog/${slug}/${page}`
 
+/** 点を押したときに出す写真と記事へのリンク Leaflet に渡すので DOM で作る */
 function popupContent(
   post: PostPhotoLocations,
   location: PostImageLocation,
@@ -38,6 +39,7 @@ function popupContent(
   return root
 }
 
+/** 全記事の撮影地点を 1 枚の地図に並べる */
 export function PhotoMap({
   posts,
   websiteOrigin,
@@ -59,6 +61,7 @@ export function PhotoMap({
     // Leaflet は読み込んだ時点で window を触るのでブラウザでだけ読む
     void import('leaflet').then(({ default: L }) => {
       if (cancelled) return
+      // 点が多いので 1 つずつ DOM にせず Canvas に描く
       map = L.map(container, { preferCanvas: true })
       L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
         attribution:
@@ -74,13 +77,16 @@ export function PhotoMap({
             weight: 1,
             fillColor: '#e8590c',
             fillOpacity: 0.9,
+            // 写真の読み込みを増やさないように開いたときに中身を作る
           }).bindPopup(() => createPopup(post, location)),
         ),
       )
       const group = L.featureGroup(markers).addTo(map)
       if (markers.length > 0) {
+        // すべての点が収まるように合わせる
         map.fitBounds(group.getBounds(), { padding: [20, 20] })
       } else {
+        // 点がなければ東京を映す
         map.setView([35.68, 139.76], 10)
       }
     })

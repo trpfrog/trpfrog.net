@@ -26,7 +26,9 @@ type Props = {
   photoHref: (photo: PostImageLocation) => string
 }
 
+/** 地図上の写真の点と カーソルを合わせたときのプレビュー */
 export function PhotoPoints({ locations, containers, preview, photoHref }: Props) {
+  // ThumbHash の復号は重いので写真が変わったときだけにする
   const photos = useMemo(
     () =>
       locations.map(location => {
@@ -41,6 +43,7 @@ export function PhotoPoints({ locations, containers, preview, photoHref }: Props
       {containers.map((container, index) => {
         const photo = photos[index]
         if (!photo) return null
+        // Leaflet が作ったマーカーの中に React の部品を描く
         return createPortal(
           <WalkMinimapPhoto
             value={index}
@@ -59,6 +62,7 @@ export function PhotoPoints({ locations, containers, preview, photoHref }: Props
           index,
         )
       })}
+      {/* プレビューは 1 つだけ用意して 指している点の写真に差し替える */}
       <HoverCard controller={preview} delay={100} closeDelay={100}>
         <HoverCardContent<number> side="top" sideOffset={10} className={styles.preview}>
           {({ payload }) => {

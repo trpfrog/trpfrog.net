@@ -17,6 +17,7 @@ export const route = new Hono().post(
     const { image, includeLocation } = c.req.valid('form')
     try {
       const original = new Uint8Array(await image.arrayBuffer())
+      // 公開する画像からは位置情報が消えるので 元の画像から読む
       const [body, location] = await Promise.all([
         toPublishableImage(original),
         includeLocation ? readShootingLocation(original) : undefined,

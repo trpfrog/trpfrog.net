@@ -6,6 +6,7 @@ export interface LatLng {
 const EARTH_RADIUS_METERS = 6_371_000
 const toRadians = (degrees: number) => (degrees * Math.PI) / 180
 
+/** 地球を球とみなした 2 点間の距離 (ハバーサインの公式) */
 export function distanceMeters(a: LatLng, b: LatLng): number {
   const dLat = toRadians(b.lat - a.lat)
   const dLng = toRadians(b.lng - a.lng)
@@ -22,6 +23,7 @@ export function interpolateDirection(
   t: number,
 ): number | undefined {
   if (a === undefined || b === undefined) return undefined
+  // 差を -180 度から 180 度に収めて遠回りを避ける
   const delta = ((b - a + 540) % 360) - 180
   return (a + delta * t + 360) % 360
 }

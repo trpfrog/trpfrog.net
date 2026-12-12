@@ -49,6 +49,7 @@ export async function fetchSlugs(): Promise<string[]> {
   return client.alpha.slugs.$get().then(parseResponse)
 }
 
+/** 記事がないだけなら再試行しても結果は変わらない */
 const isNotFound = (error: unknown) => error instanceof DetailedError && error.statusCode === 404
 
 /** 地図がなくても記事は読めるので 取得に失敗し続けたら空にする */

@@ -9,6 +9,7 @@ import styles from './SidebarFrame.module.css'
 
 type Props = WalkMinimapOptions & { children: ReactNode }
 
+/** 広い画面で記事のサイドバーに置く地図の枠 */
 export function SidebarFrame({ children, ...options }: Props) {
   return (
     <WalkMinimapRoot

@@ -8,6 +8,7 @@ import sharp from 'sharp'
 import { withTempDir } from './temp-dir'
 
 const jpegQuality = 90
+/** 消すと写真の向きや色が変わってしまうメタデータ */
 const metadataNeededForDisplay = ['Orientation', 'ICC_Profile']
 
 /** sharp は出力にメタデータを書かないので撮影場所なども残らない */
@@ -26,6 +27,7 @@ async function heicToJpeg(image: Uint8Array) {
   })
 }
 
+/** 画素を圧縮し直さずにメタデータだけを消す */
 async function stripMetadata(image: Uint8Array) {
   return withTempDir(async dir => {
     const file = path.join(dir, 'image')

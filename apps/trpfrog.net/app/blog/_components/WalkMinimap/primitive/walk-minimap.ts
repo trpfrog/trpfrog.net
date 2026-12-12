@@ -22,6 +22,7 @@ interface WalkMinimapState extends MapViewState {
 const isPlainClick = (event: MouseEvent) =>
   event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey
 
+/** 本文のスクロールに合わせて地図の現在地を動かす 見た目は React 側で付ける */
 export const walkMinimap = definePrimitive({
   name: 'walk-minimap',
   options: {
@@ -40,6 +41,7 @@ export const walkMinimap = definePrimitive({
     const { store, options } = context
     let { locations, page } = options()
 
+    // 本文のスクロール → articlePhotos → easer → mapView の順に現在地が伝わる
     const mapView = createMapView({
       getLocations: () => locations,
       getCurrent: () => store.get().current,
@@ -53,6 +55,7 @@ export const walkMinimap = definePrimitive({
         const current = latLng && { ...latLng, ...progress }
         store.set({
           current,
+          // 整数の position が写真そのものなので四捨五入で近い方になる
           nearestPhoto: current && locations[Math.round(current.position)],
         })
         mapView.showCurrent(current)
@@ -82,6 +85,7 @@ export const walkMinimap = definePrimitive({
       selectPhoto: (index: number) => {
         const location = locations[index]
         if (!location) return
+        // 同じページの写真へはスクロールし 別のページの写真は呼び出し側に任せる
         if (page === 'all' || page === location.page) articlePhotos.scrollTo(index)
         else options().onOtherPagePhotoSelect?.(location)
       },
@@ -91,6 +95,7 @@ export const walkMinimap = definePrimitive({
     root: slot({ bind: (_el, part) => part.api.track() }),
     direction: slot({
       live: live(state => ({
+        // 45 度はアイコンのもともとの向き 分からないときは回さない
         style: css({ '--direction': `${state.current?.direction ?? 45}deg` }),
       })),
     }),

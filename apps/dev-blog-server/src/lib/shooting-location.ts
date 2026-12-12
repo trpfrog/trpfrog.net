@@ -7,6 +7,7 @@ import type { ArticleImageLocation } from '@trpfrog.net/posts'
 
 import { withTempDir } from './temp-dir'
 
+/** 写真の EXIF から撮影地点と向きを読む 位置情報がなければ undefined */
 export async function readShootingLocation(
   image: Uint8Array,
 ): Promise<ArticleImageLocation | undefined> {

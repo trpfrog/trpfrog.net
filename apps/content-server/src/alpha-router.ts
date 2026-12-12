@@ -66,6 +66,7 @@ export const alphaApp = new Hono<Env>()
     try {
       return c.json(await createAssetsClient(c).fetchPhotoLocations(c.req.param('slug')))
     } catch (error) {
+      // 記事がないときだけ 404 にして 障害はエラーのまま返す
       if (error instanceof DetailedError && error.statusCode === 404) {
         return c.json({ error: 'Not found' }, { status: 404 })
       }

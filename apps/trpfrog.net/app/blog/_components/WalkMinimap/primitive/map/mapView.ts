@@ -32,6 +32,7 @@ export function createMapView({
 
   return {
     mount: (container: HTMLElement) => {
+      // 読み込んでいる間に画面から消えたら地図を作らない
       let isCanceled = false
       void import('./routeMap').then(({ createRouteMap }) => {
         if (isCanceled) return
@@ -39,6 +40,7 @@ export function createMapView({
           remove()
           const locations = getLocations()
           const current = getCurrent()
+          // 現在地がまだ決まっていなければ最初の写真を中心にする
           const center = current ?? locations[0]
           if (!center) return
           map = createRouteMap(container, {

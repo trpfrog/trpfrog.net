@@ -1,5 +1,6 @@
 import type { Viewport } from './locate'
 
+/** RichImage が本文の写真に付ける属性 撮影地点がなければ空文字になる */
 const GEO_KEY_ATTRIBUTE = 'data-geo-key'
 
 /** 本文中の画像 top と bottom はページ全体の座標 */
@@ -23,6 +24,7 @@ function measurePhotos(): TrackedPhoto[] {
     })
 }
 
+/** 写真が画面の中央に来るようにスクロールする */
 export function scrollToCenter({ top, bottom }: Viewport, behavior: ScrollBehavior) {
   window.scrollTo({ top: (top + bottom - window.innerHeight) / 2, behavior })
 }
@@ -34,6 +36,7 @@ export function trackPhotos(handlers: {
 }) {
   let frame = 0
   let needsMeasure = false
+  // 1 フレームに何度呼ばれても処理は 1 回にまとめる
   const schedule = () => {
     frame ||= requestAnimationFrame(() => {
       frame = 0

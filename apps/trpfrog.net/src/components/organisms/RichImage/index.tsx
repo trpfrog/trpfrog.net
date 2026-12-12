@@ -74,6 +74,7 @@ export async function RichImage({
           <VideoPlayer src={src} label={alt || caption || '動画'} className={styles.video} />
         ) : (
           <Image
+            // ミニマップが本文の写真と撮影地点を対応づけるための目印
             data-geo-key={image.location ? image.key : ''}
             src={image.key}
             alt={alt}

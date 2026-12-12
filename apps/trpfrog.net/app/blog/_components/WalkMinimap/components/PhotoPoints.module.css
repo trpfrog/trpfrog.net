@@ -1,3 +1,4 @@
+/* 地図上の写真の点 */
 .photo_point {
   display: block;
   width: 100%;
@@ -16,6 +17,7 @@
   }
 }
 
+/* 点にカーソルを合わせたときに出る丸い写真 */
 .preview {
   --size: 72px;
   width: var(--size);
@@ -54,6 +56,7 @@
   height: 0;
   border: var(--tail) solid transparent;
 
+  /* 写真の白い縁と 1px 重ねて継ぎ目を消す */
   &[data-side='top'] {
     top: calc(100% - 1px);
     border-top-color: white;

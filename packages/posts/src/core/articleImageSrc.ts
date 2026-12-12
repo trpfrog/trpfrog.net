@@ -27,6 +27,7 @@ function truncateCoordinate(degrees: number) {
   return Number(`${integer}.${fraction.slice(0, coordinateFractionDigits)}`)
 }
 
+/** parseArticleImageSrc の逆 記事に貼る src を組み立てる */
 export function formatArticleImageSrc({
   key,
   width,
@@ -47,8 +48,10 @@ export function formatArticleImageSrc({
   return `/${key}${query ? `?${query}` : ''}`
 }
 
+/** クエリの文字列を度数にする */
 const DegreesSchema = v.pipe(v.string(), v.decimal(), v.toNumber())
 
+/** 緯度経度が正しくなければ全体を捨て 向きだけが正しくなければ向きを捨てる */
 const LocationQuerySchema = v.pipe(
   v.object({
     lat: v.pipe(DegreesSchema, v.minValue(-90), v.maxValue(90)),
@@ -58,6 +61,7 @@ const LocationQuerySchema = v.pipe(
   v.transform(({ lat, lng, dir }): ArticleImageLocation => ({ lat, lng, direction: dir })),
 )
 
+/** 記事に書かれた src を画像の key と付加情報に分ける */
 export function parseArticleImageSrc(src: string): ArticleImageSrc {
   const [path = '', query] = src.split('?')
   const params = new URLSearchParams(query)

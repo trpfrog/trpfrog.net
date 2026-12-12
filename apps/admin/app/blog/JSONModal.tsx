@@ -5,6 +5,7 @@ import useSWRImmutable from 'swr/immutable'
 
 import { fetchPostDetail } from './actions'
 
+/** 一覧の全記事を取得しないように モーダルを開いたときに初めて取得する */
 function PostJSON({ slug }: { slug: string }) {
   const { data, error } = useSWRImmutable(slug, fetchPostDetail)
   if (error) return <Text c="red">読み込めませんでした: {String(error)}</Text>

@@ -23,6 +23,7 @@ export default async function Layout(props: LayoutProps<'/blog/[slug]'>) {
   cacheLife('cache-if-production')
 
   const entry = await fetchPost(slug)
+  // 地図を出す記事でだけ撮影地点を取得する
   const imageLocations = entry.minimap === 'enabled' ? await fetchPhotoLocations(slug) : []
   const tags = entry.tags
   const relatedPosts: BlogPost[] = tags[0]
@@ -44,6 +45,7 @@ export default async function Layout(props: LayoutProps<'/blog/[slug]'>) {
         <EntryButtons post={entry} />
       </Block>
       <RelatedPosts tag={entry.tags[0]} relatedPosts={relatedPosts} />
+      {/* サイドバーの地図とは画面の幅で出し分ける */}
       <WalkMinimap placement="floating" slug={slug} locations={imageLocations} />
     </MainWrapper>
   )

@@ -19,10 +19,12 @@ export function createArticlePhotos(
 ) {
   let anchors: ImageAnchor[] = []
   let tracking: ReturnType<typeof trackPhotos> | undefined
+  /** リンクで移ってきた写真と そのとき合わせたスクロール位置 */
   let linkedPhoto: { id: PostPhotoId; scrollY: number } | undefined
 
   /** リンクで指定された写真へ移り 読者がスクロールするまで位置を保つ */
   const followPhotoLink = () => {
+    // 合わせた位置から動いていれば読者がスクロールしたとみなす
     if (window.scrollY !== linkedPhoto?.scrollY) linkedPhoto = undefined
     const { hash } = window.location
     const { locations } = getArticle()
@@ -30,6 +32,7 @@ export function createArticlePhotos(
     const id = hashPhoto?.id ?? linkedPhoto?.id
     const target = anchors.find(({ index }) => locations[index]?.id === id)
     if (!id || !target) return
+    // 残しておくと読者がスクロールした後も引き戻してしまう
     if (hashPhoto) clearFragment()
     scrollToCenter(target, 'instant')
     linkedPhoto = { id, scrollY: window.scrollY }

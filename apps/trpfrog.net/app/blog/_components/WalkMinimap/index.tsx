@@ -30,7 +30,9 @@ type Props = {
 function Minimap({ slug, locations, placement }: Props) {
   const page = useCurrentBlogPage()
   const router = useRouter()
+  // 写真のプレビューを地図の操作からも閉じられるようにする
   const [preview] = useState(createHoverCardController<number>)
+  // クリックしなくてもリンクとして開けるように写真のあるページの URL を渡す
   const photoHref = (photo: PostImageLocation) =>
     blogPostPagePath(slug, photo.page) + photoFragment(photo.id)
 
@@ -69,7 +71,9 @@ function ResponsiveMinimap(props: Props) {
   return props.placement === visiblePlacement ? <Minimap {...props} /> : null
 }
 
+/** 記事の写真をたどった徒歩ルートの地図 撮影地点がなければ何も出さない */
 export function WalkMinimap(props: Props) {
   if (props.locations.length === 0) return null
+  // 別の記事へ移ったら前の記事の状態を持ち越さない
   return <ResponsiveMinimap key={props.slug} {...props} />
 }

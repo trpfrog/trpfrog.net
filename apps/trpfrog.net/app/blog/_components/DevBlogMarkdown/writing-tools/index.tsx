@@ -18,6 +18,7 @@ export function WritingTools(props: { slug: string }) {
   const [tweetBlockOutput, setTweetBlockOutput] = useState('')
   const [lastOutputSource, setLastOutputSource] = useState<null | 'image' | 'twitter'>(null)
   const [horizontalImages, setHorizontalImages] = useState(false)
+  // 撮影地点は書き手が選んだときだけ公開する
   const [includeLocation, setIncludeLocation] = useState(false)
   const [appendToFileEnd, setAppendToFileEnd] = useState(false)
 
