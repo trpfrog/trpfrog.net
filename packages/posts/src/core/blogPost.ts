@@ -47,6 +47,7 @@ export const BlogFrontMatterSchema = v.object({
   updated: v.optional(BlogDateSchema),
   held: v.optional(BlogDateSchema),
   tags: v.optional(BlogTagSchema, []),
+  minimap: v.optional(v.picklist(['enabled', 'disabled'])),
   description: v.optional(v.string()),
   thumbnail: v.optional(v.pipe(v.string(), v.url())),
 })

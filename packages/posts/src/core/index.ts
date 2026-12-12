@@ -18,3 +18,4 @@ export {
   formatArticleImageSrc,
   parseArticleImageSrc,
 } from './articleImageSrc.ts'
+export { type PostImageLocation, extractImageLocations } from './imageLocations.ts'
