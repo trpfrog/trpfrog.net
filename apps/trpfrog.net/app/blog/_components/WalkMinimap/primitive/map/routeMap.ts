@@ -10,6 +10,10 @@ const INITIAL_ZOOM = 15
 const PHOTO_POINT_SIZE = 14
 const CURRENT_MARKER_SIZE = 56
 const PAN_DURATION_SECONDS = 0.3
+/** 地図の端からこの割合までにある点は 欠けているので見えていないとみなす */
+const HIDDEN_EDGE_RATIO = 0.05
+/** 現在地が地図の端からこの割合まで近づいたら地図を動かす */
+const FOLLOW_EDGE_RATIO = 0.25
 
 /** 現在地のアイコン 向きの扇形の上に絵を重ねる */
 const currentIcon = () =>
@@ -76,8 +80,7 @@ export function createRouteMap(
   /** 動き終わったら追う現在地 */
   let pendingLocation: LatLng | undefined
   const reportVisiblePhotos = () => {
-    // 端で欠けている点は見えていないとみなす
-    const bounds = map.getBounds().pad(-0.05)
+    const bounds = map.getBounds().pad(-HIDDEN_EDGE_RATIO)
     onVisiblePhotosChange(locations.flatMap((l, index) => (bounds.contains(l) ? index : [])))
   }
   map.on('movestart', () => {
@@ -99,10 +102,10 @@ export function createRouteMap(
     zIndexOffset: 1000,
   })
 
-  /** 地図の端に近づいたときだけ動かす 毎フレーム動かすと酔うし 動いている途中でやり直すとカクつく */
+  /** 現在地が端に近づいたときだけ地図を動かす 毎フレーム動かすと酔うし 動いている途中でやり直すとカクつく */
   const follow = (currentLocation: LatLng) => {
     pendingLocation = isMoving ? currentLocation : undefined
-    if (!isMoving && !map.getBounds().pad(-0.25).contains(currentLocation)) {
+    if (!isMoving && !map.getBounds().pad(-FOLLOW_EDGE_RATIO).contains(currentLocation)) {
       map.panTo(currentLocation, { animate: true, duration: PAN_DURATION_SECONDS })
     }
   }

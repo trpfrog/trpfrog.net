@@ -16,6 +16,11 @@ export function distanceMeters(a: LatLng, b: LatLng): number {
   return 2 * EARTH_RADIUS_METERS * Math.asin(Math.sqrt(h))
 }
 
+/** from から to へ近い方に回る角度 -180 度から 180 度 */
+export function shortestTurn(from: number, to: number): number {
+  return ((((to - from) % 360) + 540) % 360) - 180
+}
+
 /** 方角を近い向きへ回りながら補間する どちらかが分からなければ分からないままにする */
 export function interpolateDirection(
   a: number | undefined,
@@ -23,9 +28,7 @@ export function interpolateDirection(
   t: number,
 ): number | undefined {
   if (a === undefined || b === undefined) return undefined
-  // 差を -180 度から 180 度に収めて遠回りを避ける
-  const delta = ((b - a + 540) % 360) - 180
-  return (a + delta * t + 360) % 360
+  return (a + shortestTurn(a, b) * t + 360) % 360
 }
 
 /** 徒歩の範囲なら平面とみなして線形補間で足りる */

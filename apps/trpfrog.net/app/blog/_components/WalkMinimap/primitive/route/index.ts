@@ -1,4 +1,4 @@
-export { distanceMeters, interpolateDirection, type LatLng } from './geo'
+export { distanceMeters, interpolateDirection, type LatLng, shortestTurn } from './geo'
 export {
   type CurrentLocation,
   isSameRoute,

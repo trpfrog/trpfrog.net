@@ -1,7 +1,7 @@
 import type { PrimitiveContext } from '@ui-sdk/core'
 
 import { createEasedValue, type Easing } from '../behaviors/easedValue'
-import { distanceMeters, type LatLng, latLngAt, type RouteProgress } from '../route'
+import { distanceMeters, type LatLng, latLngAt, type RouteProgress, shortestTurn } from '../route'
 
 /** いま地図に表示している現在地 */
 type Shown = {
@@ -83,6 +83,9 @@ export function createLocationEaser(
 /** 緩急の強さを決める距離の目安 これより短い移動はほぼ等速になる */
 const EASING_DISTANCE_METERS = 1000
 const MAX_EASING_STRENGTH = 3
+const MIN_DURATION_MS = 350
+/** 緩急の強さが 1 増えるごとに延ばす時間 */
+const EXTRA_DURATION_MS = 150
 
 /** 距離の対数で強くするので どれだけ遠くても急に強くなりすぎない */
 function easingStrength(meters: number): number {
@@ -92,12 +95,10 @@ function easingStrength(meters: number): number {
 /** 遠くへ動くときほど緩急を強くし 少しだけ時間をかける */
 export function easingFor(meters: number): Easing {
   const strength = easingStrength(meters)
-  return { strength, durationMs: 350 + 150 * (strength - 1) }
+  return { strength, durationMs: MIN_DURATION_MS + EXTRA_DURATION_MS * (strength - 1) }
 }
 
 /** from から短い向きに回って to に着く角度 戻り値は 360 度を超えたり負になったりする */
 export function nearestAngle(from: number, to: number): number {
-  // 差を -180 度から 180 度に収める
-  const delta = ((((to - from) % 360) + 540) % 360) - 180
-  return from + delta
+  return from + shortestTurn(from, to)
 }

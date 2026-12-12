@@ -9,46 +9,50 @@ export interface MatchedPhoto {
   nextPhotoTop: number
 }
 
+/** 本文の画像 key は撮影地点がなければ空文字 */
+interface Photo {
+  key: string
+  top: number
+  bottom: number
+}
+
 /** 本文の画像を記事内の順に地点と対応づける 同じ画像が 2 回出てきても順に割り当てる */
 export function matchPhotosToLocations(
   locations: readonly PostImageLocation[],
   page: BlogPageNumber,
-  photos: readonly { key: string; top: number; bottom: number }[],
+  photos: readonly Photo[],
 ): MatchedPhoto[] {
-  // このページの最初の写真から探し始める
-  let cursor = page === 'all' ? 0 : locations.findIndex(l => l.page === page)
-  if (cursor < 0) return []
-
-  // 下から順にたどって それぞれの写真より後ろで一番上にある写真の位置を求める
-  const nextPhotoTops: number[] = []
-  let nextPhotoTop = Infinity
-  for (let i = photos.length - 1; i >= 0; i--) {
-    nextPhotoTops[i] = nextPhotoTop
-    nextPhotoTop = Math.min(nextPhotoTop, photos[i].top)
-  }
-
+  const isOnPage = (location: PostImageLocation) => page === 'all' || location.page === page
+  const neighborEdges = findNeighborEdges(photos)
   const matchedPhotos: MatchedPhoto[] = []
-  let previousPhotoBottom = -Infinity
-  for (const [photoIndex, { key, top, bottom }] of photos.entries()) {
-    const previousBottom = previousPhotoBottom
-    previousPhotoBottom = Math.max(previousPhotoBottom, bottom)
+  // 割り当てた地点より前には戻らない
+  let searchFrom = 0
+  for (const [order, { key, top, bottom }] of photos.entries()) {
     // 撮影地点のない写真は前後の写真との境目にだけ使う
     if (!key) continue
-
     const locationIndex = locations.findIndex(
-      (location, i) =>
-        i >= cursor && location.key === key && (page === 'all' || location.page === page),
+      (location, i) => i >= searchFrom && location.key === key && isOnPage(location),
     )
     if (locationIndex < 0) continue
-    matchedPhotos.push({
-      locationIndex,
-      top,
-      bottom,
-      previousPhotoBottom: previousBottom,
-      nextPhotoTop: nextPhotoTops[photoIndex],
-    })
-    // 割り当てた地点より前には戻らない
-    cursor = locationIndex + 1
+    matchedPhotos.push({ locationIndex, top, bottom, ...neighborEdges[order] })
+    searchFrom = locationIndex + 1
   }
   return matchedPhotos
+}
+
+/** 写真ごとに 前にある写真の一番下と 後ろにある写真の一番上を求める */
+function findNeighborEdges(photos: readonly Photo[]) {
+  let bottomSoFar = -Infinity
+  const edges = photos.map(({ bottom }) => {
+    const previousPhotoBottom = bottomSoFar
+    bottomSoFar = Math.max(bottomSoFar, bottom)
+    return { previousPhotoBottom, nextPhotoTop: Infinity }
+  })
+  // 後ろの写真の位置は下から順にたどって求める
+  let topSoFar = Infinity
+  for (let i = photos.length - 1; i >= 0; i--) {
+    edges[i].nextPhotoTop = topSoFar
+    topSoFar = Math.min(topSoFar, photos[i].top)
+  }
+  return edges
 }
