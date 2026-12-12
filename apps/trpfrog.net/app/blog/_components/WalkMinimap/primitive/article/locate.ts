@@ -3,17 +3,29 @@ import type { PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 import type { Viewport } from '../behaviors/pageScroll'
 import { interpolateDirection } from '../route/geo'
 import type { ReadingPosition, Route } from '../route/route'
-import { locateRow } from './locateRow'
-import type { MatchedPhoto } from './matchPhotosToLocations'
+import { locateRow, type RowPosition } from './locateRow'
+import type { ArticlePhoto } from './matchPhotosToLocations'
 import type { PhotoRow } from './photoRows'
 
 /** 写真の近くで 1 画面分スクロールしたときに進む距離 */
 const SCROLL_METERS_PER_VIEWPORT = 200
 
 type ArticleRoute = Route<PostImageLocation>
+type LocatedPhoto = ArticlePhoto & Required<Pick<ArticlePhoto, 'location'>>
+export type LocatedRow = PhotoRow<LocatedPhoto>
+type BetweenRows = Extract<RowPosition<LocatedRow>, { type: 'between-rows' }>
 
-const firstPhoto = ({ photos }: PhotoRow<MatchedPhoto>) => photos[0]
-const lastPhoto = ({ photos }: PhotoRow<MatchedPhoto>) => photos[photos.length - 1]
+const isLocated = (photo: ArticlePhoto): photo is LocatedPhoto => photo.location !== undefined
+
+/** 現在地になれる写真だけを残す 撮影地点のない写真は行の高さにだけ残る */
+export function toLocatedRows(rows: readonly PhotoRow<ArticlePhoto>[]): LocatedRow[] {
+  return rows
+    .map(row => ({ ...row, photos: row.photos.filter(isLocated) }))
+    .filter(row => row.photos.length > 0)
+}
+
+const firstPhoto = ({ photos }: LocatedRow) => photos[0]
+const lastPhoto = ({ photos }: LocatedRow) => photos[photos.length - 1]
 
 /**
  * 画面中央の前後にある行から いまルートのどこを読んでいるかを求める
@@ -21,39 +33,50 @@ const lastPhoto = ({ photos }: PhotoRow<MatchedPhoto>) => photos[photos.length -
  */
 export function locate(
   route: ArticleRoute,
-  rows: readonly PhotoRow<MatchedPhoto>[],
+  rows: readonly LocatedRow[],
   viewport: Viewport,
   { preferredPhotoId }: { preferredPhotoId?: PostPhotoId } = {},
 ): ReadingPosition | undefined {
   const position = locateRow(rows, viewport)
-  if (!position) return undefined
-  if (position.before) return atPhoto(route, firstPhoto(position.before))
-  if (position.after) return atPhoto(route, lastPhoto(position.after))
-  if (position.row) {
-    // 横に並んだ写真はスクロール位置では区別できない
-    const preferred = position.row.photos.find(photo => photo.id === preferredPhotoId)
-    return atPhoto(route, preferred ?? firstPhoto(position.row))
+  switch (position?.type) {
+    case undefined:
+      return undefined
+    case 'before-first':
+      return atPhoto(route, firstPhoto(position.row))
+    case 'after-last':
+      return atPhoto(route, lastPhoto(position.row))
+    case 'at-row': {
+      // 横に並んだ写真はスクロール位置では区別できない
+      const preferred = position.row.photos.find(({ location }) => location.id === preferredPhotoId)
+      return atPhoto(route, preferred ?? firstPhoto(position.row))
+    }
+    case 'between-rows':
+      return betweenRows(route, position, viewport)
   }
+}
 
-  const previous = lastPhoto(position.previous)
-  const next = firstPhoto(position.next)
+function betweenRows(
+  route: ArticleRoute,
+  { previous, next, scrolledPx, scrollLengthPx }: BetweenRows,
+  viewport: Viewport,
+): ReadingPosition {
+  const from = lastPhoto(previous)
+  const to = firstPhoto(next)
   // 本文に見つからない写真が間にあっても ルートの線に沿って進める
-  const section = route.sectionBetween(previous.locationIndex, next.locationIndex)
-  if (!section.isConnected) return atPhoto(route, previous)
+  const section = route.sectionBetween(from.location.index, to.location.index)
+  if (!section.isConnected) return atPhoto(route, from)
 
-  const viewportHeight = viewport.bottom - viewport.top
-  const viewportCount = position.scrollLengthPx / viewportHeight
+  const viewportCount = scrollLengthPx / (viewport.bottom - viewport.top)
   const ratio = walkedRatio({
-    scrolledRatio: position.scrolledPx / position.scrollLengthPx,
+    scrolledRatio: scrolledPx / scrollLengthPx,
     metersAtEdgePace: SCROLL_METERS_PER_VIEWPORT * viewportCount,
     routeMeters: section.distanceMeters,
   })
   return {
-    fractionalPhotoIndex:
-      previous.locationIndex + (next.locationIndex - previous.locationIndex) * ratio,
+    fractionalPhotoIndex: from.location.index + (to.location.index - from.location.index) * ratio,
     direction: interpolateDirection(
-      route.photos[previous.locationIndex]?.direction,
-      route.photos[next.locationIndex]?.direction,
+      route.photos[from.location.index]?.direction,
+      route.photos[to.location.index]?.direction,
       ratio,
     ),
     source: 'between-photos',
@@ -78,10 +101,10 @@ function walkedRatio({
 }
 
 /** 写真の撮影地点にちょうどいる */
-function atPhoto(route: ArticleRoute, { locationIndex }: MatchedPhoto): ReadingPosition {
+function atPhoto(route: ArticleRoute, { location }: LocatedPhoto): ReadingPosition {
   return {
-    fractionalPhotoIndex: locationIndex,
-    direction: route.photos[locationIndex]?.direction,
+    fractionalPhotoIndex: location.index,
+    direction: route.photos[location.index]?.direction,
     source: 'photo',
   }
 }

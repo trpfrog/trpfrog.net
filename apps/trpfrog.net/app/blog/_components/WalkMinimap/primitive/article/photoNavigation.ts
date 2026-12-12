@@ -1,11 +1,11 @@
 import type { PostPhotoId } from '@trpfrog.net/posts'
 
 import { prefersReducedMotion } from '../behaviors/prefersReducedMotion'
-import type { MatchedPhoto } from './matchPhotosToLocations'
+import type { ArticlePhoto } from './matchPhotosToLocations'
 
 /** 選ばれた写真やリンクで指定された写真まで 本文をスクロールする */
 export function createPhotoNavigation({ onLinkedPhotoReach }: { onLinkedPhotoReach: () => void }) {
-  let matchedPhotos: readonly MatchedPhoto[] = []
+  let articlePhotos: readonly ArticlePhoto[] = []
   let selectedPhotoId: PostPhotoId | undefined
   /** 本文に現れたら移る写真 scrollY は選ばれたときの位置 */
   let awaited:
@@ -15,7 +15,7 @@ export function createPhotoNavigation({ onLinkedPhotoReach }: { onLinkedPhotoRea
   /** 画面中央に保っている写真と 合わせたときのスクロール位置 */
   let centered: { id: PostPhotoId; scrollY: number } | undefined
 
-  const findPhoto = (id: PostPhotoId) => matchedPhotos.find(photo => photo.id === id)
+  const findPhoto = (id: PostPhotoId) => articlePhotos.find(({ location }) => location?.id === id)
 
   return {
     /** 読者が最後に選んだ写真 スクロールで離れていることもある */
@@ -44,8 +44,8 @@ export function createPhotoNavigation({ onLinkedPhotoReach }: { onLinkedPhotoRea
     },
 
     /** 待っていた写真へ移る 着いた後は画像の読み込みなどでずれても 読者がスクロールするまで中央に保つ */
-    onLayout: (photos: readonly MatchedPhoto[]) => {
-      matchedPhotos = photos
+    onLayout: (photos: readonly ArticlePhoto[]) => {
+      articlePhotos = photos
       // 読み進めた読者を引き戻さない
       if (centered && hasScrolledFrom(centered)) centered = undefined
       // リンクで開いた直後はブラウザもスクロール位置を変えるので 読者の操作とみなさない
@@ -68,6 +68,6 @@ export function createPhotoNavigation({ onLinkedPhotoReach }: { onLinkedPhotoRea
 const hasScrolledFrom = ({ scrollY }: { scrollY: number }) => window.scrollY !== scrollY
 
 /** 写真が画面の中央に来るようにスクロールする */
-function scrollToCenter({ top, bottom }: MatchedPhoto, behavior: ScrollBehavior) {
+function scrollToCenter({ top, bottom }: ArticlePhoto, behavior: ScrollBehavior) {
   window.scrollTo({ top: (top + bottom - window.innerHeight) / 2, behavior })
 }

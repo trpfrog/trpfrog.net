@@ -6,7 +6,7 @@ import { validate } from '@trpfrog.net/utils'
 import { photoLocation } from '../photoLocation.fixture'
 import { distanceMeters } from '../route/geo'
 import { createRoute } from '../route/route'
-import { locate } from './locate'
+import { locate, toLocatedRows } from './locate'
 import { matchPhotosToLocations } from './matchPhotosToLocations'
 import type { MeasuredPhoto } from './measurePhotos'
 import { groupIntoRows } from './photoRows'
@@ -26,7 +26,7 @@ const toRows = (
   locations: Parameters<typeof matchPhotosToLocations>[0],
   page: Parameters<typeof matchPhotosToLocations>[1],
   photos: readonly MeasuredPhoto[],
-) => matchPhotosToLocations(locations, page, groupIntoRows(photos))
+) => toLocatedRows(groupIntoRows(matchPhotosToLocations(locations, page, photos)))
 const rows = toRows(locations, BLOG_PAGE_NUMBER__1, photos)
 const viewportAt = (top: number) => ({
   top,
@@ -168,6 +168,15 @@ describe('locate', () => {
     expect(at(2700)).toBe(2)
     expect(at(3000)).toBe(2)
     expect(at(3850)).toBe(3.5)
+  })
+
+  it('横並びの行しかないページでは 行の前で最初の写真 行の後で最後の写真を返す', () => {
+    const sideBySide = toRows(locations, BLOG_PAGE_NUMBER__1, [
+      { key: 'a', top: 1000, bottom: 1500 },
+      { key: 'b', top: 1000, bottom: 1500 },
+    ])
+    expect(locate(route, sideBySide, viewportAt(0))?.fractionalPhotoIndex).toBe(0)
+    expect(locate(route, sideBySide, viewportAt(3000))?.fractionalPhotoIndex).toBe(1)
   })
 
   it('遠い区間ほどスクロールに対する出だしと止まり際の動きが小さい', () => {

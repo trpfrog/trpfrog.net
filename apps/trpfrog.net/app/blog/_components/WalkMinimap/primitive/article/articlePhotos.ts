@@ -2,11 +2,11 @@ import type { BlogPageNumber, PostImageLocation, PostPhotoId } from '@trpfrog.ne
 
 import { createPageScroll } from '../behaviors/pageScroll'
 import type { ReadingPosition, Route } from '../route/route'
-import { locate } from './locate'
-import { type MatchedPhoto, matchPhotosToLocations } from './matchPhotosToLocations'
+import { locate, type LocatedRow, toLocatedRows } from './locate'
+import { matchPhotosToLocations } from './matchPhotosToLocations'
 import { measurePhotos } from './measurePhotos'
 import { createPhotoNavigation } from './photoNavigation'
-import { groupIntoRows, type PhotoRow } from './photoRows'
+import { groupIntoRows } from './photoRows'
 
 export interface Article {
   route: Route<PostImageLocation>
@@ -27,15 +27,16 @@ export function createArticlePhotos({
   onReadingPositionChange: (position: ReadingPosition | undefined) => void
   onLinkedPhotoReach: () => void
 }) {
-  let rows: PhotoRow<MatchedPhoto>[] = []
+  let rows: LocatedRow[] = []
 
   const navigation = createPhotoNavigation({ onLinkedPhotoReach })
   const pageScroll = createPageScroll({
     // 本文が後から流れてきたり画像が読み込まれたりすると位置がずれるので測り直す
     onLayout: () => {
       const { route, page } = getArticle()
-      rows = matchPhotosToLocations(route.photos, page, groupIntoRows(measurePhotos()))
-      navigation.onLayout(rows.flatMap(row => row.photos))
+      const photos = matchPhotosToLocations(route.photos, page, measurePhotos())
+      rows = toLocatedRows(groupIntoRows(photos))
+      navigation.onLayout(photos)
     },
     onViewportChange: viewport =>
       onReadingPositionChange(
