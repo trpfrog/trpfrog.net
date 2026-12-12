@@ -38,7 +38,7 @@ export function ArticleSidebar({ post, imageLocations }: Props) {
       )}
       <Block className="tw:h-fit tw:sticky tw:top-4" style={{ padding: '1.5em 0.5em' }}>
         <div style={{ transform: 'scale(0.9)', transformOrigin: 'top' }}>
-          <RichEntryButtons post={post} extended={false} />
+          <RichEntryButtons post={post} />
           <div style={{ height: '1em' }} />
           <PageNavigation entry={postForPageNavigation} />
         </div>
