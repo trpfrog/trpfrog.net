@@ -1,0 +1,13 @@
+.map {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--window-bkg-color);
+  /* Leaflet の z-index がヘッダーより前に出ないように閉じ込める */
+  isolation: isolate;
+}
+
+.map_area {
+  position: relative;
+}

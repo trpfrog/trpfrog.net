@@ -1,13 +1,13 @@
 'use client'
 import { Table, Title } from '@mantine/core'
-import useSWR from 'swr'
+import useSWRImmutable from 'swr/immutable'
 
 import { fetchPostList } from './actions'
 import { JSONModal } from './JSONModal'
 
 export default function BlogPage() {
   // const posts = await fetchPostList()
-  const res = useSWR('blog', () => fetchPostList())
+  const res = useSWRImmutable('blog', () => fetchPostList())
   const posts = res.data ?? []
 
   return (

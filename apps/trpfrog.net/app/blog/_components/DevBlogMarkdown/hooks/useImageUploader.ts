@@ -28,14 +28,19 @@ function uploadingStateImmerReducer(
   }
 }
 
+interface UploadOptions {
+  /** 撮影地点を画像の URL に書く */
+  includeLocation: boolean
+}
+
 export function useImageUploader(slug: string) {
   if (process.env.NODE_ENV !== 'development') {
     throw new Error('Forbidden')
   }
 
-  const uploadImage = useCallback(async (file: File) => {
+  const uploadImage = useCallback(async (file: File, { includeLocation }: UploadOptions) => {
     const res = await devBlogServerClient.upload_image.$post({
-      form: { image: file },
+      form: { image: file, includeLocation: includeLocation ? 'true' : 'false' },
     })
     if (res.ok) {
       const data = await res.json()
@@ -91,14 +96,14 @@ export function useImageUploader(slug: string) {
   })
 
   const upload = useCallback(
-    async (files: File[]) => {
+    async (files: File[], options: UploadOptions) => {
       updateUploadingStatus({ type: 'start', total: files.length })
 
       const result = await Promise.all(
         files.map(async file => {
           try {
             const [path, altResult] = await Promise.all([
-              uploadImage(file).then(path => {
+              uploadImage(file, options).then(path => {
                 updateUploadingStatus({ type: 'append', uploadProgress: 1 })
                 return path
               }),

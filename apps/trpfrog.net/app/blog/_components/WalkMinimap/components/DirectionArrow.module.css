@@ -1,0 +1,4 @@
+.direction_arrow > svg {
+  /* アイコンはもともと右上 (45 度) を向いている */
+  rotate: calc(var(--direction) - 45deg);
+}

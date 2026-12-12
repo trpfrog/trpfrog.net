@@ -2,6 +2,7 @@
 
 import { sValidator } from '@hono/standard-validator'
 import { Hono } from 'hono'
+import { DetailedError } from 'hono/client'
 import * as v from 'valibot'
 
 import { BlogPageNumberSchema, buildBlogPost, InvalidPagePositionError } from '@trpfrog.net/posts'
@@ -58,3 +59,16 @@ export const alphaApp = new Hono<Env>()
       }
     },
   )
+  .get('/photo-locations', async c => {
+    return c.json(await createAssetsClient(c).fetchAllPhotoLocations())
+  })
+  .get('/photo-locations/:slug', async c => {
+    try {
+      return c.json(await createAssetsClient(c).fetchPhotoLocations(c.req.param('slug')))
+    } catch (error) {
+      if (error instanceof DetailedError && error.statusCode === 404) {
+        return c.json({ error: 'Not found' }, { status: 404 })
+      }
+      throw error
+    }
+  })

@@ -18,6 +18,7 @@ export function WritingTools(props: { slug: string }) {
   const [tweetBlockOutput, setTweetBlockOutput] = useState('')
   const [lastOutputSource, setLastOutputSource] = useState<null | 'image' | 'twitter'>(null)
   const [horizontalImages, setHorizontalImages] = useState(false)
+  const [includeLocation, setIncludeLocation] = useState(false)
   const [appendToFileEnd, setAppendToFileEnd] = useState(false)
 
   const markdownCode = horizontalImages
@@ -38,7 +39,7 @@ export function WritingTools(props: { slug: string }) {
 
   const onDroppedImage = useCallback(
     async (files: File[]) => {
-      const uploading = upload(files)
+      const uploading = upload(files, { includeLocation })
       toast.promise(uploading, {
         loading: 'Uploading...',
         success: 'Uploaded!',
@@ -62,7 +63,7 @@ export function WritingTools(props: { slug: string }) {
         await appending
       }
     },
-    [appendLine, appendToFileEnd, horizontalImages, upload],
+    [appendLine, appendToFileEnd, horizontalImages, includeLocation, upload],
   )
 
   const { isDragging, dropTargetProps } = useImageDragAndDrop(onDroppedImage)
@@ -82,8 +83,10 @@ export function WritingTools(props: { slug: string }) {
         isDragging={isDragging}
         dropTargetProps={dropTargetProps}
         horizontalImages={horizontalImages}
+        includeLocation={includeLocation}
         appendToFileEnd={appendToFileEnd}
         onHorizontalImagesChange={setHorizontalImages}
+        onIncludeLocationChange={setIncludeLocation}
         onAppendToFileEndChange={setAppendToFileEnd}
       />
       <TwitterCardSection

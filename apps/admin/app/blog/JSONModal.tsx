@@ -1,13 +1,19 @@
 import { useState } from 'react'
 
-import { Button, JsonInput, Modal } from '@mantine/core'
-import useSWR from 'swr'
+import { Button, JsonInput, Loader, Modal, Text } from '@mantine/core'
+import useSWRImmutable from 'swr/immutable'
 
 import { fetchPostDetail } from './actions'
 
+function PostJSON({ slug }: { slug: string }) {
+  const { data, error } = useSWRImmutable(slug, fetchPostDetail)
+  if (error) return <Text c="red">読み込めませんでした: {String(error)}</Text>
+  if (!data) return <Loader />
+  return <JsonInput value={JSON.stringify(data, null, 2)} autosize readOnly />
+}
+
 export function JSONModal(props: { slug: string }) {
   const [modalOpened, setModalOpened] = useState(false)
-  const { data = {} } = useSWR(props.slug, fetchPostDetail)
 
   return (
     <div>
@@ -24,7 +30,7 @@ export function JSONModal(props: { slug: string }) {
         opened={modalOpened}
         onClose={() => setModalOpened(false)}
       >
-        <JsonInput value={JSON.stringify(data, null, 2)} autosize readOnly />
+        <PostJSON slug={props.slug} />
       </Modal>
     </div>
   )
