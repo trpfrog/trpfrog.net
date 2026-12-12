@@ -1,3 +1,4 @@
+import type { Except } from 'type-fest'
 import * as v from 'valibot'
 
 import { InferSchemaOutput, validate } from '@trpfrog.net/utils'
@@ -27,7 +28,8 @@ export type PostPhotoId = InferSchemaOutput<typeof PostPhotoIdSchema>
 const createPostPhotoId = (fileName: string, occurrence: number) =>
   validate(PostPhotoIdSchema, occurrence === 1 ? fileName : `${fileName}~${occurrence}`)
 
-export interface PostImageLocation extends ArticleImageLocation, Omit<ArticleImageSrc, 'location'> {
+export interface PostImageLocation
+  extends ArticleImageLocation, Except<ArticleImageSrc, 'location'> {
   id: PostPhotoId
   page: BlogSinglePageNumber
 }

@@ -1,3 +1,5 @@
+import type { Except } from 'type-fest'
+
 import {
   BlogSinglePageNumberSchema,
   type PostImageLocation,
@@ -5,7 +7,7 @@ import {
 } from '@trpfrog.net/posts'
 import { validate } from '@trpfrog.net/utils'
 
-type Fixture = Omit<PostImageLocation, 'id' | 'key' | 'page'> & {
+type Fixture = Except<PostImageLocation, 'id' | 'key' | 'page'> & {
   id: string
   key?: string
   page?: number
