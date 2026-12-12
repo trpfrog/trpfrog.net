@@ -4,7 +4,7 @@
   --overhang: 12px;
   position: relative;
   box-sizing: border-box;
-  padding: var(--edge) 0 0 var(--edge);
+  padding: var(--edge) 6px 6px var(--edge);
 }
 
 .top,
