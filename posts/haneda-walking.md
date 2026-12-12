@@ -3,6 +3,7 @@ title: 調布から羽田まで歩いた
 date: 2020-11-24
 updated: 2022-06-06
 tags: 徒歩, 長編記事
+minimap: enabled
 description: 初の巨大徒歩の焼き直し記事
 thumbnail: https://media.trpfrog.net/blog/9b113f800767c09a.jpg
 ---
@@ -13,7 +14,7 @@ thumbnail: https://media.trpfrog.net/blog/9b113f800767c09a.jpg
 
 ## 11月22日 午前0時 都内某所
 
-![](/blog/596296522e38ecbb.jpg?w=1200&h=900&th=FAgSFYJ3eHeAiXiGiKh4aGaAXAmq "調布駅、戦いまであと4時間")
+![](/blog/596296522e38ecbb.jpg?w=1200&h=900&th=FAgSFYJ3eHeAiXiGiKh4aGaAXAmq&lat=35.65183&lng=139.54417&dir=104 "調布駅、戦いまであと4時間")
 
 調布につきました。着きたくありません。**集合は4時**ですが**0時**にきました。そう、**4時に間に合う電車がない**のです。バカか？？？
 
@@ -36,7 +37,7 @@ tweet: クソ〜嫌がらせに自分がかかってしまいました……
 
 ## 午前1時
 
-![](/blog/210795e209e47c15.jpg?w=1200&h=900&th=BggGDYAhXHmQioaGaVlqhliACGpL "深夜徘徊は楽しいぞい！")
+![](/blog/210795e209e47c15.jpg?w=1200&h=900&th=BggGDYAhXHmQioaGaVlqhliACGpL&lat=35.65207&lng=139.54248&dir=293 "深夜徘徊は楽しいぞい！")
 
 駅前で本読んだり徘徊したりして楽しみました。**なんで歩く会の前に徘徊してるんですか？**
 
@@ -79,7 +80,7 @@ image: https://media.trpfrog.net/blog/dbe1de2ea11e2b45.jpg
 
 ## 午前4時
 
-![](/blog/838f470caf334d46.jpg?w=1200&h=900&th=iygGFYS8CAfWNjWTaadzZInMkLkM "職質されてくれ")
+![](/blog/838f470caf334d46.jpg?w=1200&h=900&th=iygGFYS8CAfWNjWTaadzZInMkLkM&lat=35.63935&lng=139.54570&dir=36 "職質されてくれ")
 
 オタクが集合場所に集合しました。本当に20がいて怖かったです。**なんで来てるんですか？**
 
@@ -89,11 +90,11 @@ image: https://media.trpfrog.net/blog/dbe1de2ea11e2b45.jpg
 
 ## 午前5時 2.3km地点
 
-![](/blog/fe39d6a56a5a4260.jpg?w=1200&h=900&th=jBgKFYIFqXhMeIlneHdolUpjwAdW "なんかいきなり橋を潜るトンネルが出てきてよかった")
+![](/blog/fe39d6a56a5a4260.jpg?w=1200&h=900&th=jBgKFYIFqXhMeIlneHdolUpjwAdW&lat=35.62672&lng=139.57013&dir=133 "なんかいきなり橋を潜るトンネルが出てきてよかった")
 
 **多摩水道橋**につきました。結構遠く見えたけどこれで2.3kmなんですね。先は長いです。
 
-![](/blog/dfc9fda7bcb43c24.jpg?w=1200&h=900&th=iBgKFYJYmXeLh3hweEaHi4mfVdwJ "通行止めが好きなので写真を撮りました。")
+![](/blog/dfc9fda7bcb43c24.jpg?w=1200&h=900&th=iBgKFYJYmXeLh3hweEaHi4mfVdwJ&lat=35.62530&lng=139.57203&dir=89 "通行止めが好きなので写真を撮りました。")
 
 ![](/blog/bf4991ae5a089e19.jpg?w=1200&h=651&th=i-YFHIJUh3iUiHdwiIzKcLoLuA "いい感じの写真が撮れてテンションが上がった")
 
@@ -104,11 +105,11 @@ image: https://media.trpfrog.net/blog/dbe1de2ea11e2b45.jpg
 
 ## 午前5時半 5.5km地点
 
-![](/blog/08cc0b53b7036f0a.jpg?w=900&h=1200&th=0AgGHQBDeO91OnfJN6VmZsKSACqc "二ヶ領用水")
+![](/blog/08cc0b53b7036f0a.jpg?w=900&h=1200&th=0AgGHQBDeO91OnfJN6VmZsKSACqc&lat=35.61922&lng=139.57519&dir=187 "二ヶ領用水")
 
 ちょっと多摩川から外れて**二ヶ領用水**を辿ります。寄り道その1。水がきれいな気がします。
 
-![](/blog/eb6640373acd7514.jpg?w=900&h=1200&th=UAgOFQJKh4BpR2eIp3eHaOiAdwlp "飛び石を渡る19")
+![](/blog/eb6640373acd7514.jpg?w=900&h=1200&th=UAgOFQJKh4BpR2eIp3eHaOiAdwlp&lat=35.61832&lng=139.57534&dir=165 "飛び石を渡る19")
 
 **飛び石を渡って遊んでいたら**20が冷たい視線をぶつけてきました。**それぐらいいいだろ！** 飛び石というにはあまりに距離が離れていてバカでした。落ちるし**そもそも飛び石なのか怪しい**
 
@@ -120,26 +121,26 @@ tweet: 20に置いてかれました……
 
 ところでこの日は単位取得が危ういオタクが居たので **「落ちる」** というワードが禁句だったらしいです。僕はめちゃくちゃ言っていました。
 
-![](/blog/1f9a4c1c2940bf71.jpg?w=1200&h=900&th=kggKFYA2ZmfKWHePdYeHZ2KAI6YI "かなり低い線路下の道")
+![](/blog/1f9a4c1c2940bf71.jpg?w=1200&h=900&th=kggKFYA2ZmfKWHePdYeHZ2KAI6YI&lat=35.61701&lng=139.57554&dir=328 "かなり低い線路下の道")
 
 **線路のめちゃくちゃ真下を通らせてくる**珍しいタイプの橋がありました。天井が網になっているので、電車が通った時は電車の裏を見られるらしいです。見たかったのですが電車が10分後に来るとかで断念。
 
-![](/blog/ab638d763e801dfa.jpg?w=1200&h=900&th=1AgKNYIJd1heh4Z6h6Z4dGlgY3kH "こっちの線路もなんかよかった、今見たら普通な気がする")
+![](/blog/ab638d763e801dfa.jpg?w=1200&h=900&th=1AgKNYIJd1heh4Z6h6Z4dGlgY3kH&lat=35.61453&lng=139.58146&dir=12 "こっちの線路もなんかよかった、今見たら普通な気がする")
 
-![](/blog/7148b50f1626c44d.jpg?w=1200&h=900&th=lggGDYIzhomNinZwZmd3mcS_uPV3 "水路立体交差！こういうのいいよね")
+![](/blog/7148b50f1626c44d.jpg?w=1200&h=900&th=lggGDYIzhomNinZwZmd3mcS_uPV3&lat=35.61358&lng=139.58361&dir=274 "水路立体交差！こういうのいいよね")
 
-![](/blog/3f49bda944e85f7c.jpg?w=900&h=1200&th=EQgKDQIrZs91V5uHeYiIh1zPism_ "食われた")
+![](/blog/3f49bda944e85f7c.jpg?w=900&h=1200&th=EQgKDQIrZs91V5uHeYiIh1zPism_&lat=35.61416&lng=139.58273&dir=119 "食われた")
 
-![](/blog/c1129c67fef0fa44.jpg?w=1200&h=900&th=3wcONYhFd4h_eHeMeId4hXmAhAVJ "ようこそ人間！みたいな鳩")
+![](/blog/c1129c67fef0fa44.jpg?w=1200&h=900&th=3wcONYhFd4h_eHeMeId4hXmAhAVJ&lat=35.61092&lng=139.59080&dir=214 "ようこそ人間！みたいな鳩")
 
-![](/blog/ccecb4fa17451ec9.jpg?w=1200&h=900&th=VggWDYIHeKiIeIeFeXiHdoN0f6Bn "でも餌やりはしません")
+![](/blog/ccecb4fa17451ec9.jpg?w=1200&h=900&th=VggWDYIHeKiIeIeFeXiHdoN0f6Bn&lat=35.61386&lng=139.58305&dir=202 "でも餌やりはしません")
 
 
 ## 午前7時 7.2km地点
 
 あれ？と思ったかもしれません。はい、水路で遊びすぎて**90分で2kmぐらいしか進んでいません**。うーん、でも飛び石楽しかったから仕方ないよね！
 
-![](/blog/7c34a1ac7a18fab5.jpg?w=900&h=1200&th=nQgKHQC_aGWZZ4eGZ3iXZ_E__Nr_ "全然進んでないのにくつろぐ人")
+![](/blog/7c34a1ac7a18fab5.jpg?w=900&h=1200&th=nQgKHQC_aGWZZ4eGZ3iXZ_E__Nr_&lat=35.60958&lng=139.60032&dir=324 "全然進んでないのにくつろぐ人")
 
 日が昇ってくると流石に若干焦ります。**焦ってない19の3人組は20に怒られてしまいました……。**
 
@@ -147,7 +148,7 @@ tweet: 20に置いてかれました……
 
 ## 午前7時半 7.6km地点 久地円筒分水
 
-![](/blog/4251b1952c070f49.jpg?w=1200&h=900&th=IPgRHYR4h3ePiIiJh7eHdLiDgDsJ "久地円筒分水")
+![](/blog/4251b1952c070f49.jpg?w=1200&h=900&th=IPgRHYR4h3ePiIiJh7eHdLiDgDsJ&lat=35.60737&lng=139.60572&dir=208 "久地円筒分水")
 
 **ケツをしばかれながら**進んでいると、ついに寄り道のお目当てに到着しました。**久地円筒分水**です。
 
@@ -155,7 +156,7 @@ tweet: 20に置いてかれました……
 
  
 
-![](/blog/7a10517ee52fa6ae.jpg?w=1200&h=900&th=YggSHYJ2d3d_eIh3iYhXh6hQVQg3 "説明の看板")
+![](/blog/7a10517ee52fa6ae.jpg?w=1200&h=900&th=YggSHYJ2d3d_eIh3iYhXh6hQVQg3&lat=35.60746&lng=139.60562&dir=107 "説明の看板")
 
 **お目当ての場所に着いたし帰っていい？**
 
@@ -163,7 +164,7 @@ tweet: 20に置いてかれました……
 
 ## 午前7時半 8.2km地点
 
-![](/blog/e9206ebe74bad06b.jpg?w=900&h=1200&th=IvgJDQRFZ49pd3moeHSoaPmI-G9I "酒販売機")
+![](/blog/e9206ebe74bad06b.jpg?w=900&h=1200&th=IvgJDQRFZ49pd3moeHSoaPmI-G9I&lat=35.60962&lng=139.61055&dir=272 "酒販売機")
 
 **酒の自動販売機**がありました。**成人なので買うぜ！** と思いましたが運転免許証がないので買えませんでした。トホホ
 
@@ -171,7 +172,7 @@ tweet: 20に置いてかれました……
 
  
 
-![](/blog/d2d34a2db6ff0bbf.jpg?w=1200&h=900&th=XOgRHYJ1hniPdod4iHeYlolwRXsL "川がないのに土手だけある")
+![](/blog/d2d34a2db6ff0bbf.jpg?w=1200&h=900&th=XOgRHYJ1hniPdod4iHeYlolwRXsL&lat=35.61011&lng=139.61302&dir=88 "川がないのに土手だけある")
 
 土手だけある謎エリアに来ました。川は流れていません。**え？**
 
@@ -180,7 +181,7 @@ tweet: 20に置いてかれました……
 
 ## 午前8時 9km地点
 
-![](/blog/1bbbbab3a4c85f70.jpg?w=1200&h=900&th=48YNPYh3d3h_iIhyh3iId5ZwZQln "新二子橋からの眺め")
+![](/blog/1bbbbab3a4c85f70.jpg?w=1200&h=900&th=48YNPYh3d3h_iIhyh3iId5ZwZQln&lat=35.61142&lng=139.62089&dir=312 "新二子橋からの眺め")
 
 新二子橋につきました。新二子橋には**歩道橋っぽい何か**があったので**歩道橋を見かけたら絶対に渡らなければいけない男たち**は歩道橋っぽい何かを渡りました。
 
@@ -192,20 +193,20 @@ tweet: 20に置いてかれました……
 
 ちなみに「クソ〜」も禁句です。10秒に1回ぐらい言っていたので禁止になりました。でも誰も守っていませんでした。どういうことですか？
 
-![](/blog/9fc1fe9bbf212f0f.jpg?w=1200&h=900&th=IbYJJYT1lnZsg4d2d2eYh0WAaQOY "世田谷区！")
+![](/blog/9fc1fe9bbf212f0f.jpg?w=1200&h=900&th=IbYJJYT1lnZsg4d2d2eYh0WAaQOY&lat=35.61189&lng=139.62162&dir=26 "世田谷区！")
 
-![](/blog/b6af653a246650c4.jpg?w=1200&h=900&th=HNcVDYKIiIePh3d5h3eHd2-Atgi4 "ワルなので車道のど真ん中を歩いています。(本当は封鎖された道路)")
+![](/blog/b6af653a246650c4.jpg?w=1200&h=900&th=HNcVDYKIiIePh3d5h3eHd2-Atgi4&lat=35.61313&lng=139.62359&dir=25 "ワルなので車道のど真ん中を歩いています。(本当は封鎖された道路)")
 
-![](/blog/cdaa85113ed5042b.jpg?w=1200&h=900&th=XSgKDYRy9UpzaWmZilV2mKCLoIA5 "前も自転車で来た[ねぎ一世](https://twitter.com/negiissei)3人組")
+![](/blog/cdaa85113ed5042b.jpg?w=1200&h=900&th=XSgKDYRy9UpzaWmZilV2mKCLoIA5&lat=35.61395&lng=139.62551&dir=244 "前も自転車で来た[ねぎ一世](https://twitter.com/negiissei)3人組")
 
 
-![](/blog/1ba353c3d029f288.jpg?w=900&h=1200&th=4vcJDQB_aId3eHiYl2qYeLk_95tX "シチューに注意")
+![](/blog/1ba353c3d029f288.jpg?w=900&h=1200&th=4vcJDQB_aId3eHiYl2qYeLk_95tX&lat=35.61359&lng=139.62681&dir=124 "シチューに注意")
 
-![](/blog/f8f2de16bf7816b9.jpg?w=1200&h=900&th=XwgKDYD-mnmkiXZYmUeohwSIdXBI "二子玉川駅")
+![](/blog/f8f2de16bf7816b9.jpg?w=1200&h=900&th=XwgKDYD-mnmkiXZYmUeohwSIdXBI&lat=35.61281&lng=139.62703&dir=155 "二子玉川駅")
 
 ## 午前8時半 10km地点
 
-![](/blog/391c540869ce369e.jpg?w=1200&h=900&th=IAgGFYDEiphiaJjRdHZ5_Dh7cAWo "ファミマ!!ファミマではなくファミマ!!")
+![](/blog/391c540869ce369e.jpg?w=1200&h=900&th=IAgGFYDEiphiaJjRdHZ5_Dh7cAWo&lat=35.61116&lng=139.62905&dir=93 "ファミマ!!ファミマではなくファミマ!!")
 
 ファミマ<b>!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!</b> に来ました。!!ってなに？
 
@@ -250,7 +251,7 @@ tweet: 20に置いてかれました……
 
  
 
-![](/blog/52a5ebb5a5f6f05b.jpg?w=1200&h=900&th=3vcFFYTAWaQmlKxFiGllh4-m83op "なんで全員人形持ってきてんだよ")
+![](/blog/52a5ebb5a5f6f05b.jpg?w=1200&h=900&th=3vcFFYTAWaQmlKxFiGllh4-m83op&lat=35.61131&lng=139.62870&dir=238 "なんで全員人形持ってきてんだよ")
 
 でも**アイスコーヒーを頼んで外で飲みました。** なんで？
 
@@ -270,22 +271,22 @@ tweet: 20に置いてかれました……
 
 ## 午前9時 10.5km地点
 
-![](/blog/a33fc52964cf348d.jpg?w=1200&h=900&th=oPcJJYQphmhseYePiKhodWlwlAZH "スマホ持ってる手を揺らされ、レンズ前でピース攻撃されたにも関わらず全ての攻撃を交わした一枚")
+![](/blog/a33fc52964cf348d.jpg?w=1200&h=900&th=oPcJJYQphmhseYePiKhodWlwlAZH&lat=35.60860&lng=139.63131&dir=143 "スマホ持ってる手を揺らされ、レンズ前でピース攻撃されたにも関わらず全ての攻撃を交わした一枚")
 
 二子玉川公園に来ました。
 
-![](/blog/410b24c9abc8d63f.jpg?w=1200&h=900&th=H9cFVYr3hYeMh4dtkwh4g3iAhgZo "二郎系ラーメンも公園に出店しませんか？")
+![](/blog/410b24c9abc8d63f.jpg?w=1200&h=900&th=H9cFVYr3hYeMh4dtkwh4g3iAhgZo&lat=35.60733&lng=139.63305&dir=271 "二郎系ラーメンも公園に出店しませんか？")
 
 公園にスタバがありました。こういうの見ると都会に来た感がありますね。生意気な
 
 
-![](/blog/6157d62313ab5ab6.jpg?w=1200&h=900&th=INcNVYp5h4d_iIeWiEiHd4mAlwiI "Amazon")
+![](/blog/6157d62313ab5ab6.jpg?w=1200&h=900&th=INcNVYp5h4d_iIeWiEiHd4mAlwiI&lat=35.60315&lng=139.63780&dir=210 "Amazon")
 
 多摩川沿いルートに復帰しました。
 
-![](/blog/008ec1d37a5db00b.jpg?w=900&h=1200&th=oAgGFQKYd4BoCRtqd6CXt9dqr1_o "クジラ (持ち手のデザインがいい)")
+![](/blog/008ec1d37a5db00b.jpg?w=900&h=1200&th=oAgGFQKYd4BoCRtqd6CXt9dqr1_o&lat=35.59495&lng=139.65020&dir=284 "クジラ (持ち手のデザインがいい)")
 
-![](/blog/dcd041540ce223ee.jpg?w=1200&h=900&th=YOcJNYRrZ4iPd4eVd0d3i3mQqga5 "急に現れた高層ビル群")
+![](/blog/dcd041540ce223ee.jpg?w=1200&h=900&th=YOcJNYRrZ4iPd4eVd0d3i3mQqga5&lat=35.59302&lng=139.65492&dir=166 "急に現れた高層ビル群")
 
 このあたり、多摩川沿いはめちゃくちゃ野球をやっています。どこをみても野球、向こうから走ってくる集団も野球少年でした。羽田から来たのかな？
 
@@ -297,7 +298,7 @@ tweet: るぴしあさん野球少年に混じって走ってったけど……
 
 ## 午前10時 14km地点
 
-![](/blog/284196696bb7cac9.jpg?w=1200&h=900&th=2ggKFYJHaIh3eYlweql3eKZMzwrZ "多摩川台公園、古墳とかあるらしいけどよく分からなかった")
+![](/blog/284196696bb7cac9.jpg?w=1200&h=900&th=2ggKFYJHaIh3eYlweql3eKZMzwrZ&lat=35.59146&lng=139.66497&dir=126 "多摩川台公園、古墳とかあるらしいけどよく分からなかった")
 
 **多摩川台公園**に来ました。これを越えれば多摩川駅なのでなんか食べましょうという話になりました。
 
@@ -309,15 +310,15 @@ tweet: るぴしあさん野球少年に混じって走ってったけど……
 
 ということで悲しくローソンに行くことにしました。ローソンがあってよかったね。((時間に押されているのでラーメンとかガッツリ食べてる場合でもない))
 
-![](/blog/2a34973022728d48.jpg?w=1200&h=900&th=necFRYgbiWxtfWVfh9hoeohwgwc3 "水生植物園、雰囲気がいい感じ")
+![](/blog/2a34973022728d48.jpg?w=1200&h=900&th=necFRYgbiWxtfWVfh9hoeohwgwc3&lat=35.58889&lng=139.66723&dir=81 "水生植物園、雰囲気がいい感じ")
 
 水生植物園で **「目を瞑って渡りませんか？」** とか変なことを言ってた人がいましたが、流石に落ちる((禁句))
 
-![](/blog/d3349b23a17106d0.jpg?w=1200&h=900&th=3-cJNYhTmYeIenhveadnmHdgcgZG "謎の庭園")
+![](/blog/d3349b23a17106d0.jpg?w=1200&h=900&th=3-cJNYhTmYeIenhveadnmHdgcgZG&lat=35.58861&lng=139.66772&dir=124 "謎の庭園")
 
-![](/blog/6bf43490999eae2f.jpg?w=1200&h=900&th=HNcJPYiZiId_h3eNhyiGfYdwYwg3 "多摩川駅")
+![](/blog/6bf43490999eae2f.jpg?w=1200&h=900&th=HNcJPYiZiId_h3eNhyiGfYdwYwg3&lat=35.58871&lng=139.66863&dir=43 "多摩川駅")
 
-![](/blog/347121805514d910.jpg?w=900&h=1200&th=pBgGHQSqbDho6Fv0Wncod0x44GQH "Lチキオタク <br>(補足: 僕は旨辛、きゅ〜さんとアタリさんは旨塩、るぴしあさんは確か肉まん？会計してないので忘れた、けどこんな情報誰も求めてない)")
+![](/blog/347121805514d910.jpg?w=900&h=1200&th=pBgGHQSqbDho6Fv0Wncod0x44GQH&lat=35.58861&lng=139.66897&dir=284 "Lチキオタク <br>(補足: 僕は旨辛、きゅ〜さんとアタリさんは旨塩、るぴしあさんは確か肉まん？会計してないので忘れた、けどこんな情報誰も求めてない)")
 
 ## 午前11時 15.5km地点
 
@@ -329,7 +330,7 @@ date: 2020-11-22
 tweet: クソ〜Googleマップ到着5時間とか嘘だろ、もう10時間近く歩いてるけど
 ```
 
-![](/blog/7d541775b99f856f.jpg?w=1200&h=900&th=4sYFVYq8iIe_iIhjhhiHt4iAiAiI "多摩川に復帰。ビルとビルをつなぐやつ好き")
+![](/blog/7d541775b99f856f.jpg?w=1200&h=900&th=4sYFVYq8iIe_iIhjhhiHt4iAiAiI&lat=35.57690&lng=139.67428&dir=239 "多摩川に復帰。ビルとビルをつなぐやつ好き")
 
 ## 午前12時 19km地点
 
@@ -338,7 +339,7 @@ tweet: クソ〜Googleマップ到着5時間とか嘘だろ、もう10時間近�
 
 飲み物を買うためにファミマに寄ったあと川に戻ると、ここのオタクの敵である**アレ**が出現しました。
 
-![](/blog/b8ae1dbb653843e7.jpg?w=900&h=1200&th=2rYJDQSoTF-KV4R4eHiWd4CiADmG "複雑な構造の歩道橋")
+![](/blog/b8ae1dbb653843e7.jpg?w=900&h=1200&th=2rYJDQSoTF-KV4R4eHiWd4CiADmG&lat=35.55962&lng=139.68882&dir=200 "複雑な構造の歩道橋")
 
 **歩道橋**です。歩道橋を見ると必ず渡らないといけないオタクたちでしたが(なんで？)、この歩道橋は川に復帰するには必ず通らないといけない上、<b>構造が面白かった</b>ので安堵しました。
 
@@ -355,7 +356,7 @@ tweet: クソ〜Googleマップ到着5時間とか嘘だろ、もう10時間近�
 
 ## 午後1時 22.8km地点
 
-![](/blog/497ed344058e20d9.jpg?w=1200&h=900&th=osYFRYh6mZmviIiSeTd2ZoiAhwiI "川沿いは永久に野球チームがいると思ったら珍しくサッカーの人がいた")
+![](/blog/497ed344058e20d9.jpg?w=1200&h=900&th=osYFRYh6mZmviIiSeTd2ZoiAhwiI&lat=35.54417&lng=139.70216&dir=278 "川沿いは永久に野球チームがいると思ったら珍しくサッカーの人がいた")
 
 
 <span style="font-size: 2em; font-weight: bold;">
@@ -376,7 +377,7 @@ date: 2020-11-22
 tweet: クソ〜
 ```
 
-![](/blog/141cd285de0cdd89.jpg?w=1200&h=900&th=HscFXYojZoiTemigegaJaJlwhgl4 "歩道は続くよどこまでも")
+![](/blog/141cd285de0cdd89.jpg?w=1200&h=900&th=HscFXYojZoiTemigegaJaJlwhgl4&lat=35.54148&lng=139.71644&dir=74 "歩道は続くよどこまでも")
 
 直線のコースを見るとマジでムカつくようになってきました。本当になんなんだこれ、**バカなのか？** 疲れすぎて道を拡がって歩いていたら外国人の人がなんか大声でキレて通過して行きましたが、頭がバカなので **「罵倒ロボだ！」** とゲラゲラ笑って歩いていました。**広がって歩くのは邪魔なのでやめようね**
 
@@ -398,7 +399,7 @@ https://youtu.be/jksshGslrdA
 
 ## 午後2時 25.5km地点
 
-![](/blog/e544558127338c06.jpg?w=1200&h=900&th=ncYJJYZ4mId7iHhshjeJgHMwRgZ0 "たまリバー50kmの最終地点だったはず")
+![](/blog/e544558127338c06.jpg?w=1200&h=900&th=ncYJJYZ4mId7iHhshjeJgHMwRgZ0&lat=35.54560&lng=139.73741&dir=152 "たまリバー50kmの最終地点だったはず")
 
 というわけで**たまリバー50km**とかいう謎の区間を抜けました。オタクは **「50kmも歩くやついるのか？バカじゃねえの？」** とキレていましたが、普通は自転車だと思います。歩きすぎて変なこと言ってますね。と思ったけどフルマラソンは42.195kmなわけだし50km走る人がいてもおかしくないのか。バケモンすぎ
 
@@ -408,7 +409,7 @@ https://youtu.be/jksshGslrdA
 
 **謎の展望台**が立ちはだかるのでした。オタクの足の痛みは好奇心に負け、ブチギレながら階段を登ることに。
 
-![](/blog/28f75b69ad15d6ca.jpg?w=1200&h=476&th=3tYNE4KIiHd_dXeIICECI2E "上からの眺め")
+![](/blog/28f75b69ad15d6ca.jpg?w=1200&h=476&th=3tYNE4KIiHd_dXeIICECI2E&lat=35.54560&lng=139.73873&dir=210 "上からの眺め")
 
 別にそんな大した景色じゃないのになんなのこれは？と思いながら後ろを見るとテニスコートが。なるほどね……
 
@@ -416,7 +417,7 @@ https://youtu.be/jksshGslrdA
 
 ## 午後2時半 27km地点
 
-![](/blog/01ff49f15c91969e.jpg?w=1200&h=900&th=4cYJTYyDeIePeIeodxh3ZYeAZQlp "川沿いルート終点")
+![](/blog/01ff49f15c91969e.jpg?w=1200&h=900&th=4cYJTYyDeIePeIeodxh3ZYeAZQlp&lat=35.54586&lng=139.75187&dir=354 "川沿いルート終点")
 
 
 
@@ -428,7 +429,7 @@ https://youtu.be/jksshGslrdA
 
 ## 午後2時50分 27.6km地点 羽田空港
 
-![](/blog/bd26deef9f887e81.jpg?w=1200&h=900&th=YLYJRYqGiIh-h3eAiFiHjHiAiAeI "羽田空港")
+![](/blog/bd26deef9f887e81.jpg?w=1200&h=900&th=YLYJRYqGiIh-h3eAiFiHjHiAiAeI&lat=35.54619&lng=139.75837&dir=31 "羽田空港")
 
 <span style="font-size: 2em; font-weight: bold">すげーーー！！！！！本当に羽田空港に！！！！徒歩で！！！ついた！！！！</span>
 
@@ -439,24 +440,24 @@ https://youtu.be/jksshGslrdA
 
 ## 午後3時10分 28.8km地点 羽田空港第3ターミナル
 
-![](/blog/71ff8ea6889f4613.jpg?w=1200&h=900&th=H7YFNYa1ZoiviHmHhWh1dHZwZgd3 "Terminal 3")
+![](/blog/71ff8ea6889f4613.jpg?w=1200&h=900&th=H7YFNYa1ZoiviHmHhWh1dHZwZgd3&lat=35.54613&lng=139.76725&dir=127 "Terminal 3")
 
 **国際線ターミナル**らしいです。文字がかっこいい。いいね！もう疲れたから座ろう！ということで乗客でもないのに椅子で寝ていました。うーん、いいんですかね？と思ったけど陸の旅を苦しんだので休ませてほしい。とはいえ**第1, 2ターミナルにも行かなくてはならない**ので早く椅子を退きます。
 
  
 
-![](/blog/6053686c6f4122d8.jpg?w=1200&h=900&th=nQgGFYSFh4R_hpmDd2hmAFV_Z_SI "3F 出国ロビー")
+![](/blog/6053686c6f4122d8.jpg?w=1200&h=900&th=nQgGFYSFh4R_hpmDd2hmAFV_Z_SI&lat=35.54444&lng=139.76873&dir=135 "3F 出国ロビー")
 
 上にも行ってみました。時期が時期なので流石にガラガラでしたね。国際線だし。
 
 
-![](/blog/64ed210283ac6da3.jpg?w=1200&h=900&th=XQgKDYINaZaXl3eLmHZmd3OwBi2M "4F お土産・レストラン街 (1)")
+![](/blog/64ed210283ac6da3.jpg?w=1200&h=900&th=XQgKDYINaZaXl3eLmHZmd3OwBi2M&lat=35.54490&lng=139.76916&dir=312 "4F お土産・レストラン街 (1)")
 
-![](/blog/6b880082137c4250.jpg?w=1200&h=900&th=mxgOHYZXmGZyl3iPmId2d9hycDwH "4F お土産・レストラン街 (2)")
+![](/blog/6b880082137c4250.jpg?w=1200&h=900&th=mxgOHYZXmGZyl3iPmId2d9hycDwH&lat=35.54511&lng=139.76946&dir=346 "4F お土産・レストラン街 (2)")
 
-![](/blog/9b113f800767c09a.jpg?w=1200&h=900&th=YbYNLYaFh4iPeHdyh2h4ioiAgwhI "展望デッキからの眺め (1)")
+![](/blog/9b113f800767c09a.jpg?w=1200&h=900&th=YbYNLYaFh4iPeHdyh2h4ioiAgwhI&lat=35.54549&lng=139.76950&dir=38 "展望デッキからの眺め (1)")
 
-![](/blog/f88713bddfc98b35.jpg?w=1200&h=900&th=obYRLYZ3eId_eIiGiEh4d4hzgBgI "展望デッキからの眺め (2)")
+![](/blog/f88713bddfc98b35.jpg?w=1200&h=900&th=obYRLYZ3eId_eIiGiEh4d4hzgBgI&lat=35.54533&lng=139.76940&dir=75 "展望デッキからの眺め (2)")
 
 
 
@@ -493,7 +494,7 @@ image2: https://media.trpfrog.net/blog/3457c8b52d360d48.jpg
 
  
 
-![](/blog/a871991927c6ae5c.jpg?w=900&h=1200&th=3PcJLQa3oZ6QmKeaqoVpeLVgYAsW "通行止めが好きなので写真を撮りました。")
+![](/blog/a871991927c6ae5c.jpg?w=900&h=1200&th=3PcJLQa3oZ6QmKeaqoVpeLVgYAsW&lat=35.54733&lng=139.76649&dir=46 "通行止めが好きなので写真を撮りました。")
 
 近道らしき場所があったので行ってみると通行止め。**嫌がらせか？**
 
@@ -501,7 +502,7 @@ image2: https://media.trpfrog.net/blog/3457c8b52d360d48.jpg
 
  
 
-![](/blog/fe485b3783339230.jpg?w=1200&h=900&th=EykKJYLVenbXeHeAd2eHh8bAYh8d "長いトンネル、700mぐらいある、ここ数年で一番心折れるかと思った")
+![](/blog/fe485b3783339230.jpg?w=1200&h=900&th=EykKJYLVenbXeHeAd2eHh8bAYh8d&lat=35.53873&lng=139.78114&dir=63 "長いトンネル、700mぐらいある、ここ数年で一番心折れるかと思った")
 
 そんなこんなでマジで長い、クソ長い、死ぬほど長い直線の道を<span style="font-size: 1.5em; font-weight: bold">3km</span>ひたすら歩かされてイライラして、曲がってまた長い道、長いトンネルを<span style="font-size: 1.5em; font-weight: bold">2.5km</span>歩かされてようやく第1ターミナルにつきました。**マジでどうなってんのこの空港？**
 
@@ -509,7 +510,7 @@ image2: https://media.trpfrog.net/blog/3457c8b52d360d48.jpg
 
 ## 17時47分 33.6km地点 羽田空港第1ターミナル
 
-![](/blog/1246ece2477b4698.jpg?w=1200&h=900&th=nRgKBYAGSmdEaHldeBZ5ia8o_JzS "ついた！！！！！！！！！！！！！！")
+![](/blog/1246ece2477b4698.jpg?w=1200&h=900&th=nRgKBYAGSmdEaHldeBZ5ia8o_JzS&lat=35.54704&lng=139.78639&dir=337 "ついた！！！！！！！！！！！！！！")
 
 <span style="font-size: 1.8em; font-weight: bold">ウオオオオやりました！遠すぎ！バカ！</span>
 
@@ -525,7 +526,7 @@ image2: https://media.trpfrog.net/blog/3457c8b52d360d48.jpg
 
 ウオオオオオオオオオ丸亀製麺！！！！！！！！！！！！
 
-![](/blog/9cde5f16f27196ab.jpg?w=1200&h=900&th=GSkGHYJYxldgd3ibiHiJdjJwHyDm "丸亀製麺")
+![](/blog/9cde5f16f27196ab.jpg?w=1200&h=900&th=GSkGHYJYxldgd3ibiHiJdjJwHyDm&lat=35.55054&lng=139.78855&dir=169 "丸亀製麺")
 
 <div style="font-weight: bold; font-size: 4em; text-align: center">
 は？
@@ -536,7 +537,7 @@ image2: https://media.trpfrog.net/blog/3457c8b52d360d48.jpg
 **空港まできて食うものそれ？** <ruby>稲田堤<rp> (</rp><rt>調布の近く</rt><rp>) </rp></ruby>にも<ruby>府中<rp> (</rp><rt>調布の近く</rt><rp>) </rp></ruby>にもあるじゃん、俺はキレそうだよ。**クソ〜〜〜〜** だからと言ってじゃあどこに行くの？と言われたら思いつかないので、これが平和なのかもしれない。そうです。
 
 
-![](/blog/df342109a1f529a2.jpg?w=1200&h=900&th=20kKJYQQsbXIppdqebuYeAh3dZB4 "タル鶏天うどん")
+![](/blog/df342109a1f529a2.jpg?w=1200&h=900&th=20kKJYQQsbXIppdqebuYeAh3dZB4&lat=35.55009&lng=139.78889&dir=124 "タル鶏天うどん")
 
 おいしかったです。 ((若干もやもやは残るけど……))
 

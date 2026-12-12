@@ -3,6 +3,7 @@ title: 自転車で津久井湖と宮ヶ瀬湖に行ってきた
 date: 2020-04-15
 updated: 2022-12-12
 tags: お出かけ
+minimap: enabled
 description: しんどい
 thumbnail: https://media.trpfrog.net/blog/97c2f57ccd1610ac.jpg
 ---
@@ -39,7 +40,7 @@ tweet: 自転車で来たじいさんにクソデカ大声で「うわあああ�
 
 地図の真ん中あたりぐらいまで来ました。結構山が山々していて山になった感じがします。
 
-![](/blog/f0c330e5d0a4a4e4.jpg?w=1200&h=900&th=XucJJYQBhoh9d3d7eFeaqarApwt7 "山が近い！")
+![](/blog/f0c330e5d0a4a4e4.jpg?w=1200&h=900&th=XucJJYQBhoh9d3d7eFeaqarApwt7&lat=35.59520&lng=139.30403&dir=215 "山が近い！")
 
 
 
@@ -47,7 +48,7 @@ tweet: 自転車で来たじいさんにクソデカ大声で「うわあああ�
 
 スタートから8km近く走ると湖が見えてきました。地図で見たよりも遠かった......。
 
-![](/blog/100ff0c8bd596fb1.jpg?w=1200&h=900&th=n-cNPYZliXd_d4eaaGeLd4pwmAlo "津久井湖")
+![](/blog/100ff0c8bd596fb1.jpg?w=1200&h=900&th=n-cNPYZliXd_d4eaaGeLd4pwmAlo&lat=35.58654&lng=139.28527&dir=268 "津久井湖")
 
 
 さて、このあたりでは二箇所まわりました。まず①のダムが見られる展望台(？)に行きました。(Googleマップの3D表示すごすぎる)
@@ -56,22 +57,22 @@ tweet: 自転車で来たじいさんにクソデカ大声で「うわあああ�
 
 展望台です。
 
-![](/blog/9d31364f36a5ec9b.jpg?w=1200&h=900&th=X-cJRYhQdomud4i8eVeqhoiAhgho "大きい！")
+![](/blog/9d31364f36a5ec9b.jpg?w=1200&h=900&th=X-cJRYhQdomud4i8eVeqhoiAhgho&lat=35.58543&lng=139.28486&dir=295 "大きい！")
 
-![](/blog/d84b6084cba998f5.jpg?w=1200&h=900&th=3vcFHYKqeGmCeGifhadnhplwmAyX "ダムの下")
+![](/blog/d84b6084cba998f5.jpg?w=1200&h=900&th=3vcFHYKqeGmCeGifhadnhplwmAyX&lat=35.58575&lng=139.28471&dir=242 "ダムの下")
 
-![](/blog/531ab6f4055afa07.jpg?w=1200&h=900&th=IPgJLYRgR2iuaGeOZteYV4WAZAhI "記念撮影")
+![](/blog/531ab6f4055afa07.jpg?w=1200&h=900&th=IPgJLYRgR2iuaGeOZteYV4WAZAhI&lat=35.58545&lng=139.28494&dir=306 "記念撮影")
 
 
 ここは駐車場とかが近くにないからか、不審者のモノマネできるレベルであまり人がいませんでした。めちゃくちゃ近くでダムが見られるので自転車とか徒歩で来れるならお勧めです！
 
 次は地図の②、津久井湖観光センターに向かいます。
 
-![](/blog/00258edfd5a0200b.jpg?w=1200&h=900&th=IOcJJYQyp3mfd3eqeGead3mAlweI)
+![](/blog/00258edfd5a0200b.jpg?w=1200&h=900&th=IOcJJYQyp3mfd3eqeGead3mAlweI&lat=35.58604&lng=139.28466&dir=281)
 
 ここの道路をつたって奥に見える公園っぽいところに向かいます。
 
-![](/blog/bd8e8c93db15d323.jpg?w=1200&h=900&th=YOcJRYh6iHiPmId3eRiHhXhwhgh3 "津久井湖観光センター")
+![](/blog/bd8e8c93db15d323.jpg?w=1200&h=900&th=YOcJRYh6iHiPmId3eRiHhXhwhgh3&lat=35.58709&lng=139.28056&dir=317 "津久井湖観光センター")
 
 津久井湖観光センターにつきました。バーベキューとかできるらしいです。あとお土産屋さんとか、ソフトクリーム売ってるところとかがありました。
 
@@ -93,7 +94,7 @@ tweet: 自転車で来たじいさんにクソデカ大声で「うわあああ�
 
 開始早々坂がエグすぎる + 道を盛大に間違えるで脚が死亡しました。日頃からちゃんと運動すべきだと思ってシクシク泣いていました......。
 
-![](/blog/d54f8801f25d47f1.jpg?w=1200&h=900&th=X-cNPYh3eHiPeHiGiGh3dIiAhQhY "かなり高台")
+![](/blog/d54f8801f25d47f1.jpg?w=1200&h=900&th=X-cNPYh3eHiPeHiGiGh3dIiAhQhY&lat=35.58151&lng=139.27153&dir=6 "かなり高台")
 
 全然進んでいないのに大変な疲労、先が思いやられます。
 
@@ -110,15 +111,15 @@ image: https://media.trpfrog.net/blog/0bce999213dcfdfe.jpg
 
 さて、頑張ってぐるぐるに向かいます。
 
-![](/blog/61aab0c831f610ca.jpg?w=1024&h=767&th=nQgKFYLAp2hPh3dYh6eGeW-i5wMJ "倒置法")
+![](/blog/61aab0c831f610ca.jpg?w=1024&h=767&th=nQgKFYLAp2hPh3dYh6eGeW-i5wMJ&lat=35.58172&lng=139.27047&dir=276 "倒置法")
 
-![](/blog/e5302e903e48410f.jpg?w=1024&h=767&th=XggGDYKGlcY-ZYtflbh3d3C6BRib "道の途中にあった謎の机と椅子。何に使うんだこれ")
+![](/blog/e5302e903e48410f.jpg?w=1024&h=767&th=XggGDYKGlcY-ZYtflbh3d3C6BRib&lat=35.58165&lng=139.27006&dir=307 "道の途中にあった謎の机と椅子。何に使うんだこれ")
 
 脚は失ってしまいましたが、無事ぐるぐるに辿り着きました。
 
-![](/blog/3f270f00cd128a63.jpg?w=1200&h=900&th=3PcJHYIJeHh8hXddh1eXZslghw6V "ぐるぐるの下")
+![](/blog/3f270f00cd128a63.jpg?w=1200&h=900&th=3PcJHYIJeHh8hXddh1eXZslghw6V&lat=35.58106&lng=139.26657&dir=218 "ぐるぐるの下")
 
-![](/blog/259d3230b71f5295.jpg?w=1200&h=900&th=YNcJPYZoiYdvaGdOind4kZdwhAlH "ぐるぐるの上")
+![](/blog/259d3230b71f5295.jpg?w=1200&h=900&th=YNcJPYZoiYdvaGdOind4kZdwhAlH&lat=35.58000&lng=139.26611&dir=144 "ぐるぐるの上")
 
 ![](/blog/2a698d3a201ffe02.png?w=1200&h=806&th=2-cFDYL-qzgcZYXJd3RmW0VGsPyT "ぐるぐるの全貌(ぐるぐるマップより)")
 
@@ -130,7 +131,7 @@ image: https://media.trpfrog.net/blog/0bce999213dcfdfe.jpg
 という感じです。
 **実際はまだ2kmぐらいしか進んでいないのですが......。**
 
-![](/blog/8ff63660d3d63aae.jpg?w=1200&h=900&th=49YNFYKJhYd_h4dzl3d4iZuQzAno "2kmぐらいのところにあった標識")
+![](/blog/8ff63660d3d63aae.jpg?w=1200&h=900&th=49YNFYKJhYd_h4dzl3d4iZuQzAno&lat=35.56637&lng=139.25631&dir=257 "2kmぐらいのところにあった標識")
 
 さてオギノパンへ向かいます。マジで山しかなくて山になるかと思いました。**もう山はこりごりだ〜！** 坂しかねえ
 
@@ -148,7 +149,7 @@ image: https://media.trpfrog.net/blog/099de2e23e073c77.jpg
 
 オギノパンにつきました。
 
-![](/blog/0f6707e716361950.jpg?w=1200&h=900&th=3vcFDYJUvlrhOIUHiJxWdgKFSxDZ "これぐらいしか写真なかった")
+![](/blog/0f6707e716361950.jpg?w=1200&h=900&th=3vcFDYJUvlrhOIUHiJxWdgKFSxDZ&lat=35.55416&lng=139.26205&dir=287 "これぐらいしか写真なかった")
 
 とにかく人しかいません。こんな山の中にどこから湧いて出てきたんだというレベル。車とバイクと人で溢れかえっていて一瞬都会に帰ってきたのかと思いました。しかし残念ながら辺りを見回すと登り坂しかありませんでした。**死**
 
@@ -160,14 +161,14 @@ image: https://media.trpfrog.net/blog/099de2e23e073c77.jpg
 
 ![](/blog/1ee05f286d5dc597.png?w=1184&h=1075&th=FOgFFoK8eHVQdoh7Z4h2qol3d4B1B1Y "宮ヶ瀬湖への道のり(4)")
 
-![](/blog/ecc666cc790cf335.jpg?w=1200&h=900&th=nwgGJYI3d4iymZhfd3hVps9q9ZpX "トンネル")
+![](/blog/ecc666cc790cf335.jpg?w=1200&h=900&th=nwgGJYI3d4iymZhfd3hVps9q9ZpX&lat=35.54985&lng=139.25187&dir=219 "トンネル")
 
 このトンネルに入るまでの坂がしんどかったです。今まで疲労にプラスして、今まで以上に厳しい坂だったので**脚が10本ぐらい無くなってしまいました。**
 Google先生によると、ここの上りは**縦に100m**ぐらいあるそうです。しんどい。
 
  
 
-![](/blog/530e624fca94a86a.jpg?w=1200&h=900&th=3tYVNYaKeHh_d3hmiXiIh5hghQpm "宮ヶ瀬湖")
+![](/blog/530e624fca94a86a.jpg?w=1200&h=900&th=3tYVNYaKeHh_d3hmiXiIh5hghQpm&lat=35.54497&lng=139.24179&dir=133 "宮ヶ瀬湖")
 
 トンネルを抜けると！ついに！**宮ヶ瀬湖がお見えになりました！** うおおおお来たぞ！！！
 
@@ -195,25 +196,25 @@ image: https://media.trpfrog.net/blog/1862b81bf13271c7.jpg
 ```
 
 
-![](/blog/11fce8477083f31f.jpg?w=1200&h=900&th=IvgFFYRppXiAqnard8Z8uZaAWwi3 "ダム作ってる時に使ってたのかな")
+![](/blog/11fce8477083f31f.jpg?w=1200&h=900&th=IvgFFYRppXiAqnard8Z8uZaAWwi3&lat=35.53471&lng=139.22943&dir=262 "ダム作ってる時に使ってたのかな")
 
 ## 鳥居原ふれあいの館
 
 そんなこんなで目的地に到着しました。めちゃめちゃバイクの人がいてびっくりしました。自転車は僕だけです。(それはそう)
 
-![](/blog/c2dff549abc539e8.jpg?w=1024&h=576&th=H_gJNISHinhfZoiKh4uclrBKCQ "バイクマン無限人いる")
+![](/blog/c2dff549abc539e8.jpg?w=1024&h=576&th=H_gJNISHinhfZoiKh4uclrBKCQ&lat=35.53891&lng=139.22262&dir=101 "バイクマン無限人いる")
 
-![](/blog/4afe704049cbf976.jpg?w=1200&h=900&th=pMYFPYaWd4d-iImAd7d3hnpwugao "たぶん桜")
+![](/blog/4afe704049cbf976.jpg?w=1200&h=900&th=pMYFPYaWd4d-iImAd7d3hnpwugao&lat=35.53783&lng=139.22296&dir=112 "たぶん桜")
 
-![](/blog/d9c3a8f754688d0c.jpg?w=1200&h=900&th=4MYJPYh2aHhPeXh0iThnl4dgiQi1 "岬の展望台。奥に見えるのは虹の大橋。")
+![](/blog/d9c3a8f754688d0c.jpg?w=1200&h=900&th=4MYJPYh2aHhPeXh0iThnl4dgiQi1&lat=35.53833&lng=139.22195&dir=173 "岬の展望台。奥に見えるのは虹の大橋。")
 
 ここでお昼にします！**(15:55)**
 
-![](/blog/152375bc729c4dcd.jpg?w=1200&h=900&th=IBgKFYRwd2m-eIh2h4d4mYOgQgMp "買ったパン食べるよ！")
+![](/blog/152375bc729c4dcd.jpg?w=1200&h=900&th=IBgKFYRwd2m-eIh2h4d4mYOgQgMp&lat=35.53640&lng=139.22306&dir=144 "買ったパン食べるよ！")
 
 ![](/blog/6e2dd97721b7cdfc.jpg?w=1024&h=688&th=18kGHYT0u5bLhHqMMxiYV1JnAE42 "カレードーナツ")
 
-![](/blog/df583fef616a90e3.jpg?w=1200&h=900&th=G2kGFYqGUIZeyauHl1f4aSOgRQVJ "あんドーナツ")
+![](/blog/df583fef616a90e3.jpg?w=1200&h=900&th=G2kGFYqGUIZeyauHl1f4aSOgRQVJ&lat=35.53638&lng=139.22314&dir=168 "あんドーナツ")
 
 ```twitter-archived
 id: 1241259134529368065
@@ -223,15 +224,15 @@ tweet: マジでうまい泣いてる
 
 最高すぎました。脚が100本生えてきました。
 
-![](/blog/54f5bdf895778a06.jpg?w=1200&h=900&th=X_gJPYiHh3aMeHh_d9eFpXiAkwg5 "これは踏ん張ってる木")
+![](/blog/54f5bdf895778a06.jpg?w=1200&h=900&th=X_gJPYiHh3aMeHh_d9eFpXiAkwg5&lat=35.53795&lng=139.22291&dir=107 "これは踏ん張ってる木")
 
 このあたりはわりと人がいたので、不審者の格好をするのはやめた方がいいです。
 
-![](/blog/97c2f57ccd1610ac.jpg?w=1200&h=893&th=37YRJYSZdohvh4iGiHeHh3RwBEWK "自撮り")
+![](/blog/97c2f57ccd1610ac.jpg?w=1200&h=893&th=37YRJYSZdohvh4iGiHeHh3RwBEWK&lat=35.53625&lng=139.22314&dir=138 "自撮り")
 
 ここで問題が発生しました。**階段です。** 岬の展望台は低い位置にあるので、降りたら当然上らなくてはいけません。
 
-![](/blog/2aa28ddd65a84f05.jpg?w=900&h=1200&th=HPgJHQQ1Z4-Epkh2hnaIZ9JjQAsX "怪物")
+![](/blog/2aa28ddd65a84f05.jpg?w=900&h=1200&th=HPgJHQQ1Z4-Epkh2hnaIZ9JjQAsX&lat=35.53830&lng=139.22268&dir=2 "怪物")
 
 つらいですが頑張って登りました。褒めて
 
@@ -255,25 +256,25 @@ image: https://media.trpfrog.net/blog/f5fb7f379c44cfeb.jpg
 
 さて、最終目的地である宮ヶ瀬湖畔地へ向かいます。さっきまでと違い大した坂もなく非常に楽です。
 
-![](/blog/61382d175dd255a9.jpg?w=1200&h=900&th=X-cJPYZWdohfmHlmeUeJloqApglp "虹の大橋")
+![](/blog/61382d175dd255a9.jpg?w=1200&h=900&th=X-cJPYZWdohfmHlmeUeJloqApglp&lat=35.53397&lng=139.21640&dir=128 "虹の大橋")
 
 虹の大橋の上を通って行きます。
 
-![](/blog/bc950030064bb0ef.jpg?w=1200&h=900&th=oecJLYZ7Z4dfholriXiIhYqApAhI "虹が描かれている")
+![](/blog/bc950030064bb0ef.jpg?w=1200&h=900&th=oecJLYZ7Z4dfholriXiIhYqApAhI&lat=35.53379&lng=139.21658&dir=132 "虹が描かれている")
 
-![](/blog/e086c5b4f470c3f2.jpg?w=900&h=1200&th=XucNNQZ4h392l4dXiIaHh6uAswpI "下り坂！最高！")
+![](/blog/e086c5b4f470c3f2.jpg?w=900&h=1200&th=XucNNQZ4h392l4dXiIaHh6uAswpI&lat=35.53066&lng=139.22165&dir=164 "下り坂！最高！")
 
-![](/blog/3a9d5c6991cdd50d.jpg?w=1200&h=900&th=YtcNTYppeId_eHh3eUiJZohwhwh3 "ズドーン！宮ヶ瀬湖畔地！")
+![](/blog/3a9d5c6991cdd50d.jpg?w=1200&h=900&th=YtcNTYppeId_eHh3eUiJZohwhwh3&lat=35.52641&lng=139.22400&dir=125 "ズドーン！宮ヶ瀬湖畔地！")
 
 ということで難なくたどり着いてしまいました。強いて言うなら一番厳しかったのは駐輪場探しです。
 結構探してなかったので駐車場のお兄さんに聞いたら「邪魔にならなければどこでもいいよ」と言われてしまいました。
 **たぶん普通自転車でこんなところ来ません。**
 
-![](/blog/23334b923435a3b1.jpg?w=1200&h=900&th=4MYNNYZbaHhveXh4eBh4d3eAcwhI "広い！")
+![](/blog/23334b923435a3b1.jpg?w=1200&h=900&th=4MYNNYZbaHhveXh4eBh4d3eAcwhI&lat=35.52463&lng=139.22415&dir=81 "広い！")
 
 実はここにそり滑りができるところがあって、一番の目的だったのですが、15時でしまっていました。トホホ......
 
-![](/blog/e50fb246c9421eda.jpg?w=1200&h=900&th=IugNJYSnalePmHmKh8lndoZmYIgG "記念撮影")
+![](/blog/e50fb246c9421eda.jpg?w=1200&h=900&th=IugNJYSnalePmHmKh8lndoZmYIgG&lat=35.52491&lng=139.22477&dir=61 "記念撮影")
 
 ちゃんと記念撮影もしました。
 
@@ -284,15 +285,15 @@ image: https://media.trpfrog.net/blog/f5fb7f379c44cfeb.jpg
 
 大きな吊り橋がありました。
 
-![](/blog/bdc4ae93704ec8ca.jpg?w=1200&h=900&th=4MYNNYiId3h_eYeFh1d4eYlwlgh3 "吊り橋")
+![](/blog/bdc4ae93704ec8ca.jpg?w=1200&h=900&th=4MYNNYiId3h_eYeFh1d4eYlwlgh3&lat=35.52472&lng=139.22731&dir=122 "吊り橋")
 
-![](/blog/66ad605049265729.jpg?w=1200&h=900&th=IfgJLYRfh4a9hXiPl6elSZdwhQhW "斬られたレインボーツリーくん")
+![](/blog/66ad605049265729.jpg?w=1200&h=900&th=IfgJLYRfh4a9hXiPl6elSZdwhQhW&lat=35.52449&lng=139.22540&dir=142 "斬られたレインボーツリーくん")
 
-![](/blog/7cdd6e7ce7f204ee.jpg?w=1200&h=900&th=3ecBFYarKYmtg4crmHy2v6eaf4v5 "カヌー型の鉢")
+![](/blog/7cdd6e7ce7f204ee.jpg?w=1200&h=900&th=3ecBFYarKYmtg4crmHy2v6eaf4v5&lat=35.52462&lng=139.22477&dir=316 "カヌー型の鉢")
 
 こんな感じでちょっと歩き回ったらもう陽が沈む時間になってしまいました。
 
-![](/blog/444cf12334b9abaa.jpg?w=1200&h=900&th=F_gRDYB2d3h_eHiMeHiJhQWFR4Ca "陽が沈む")
+![](/blog/444cf12334b9abaa.jpg?w=1200&h=900&th=F_gRDYB2d3h_eHiMeHiJhQWFR4Ca&lat=35.52466&lng=139.22679&dir=273 "陽が沈む")
 
 陽に沈まれると帰り道が大変になるので急いで帰りましょう！お疲れ様でした！
 
