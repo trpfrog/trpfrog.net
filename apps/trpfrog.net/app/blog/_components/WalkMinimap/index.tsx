@@ -29,6 +29,7 @@ import {
   WalkMinimapPhotoPoints,
   WalkMinimapRoot,
 } from './parts'
+import { photoFragment } from './photoFragment'
 import { PhotoPoints } from './PhotoPoints'
 import { previewImageUrl } from './photoPreview'
 
@@ -36,6 +37,8 @@ import styles from './index.module.css'
 
 /** 記事のサイドバーが出る幅 layout.module.css と揃える */
 const SIDEBAR_MEDIA_QUERY = '(min-width: 1300px)'
+
+type Placement = 'sidebar' | 'floating'
 
 type Props = {
   slug: string
@@ -87,11 +90,13 @@ function useMinimap({ slug, locations }: Props) {
   const page = useCurrentBlogPage()
   const router = useRouter()
   const [preview] = useState(createHoverCardController<number>)
+  const photoHref = (index: number) =>
+    `${blogPostPagePath(slug, locations[index]?.page ?? 1)}${photoFragment(index)}`
 
   const rootProps = {
     locations,
     page,
-    onPageSelect: (selected: number) => router.push(blogPostPagePath(slug, selected)),
+    onOtherPagePhotoSelect: (index: number) => router.push(photoHref(index)),
     onMapMoveStart: () => preview.close(),
   }
   const map = (
@@ -103,7 +108,7 @@ function useMinimap({ slug, locations }: Props) {
             locations={locations}
             containers={photoPoints}
             preview={preview}
-            photoHref={location => blogPostPagePath(slug, location.page)}
+            photoHref={photoHref}
           />
         )}
       </WalkMinimapPhotoPoints>
@@ -154,12 +159,14 @@ function FloatingMinimap(props: Props) {
 }
 
 /** サイドバーが出る幅ではサイドバーに常駐させ それより狭いときは右下のタグから開く */
-export function WalkMinimap({
-  placement,
-  ...props
-}: Props & { placement: 'sidebar' | 'floating' }) {
+function ResponsiveMinimap({ placement, ...props }: Props & { placement: Placement }) {
   const isWide = useMediaQuery(SIDEBAR_MEDIA_QUERY)
-  if (props.locations.length === 0 || isWide === undefined) return null
-  if (placement === 'sidebar') return isWide ? <SidebarMinimap key={props.slug} {...props} /> : null
-  return isWide ? null : <FloatingMinimap key={props.slug} {...props} />
+  if (isWide === undefined) return null
+  if (placement === 'sidebar') return isWide ? <SidebarMinimap {...props} /> : null
+  return isWide ? null : <FloatingMinimap {...props} />
+}
+
+export function WalkMinimap(props: Props & { placement: Placement }) {
+  if (props.locations.length === 0) return null
+  return <ResponsiveMinimap key={props.slug} {...props} />
 }

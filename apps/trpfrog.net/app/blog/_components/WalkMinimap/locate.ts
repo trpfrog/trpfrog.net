@@ -43,6 +43,9 @@ function arrivalRange(anchor: ImageAnchor, halfHeight: number) {
     : { start: center, end: center }
 }
 
+export const isSameRoute = (a: readonly LatLng[], b: readonly LatLng[]) =>
+  a.length === b.length && a.every((p, i) => p.lat === b[i]?.lat && p.lng === b[i]?.lng)
+
 /** ルートの線を補完できる区間ごとに分ける */
 export function splitRoute(locations: readonly LatLng[]): LatLng[][] {
   const segments: LatLng[][] = []

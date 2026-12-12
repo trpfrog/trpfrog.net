@@ -32,6 +32,8 @@ interface RouteMapOptions {
   onVisiblePhotosChange: (indexes: number[]) => void
 }
 
+export type RouteMap = ReturnType<typeof createRouteMap>
+
 /** Leaflet の地図にルートと写真の点を置く 点の中身は photoPoints に描く */
 export function createRouteMap(
   container: HTMLElement,
@@ -68,6 +70,7 @@ export function createRouteMap(
   )
 
   let isMoving = false
+  let followAfterMove: (() => void) | undefined
   const reportVisiblePhotos = () => {
     const bounds = map.getBounds().pad(-0.05)
     onVisiblePhotosChange(locations.flatMap((l, index) => (bounds.contains(l) ? index : [])))
@@ -79,6 +82,7 @@ export function createRouteMap(
   map.on('moveend', () => {
     isMoving = false
     reportVisiblePhotos()
+    followAfterMove?.()
   })
   reportVisiblePhotos()
 
@@ -89,8 +93,17 @@ export function createRouteMap(
     zIndexOffset: 1000,
   })
 
+  /** 地図の端に近づいたときだけ動かす 毎フレーム動かすと酔うし 動いている途中でやり直すとカクつく */
+  const follow = (current: LatLng) => {
+    followAfterMove = isMoving ? () => follow(current) : undefined
+    if (!isMoving && !map.getBounds().pad(-0.25).contains(current)) {
+      map.panTo(current, { animate: true, duration: 0.3 })
+    }
+  }
+
   const showCurrent = (current: CurrentLocation | undefined) => {
     if (!current) {
+      followAfterMove = undefined
       currentMarker.remove()
       return
     }
@@ -98,11 +111,7 @@ export function createRouteMap(
     const element = currentMarker.getElement()
     element?.toggleAttribute('data-no-direction', current.direction === undefined)
     element?.style.setProperty('--direction', `${current.direction ?? 0}deg`)
-
-    // 地図の端に近づいたときだけ動かす 毎フレーム動かすと酔うし 動いている途中でやり直すとカクつく
-    if (!isMoving && !map.getBounds().pad(-0.25).contains(current)) {
-      map.panTo(current, { animate: true, duration: 0.3 })
-    }
+    follow(current)
   }
 
   return { photoPoints, showCurrent, remove: () => map.remove() }

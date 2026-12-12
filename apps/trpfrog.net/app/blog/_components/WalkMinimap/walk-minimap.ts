@@ -7,18 +7,21 @@ import {
   type CurrentLocation,
   distanceAt,
   type ImageAnchor,
+  isSameRoute,
   locate,
   matchAnchors,
 } from './locate'
 import { createLocationEaser } from './locationEaser'
-import { scrollToPhoto, trackPhotos } from './photoTracker'
+import { photoFragment } from './photoFragment'
+import { scrollToCenter, trackPhotos } from './photoTracker'
+import type { RouteMap } from './routeMap'
 
 export interface WalkMinimapOptions {
   locations: readonly PostImageLocation[]
   /** いま読んでいるページ */
   page: BlogPageNumber
-  /** 別のページにある写真が選ばれた */
-  onPageSelect?: (page: number) => void
+  /** 別のページにある写真が選ばれた index は locations の添字 */
+  onOtherPagePhotoSelect?: (index: number) => void
   onMapMoveStart?: () => void
 }
 
@@ -42,7 +45,7 @@ export const walkMinimap = definePrimitive({
   options: {
     locations: 'value',
     page: 'value',
-    onPageSelect: 'callback',
+    onOtherPagePhotoSelect: 'callback',
     onMapMoveStart: 'callback',
   },
   live: ['current', 'walkedMeters', 'nearestPhoto'],
@@ -59,23 +62,51 @@ export const walkMinimap = definePrimitive({
     let distances = cumulativeDistances(locations)
     let anchors: ImageAnchor[] = []
     let tracking: ReturnType<typeof trackPhotos> | undefined
+    let linkedPhoto: { index: number; scrollY: number } | undefined
+    let map: RouteMap | undefined
+    let drawMap: (() => void) | undefined
 
     const easer = createLocationEaser(
       () => locations,
-      current =>
+      current => {
         store.set({
           current,
           walkedMeters: current ? distanceAt(distances, current.progress) : 0,
           nearestPhoto: current && locations[Math.round(current.progress)],
-        }),
+        })
+        map?.showCurrent(current)
+      },
     )
+
+    const removeMap = () => {
+      map?.remove()
+      map = undefined
+      store.set({ photoPoints: [], visiblePhotos: [] })
+    }
+
+    /** リンクで指定された写真へ移り 読者がスクロールするまで位置を保つ */
+    const followPhotoLink = () => {
+      if (window.scrollY !== linkedPhoto?.scrollY) linkedPhoto = undefined
+      const target =
+        anchors.find(({ index }) => window.location.hash === photoFragment(index)) ??
+        anchors.find(({ index }) => index === linkedPhoto?.index)
+      if (!target) return
+      if (window.location.hash) {
+        const { pathname, search } = window.location
+        window.history.replaceState(window.history.state, '', pathname + search)
+      }
+      scrollToCenter(target, 'instant')
+      linkedPhoto = { index: target.index, scrollY: window.scrollY }
+    }
 
     context.onOptions(next => {
       if (next.locations === locations && next.page === page) return
+      const isRouteChanged = !isSameRoute(next.locations, locations)
       ;({ locations, page } = next)
       distances = cumulativeDistances(locations)
       // 前のページの現在地から動かさない
       easer.clear()
+      if (isRouteChanged) drawMap?.()
       tracking?.remeasure()
     })
 
@@ -85,7 +116,10 @@ export const walkMinimap = definePrimitive({
           onMeasure: photos => {
             anchors = matchAnchors(locations, page, photos)
           },
-          onScroll: viewport => easer.moveTo(locate(locations, anchors, viewport)),
+          onScroll: viewport => {
+            followPhotoLink()
+            easer.moveTo(locate(locations, anchors, viewport))
+          },
         })
         return () => {
           tracking?.stop()
@@ -94,37 +128,40 @@ export const walkMinimap = definePrimitive({
         }
       },
       mountMap: (container: HTMLElement) => {
-        let unmount: (() => void) | undefined
         let isCanceled = false
         void import('./routeMap').then(({ createRouteMap }) => {
-          const center = store.get().current ?? locations[0]
-          if (isCanceled || !center) return
-          const map = createRouteMap(container, {
-            locations,
-            center,
-            onMoveStart: () => options().onMapMoveStart?.(),
-            onVisiblePhotosChange: visiblePhotos => store.set({ visiblePhotos }),
-          })
-          const showCurrent = () => map.showCurrent(store.get().current)
-          store.set({ photoPoints: map.photoPoints })
-          showCurrent()
-          const unsubscribe = store.subscribe(showCurrent)
-          unmount = () => {
-            unsubscribe()
-            map.remove()
-            store.set({ photoPoints: [], visiblePhotos: [] })
+          if (isCanceled) return
+          drawMap = () => {
+            removeMap()
+            const { current } = store.get()
+            const center = current ?? locations[0]
+            if (!center) return
+            map = createRouteMap(container, {
+              locations,
+              center,
+              onMoveStart: () => options().onMapMoveStart?.(),
+              onVisiblePhotosChange: visiblePhotos => store.set({ visiblePhotos }),
+            })
+            store.set({ photoPoints: map.photoPoints })
+            map.showCurrent(current)
           }
+          drawMap()
         })
         return () => {
           isCanceled = true
-          unmount?.()
+          drawMap = undefined
+          removeMap()
         }
       },
       selectPhoto: (index: number) => {
         const location = locations[index]
         if (!location) return
-        if (page === 'all' || page === location.page) scrollToPhoto(location.key)
-        else options().onPageSelect?.(location.page)
+        if (page !== 'all' && page !== location.page) {
+          options().onOtherPagePhotoSelect?.(index)
+          return
+        }
+        const anchor = anchors.find(a => a.index === index)
+        if (anchor) scrollToCenter(anchor, 'smooth')
       },
     }
   },
