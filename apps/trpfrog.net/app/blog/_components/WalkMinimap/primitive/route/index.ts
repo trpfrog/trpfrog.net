@@ -2,7 +2,7 @@ export { distanceMeters, interpolateDirection, type LatLng } from './geo'
 export {
   type CurrentLocation,
   isSameRoute,
-  positionAt,
+  latLngAt,
   routeLength,
   type RouteProgress,
   splitRoute,

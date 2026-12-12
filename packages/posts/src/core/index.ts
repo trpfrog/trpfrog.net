@@ -2,8 +2,10 @@ export {
   type BlogPost,
   type BlogFrontMatter,
   type BlogPageNumber,
+  type BlogSinglePageNumber,
   BlogPostSchema,
   BlogPageNumberSchema,
+  BlogSinglePageNumberSchema,
   BLOG_PAGE_NUMBER__1,
   BLOG_PAGE_NUMBER__ALL,
 } from './blogPost.ts'
@@ -21,6 +23,7 @@ export {
 export { type MarkdownContainer } from './markdownContainers.ts'
 export {
   type PostImageLocation,
+  type PostPhotoId,
   type PostPhotoLocations,
   extractImageLocations,
 } from './imageLocations.ts'

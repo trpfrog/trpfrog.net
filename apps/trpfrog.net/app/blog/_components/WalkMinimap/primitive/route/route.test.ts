@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import { positionAt, routeLength, splitRoute } from './route'
+import { latLngAt, routeLength, splitRoute } from './route'
 
 // 緯度 0.001 度はおよそ 111m
 const point = (key: string, lat: number, direction?: number) => ({
@@ -26,18 +26,18 @@ describe('routeLength', () => {
   })
 })
 
-describe('positionAt', () => {
+describe('latLngAt', () => {
   const route = [
     { lat: 35, lng: 139 },
     { lat: 36, lng: 140 },
   ]
 
   it('地点の間を直線で補間する', () => {
-    expect(positionAt(route, 0.5)).toEqual({ lat: 35.5, lng: 139.5 })
+    expect(latLngAt(route, 0.5)).toEqual({ lat: 35.5, lng: 139.5 })
   })
 
   it('範囲の外は端の地点に留める', () => {
-    expect(positionAt(route, 5)).toEqual(route[1])
-    expect(positionAt(route, -1)).toEqual(route[0])
+    expect(latLngAt(route, 5)).toEqual(route[1])
+    expect(latLngAt(route, -1)).toEqual(route[0])
   })
 })

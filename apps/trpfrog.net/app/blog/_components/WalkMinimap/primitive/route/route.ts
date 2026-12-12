@@ -5,8 +5,8 @@ const MAX_INTERPOLATION_METERS = 3000
 
 /** 本文をどこまで読んだかを ルート上の進み具合で表す */
 export interface RouteProgress {
-  /** locations の添字に補完の割合を足したもの */
-  progress: number
+  /** 添字 12 の写真から 13 の写真へ 3 割進んだところなら 12.3 */
+  position: number
   direction?: number
   /** 画像の位置そのものではなく前後から推定した */
   estimated: boolean
@@ -36,9 +36,9 @@ export function routeLength(locations: readonly LatLng[]): number {
     .reduce((total, location, i) => total + distanceMeters(locations[i], location), 0)
 }
 
-/** ルート上の進み具合を位置に直す 地点の間は直線で結ぶ */
-export function positionAt(locations: readonly LatLng[], progress: number): LatLng | undefined {
-  const clamped = Math.min(Math.max(progress, 0), locations.length - 1)
+/** 地点の間は直線で結ぶ */
+export function latLngAt(locations: readonly LatLng[], position: number): LatLng | undefined {
+  const clamped = Math.min(Math.max(position, 0), locations.length - 1)
   const i = Math.floor(clamped)
   const from = locations[i]
   const to = locations[i + 1]

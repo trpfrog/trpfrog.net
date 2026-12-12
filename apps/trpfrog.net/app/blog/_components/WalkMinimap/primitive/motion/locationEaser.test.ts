@@ -9,7 +9,7 @@ const route = [
 ]
 const atPhoto = (index: number, direction?: number): RouteProgress => ({
   direction,
-  progress: index,
+  position: index,
   estimated: false,
 })
 
@@ -32,20 +32,20 @@ describe('createLocationEaser', () => {
     easer.moveTo(atPhoto(1))
 
     vi.advanceTimersByTime(100)
-    const midway = onChange.mock.lastCall?.[0]?.progress
+    const midway = onChange.mock.lastCall?.[0]?.position
     expect(midway).toBeGreaterThan(0)
     expect(midway).toBeLessThan(1)
 
     vi.advanceTimersByTime(1000)
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({ progress: 1 })
+    expect(onChange.mock.lastCall?.[0]).toMatchObject({ position: 1 })
   })
 
   it('スクロールで補完中の位置から写真に着いたらすぐその地点を表示する', () => {
     const { easer, onChange } = setup()
-    easer.moveTo({ progress: 0.99, estimated: true })
+    easer.moveTo({ position: 0.99, estimated: true })
     easer.moveTo(atPhoto(1))
     expect(onChange.mock.lastCall?.[0]).toMatchObject({
-      progress: 1,
+      position: 1,
       estimated: false,
     })
   })
@@ -54,8 +54,8 @@ describe('createLocationEaser', () => {
     const { easer, onChange } = setup()
     easer.moveTo(atPhoto(0))
     easer.moveTo(atPhoto(0))
-    easer.moveTo({ progress: 0.01, estimated: true })
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({ progress: 0.01, estimated: true })
+    easer.moveTo({ position: 0.01, estimated: true })
+    expect(onChange.mock.lastCall?.[0]).toMatchObject({ position: 0.01, estimated: true })
   })
 
   it('向きのない写真に着いたら向きを渡さない', () => {
@@ -63,7 +63,7 @@ describe('createLocationEaser', () => {
     easer.moveTo(atPhoto(0, 90))
     easer.moveTo(atPhoto(1))
     vi.advanceTimersByTime(1000)
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({ progress: 1, direction: undefined })
+    expect(onChange.mock.lastCall?.[0]).toMatchObject({ position: 1, direction: undefined })
   })
 
   it('向きのない写真を通った後は直前の向きから回し始める', () => {

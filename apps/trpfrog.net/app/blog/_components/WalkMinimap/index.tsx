@@ -32,7 +32,7 @@ function Minimap({ slug, locations, placement }: Props) {
   const router = useRouter()
   const [preview] = useState(createHoverCardController<number>)
   const photoHref = (photo: PostImageLocation) =>
-    blogPostPagePath(slug, photo.page) + photoFragment(photo)
+    blogPostPagePath(slug, photo.page) + photoFragment(photo.id)
 
   const Frame = placement === 'sidebar' ? SidebarFrame : FloatingFrame
   return (

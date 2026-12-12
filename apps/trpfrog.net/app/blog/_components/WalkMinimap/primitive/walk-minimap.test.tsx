@@ -11,6 +11,7 @@ import {
 import { validate } from '@trpfrog.net/utils'
 
 import { WalkMinimapMap, WalkMinimapNearestPhoto, WalkMinimapPhoto, WalkMinimapRoot } from '.'
+import { photoLocation } from './photoLocation.fixture'
 
 const routeMap = vi.hoisted(() => ({
   create: vi.fn<(options: { locations: readonly unknown[] }) => void>(),
@@ -36,10 +37,10 @@ const PHOTO_HEIGHT = 100
 const PHOTO_INTERVAL = 2000
 
 const locations = [
-  { id: 'a', key: 'a', page: 1, lat: 35, lng: 139 },
-  { id: 'b', key: 'b', page: 1, lat: 35.01, lng: 139 },
-  { id: 'a~2', key: 'a', page: 1, lat: 35, lng: 139 },
-  { id: 'c', key: 'c', page: 2, lat: 35.02, lng: 139 },
+  photoLocation({ id: 'a', lat: 35, lng: 139 }),
+  photoLocation({ id: 'b', lat: 35.01, lng: 139 }),
+  photoLocation({ id: 'a~2', key: 'a', lat: 35, lng: 139 }),
+  photoLocation({ id: 'c', page: 2, lat: 35.02, lng: 139 }),
 ]
 
 type Article = { page: BlogPageNumber; photoKeys: string[]; hiddenPhotoKeys?: string[] }
@@ -226,7 +227,7 @@ describe('WalkMinimap', () => {
     const { show } = renderMinimap({ page: page2, photoKeys: ['c'] })
     nextFrame()
 
-    const added = { id: 'd', key: 'd', page: 2, lat: 35.03, lng: 139 }
+    const added = photoLocation({ id: 'd', page: 2, lat: 35.03, lng: 139 })
     show({ page: page2, photoKeys: ['d', 'c'] }, [...locations.slice(0, 3), added, locations[3]])
     nextFrame()
     expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
@@ -256,7 +257,7 @@ describe('WalkMinimap', () => {
     show({ page: page2, photoKeys: ['c'] }, [...locations])
     expect(routeMap.create).toHaveBeenCalledOnce()
 
-    const extended = [...locations, { id: 'd', key: 'd', page: 2, lat: 35.03, lng: 139 }]
+    const extended = [...locations, photoLocation({ id: 'd', page: 2, lat: 35.03, lng: 139 })]
     show({ page: page2, photoKeys: ['c', 'd'] }, extended)
     expect(routeMap.remove).toHaveBeenCalledOnce()
     expect(routeMap.create).toHaveBeenLastCalledWith(

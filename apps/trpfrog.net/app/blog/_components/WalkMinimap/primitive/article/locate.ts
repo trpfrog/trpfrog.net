@@ -62,11 +62,11 @@ export function locate(
   const distanceAtEdgePace = (SCROLL_METERS_PER_VIEWPORT * span) / (2 * halfHeight)
   const linearWeight = distance === 0 ? 1 : Math.min(distanceAtEdgePace / distance, 1)
   // 両端の速さは等速部分で決まり 残りの距離は区間の中ほどで進む
-  const smoothProgress = t * t * (3 - 2 * t)
-  const progress = linearWeight * t + (1 - linearWeight) * smoothProgress
+  const smoothRatio = t * t * (3 - 2 * t)
+  const ratio = linearWeight * t + (1 - linearWeight) * smoothRatio
   return {
-    progress: before.index + (after.index - before.index) * progress,
-    direction: interpolateDirection(from.direction, to.direction, progress),
+    position: before.index + (after.index - before.index) * ratio,
+    direction: interpolateDirection(from.direction, to.direction, ratio),
     estimated: true,
   }
 }
@@ -76,5 +76,5 @@ function atAnchor(
   index: number,
 ): RouteProgress | undefined {
   const location = locations[index]
-  return location && { progress: index, direction: location.direction, estimated: false }
+  return location && { position: index, direction: location.direction, estimated: false }
 }

@@ -4,7 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 import { createRouteMap } from './routeMap'
 
 const start = { lat: 35, lng: 139 }
-const locationAt = (lng: number) => ({ lat: 35, lng, estimated: false, progress: 0 })
+const locationAt = (lng: number) => ({ lat: 35, lng, estimated: false, position: 0 })
 
 describe('createRouteMap', () => {
   let map: L.Map

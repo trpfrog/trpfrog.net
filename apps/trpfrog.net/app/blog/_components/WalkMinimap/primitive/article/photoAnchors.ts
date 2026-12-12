@@ -1,4 +1,4 @@
-import type { PostImageLocation } from '@trpfrog.net/posts'
+import type { BlogPageNumber, PostImageLocation } from '@trpfrog.net/posts'
 
 /** 本文中の画像の位置 ページ全体の座標で持つ */
 export interface ImageAnchor {
@@ -13,7 +13,7 @@ export interface ImageAnchor {
 /** 本文の画像を記事内の順に地点と対応づける 同じ画像が 2 回出てきても順に割り当てる */
 export function matchAnchors(
   locations: readonly PostImageLocation[],
-  page: number | 'all',
+  page: BlogPageNumber,
   photos: readonly { key: string; top: number; bottom: number }[],
 ): ImageAnchor[] {
   let cursor = page === 'all' ? 0 : locations.findIndex(l => l.page === page)

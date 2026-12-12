@@ -1,4 +1,4 @@
-import type { BlogPageNumber, PostImageLocation } from '@trpfrog.net/posts'
+import type { BlogPageNumber, PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
 import { clearFragment, photoFragment } from '../../photoFragment'
 import type { RouteProgress } from '../route'
@@ -19,14 +19,14 @@ export function createArticlePhotos(
 ) {
   let anchors: ImageAnchor[] = []
   let tracking: ReturnType<typeof trackPhotos> | undefined
-  let linkedPhoto: { id: string; scrollY: number } | undefined
+  let linkedPhoto: { id: PostPhotoId; scrollY: number } | undefined
 
   /** リンクで指定された写真へ移り 読者がスクロールするまで位置を保つ */
   const followPhotoLink = () => {
     if (window.scrollY !== linkedPhoto?.scrollY) linkedPhoto = undefined
     const { hash } = window.location
     const { locations } = getArticle()
-    const hashPhoto = locations.find(photo => photoFragment(photo) === hash)
+    const hashPhoto = locations.find(photo => photoFragment(photo.id) === hash)
     const id = hashPhoto?.id ?? linkedPhoto?.id
     const target = anchors.find(({ index }) => locations[index]?.id === id)
     if (!id || !target) return

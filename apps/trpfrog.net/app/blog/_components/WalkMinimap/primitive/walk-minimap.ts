@@ -5,7 +5,7 @@ import type { PostImageLocation } from '@trpfrog.net/posts'
 import { type Article, createArticlePhotos } from './article'
 import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from './map'
 import { createLocationEaser } from './motion'
-import { type CurrentLocation, isSameRoute, positionAt } from './route'
+import { type CurrentLocation, isSameRoute, latLngAt } from './route'
 
 export interface WalkMinimapOptions extends Article {
   /** 別のページにある写真が選ばれた */
@@ -49,11 +49,11 @@ export const walkMinimap = definePrimitive({
     const easer = createLocationEaser(
       () => locations,
       progress => {
-        const position = progress && positionAt(locations, progress.progress)
-        const current = position && { ...position, ...progress }
+        const latLng = progress && latLngAt(locations, progress.position)
+        const current = latLng && { ...latLng, ...progress }
         store.set({
           current,
-          nearestPhoto: current && locations[Math.round(current.progress)],
+          nearestPhoto: current && locations[Math.round(current.position)],
         })
         mapView.showCurrent(current)
       },

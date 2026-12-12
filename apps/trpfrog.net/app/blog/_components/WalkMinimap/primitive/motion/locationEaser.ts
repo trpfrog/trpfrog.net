@@ -1,8 +1,8 @@
-import { distanceMeters, type LatLng, positionAt, type RouteProgress } from '../route'
+import { distanceMeters, type LatLng, latLngAt, type RouteProgress } from '../route'
 import { easeInOut, easingFor, nearestAngle } from './ease'
 
 type Shown = {
-  progress: number
+  position: number
   /** 向きが分からない間は最後に分かった向き */
   direction: number
   hasDirection: boolean
@@ -36,7 +36,7 @@ export function createLocationEaser(
   const show = (next: Shown) => {
     shown = next
     onChange({
-      progress: next.progress,
+      position: next.position,
       direction: next.hasDirection ? next.direction : undefined,
       estimated: next.estimated,
     })
@@ -50,7 +50,7 @@ export function createLocationEaser(
     if (t < 1) frame = requestAnimationFrame(tick)
     else animation = undefined
     show({
-      progress: from.progress + (to.progress - from.progress) * e,
+      position: from.position + (to.position - from.position) * e,
       direction: from.direction + (to.direction - from.direction) * e,
       hasDirection: to.hasDirection,
       estimated: to.estimated,
@@ -72,7 +72,7 @@ export function createLocationEaser(
     if (!next) return clear()
     const lastDirection = shown?.direction ?? 0
     const to: Shown = {
-      progress: next.progress,
+      position: next.position,
       direction:
         next.direction === undefined ? lastDirection : nearestAngle(lastDirection, next.direction),
       hasDirection: next.direction !== undefined,
@@ -86,12 +86,12 @@ export function createLocationEaser(
     }
 
     const isSmallStep =
-      to.progress === shown.progress ||
-      ((shown.estimated || to.estimated) && Math.abs(to.progress - shown.progress) < 1)
+      to.position === shown.position ||
+      ((shown.estimated || to.estimated) && Math.abs(to.position - shown.position) < 1)
     if (isSmallStep || prefersReducedMotion()) return show(to)
 
-    const from = positionAt(getRoute(), shown.progress)
-    const destination = positionAt(getRoute(), to.progress)
+    const from = latLngAt(getRoute(), shown.position)
+    const destination = latLngAt(getRoute(), to.position)
     const distance = from && destination ? distanceMeters(from, destination) : 0
     animation = { from: shown, to, start: performance.now(), ...easingFor(distance) }
     frame = requestAnimationFrame(tick)
