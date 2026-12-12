@@ -1,10 +1,6 @@
 'use client'
 
-import { useState } from 'react'
-
 import { useRouter } from 'next/navigation'
-
-import { createHoverCardController } from '@ui-sdk/react/hover-card'
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
@@ -12,11 +8,8 @@ import { useMediaQuery } from '@/hooks/useMediaQuery'
 import { blogPostPagePath } from '@blog/paths'
 
 import { useCurrentBlogPage } from '../useCurrentBlogPage'
-import { FloatingFrame, GoogleMapsLink, PhotoPoints, SidebarFrame } from './components'
+import { Minimap } from './components/Minimap'
 import { clearFragment, photoFragment, useLinkedPhotoId } from './photoFragment'
-import { WalkMinimapMap } from './primitive'
-
-import styles from './index.module.css'
 
 /** 記事のサイドバーが出る幅 layout.module.css と揃える */
 const SIDEBAR_MEDIA_QUERY = '(min-width: 1300px)'
@@ -43,20 +36,17 @@ function MinimapPlacement(props: Props) {
   return props.placement === visiblePlacement ? <MinimapContent {...props} /> : null
 }
 
-/** 地図の中身と Next.js のルーティングとのつなぎ */
+/** 地図と Next.js のルーティングとのつなぎ */
 function MinimapContent({ slug, locations, placement }: Props) {
   const page = useCurrentBlogPage()
   const router = useRouter()
   const linkedPhotoId = useLinkedPhotoId(locations)
-  // 写真のプレビューを地図の操作からも閉じられるようにする
-  const [preview] = useState(createHoverCardController<PostImageLocation>)
-  // クリックしなくてもリンクとして開けるように写真のあるページの URL を渡す
   const photoHref = (photo: PostImageLocation) =>
     blogPostPagePath(slug, photo.page) + photoFragment(photo.id)
 
-  const Frame = placement === 'sidebar' ? SidebarFrame : FloatingFrame
   return (
-    <Frame
+    <Minimap
+      placement={placement}
       locations={locations}
       page={page}
       linkedPhotoId={linkedPhotoId}
@@ -66,13 +56,7 @@ function MinimapContent({ slug, locations, placement }: Props) {
         // ページの先頭へは動かさず linkedPhotoId の写真へ直接移る
         if (!isOnCurrentPage) router.push(photoHref(photo), { scroll: false })
       }}
-      onMapMoveStart={() => preview.close()}
-    >
-      <div className={styles.map_area}>
-        <WalkMinimapMap className={styles.map} aria-label="写真の撮影地点" />
-        <PhotoPoints preview={preview} photoHref={photoHref} />
-        <GoogleMapsLink />
-      </div>
-    </Frame>
+      photoHref={photoHref}
+    />
   )
 }
