@@ -6,6 +6,8 @@ import { useState } from 'react'
 import { Toggle } from '@ui-sdk/react/toggle'
 import type { Except } from 'type-fest'
 
+import { ARTICLE_IMAGE_QUALITY, fitArticleImageSize } from '@trpfrog.net/constants'
+
 import { MediaImage } from '@/components/utils/MediaImage'
 import { tv } from '@/lib/tailwind'
 import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
@@ -78,20 +80,7 @@ export function Image(props: ImageProps) {
     ...rest
   } = props
 
-  let width = originalWidth
-  let height = originalHeight
-
-  const minWidth = 1000
-  if (width < minWidth) {
-    height = Math.round(minWidth * (height / width))
-    width = minWidth
-  }
-
-  const maxHeight = 700
-  if (height > maxHeight) {
-    width = Math.round(maxHeight * (width / height))
-    height = maxHeight
-  }
+  const { width, height } = fitArticleImageSize(originalWidth, originalHeight)
 
   const [isLoaded, setIsLoaded] = useState(false)
   // ハイドレーション前に読み込み終えた画像は onLoad が来ない
@@ -112,7 +101,7 @@ export function Image(props: ImageProps) {
         className={imageStyles.image({ className })}
         width={width}
         height={height}
-        quality={50}
+        quality={ARTICLE_IMAGE_QUALITY}
         onLoad={() => setIsLoaded(true)}
         style={{
           aspectRatio,

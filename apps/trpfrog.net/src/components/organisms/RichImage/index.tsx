@@ -4,6 +4,7 @@ import * as React from 'react'
 import { faCamera } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
+import { DEFAULT_ARTICLE_IMAGE_SIZE } from '@trpfrog.net/constants'
 import { parseArticleImageSrc } from '@trpfrog.net/posts'
 
 import { Image } from '@/components/atoms/Image'
@@ -62,8 +63,8 @@ export async function RichImage({
   }
 
   const image = parseArticleImageSrc(src)
-  width ??= image.width ?? 1000
-  height ??= image.height ?? 750
+  width ??= image.width ?? DEFAULT_ARTICLE_IMAGE_SIZE.width
+  height ??= image.height ?? DEFAULT_ARTICLE_IMAGE_SIZE.height
 
   return (
     <>
