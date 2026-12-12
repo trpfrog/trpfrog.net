@@ -64,6 +64,7 @@ function parseLocation(params: URLSearchParams): ArticleImageLocation | undefine
   const lat = toFloat(params.get('lat'))
   const lng = toFloat(params.get('lng'))
   if (lat === undefined || lng === undefined) return undefined
+  if (Math.abs(lat) > 90 || Math.abs(lng) > 180) return undefined
   const direction = toFloat(params.get('dir'))
   return direction === undefined ? { lat, lng } : { lat, lng, direction }
 }

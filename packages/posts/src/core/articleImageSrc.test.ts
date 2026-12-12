@@ -75,6 +75,17 @@ describe('parseArticleImageSrc', () => {
     })
   })
 
+  it.each(['lat=90.1&lng=0', 'lat=-90.1&lng=0', 'lat=0&lng=180.1', 'lat=0&lng=-180.1'])(
+    '範囲の外にある %s は撮影地点とみなさない',
+    query => {
+      expect(parseArticleImageSrc(`/blog/a.jpg?${query}`).location).toBeUndefined()
+    },
+  )
+
+  it.each(['lat=90&lng=180', 'lat=-90&lng=-180'])('範囲の端にある %s は読める', query => {
+    expect(parseArticleImageSrc(`/blog/a.jpg?${query}`).location).toBeDefined()
+  })
+
   it('緯度か経度が欠けていれば撮影地点はない', () => {
     expect(parseArticleImageSrc('/blog/a.jpg?lat=35.1&dir=90').location).toBeUndefined()
   })
