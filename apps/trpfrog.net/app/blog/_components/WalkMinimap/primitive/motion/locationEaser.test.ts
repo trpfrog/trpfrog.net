@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
 import type { RouteProgress } from '../route'
-import { createLocationEaser, easingFor, nearestAngle } from './locationEaser'
+import { createLocationEaser } from './locationEaser'
 
 const route = [
   { lat: 35, lng: 139 },
@@ -13,10 +13,16 @@ const atPhoto = (index: number, direction?: number): RouteProgress => ({
   isInterpolated: false,
 })
 
-function setup() {
+/** 2 地点が北へ meters だけ離れたルート */
+const routeOf = (meters: number) => [
+  { lat: 0, lng: 139 },
+  { lat: meters / 111_195, lng: 139 },
+]
+
+function setup(getRoute = () => route) {
   const onChange = vi.fn<(current: RouteProgress | undefined) => void>()
   return {
-    easer: createLocationEaser({ onDestroy: () => {} }, { getRoute: () => route, onChange }),
+    easer: createLocationEaser({ onDestroy: () => {} }, { getRoute, onChange }),
     onChange,
   }
 }
@@ -84,25 +90,47 @@ describe('createLocationEaser', () => {
     expect(onChange.mock.lastCall?.[0]?.direction).toBeGreaterThanOrEqual(90)
     expect(onChange.mock.lastCall?.[0]?.direction).toBeLessThan(100)
   })
-})
 
-describe('easingFor', () => {
-  it('遠いほど緩急が強く時間も長いが 上限で止まる', () => {
-    const near = easingFor(10)
-    const far = easingFor(1000)
-    expect(near.strength).toBeLessThan(far.strength)
-    expect(near.durationMs).toBeLessThan(far.durationMs)
-    expect(easingFor(100_000)).toEqual({ strength: 3, durationMs: 650 })
+  it('遠いほど出だしがゆっくりで時間もかかる', () => {
+    const near = setup(() => routeOf(10))
+    const far = setup(() => routeOf(1000))
+    for (const { easer } of [near, far]) {
+      easer.moveTo(atPhoto(0))
+      easer.moveTo(atPhoto(1))
+    }
+    const progressOf = ({ onChange }: typeof near) =>
+      onChange.mock.lastCall?.[0]?.fractionalPhotoIndex ?? 0
+
+    vi.advanceTimersByTime(50)
+    expect(progressOf(far)).toBeLessThan(progressOf(near))
+    vi.advanceTimersByTime(320)
+    expect(progressOf(near)).toBe(1)
+    expect(progressOf(far)).toBeLessThan(1)
   })
-})
 
-describe('nearestAngle', () => {
-  it('0 度をまたぐときは短い向きに回る', () => {
-    expect(nearestAngle(350, 10)).toBe(370)
-    expect(nearestAngle(10, 350)).toBe(-10)
+  it('どれだけ遠くても 650 ミリ秒ほどで着く', () => {
+    const { easer, onChange } = setup(() => routeOf(1_000_000))
+    easer.moveTo(atPhoto(0))
+    easer.moveTo(atPhoto(1))
+    vi.advanceTimersByTime(640)
+    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBeLessThan(1)
+    vi.advanceTimersByTime(30)
+    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBe(1)
   })
 
-  it('何周かした角度からでも短い向きに回る', () => {
-    expect(nearestAngle(730, 20)).toBe(740)
+  it.each([
+    { directions: [350, 10], turned: 20 },
+    { directions: [10, 350], turned: -20 },
+    // 2 周してからでも遠回りしない
+    { directions: [10, 130, 250, 10, 130, 250, 10, 20], turned: 730 },
+  ])('$directions の順に向くときは短い向きに回る', ({ directions, turned }) => {
+    const { easer, onChange } = setup()
+    for (const [i, direction] of directions.entries()) {
+      easer.moveTo(atPhoto(i % 2, direction))
+      vi.advanceTimersByTime(1000)
+    }
+    const first = onChange.mock.calls[0]?.[0]?.direction ?? 0
+    const last = onChange.mock.lastCall?.[0]?.direction ?? 0
+    expect(last - first).toBeCloseTo(turned)
   })
 })

@@ -12,7 +12,7 @@ interface Animation<Value> extends Easing {
   start: number
 }
 
-export function easeInOut(t: number, strength: number): number {
+function easeInOut(t: number, strength: number): number {
   return t < 0.5 ? (2 * t) ** strength / 2 : 1 - (2 - 2 * t) ** strength / 2
 }
 

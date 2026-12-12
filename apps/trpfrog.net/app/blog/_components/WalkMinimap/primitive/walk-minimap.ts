@@ -10,7 +10,7 @@ import { type CurrentLocation, isSameRoute, latLngAt } from './route'
 
 type PhotoSelectReason = 'photo-press' | 'imperative'
 
-export type PhotoSelectDetails = ChangeDetails<PhotoSelectReason> & { isOnCurrentPage: boolean }
+type PhotoSelectDetails = ChangeDetails<PhotoSelectReason> & { isOnCurrentPage: boolean }
 
 export interface WalkMinimapOptions extends Article {
   /** 写真が選ばれた いまのページにある写真へは details.cancel() を呼ばない限りスクロールする */

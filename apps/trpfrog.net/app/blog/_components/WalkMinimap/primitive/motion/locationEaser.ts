@@ -93,12 +93,12 @@ function easingStrength(meters: number): number {
 }
 
 /** 遠くへ動くときほど緩急を強くし 少しだけ時間をかける */
-export function easingFor(meters: number): Easing {
+function easingFor(meters: number): Easing {
   const strength = easingStrength(meters)
   return { strength, durationMs: MIN_DURATION_MS + EXTRA_DURATION_MS * (strength - 1) }
 }
 
 /** from から短い向きに回って to に着く角度 戻り値は 360 度を超えたり負になったりする */
-export function nearestAngle(from: number, to: number): number {
+function nearestAngle(from: number, to: number): number {
   return from + shortestTurn(from, to)
 }

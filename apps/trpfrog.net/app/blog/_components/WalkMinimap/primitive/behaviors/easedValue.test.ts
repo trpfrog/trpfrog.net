@@ -1,18 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
-import { createEasedValue, easeInOut } from './easedValue'
-
-describe('easeInOut', () => {
-  it('強さ 1 では等速になる', () => {
-    expect(easeInOut(0.25, 1)).toBe(0.25)
-  })
-
-  it('強いほど出だしがゆっくりで 真ん中では半分に達する', () => {
-    expect(easeInOut(0.1, 3)).toBeLessThan(easeInOut(0.1, 2))
-    expect(easeInOut(0.5, 3)).toBe(0.5)
-    expect(easeInOut(1, 3)).toBe(1)
-  })
-})
+import { createEasedValue } from './easedValue'
 
 describe('createEasedValue', () => {
   const linear = { durationMs: 100, strength: 1 }
@@ -45,6 +33,24 @@ describe('createEasedValue', () => {
     vi.advanceTimersByTime(100)
     expect(onChange).toHaveBeenLastCalledWith(10)
     expect(value.isMoving()).toBe(false)
+  })
+
+  it('強さ 1 では等速で動く', () => {
+    const { value } = setup()
+    value.easeTo(10, { durationMs: 1600, strength: 1 })
+    vi.advanceTimersByTime(400)
+    expect(value.get()).toBeCloseTo(2.5)
+  })
+
+  it('強いほど出だしがゆっくりで 半分の時間で半分まで進む', () => {
+    const weak = setup().value
+    const strong = setup().value
+    weak.easeTo(10, { durationMs: 1600, strength: 2 })
+    strong.easeTo(10, { durationMs: 1600, strength: 3 })
+    vi.advanceTimersByTime(160)
+    expect(strong.get()).toBeLessThan(weak.get() ?? 0)
+    vi.advanceTimersByTime(640)
+    expect(strong.get()).toBeCloseTo(5)
   })
 
   it('途中で行き先を変えても最初の時間で着く', () => {
