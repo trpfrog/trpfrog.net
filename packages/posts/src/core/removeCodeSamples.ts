@@ -1,7 +1,7 @@
 /** 他の言語のブロックは centering のように中身を描画するコンポーネントかもしれない */
 const codeLanguages = new Set(['', 'md', 'markdown', 'mdx'])
 
-const fencePattern = /^\s*(`{3,}|~{3,})\s*([^\s`:{]*)/
+const fencePattern = /^\s*(`{3,}(?!.*`)|~{3,})\s*(?:no-header:)?([^\s`:{]*)/
 const commentPattern = /<!--[\s\S]*?-->/g
 const inlineCodePattern = /(?<!`)(`+)(?!`).+?(?<!`)\1(?!`)/g
 
