@@ -1,13 +1,15 @@
 .map {
-  width: 100%;
-  aspect-ratio: 1;
-  border-radius: 8px;
+  height: 100%;
+  border-radius: inherit;
   overflow: hidden;
   background: var(--window-bkg-color);
   /* Leaflet の z-index がヘッダーより前に出ないように閉じ込める */
   isolation: isolate;
 }
 
+/* 大きさと角の丸みは枠が決める */
 .map_area {
   position: relative;
+  height: 100%;
+  border-radius: inherit;
 }

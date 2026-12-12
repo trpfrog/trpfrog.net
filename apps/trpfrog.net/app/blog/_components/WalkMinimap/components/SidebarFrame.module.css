@@ -10,3 +10,8 @@
   margin-bottom: 0.5em;
   font-weight: bold;
 }
+
+.map {
+  aspect-ratio: 1;
+  border-radius: 8px;
+}

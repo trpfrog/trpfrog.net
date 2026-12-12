@@ -112,6 +112,20 @@ export function createLeafletRouteMap(
     zIndexOffset: 1000,
   })
 
+  /** 中心を保って大きさを合わせる 見えていた現在地は縮めても隠さない */
+  const fitToContainer = () => {
+    const isCurrentVisible =
+      map.hasLayer(currentMarker) && map.getBounds().contains(currentMarker.getLatLng())
+    map.invalidateSize({ animate: false })
+    if (!isCurrentVisible) return
+    map.panInside(currentMarker.getLatLng(), {
+      padding: [CURRENT_MARKER_SIZE / 2, CURRENT_MARKER_SIZE / 2],
+      animate: false,
+    })
+  }
+  const resizeObserver = new ResizeObserver(fitToContainer)
+  resizeObserver.observe(container)
+
   return {
     photoMarkers,
     isMoving: () => isMoving,
@@ -132,6 +146,9 @@ export function createLeafletRouteMap(
         duration: PAN_DURATION_SECONDS,
         animate: prefersReducedMotion() ? false : animate,
       }),
-    remove: () => map.remove(),
+    remove: () => {
+      resizeObserver.disconnect()
+      map.remove()
+    },
   }
 }

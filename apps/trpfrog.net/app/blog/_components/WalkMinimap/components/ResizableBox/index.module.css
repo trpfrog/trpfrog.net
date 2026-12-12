@@ -1,0 +1,67 @@
+.box {
+  --edge: 14px;
+  /* 指でもつかめるように 箱の外まで当たり判定を広げる 中の操作は邪魔しない */
+  --overhang: 12px;
+  position: relative;
+  box-sizing: border-box;
+  padding: var(--edge) 0 0 var(--edge);
+}
+
+.top,
+.left,
+.corner {
+  position: absolute;
+  top: calc(-1 * var(--overhang));
+  left: calc(-1 * var(--overhang));
+}
+
+.top,
+.left {
+  display: grid;
+
+  /* つかめることを示すつまみ */
+  &::before {
+    content: '';
+    border-radius: 999px;
+    background: currentColor;
+    opacity: 0.35;
+  }
+
+  &:hover::before,
+  &:active::before {
+    opacity: 0.7;
+  }
+}
+
+.top {
+  right: 0;
+  height: calc(var(--overhang) + var(--edge));
+  padding-top: var(--overhang);
+  place-items: center;
+
+  &::before {
+    width: 36px;
+    height: 4px;
+  }
+}
+
+.left {
+  bottom: 0;
+  width: calc(var(--overhang) + var(--edge));
+  padding-left: var(--overhang);
+  place-items: center;
+
+  &::before {
+    width: 4px;
+    height: 36px;
+  }
+}
+
+.corner {
+  width: calc(var(--overhang) + var(--edge) + 6px);
+  height: calc(var(--overhang) + var(--edge) + 6px);
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  background: none;
+}

@@ -22,7 +22,7 @@ export function SidebarFrame({ children, ...options }: Props) {
         <DirectionArrow />
         <span>徒歩ルート</span>
       </header>
-      {children}
+      <div className={styles.map}>{children}</div>
     </WalkMinimapRoot>
   )
 }
