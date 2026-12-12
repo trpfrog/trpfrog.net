@@ -2,6 +2,8 @@
   --edge: 8px;
   /* 指でもつかめるように 箱の外まで当たり判定を広げる 中の操作は邪魔しない */
   --overhang: 16px;
+  --grip-width: 2px;
+  --corner-grip-size: 16px;
   position: relative;
   box-sizing: border-box;
   padding: var(--edge);
@@ -14,7 +16,7 @@
   position: absolute;
   top: calc(-1 * var(--overhang));
   left: calc(-1 * var(--overhang));
-  --grip-opacity: 0.5;
+  --grip-opacity: 0.4;
 
   &:is(:hover, :active) {
     --grip-opacity: 0.8;
@@ -37,24 +39,25 @@
 .top {
   right: 0;
   height: calc(var(--overhang) + var(--edge));
-  padding-top: var(--overhang);
+  /* 角のつまみを除いた残りの真ん中に置く */
+  padding: var(--overhang) 0 0 calc(var(--overhang) + var(--corner-grip-size));
   place-items: center;
 
   &::before {
-    width: 32px;
-    height: 3px;
+    width: 28px;
+    height: var(--grip-width);
   }
 }
 
 .left {
   bottom: 0;
   width: calc(var(--overhang) + var(--edge));
-  padding-left: var(--overhang);
+  padding: calc(var(--overhang) + var(--corner-grip-size)) 0 0 var(--overhang);
   place-items: center;
 
   &::before {
-    width: 3px;
-    height: 32px;
+    width: var(--grip-width);
+    height: 28px;
   }
 }
 
@@ -69,14 +72,14 @@
 
   & svg {
     position: absolute;
-    /* 太さ 3px の線を枠の真ん中に通す */
-    top: calc(var(--overhang) + (var(--edge) - 3px) / 2);
-    left: calc(var(--overhang) + (var(--edge) - 3px) / 2);
-    width: 20px;
-    height: 20px;
+    /* 線を枠の真ん中に通す */
+    top: calc(var(--overhang) + (var(--edge) - var(--grip-width)) / 2);
+    left: calc(var(--overhang) + (var(--edge) - var(--grip-width)) / 2);
+    width: var(--corner-grip-size);
+    height: var(--corner-grip-size);
     fill: none;
     stroke: currentColor;
-    stroke-width: 3;
+    stroke-width: var(--grip-width);
     stroke-linecap: round;
     opacity: var(--grip-opacity);
   }
