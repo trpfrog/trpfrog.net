@@ -17,8 +17,8 @@ interface ImageProps extends Except<
   'width' | 'height' | 'src'
 > {
   src: string
-  width: number
-  height: number
+  width?: number
+  height?: number
   withSpoiler?: boolean
   thumbHash?: string
 }

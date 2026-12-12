@@ -41,13 +41,12 @@ export function mediaImageUrl(src: string, options: MediaImageOptions) {
 
 /** 本文の画像の変換条件 地図のプレビューなども同じ URL を使って変換を増やさない */
 export const ARTICLE_IMAGE_QUALITY = 50
-export const DEFAULT_ARTICLE_IMAGE_SIZE = { width: 1000, height: 750 }
 
 const ARTICLE_IMAGE_MIN_WIDTH = 1000
 const ARTICLE_IMAGE_MAX_HEIGHT = 700
 
-/** 小さい画像は広げ 縦に長い画像は縮めて 本文に表示する大きさにする */
-export function fitArticleImageSize(width: number, height: number) {
+/** 小さい画像は広げ 縦に長い画像は縮めて 本文に表示する大きさにする 大きさが分からない画像は 4:3 とみなす */
+export function fitArticleImageSize(width = 1000, height = 750) {
   if (width < ARTICLE_IMAGE_MIN_WIDTH) {
     height = Math.round(ARTICLE_IMAGE_MIN_WIDTH * (height / width))
     width = ARTICLE_IMAGE_MIN_WIDTH
@@ -62,8 +61,8 @@ export function fitArticleImageSize(width: number, height: number) {
 /** 本文に表示されるのと同じ変換の URL */
 export function articleImageUrl({
   key,
-  width = DEFAULT_ARTICLE_IMAGE_SIZE.width,
-  height = DEFAULT_ARTICLE_IMAGE_SIZE.height,
+  width,
+  height,
 }: {
   key: string
   width?: number

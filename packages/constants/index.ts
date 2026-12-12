@@ -1,7 +1,6 @@
 export {
   ARTICLE_IMAGE_QUALITY,
   articleImageUrl,
-  DEFAULT_ARTICLE_IMAGE_SIZE,
   fitArticleImageSize,
   isMediaSrc,
   mediaImageUrl,
