@@ -5,6 +5,7 @@
   position: relative;
   box-sizing: border-box;
   padding: var(--edge);
+  border-radius: calc(var(--edge) * 2);
 }
 
 .top,
@@ -13,6 +14,11 @@
   position: absolute;
   top: calc(-1 * var(--overhang));
   left: calc(-1 * var(--overhang));
+  --grip-opacity: 0.5;
+
+  &:is(:hover, :active) {
+    --grip-opacity: 0.8;
+  }
 }
 
 .top,
@@ -24,12 +30,7 @@
     content: '';
     border-radius: 999px;
     background: currentColor;
-    opacity: 0.35;
-  }
-
-  &:hover::before,
-  &:active::before {
-    opacity: 0.7;
+    opacity: var(--grip-opacity);
   }
 }
 
@@ -64,4 +65,19 @@
   border: none;
   border-radius: 12px;
   background: none;
+  color: inherit;
+
+  & svg {
+    position: absolute;
+    /* 太さ 3px の線を枠の真ん中に通す */
+    top: calc(var(--overhang) + (var(--edge) - 3px) / 2);
+    left: calc(var(--overhang) + (var(--edge) - 3px) / 2);
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3;
+    stroke-linecap: round;
+    opacity: var(--grip-opacity);
+  }
 }
