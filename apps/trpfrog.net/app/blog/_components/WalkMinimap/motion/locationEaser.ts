@@ -1,6 +1,6 @@
+import { distanceMeters, type LatLng } from '../route/geo'
+import { positionAt, type RouteProgress } from '../route/route'
 import { easeInOut, easingFor, nearestAngle } from './ease'
-import { distanceMeters, type LatLng } from './geo'
-import { positionAt, type RouteProgress } from './locate'
 
 type Shown = {
   progress: number

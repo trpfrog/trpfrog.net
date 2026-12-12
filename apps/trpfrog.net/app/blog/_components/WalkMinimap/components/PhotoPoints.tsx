@@ -14,9 +14,9 @@ import type { PostImageLocation } from '@trpfrog.net/posts'
 
 import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
 
-import { WalkMinimapPhoto } from './parts'
+import { WalkMinimapPhoto } from '../primitive/parts'
 
-import styles from './index.module.css'
+import styles from './PhotoPoints.module.css'
 
 type Props = {
   locations: readonly PostImageLocation[]
@@ -44,6 +44,7 @@ export function PhotoPoints({ locations, containers, preview, photoHref }: Props
         return createPortal(
           <WalkMinimapPhoto
             value={index}
+            className={styles.photo_point}
             aria-label={`${index + 1} 枚目の写真へ移動`}
             style={{ backgroundImage: photo.backgroundImage }}
             render={

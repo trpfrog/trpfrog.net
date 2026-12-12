@@ -2,10 +2,10 @@ import L from 'leaflet'
 
 import 'leaflet/dist/leaflet.css'
 
-import type { LatLng } from './geo'
-import { type CurrentLocation, splitRoute } from './locate'
+import type { LatLng } from '../route/geo'
+import { type CurrentLocation, splitRoute } from '../route/route'
 
-import styles from './index.module.css'
+import styles from './routeMap.module.css'
 
 const INITIAL_ZOOM = 15
 const PHOTO_POINT_SIZE = 14
@@ -20,7 +20,7 @@ const currentIcon = () =>
 
 const photoIcon = () =>
   L.divIcon({
-    className: styles.photo_point,
+    className: '',
     html: '',
     iconSize: [PHOTO_POINT_SIZE, PHOTO_POINT_SIZE],
   })

@@ -2,20 +2,19 @@ import { css, definePrimitive, live } from '@ui-sdk/core'
 
 import type { BlogPageNumber, PostImageLocation } from '@trpfrog.net/posts'
 
+import { locate } from '../article/locate'
+import { type ImageAnchor, matchAnchors } from '../article/photoAnchors'
+import { clearFragment, photoFragment } from '../article/photoFragment'
+import { scrollToCenter, trackPhotos } from '../article/photoTracker'
+import type { RouteMap } from '../map/routeMap'
+import { createLocationEaser } from '../motion/locationEaser'
 import {
   cumulativeDistances,
   type CurrentLocation,
   distanceAt,
-  type ImageAnchor,
   isSameRoute,
-  locate,
-  matchAnchors,
   positionAt,
-} from './locate'
-import { createLocationEaser } from './locationEaser'
-import { clearFragment, photoFragment } from './photoFragment'
-import { scrollToCenter, trackPhotos } from './photoTracker'
-import type { RouteMap } from './routeMap'
+} from '../route/route'
 
 export interface WalkMinimapOptions {
   locations: readonly PostImageLocation[]
@@ -128,7 +127,7 @@ export const walkMinimap = definePrimitive({
       },
       mountMap: (container: HTMLElement) => {
         let isCanceled = false
-        void import('./routeMap').then(({ createRouteMap }) => {
+        void import('../map/routeMap').then(({ createRouteMap }) => {
           if (isCanceled) return
           drawMap = () => {
             removeMap()

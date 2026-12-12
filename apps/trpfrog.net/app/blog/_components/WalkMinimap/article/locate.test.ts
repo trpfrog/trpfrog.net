@@ -1,14 +1,9 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import { distanceMeters } from './geo'
-import {
-  cumulativeDistances,
-  distanceAt,
-  locate,
-  matchAnchors,
-  positionAt,
-  splitRoute,
-} from './locate'
+import { distanceMeters } from '../route/geo'
+import { positionAt } from '../route/route'
+import { locate } from './locate'
+import { matchAnchors } from './photoAnchors'
 
 // 緯度 0.001 度はおよそ 111m
 const point = (key: string, lat: number, direction?: number) => ({
@@ -191,76 +186,5 @@ describe('locate', () => {
 
   it('画像がなければ現在地はない', () => {
     expect(locate(locations, [], viewportAt(0))).toBeUndefined()
-  })
-})
-
-describe('splitRoute', () => {
-  it('離れすぎた地点の間で線を分ける', () => {
-    expect(splitRoute(locations).map(segment => segment.length)).toEqual([2, 1])
-  })
-})
-
-describe('cumulativeDistances', () => {
-  it('補完しない区間の距離は足さない', () => {
-    const [a, b, c] = cumulativeDistances(locations)
-    expect(a).toBe(0)
-    expect(b).toBeCloseTo(111, 0)
-    expect(c).toBe(b)
-  })
-})
-
-describe('matchAnchors', () => {
-  const figure = (key: string, top: number) => ({ key, top, bottom: top + 10 })
-
-  it('そのページの地点から順に対応づける', () => {
-    const paged = [
-      { ...point('a', 35), page: 1 },
-      { ...point('b', 35), page: 2 },
-    ]
-    expect(matchAnchors(paged, 2, [figure('b', 100)])).toEqual([
-      expect.objectContaining({ index: 1, top: 100, bottom: 110 }),
-    ])
-    expect(matchAnchors(paged, 1, [figure('a', 0), figure('b', 100)]).map(a => a.index)).toEqual([
-      0,
-    ])
-  })
-
-  it('同じ画像が 2 回出てきたら別の地点に割り当てる', () => {
-    const twice = [point('a', 35), point('a', 35.001)]
-    expect(matchAnchors(twice, 'all', [figure('a', 0), figure('a', 50)]).map(a => a.index)).toEqual(
-      [0, 1],
-    )
-  })
-
-  it('位置を持たない画像は飛ばす', () => {
-    expect(
-      matchAnchors(locations, 'all', [figure('x', 0), figure('b', 50)]).map(a => a.index),
-    ).toEqual([1])
-  })
-})
-
-describe('distanceAt', () => {
-  it('地点の間を按分する', () => {
-    expect(distanceAt([0, 100, 300], 1.5)).toBe(200)
-  })
-
-  it('最後の地点より先は最後の距離のまま', () => {
-    expect(distanceAt([0, 100], 1)).toBe(100)
-  })
-})
-
-describe('positionAt', () => {
-  const route = [
-    { lat: 35, lng: 139 },
-    { lat: 36, lng: 140 },
-  ]
-
-  it('地点の間を直線で補間する', () => {
-    expect(positionAt(route, 0.5)).toEqual({ lat: 35.5, lng: 139.5 })
-  })
-
-  it('範囲の外は端の地点に留める', () => {
-    expect(positionAt(route, 5)).toEqual(route[1])
-    expect(positionAt(route, -1)).toEqual(route[0])
   })
 })
