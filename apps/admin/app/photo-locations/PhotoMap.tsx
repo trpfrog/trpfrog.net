@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useEffectEvent, useRef } from 'react'
 
 import type { Map as LeafletMap } from 'leaflet'
 
@@ -40,8 +40,17 @@ function popupContent(
   return root
 }
 
-export function PhotoMap(props: { posts: PostPhotoLocations[]; websiteOrigin: string }) {
+export function PhotoMap({
+  posts,
+  websiteOrigin,
+}: {
+  posts: PostPhotoLocations[]
+  websiteOrigin: string
+}) {
   const containerRef = useRef<HTMLDivElement>(null)
+  const createPopup = useEffectEvent((post: PostPhotoLocations, location: PostImageLocation) =>
+    popupContent(post, location, websiteOrigin),
+  )
 
   useEffect(() => {
     const container = containerRef.current
@@ -59,7 +68,7 @@ export function PhotoMap(props: { posts: PostPhotoLocations[]; websiteOrigin: st
         maxZoom: 18,
       }).addTo(map)
 
-      const markers = props.posts.flatMap(post =>
+      const markers = posts.flatMap(post =>
         post.locations.map(location =>
           L.circleMarker([location.lat, location.lng], {
             radius: 5,
@@ -67,7 +76,7 @@ export function PhotoMap(props: { posts: PostPhotoLocations[]; websiteOrigin: st
             weight: 1,
             fillColor: '#e8590c',
             fillOpacity: 0.9,
-          }).bindPopup(() => popupContent(post, location, props.websiteOrigin)),
+          }).bindPopup(() => createPopup(post, location)),
         ),
       )
       const group = L.featureGroup(markers).addTo(map)
@@ -82,7 +91,7 @@ export function PhotoMap(props: { posts: PostPhotoLocations[]; websiteOrigin: st
       cancelled = true
       map?.remove()
     }
-  }, [props.posts, props.websiteOrigin])
+  }, [posts])
 
   return <div ref={containerRef} style={{ height: '75vh', borderRadius: 8 }} />
 }
