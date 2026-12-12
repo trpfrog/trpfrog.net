@@ -4,9 +4,9 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 import { BottomRightResizableBox, ResizableBoxRoot } from '.'
 
 // jsdom はレイアウトしないので 大きさを変えるまでは CSS の 300px で表示されているものとする
-const shownSize = (el: HTMLElement) => ({
-  width: parseFloat(el.style.width || '300'),
-  height: parseFloat(el.style.height || '300'),
+const shownSize = ({ style }: HTMLElement) => ({
+  width: Math.min(parseFloat(style.width || '300'), parseFloat(style.maxWidth || 'Infinity')),
+  height: Math.min(parseFloat(style.height || '300'), parseFloat(style.maxHeight || 'Infinity')),
 })
 
 function renderBox({ isShown = true } = {}) {
@@ -93,6 +93,23 @@ describe('BottomRightResizableBox', () => {
     const { height } = shownSize(box())
     await press('ArrowLeft', { shiftKey: true })
     expect(shownSize(box()).width - 300).toBeGreaterThan(height - 300)
+  })
+
+  it('Escape を押すと ドラッグする前の大きさに戻る', async () => {
+    const { box, press, startDrag } = renderBox()
+    await startDrag('nw', -20, -40)
+    await press('Escape')
+    expect(shownSize(box())).toEqual({ width: 300, height: 300 })
+  })
+
+  it('画面の都合で縮んでいる間に触れただけなら 決めた大きさを忘れない', async () => {
+    const { box, press, startDrag } = renderBox()
+    await (await startDrag('nw', -20, -40)).drop()
+    box().style.maxHeight = '200px'
+    await press('Tab')
+    await (await startDrag('nw', 0, 0)).drop()
+    box().style.maxHeight = ''
+    expect(shownSize(box())).toEqual({ width: 320, height: 340 })
   })
 
   it('中身を消して出し直しても大きさが残る', async () => {

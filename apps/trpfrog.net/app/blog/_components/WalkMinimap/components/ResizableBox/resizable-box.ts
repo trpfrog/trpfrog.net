@@ -20,7 +20,7 @@ interface Size {
 }
 
 interface ResizableBoxState {
-  /** まだ大きさを変えていなければ undefined で CSS の大きさになる */
+  /** 読者が決めた大きさ まだ変えていなければ undefined で CSS の大きさになる */
   size: Size | undefined
   /** ドラッグ中の大きさ */
   draft: ResizeDraft | null
@@ -45,9 +45,15 @@ export const resizableBox = definePrimitive({
         height: parseFloat(style?.[`${prefix}Height`] ?? '') || fallback,
       }
     }
+    /** 操作を始めたときに見えていた大きさ 画面の回転などで CSS に縮められていれば size と違う */
+    let startSize: Size | undefined
+    const measureStartSize = () => {
+      const el = box()
+      startSize = el && sizeOf(el)
+    }
     const resize = createResize(context, {
-      boxes: ({ size }): Record<string, ResizeBox> =>
-        size ? { [BOX]: { x: 0, y: 0, ...size } } : {},
+      boxes: (): Record<string, ResizeBox> =>
+        startSize ? { [BOX]: { x: 0, y: 0, ...startSize } } : {},
       draft: 'draft',
       set: ({ [BOX]: { width, height } }) => {
         store.set({ size: { width, height } })
@@ -59,20 +65,15 @@ export const resizableBox = definePrimitive({
       largeStep: () => LARGE_STEP_PX,
       message: ({ box: { width, height } }) => `幅 ${width}px 高さ ${height}px`,
     })
-    /** 画面の回転などで CSS に縮められていても 見えている大きさから変え始める */
-    const startFromShownSize = () => {
-      const el = box()
-      if (el) store.set({ size: sizeOf(el) })
-    }
     return {
       handleAttrs: (handle: ResizeHandle) => resize.handleAttrs(handle),
       shownSize: (state: ResizableBoxState): Size | undefined => state.draft?.box ?? state.size,
       pointerdown: (event: PointerEvent, handle: ResizeHandle, el: HTMLElement) => {
-        startFromShownSize()
+        measureStartSize()
         resize.pointerdown(event, BOX, handle, el)
       },
       keydown: (event: KeyboardEvent, handle: ResizeHandle) => {
-        startFromShownSize()
+        measureStartSize()
         resize.keydown(event, BOX, handle)
       },
     }
