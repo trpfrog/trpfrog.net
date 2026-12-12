@@ -10,7 +10,7 @@ import {
 } from '@trpfrog.net/posts'
 import { validate } from '@trpfrog.net/utils'
 
-import { WalkMinimapDistance, WalkMinimapMap, WalkMinimapPhoto, WalkMinimapRoot } from './parts'
+import { WalkMinimapDistance, WalkMinimapMap, WalkMinimapPhoto, WalkMinimapRoot } from '.'
 
 const routeMap = vi.hoisted(() => ({
   create: vi.fn<(options: { locations: readonly unknown[] }) => void>(),
