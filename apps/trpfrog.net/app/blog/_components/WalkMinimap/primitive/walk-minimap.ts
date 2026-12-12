@@ -134,8 +134,11 @@ export const walkMinimap = definePrimitive({
       linkedPhotoId = next.linkedPhotoId
       if (isPageChanged) articlePhotos.resetNavigation()
       if (isPageChanged || isLinkChanged) articlePhotos.awaitLinkedPhoto(linkedPhotoId)
+
       // リンクの指定が消えただけなら現在地は変わらない
-      if (!isPageChanged && !isLocationsChanged && !(isLinkChanged && linkedPhotoId)) return
+      const isLinkAdded = isLinkChanged && linkedPhotoId !== undefined
+      const shouldRemeasure = isPageChanged || isLocationsChanged || isLinkAdded
+      if (!shouldRemeasure) return
 
       article = {
         route: isLocationsChanged ? createRoute(next.locations) : route,
