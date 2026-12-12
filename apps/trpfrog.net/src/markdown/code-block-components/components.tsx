@@ -1,3 +1,5 @@
+import type { MarkdownContainer } from '@trpfrog.net/posts'
+
 import { cautionCCBC, infoboxCCBC } from './definitions/alert'
 import {
   centeringCCBC,
@@ -56,4 +58,5 @@ export const components = {
   'post-module': postModuleCCBC,
   'use-component': useComponentCCBC,
   'markdown-example': markdownExampleCCBC,
-} as const satisfies Record<string, CustomCodeBlockComponent>
+} as const satisfies Record<string, CustomCodeBlockComponent> &
+  Record<MarkdownContainer, CustomCodeBlockComponent>

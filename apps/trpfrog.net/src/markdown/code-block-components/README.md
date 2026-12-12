@@ -58,6 +58,9 @@ export const components = {
 }
 ```
 
+中身を `Render` で描画するコンポーネントは、`packages/posts/src/core/markdownContainers.ts` にも名前を追加します。
+追加しないと、中に書いた写真がミニマップの撮影地点に含まれません。
+
 これで完了です。
 
 ### Tips

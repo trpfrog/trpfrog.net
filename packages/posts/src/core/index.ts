@@ -18,6 +18,7 @@ export {
   formatArticleImageSrc,
   parseArticleImageSrc,
 } from './articleImageSrc.ts'
+export { type MarkdownContainer } from './markdownContainers.ts'
 export {
   type PostImageLocation,
   type PostPhotoLocations,

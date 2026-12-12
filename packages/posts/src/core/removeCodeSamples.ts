@@ -1,7 +1,8 @@
-/** 他の言語のブロックは centering のように中身を描画するコンポーネントかもしれない */
-const codeLanguages = new Set(['', 'md', 'markdown', 'mdx'])
+import { markdownContainers } from './markdownContainers.ts'
 
-const fencePattern = /^\s*(`{3,}(?!.*`)|~{3,})\s*(?:no-header:)?([^\s`:{]*)/
+const containerNames = new Set<string>(markdownContainers)
+
+const fencePattern = /^\s*(`{3,}(?!.*`)|~{3,})\s*(\S*)/
 const commentPattern = /<!--[\s\S]*?-->/g
 const inlineCodePattern = /(?<!`)(`+)(?!`).+?(?<!`)\1(?!`)/g
 
@@ -12,13 +13,13 @@ export function removeCodeSamples(markdown: string): string {
 
   for (const line of markdown.replace(commentPattern, '').split('\n')) {
     const innermost = openFences.at(-1)
-    const [, marker, language = ''] = fencePattern.exec(line) ?? []
+    const [, marker, name = ''] = fencePattern.exec(line) ?? []
     if (!marker) {
       if (!innermost?.isCode) rendered.push(line.replace(inlineCodePattern, ''))
-    } else if (innermost && !language && marker.startsWith(innermost.marker)) {
+    } else if (innermost && !name && marker.startsWith(innermost.marker)) {
       openFences.pop()
     } else if (!innermost?.isCode) {
-      openFences.push({ marker, isCode: codeLanguages.has(language) })
+      openFences.push({ marker, isCode: !containerNames.has(name) })
     }
   }
   return rendered.join('\n')
