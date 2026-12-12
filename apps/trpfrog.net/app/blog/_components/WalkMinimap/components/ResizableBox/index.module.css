@@ -18,7 +18,16 @@
   left: calc(-1 * var(--overhang));
   --grip-opacity: 0.4;
 
-  &:is(:hover, :active) {
+  /* マウスなら 地図に触れるまでつまみを隠しておく */
+  @media (hover: hover) {
+    --grip-opacity: 0;
+
+    .box:is(:hover, :active, :has(:focus-visible)) & {
+      --grip-opacity: 0.4;
+    }
+  }
+
+  .box &:is(:hover, :active) {
     --grip-opacity: 0.8;
   }
 }
@@ -33,6 +42,11 @@
     border-radius: 999px;
     background: currentColor;
     opacity: var(--grip-opacity);
+    transition: opacity 0.15s;
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
   }
 }
 
@@ -82,5 +96,10 @@
     stroke-width: var(--grip-width);
     stroke-linecap: round;
     opacity: var(--grip-opacity);
+    transition: opacity 0.15s;
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
   }
 }
