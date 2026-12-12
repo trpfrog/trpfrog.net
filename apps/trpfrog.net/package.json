@@ -64,6 +64,7 @@
     "next": "catalog:",
     "node-html-parser": "catalog:",
     "prisma": "catalog:",
+    "p-retry": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "react-rewards": "catalog:",

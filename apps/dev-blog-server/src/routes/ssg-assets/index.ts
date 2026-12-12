@@ -67,10 +67,10 @@ export const ssgAssetsRoute = new Hono()
     '/photo-locations/:slug',
     ssgParams(async () => (await readVisibleSlugs()).map(slug => ({ slug }))),
     async c => {
-      try {
-        return c.json(await readPhotoLocations(c.req.param('slug')))
-      } catch {
+      const slug = c.req.param('slug')
+      if (!(await readVisibleSlugs()).includes(slug)) {
         return c.json({ error: 'Not found' }, { status: 404 })
       }
+      return c.json(await readPhotoLocations(slug))
     },
   )
