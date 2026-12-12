@@ -32,13 +32,19 @@ async function fetchPost(slug: string, page: string): Promise<BlogPost> {
     })
 }
 
+/** 一度の失敗でビルドが止まるので 描画時より長く待つ */
+const PHOTO_LOCATIONS_TIMEOUT_MS = 10_000
+
 /**
  * 撮影地点を取得できるかを描画の前に確かめる。
  * 描画中の失敗ではビルドが止まらず 地図のないページが次のデプロイまで残る。
  */
 async function assertPhotoLocationsAvailable(slug: string) {
   await client.alpha['photo-locations'][':slug']
-    .$get({ param: { slug } })
+    .$get(
+      { param: { slug } },
+      { init: { signal: AbortSignal.timeout(PHOTO_LOCATIONS_TIMEOUT_MS) } },
+    )
     .then(parseResponse)
     .catch((error: unknown) => {
       if (error instanceof DetailedError && error.statusCode === 404) return
