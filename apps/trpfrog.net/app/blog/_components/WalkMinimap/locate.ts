@@ -22,13 +22,16 @@ export interface Viewport {
   bottom: number
 }
 
-export interface CurrentLocation extends LatLng {
+/** 本文をどこまで読んだかを ルート上の進み具合で表す */
+export interface RouteProgress {
+  /** locations の添字に補完の割合を足したもの */
+  progress: number
   direction?: number
   /** 画像の位置そのものではなく前後から推定した */
   estimated: boolean
-  /** ルート上の進み具合 locations の添字に補完の割合を足したもの */
-  progress: number
 }
+
+export interface CurrentLocation extends RouteProgress, LatLng {}
 
 const isLinked = (a: LatLng, b: LatLng) => distanceMeters(a, b) <= MAX_INTERPOLATION_METERS
 const anchorCenter = ({ top, bottom }: ImageAnchor) => (top + bottom) / 2
@@ -71,7 +74,7 @@ export function locate(
   locations: readonly PostImageLocation[],
   anchors: readonly ImageAnchor[],
   viewport: Viewport,
-): CurrentLocation | undefined {
+): RouteProgress | undefined {
   const last = anchors.at(-1)
   if (!last) return undefined
 
@@ -96,8 +99,10 @@ export function locate(
   const start = arrivalRange(before, halfHeight).end
   if (!to || center <= start + PHOTO_CENTER_TOLERANCE_PX) return atAnchor(locations, before.index)
 
-  const distance = distanceMeters(from, to)
-  if (distance > MAX_INTERPOLATION_METERS) return atAnchor(locations, before.index)
+  // 本文に見つからない写真が間にあっても ルートの線に沿って進める
+  const segments = splitRoute(locations.slice(before.index, after.index + 1))
+  if (segments.length > 1) return atAnchor(locations, before.index)
+  const distance = cumulativeDistances(segments.flat()).at(-1) ?? 0
 
   const span = end - start
   const t = (center - start) / span
@@ -107,21 +112,18 @@ export function locate(
   const smoothProgress = t * t * (3 - 2 * t)
   const progress = linearWeight * t + (1 - linearWeight) * smoothProgress
   return {
-    ...interpolate(from, to, progress),
+    progress: before.index + (after.index - before.index) * progress,
     direction: interpolateDirection(from.direction, to.direction, progress),
     estimated: true,
-    progress: before.index + progress,
   }
 }
 
 function atAnchor(
   locations: readonly PostImageLocation[],
   index: number,
-): CurrentLocation | undefined {
+): RouteProgress | undefined {
   const location = locations[index]
-  if (!location) return undefined
-  const { lat, lng, direction } = location
-  return { lat, lng, direction, estimated: false, progress: index }
+  return location && { progress: index, direction: location.direction, estimated: false }
 }
 
 /** 本文の画像を記事内の順に地点と対応づける 同じ画像が 2 回出てきても順に割り当てる */
@@ -170,4 +172,14 @@ export function distanceAt(distances: readonly number[], progress: number): numb
   const from = distances[i] ?? distances.at(-1) ?? 0
   const to = distances[i + 1] ?? from
   return from + (to - from) * (progress - i)
+}
+
+/** ルート上の進み具合を位置に直す 地点の間は直線で結ぶ */
+export function positionAt(locations: readonly LatLng[], progress: number): LatLng | undefined {
+  const clamped = Math.min(Math.max(progress, 0), locations.length - 1)
+  const i = Math.floor(clamped)
+  const from = locations[i]
+  const to = locations[i + 1]
+  if (!from) return undefined
+  return to ? interpolate(from, to, clamped - i) : from
 }

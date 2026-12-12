@@ -35,10 +35,10 @@ const PHOTO_HEIGHT = 100
 const PHOTO_INTERVAL = 2000
 
 const locations = [
-  { key: 'a', page: 1, lat: 35, lng: 139 },
-  { key: 'b', page: 1, lat: 35.01, lng: 139 },
-  { key: 'a', page: 1, lat: 35, lng: 139 },
-  { key: 'c', page: 2, lat: 35.02, lng: 139 },
+  { id: 'a', key: 'a', page: 1, lat: 35, lng: 139 },
+  { id: 'b', key: 'b', page: 1, lat: 35.01, lng: 139 },
+  { id: 'a~2', key: 'a', page: 1, lat: 35, lng: 139 },
+  { id: 'c', key: 'c', page: 2, lat: 35.02, lng: 139 },
 ]
 
 type Article = { page: BlogPageNumber; photoKeys: string[]; hiddenPhotoKeys?: string[] }
@@ -238,7 +238,7 @@ describe('WalkMinimap', () => {
     show({ page: page2, photoKeys: ['c'] }, [...locations])
     expect(routeMap.create).toHaveBeenCalledOnce()
 
-    const extended = [...locations, { key: 'd', page: 2, lat: 35.03, lng: 139 }]
+    const extended = [...locations, { id: 'd', key: 'd', page: 2, lat: 35.03, lng: 139 }]
     show({ page: page2, photoKeys: ['c', 'd'] }, extended)
     expect(routeMap.remove).toHaveBeenCalledOnce()
     expect(routeMap.create).toHaveBeenLastCalledWith(

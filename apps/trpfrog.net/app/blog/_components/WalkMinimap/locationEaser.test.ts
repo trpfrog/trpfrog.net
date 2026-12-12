@@ -1,21 +1,20 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
-import type { CurrentLocation } from './locate'
+import type { RouteProgress } from './locate'
 import { createLocationEaser } from './locationEaser'
 
 const route = [
   { lat: 35, lng: 139 },
   { lat: 35.001, lng: 139 },
 ]
-const atPhoto = (index: number, direction?: number): CurrentLocation => ({
-  ...route[index],
+const atPhoto = (index: number, direction?: number): RouteProgress => ({
   direction,
   progress: index,
   estimated: false,
 })
 
 function setup() {
-  const onChange = vi.fn<(current: CurrentLocation | undefined) => void>()
+  const onChange = vi.fn<(current: RouteProgress | undefined) => void>()
   return { easer: createLocationEaser(() => route, onChange), onChange }
 }
 
@@ -38,15 +37,14 @@ describe('createLocationEaser', () => {
     expect(midway).toBeLessThan(1)
 
     vi.advanceTimersByTime(1000)
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({ lat: 35.001, progress: 1 })
+    expect(onChange.mock.lastCall?.[0]).toMatchObject({ progress: 1 })
   })
 
   it('スクロールで補完中の位置から写真に着いたらすぐその地点を表示する', () => {
     const { easer, onChange } = setup()
-    easer.moveTo({ lat: 35.00099, lng: 139, progress: 0.99, estimated: true })
+    easer.moveTo({ progress: 0.99, estimated: true })
     easer.moveTo(atPhoto(1))
     expect(onChange.mock.lastCall?.[0]).toMatchObject({
-      lat: 35.001,
       progress: 1,
       estimated: false,
     })
@@ -56,7 +54,7 @@ describe('createLocationEaser', () => {
     const { easer, onChange } = setup()
     easer.moveTo(atPhoto(0))
     easer.moveTo(atPhoto(0))
-    easer.moveTo({ lat: 35.00001, lng: 139, progress: 0.01, estimated: true })
+    easer.moveTo({ progress: 0.01, estimated: true })
     expect(onChange.mock.lastCall?.[0]).toMatchObject({ progress: 0.01, estimated: true })
   })
 

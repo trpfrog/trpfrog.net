@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import { easeInOut, easingFor, nearestAngle, positionAt } from './ease'
+import { easeInOut, easingFor, nearestAngle } from './ease'
 
 describe('easeInOut', () => {
   it('強さ 1 では等速になる', () => {
@@ -32,21 +32,5 @@ describe('nearestAngle', () => {
 
   it('何周かした角度からでも短い向きに回る', () => {
     expect(nearestAngle(730, 20)).toBe(740)
-  })
-})
-
-describe('positionAt', () => {
-  const route = [
-    { lat: 35, lng: 139 },
-    { lat: 36, lng: 140 },
-  ]
-
-  it('地点の間を直線で補間する', () => {
-    expect(positionAt(route, 0.5)).toEqual({ lat: 35.5, lng: 139.5 })
-  })
-
-  it('範囲の外は端の地点に留める', () => {
-    expect(positionAt(route, 5)).toEqual(route[1])
-    expect(positionAt(route, -1)).toEqual(route[0])
   })
 })

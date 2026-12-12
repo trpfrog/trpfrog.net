@@ -1,6 +1,6 @@
-import { easeInOut, easingFor, nearestAngle, positionAt } from './ease'
+import { easeInOut, easingFor, nearestAngle } from './ease'
 import { distanceMeters, type LatLng } from './geo'
-import type { CurrentLocation } from './locate'
+import { positionAt, type RouteProgress } from './locate'
 
 type Shown = {
   progress: number
@@ -28,7 +28,7 @@ function prefersReducedMotion() {
  */
 export function createLocationEaser(
   getRoute: () => readonly LatLng[],
-  onChange: (current: CurrentLocation | undefined) => void,
+  onChange: (current: RouteProgress | undefined) => void,
 ) {
   let shown: Shown | undefined
   let animation: Animation | undefined
@@ -36,15 +36,11 @@ export function createLocationEaser(
 
   const show = (next: Shown) => {
     shown = next
-    const position = positionAt(getRoute(), next.progress)
-    onChange(
-      position && {
-        ...position,
-        direction: next.hasDirection ? next.direction : undefined,
-        estimated: next.estimated,
-        progress: next.progress,
-      },
-    )
+    onChange({
+      progress: next.progress,
+      direction: next.hasDirection ? next.direction : undefined,
+      estimated: next.estimated,
+    })
   }
 
   const tick = (now: number) => {
@@ -73,7 +69,7 @@ export function createLocationEaser(
     onChange(undefined)
   }
 
-  const moveTo = (next: CurrentLocation | undefined) => {
+  const moveTo = (next: RouteProgress | undefined) => {
     if (!next) return clear()
     const lastDirection = shown?.direction ?? 0
     const to: Shown = {

@@ -1,5 +1,3 @@
-import { interpolate, type LatLng } from './geo'
-
 const EASING_DISTANCE_METERS = 1000
 const MAX_EASING_STRENGTH = 3
 
@@ -22,14 +20,4 @@ export function easingFor(distanceMeters: number): { strength: number; durationM
 export function nearestAngle(from: number, to: number): number {
   const delta = ((((to - from) % 360) + 540) % 360) - 180
   return from + delta
-}
-
-/** ルート上の進み具合を位置に直す 地点の間は直線で結ぶ */
-export function positionAt(locations: readonly LatLng[], progress: number): LatLng | undefined {
-  const clamped = Math.min(Math.max(progress, 0), locations.length - 1)
-  const i = Math.floor(clamped)
-  const from = locations[i]
-  const to = locations[i + 1]
-  if (!from) return undefined
-  return to ? interpolate(from, to, clamped - i) : from
 }

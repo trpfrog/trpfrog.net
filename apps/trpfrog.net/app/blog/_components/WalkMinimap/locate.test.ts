@@ -1,10 +1,18 @@
 import { describe, expect, it } from 'vite-plus/test'
 
 import { distanceMeters } from './geo'
-import { cumulativeDistances, distanceAt, locate, matchAnchors, splitRoute } from './locate'
+import {
+  cumulativeDistances,
+  distanceAt,
+  locate,
+  matchAnchors,
+  positionAt,
+  splitRoute,
+} from './locate'
 
 // 緯度 0.001 度はおよそ 111m
 const point = (key: string, lat: number, direction?: number) => ({
+  id: key,
   key,
   page: 1,
   lat,
@@ -26,8 +34,6 @@ const viewportAt = (top: number) => ({
 describe('locate', () => {
   it('画像の中心が画面中央に来たらその画像の位置と方角を返す', () => {
     expect(locate(locations, anchors, viewportAt(850))).toEqual({
-      lat: 35,
-      lng: 139,
       direction: 10,
       estimated: false,
       progress: 0,
@@ -49,7 +55,6 @@ describe('locate', () => {
     const current = locate(locations, anchors, viewportAt(1850))
     expect(current?.estimated).toBe(true)
     expect(current?.progress).toBe(0.5)
-    expect(current?.lat).toBeCloseTo(35.0005)
     expect(current?.direction).toBeCloseTo(15)
   })
 
@@ -110,8 +115,10 @@ describe('locate', () => {
     const end = point('b', 35 + offset)
     const pair = anchors.slice(0, 2)
 
-    const departure = locate([start, end], pair, viewportAt(1005))
-    const arrival = locate([start, end], pair, viewportAt(2695))
+    const positionWhen = (top: number) =>
+      positionAt([start, end], locate([start, end], pair, viewportAt(top))?.progress ?? NaN)
+    const departure = positionWhen(1005)
+    const arrival = positionWhen(2695)
 
     // 画面高 800px のうち 5px のスクロールは基準の 200m の 1/160 に相当する
     expect(distanceMeters(start, departure ?? start)).toBeCloseTo(1.25, 1)
@@ -120,14 +127,30 @@ describe('locate', () => {
 
   it('前後が離れすぎていれば補完せず手前の画像に留まる', () => {
     expect(locate(locations, anchors, viewportAt(4000))).toMatchObject({
-      lat: 35.001,
       estimated: false,
       progress: 1,
     })
   })
 
+  it('本文に見つからない写真が間にあるときは ルートの線に沿って進む', () => {
+    const detour = [
+      { ...point('a', 35), lng: 139 },
+      { ...point('b', 35.01), lng: 139 },
+      { ...point('c', 35), lng: 139.01 },
+    ]
+    const withoutB = matchAnchors(detour, 1, [photos[0], photos[2]])
+    const midway = locate(detour, withoutB, viewportAt(2850))
+    expect(midway).toMatchObject({ progress: 1, estimated: true })
+
+    const distant = [detour[0], { ...detour[1], lat: 36 }, detour[2]]
+    expect(locate(distant, withoutB, viewportAt(2850))).toMatchObject({
+      progress: 0,
+      estimated: false,
+    })
+  })
+
   it('最初の画像より前では最初の画像の位置を返す', () => {
-    expect(locate(locations, anchors, viewportAt(0))).toMatchObject({ lat: 35, progress: 0 })
+    expect(locate(locations, anchors, viewportAt(0))).toMatchObject({ progress: 0 })
   })
 
   it('前ページに写真があっても、このページの最初の地点を表示する', () => {
@@ -223,5 +246,21 @@ describe('distanceAt', () => {
 
   it('最後の地点より先は最後の距離のまま', () => {
     expect(distanceAt([0, 100], 1)).toBe(100)
+  })
+})
+
+describe('positionAt', () => {
+  const route = [
+    { lat: 35, lng: 139 },
+    { lat: 36, lng: 140 },
+  ]
+
+  it('地点の間を直線で補間する', () => {
+    expect(positionAt(route, 0.5)).toEqual({ lat: 35.5, lng: 139.5 })
+  })
+
+  it('範囲の外は端の地点に留める', () => {
+    expect(positionAt(route, 5)).toEqual(route[1])
+    expect(positionAt(route, -1)).toEqual(route[0])
   })
 })

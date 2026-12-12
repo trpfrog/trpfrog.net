@@ -10,6 +10,7 @@ import {
   isSameRoute,
   locate,
   matchAnchors,
+  positionAt,
 } from './locate'
 import { createLocationEaser } from './locationEaser'
 import { clearPhotoFragment, readPhotoFragment } from './photoFragment'
@@ -68,7 +69,9 @@ export const walkMinimap = definePrimitive({
 
     const easer = createLocationEaser(
       () => locations,
-      current => {
+      progress => {
+        const position = progress && positionAt(locations, progress.progress)
+        const current = position && { ...position, ...progress }
         store.set({
           current,
           walkedMeters: current ? distanceAt(distances, current.progress) : 0,
