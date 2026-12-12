@@ -11,14 +11,17 @@ import { uploadToR2 } from './upload-to-r2'
 
 export const route = new Hono().post(
   '/',
-  sValidator('form', v.object({ image: v.file() })),
+  sValidator(
+    'form',
+    v.object({ image: v.file(), includeLocation: v.optional(v.picklist(['true', 'false'])) }),
+  ),
   async c => {
-    const { image } = c.req.valid('form')
+    const { image, includeLocation } = c.req.valid('form')
     try {
       const original = new Uint8Array(await image.arrayBuffer())
       const [body, location] = await Promise.all([
         toPublishableImage(original),
-        readShootingLocation(original),
+        includeLocation === 'true' ? readShootingLocation(original) : undefined,
       ])
       const described = await describeImage(body)
       await uploadToR2(described.key, body, described.contentType)
