@@ -3,7 +3,7 @@ import { hc, parseResponse } from 'hono/client'
 import { match } from 'ts-pattern'
 
 import { devBlogServerClient } from '@trpfrog.net/dev-blog-server'
-import { BlogPost } from '@trpfrog.net/posts'
+import { BlogPost, PostPhotoLocations } from '@trpfrog.net/posts'
 
 import { getVars, Env } from './env'
 import ssgTargetApp from './ssg' // This will be the target for SSG and can be accessed via ASSETS binding
@@ -13,6 +13,8 @@ interface AssetClient {
   fetchTags: () => Promise<string[]>
   fetchPosts: () => Promise<BlogPost[]>
   fetchContent: (slug: string) => Promise<string>
+  fetchAllPhotoLocations: () => Promise<PostPhotoLocations[]>
+  fetchPhotoLocations: (slug: string) => Promise<PostPhotoLocations>
 }
 
 type DevSsgAssetsRpc = (typeof devBlogServerClient)['ssg_assets']
@@ -29,6 +31,9 @@ function createAssetClientFromRPC(rpc: AssetsRpc): AssetClient {
       const { content } = await rpc.posts[':slug'].$get({ param: { slug } }).then(parseResponse)
       return content
     },
+    fetchAllPhotoLocations: () => rpc['photo-locations'].$get().then(parseResponse),
+    fetchPhotoLocations: (slug: string) =>
+      rpc['photo-locations'][':slug'].$get({ param: { slug } }).then(parseResponse),
   }
 }
 
