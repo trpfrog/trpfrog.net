@@ -12,8 +12,8 @@ import {
   matchAnchors,
 } from './locate'
 import { createLocationEaser } from './locationEaser'
-import { photoFragment } from './photoFragment'
-import { currentViewport, scrollToCenter, trackPhotos } from './photoTracker'
+import { clearPhotoFragment, readPhotoFragment } from './photoFragment'
+import { scrollToCenter, trackPhotos } from './photoTracker'
 import type { RouteMap } from './routeMap'
 
 export interface WalkMinimapOptions {
@@ -87,14 +87,10 @@ export const walkMinimap = definePrimitive({
     /** リンクで指定された写真へ移り 読者がスクロールするまで位置を保つ */
     const followPhotoLink = () => {
       if (window.scrollY !== linkedPhoto?.scrollY) linkedPhoto = undefined
-      const target =
-        anchors.find(({ index }) => window.location.hash === photoFragment(index)) ??
-        anchors.find(({ index }) => index === linkedPhoto?.index)
+      const index = readPhotoFragment() ?? linkedPhoto?.index
+      const target = anchors.find(anchor => anchor.index === index)
       if (!target) return
-      if (window.location.hash) {
-        const { pathname, search } = window.location
-        window.history.replaceState(window.history.state, '', pathname + search)
-      }
+      clearPhotoFragment()
       scrollToCenter(target, 'instant')
       linkedPhoto = { index: target.index, scrollY: window.scrollY }
     }
@@ -115,11 +111,9 @@ export const walkMinimap = definePrimitive({
         tracking = trackPhotos({
           onMeasure: photos => {
             anchors = matchAnchors(locations, page, photos)
-          },
-          onScroll: () => {
             followPhotoLink()
-            easer.moveTo(locate(locations, anchors, currentViewport()))
           },
+          onScroll: viewport => easer.moveTo(locate(locations, anchors, viewport)),
         })
         return () => {
           tracking?.stop()

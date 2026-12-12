@@ -2,7 +2,13 @@ import { easeInOut, easingFor, nearestAngle, positionAt } from './ease'
 import { distanceMeters, type LatLng } from './geo'
 import type { CurrentLocation } from './locate'
 
-type Shown = { progress: number; direction: number; estimated: boolean }
+type Shown = {
+  progress: number
+  /** 向きが分からない間は最後に分かった向き */
+  direction: number
+  hasDirection: boolean
+  estimated: boolean
+}
 
 type Animation = {
   from: Shown
@@ -24,7 +30,6 @@ export function createLocationEaser(
   getRoute: () => readonly LatLng[],
   onChange: (current: CurrentLocation | undefined) => void,
 ) {
-  let target: CurrentLocation | undefined
   let shown: Shown | undefined
   let animation: Animation | undefined
   let frame = 0
@@ -33,13 +38,12 @@ export function createLocationEaser(
     shown = next
     const position = positionAt(getRoute(), next.progress)
     onChange(
-      target &&
-        position && {
-          ...position,
-          direction: target.direction === undefined ? undefined : next.direction,
-          estimated: target.estimated,
-          progress: next.progress,
-        },
+      position && {
+        ...position,
+        direction: next.hasDirection ? next.direction : undefined,
+        estimated: next.estimated,
+        progress: next.progress,
+      },
     )
   }
 
@@ -53,6 +57,7 @@ export function createLocationEaser(
     show({
       progress: from.progress + (to.progress - from.progress) * e,
       direction: from.direction + (to.direction - from.direction) * e,
+      hasDirection: to.hasDirection,
       estimated: to.estimated,
     })
   }
@@ -64,30 +69,21 @@ export function createLocationEaser(
 
   const clear = () => {
     stop()
-    target = undefined
     shown = undefined
     onChange(undefined)
   }
 
   const moveTo = (next: CurrentLocation | undefined) => {
     if (!next) return clear()
-    target = next
-    if (!shown) {
-      return show({
-        progress: next.progress,
-        direction: next.direction ?? 0,
-        estimated: next.estimated,
-      })
-    }
-
+    const lastDirection = shown?.direction ?? 0
     const to: Shown = {
       progress: next.progress,
-      estimated: next.estimated,
       direction:
-        next.direction === undefined
-          ? shown.direction
-          : nearestAngle(shown.direction, next.direction),
+        next.direction === undefined ? lastDirection : nearestAngle(lastDirection, next.direction),
+      hasDirection: next.direction !== undefined,
+      estimated: next.estimated,
     }
+    if (!shown) return show(to)
     if (animation) {
       // 動いている途中で次の目標が来たら 時間はそのままで行き先だけ変える
       animation.to = to

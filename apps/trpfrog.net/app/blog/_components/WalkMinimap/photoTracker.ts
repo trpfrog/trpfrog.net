@@ -23,11 +23,6 @@ function measurePhotos(): TrackedPhoto[] {
     })
 }
 
-export const currentViewport = (): Viewport => ({
-  top: window.scrollY,
-  bottom: window.scrollY + window.innerHeight,
-})
-
 export function scrollToCenter({ top, bottom }: Viewport, behavior: ScrollBehavior) {
   window.scrollTo({ top: (top + bottom - window.innerHeight) / 2, behavior })
 }
@@ -35,17 +30,22 @@ export function scrollToCenter({ top, bottom }: Viewport, behavior: ScrollBehavi
 /** 本文の画像の並びとスクロール位置を見張る 止めるには返り値の stop を呼ぶ */
 export function trackPhotos(handlers: {
   onMeasure: (photos: TrackedPhoto[]) => void
-  onScroll: () => void
+  onScroll: (viewport: Viewport) => void
 }) {
   let frame = 0
+  let needsMeasure = false
   const schedule = () => {
     frame ||= requestAnimationFrame(() => {
       frame = 0
-      handlers.onScroll()
+      if (needsMeasure) {
+        needsMeasure = false
+        handlers.onMeasure(measurePhotos())
+      }
+      handlers.onScroll({ top: window.scrollY, bottom: window.scrollY + window.innerHeight })
     })
   }
   const remeasure = () => {
-    handlers.onMeasure(measurePhotos())
+    needsMeasure = true
     schedule()
   }
 

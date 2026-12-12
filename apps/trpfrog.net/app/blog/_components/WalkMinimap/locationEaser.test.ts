@@ -67,4 +67,14 @@ describe('createLocationEaser', () => {
     vi.advanceTimersByTime(1000)
     expect(onChange.mock.lastCall?.[0]).toMatchObject({ progress: 1, direction: undefined })
   })
+
+  it('向きのない写真を通った後は直前の向きから回し始める', () => {
+    const { easer, onChange } = setup()
+    easer.moveTo(atPhoto(0, 90))
+    easer.moveTo(atPhoto(0))
+    easer.moveTo(atPhoto(1, 180))
+    vi.advanceTimersByTime(20)
+    expect(onChange.mock.lastCall?.[0]?.direction).toBeGreaterThanOrEqual(90)
+    expect(onChange.mock.lastCall?.[0]?.direction).toBeLessThan(100)
+  })
 })

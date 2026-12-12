@@ -59,13 +59,17 @@ export function fitArticleImageSize(width: number, height: number) {
 }
 
 /** 本文に表示されるのと同じ変換の URL */
-export function articleImageUrl(
-  src: string,
-  size: { width?: number; height?: number } = DEFAULT_ARTICLE_IMAGE_SIZE,
-) {
-  const { width } = fitArticleImageSize(
-    size.width ?? DEFAULT_ARTICLE_IMAGE_SIZE.width,
-    size.height ?? DEFAULT_ARTICLE_IMAGE_SIZE.height,
-  )
-  return mediaImageUrl(src, { width, quality: ARTICLE_IMAGE_QUALITY })
+export function articleImageUrl({
+  key,
+  width = DEFAULT_ARTICLE_IMAGE_SIZE.width,
+  height = DEFAULT_ARTICLE_IMAGE_SIZE.height,
+}: {
+  key: string
+  width?: number
+  height?: number
+}) {
+  return mediaImageUrl(key, {
+    width: fitArticleImageSize(width, height).width,
+    quality: ARTICLE_IMAGE_QUALITY,
+  })
 }

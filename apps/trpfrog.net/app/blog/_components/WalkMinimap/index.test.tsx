@@ -147,6 +147,7 @@ describe('WalkMinimap', () => {
     { index: 2, order: 3 },
   ])('同じページの写真 $index を選ぶと $order 番目の画像までスクロールする', ({ index, order }) => {
     const { onOtherPagePhotoSelect } = renderMinimap()
+    nextFrame()
 
     expect(fireEvent.click(screen.getByRole('link', { name: `写真 ${index}` }))).toBe(false)
     expect(scrollTo).toHaveBeenCalledExactlyOnceWith({
@@ -161,6 +162,7 @@ describe('WalkMinimap', () => {
       page: BLOG_PAGE_NUMBER__ALL,
       photoKeys: ['a', 'b', 'a', 'c'],
     })
+    nextFrame()
     fireEvent.click(screen.getByRole('link', { name: '写真 3' }))
     expect(scrollTo).toHaveBeenCalledExactlyOnceWith({ top: centerOfPhoto(4), behavior: 'smooth' })
     expect(onOtherPagePhotoSelect).not.toHaveBeenCalled()

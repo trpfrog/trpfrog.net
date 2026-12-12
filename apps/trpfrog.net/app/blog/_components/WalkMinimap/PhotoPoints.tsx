@@ -9,12 +9,12 @@ import {
   HoverCardTrigger,
 } from '@ui-sdk/react/hover-card'
 
+import { articleImageUrl } from '@trpfrog.net/constants'
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
 import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
 
 import { WalkMinimapPhoto } from './parts'
-import { previewImageUrl } from './photoPreview'
 
 import styles from './index.module.css'
 
@@ -62,7 +62,7 @@ export function PhotoPoints({ locations, containers, preview, photoHref }: Props
             return (
               <>
                 <img
-                  src={previewImageUrl(photo.location)}
+                  src={articleImageUrl(photo.location)}
                   alt=""
                   style={{ backgroundImage: photo.backgroundImage }}
                 />

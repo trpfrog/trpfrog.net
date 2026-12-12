@@ -70,7 +70,8 @@ export function createRouteMap(
   )
 
   let isMoving = false
-  let followAfterMove: (() => void) | undefined
+  /** 動き終わったら追う現在地 */
+  let pendingLocation: LatLng | undefined
   const reportVisiblePhotos = () => {
     const bounds = map.getBounds().pad(-0.05)
     onVisiblePhotosChange(locations.flatMap((l, index) => (bounds.contains(l) ? index : [])))
@@ -82,7 +83,7 @@ export function createRouteMap(
   map.on('moveend', () => {
     isMoving = false
     reportVisiblePhotos()
-    followAfterMove?.()
+    if (pendingLocation) follow(pendingLocation)
   })
   reportVisiblePhotos()
 
@@ -95,7 +96,7 @@ export function createRouteMap(
 
   /** 地図の端に近づいたときだけ動かす 毎フレーム動かすと酔うし 動いている途中でやり直すとカクつく */
   const follow = (current: LatLng) => {
-    followAfterMove = isMoving ? () => follow(current) : undefined
+    pendingLocation = isMoving ? current : undefined
     if (!isMoving && !map.getBounds().pad(-0.25).contains(current)) {
       map.panTo(current, { animate: true, duration: 0.3 })
     }
@@ -103,7 +104,7 @@ export function createRouteMap(
 
   const showCurrent = (current: CurrentLocation | undefined) => {
     if (!current) {
-      followAfterMove = undefined
+      pendingLocation = undefined
       currentMarker.remove()
       return
     }

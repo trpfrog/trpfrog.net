@@ -23,7 +23,7 @@ function popupContent(
   root.style.width = '220px'
 
   const image = document.createElement('img')
-  image.src = articleImageUrl(location.key, location)
+  image.src = articleImageUrl(location)
   image.alt = ''
   image.style.cssText = 'display:block;width:100%;border-radius:4px;margin-bottom:6px'
 

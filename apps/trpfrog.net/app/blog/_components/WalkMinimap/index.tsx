@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { type ReactNode, useState } from 'react'
 
 import { useRouter } from 'next/navigation'
 
@@ -13,6 +13,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { Collapsible, CollapsiblePanel, CollapsibleTrigger } from '@ui-sdk/react/collapsible'
 import { createHoverCardController } from '@ui-sdk/react/hover-card'
 
+import { articleImageUrl } from '@trpfrog.net/constants'
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
 import { Block } from '@/components/molecules/Block'
@@ -31,18 +32,17 @@ import {
 } from './parts'
 import { photoFragment } from './photoFragment'
 import { PhotoPoints } from './PhotoPoints'
-import { previewImageUrl } from './photoPreview'
+import type { WalkMinimapOptions } from './walk-minimap'
 
 import styles from './index.module.css'
 
 /** 記事のサイドバーが出る幅 layout.module.css と揃える */
 const SIDEBAR_MEDIA_QUERY = '(min-width: 1300px)'
 
-type Placement = 'sidebar' | 'floating'
-
 type Props = {
   slug: string
   locations: readonly PostImageLocation[]
+  placement: 'sidebar' | 'floating'
 }
 
 function googleMapsUrl({ lat, lng }: PostImageLocation) {
@@ -61,7 +61,7 @@ function GoogleMapsLink() {
         return (
           <a {...props} href={googleMapsUrl(location)}>
             <img
-              src={previewImageUrl(location)}
+              src={articleImageUrl(location)}
               alt=""
               style={{ backgroundImage: blur ? `url(${blur})` : undefined }}
             />
@@ -86,44 +86,12 @@ function WalkedDistance({ className }: { className?: string }) {
   return <WalkMinimapDistance className={className}>{({ walked }) => walked}</WalkMinimapDistance>
 }
 
-function useMinimap({ slug, locations }: Props) {
-  const page = useCurrentBlogPage()
-  const router = useRouter()
-  const [preview] = useState(createHoverCardController<number>)
-  const photoHref = (index: number) =>
-    `${blogPostPagePath(slug, locations[index]?.page ?? 1)}${photoFragment(index)}`
+type FrameProps = WalkMinimapOptions & { children: ReactNode }
 
-  const rootProps = {
-    locations,
-    page,
-    // 写真までのスクロールは WalkMinimapRoot がする
-    onOtherPagePhotoSelect: (index: number) => router.push(photoHref(index), { scroll: false }),
-    onMapMoveStart: () => preview.close(),
-  }
-  const map = (
-    <div className={styles.map_area}>
-      <WalkMinimapMap className={styles.map} />
-      <WalkMinimapPhotoPoints>
-        {({ photoPoints }) => (
-          <PhotoPoints
-            locations={locations}
-            containers={photoPoints}
-            preview={preview}
-            photoHref={photoHref}
-          />
-        )}
-      </WalkMinimapPhotoPoints>
-      <GoogleMapsLink />
-    </div>
-  )
-  return { rootProps, map }
-}
-
-function SidebarMinimap(props: Props) {
-  const { rootProps, map } = useMinimap(props)
+function SidebarFrame({ children, ...options }: FrameProps) {
   return (
     <WalkMinimapRoot
-      {...rootProps}
+      {...options}
       className={styles.sidebar}
       aria-label="撮影地点の地図"
       render={<Block />}
@@ -133,21 +101,20 @@ function SidebarMinimap(props: Props) {
         <span>徒歩ルート</span>
         <WalkedDistance className={styles.distance} />
       </header>
-      {map}
+      {children}
     </WalkMinimapRoot>
   )
 }
 
-function FloatingMinimap(props: Props) {
-  const { rootProps, map } = useMinimap(props)
+function FloatingFrame({ children, ...options }: FrameProps) {
   const [open, setOpen] = useState(false)
   return (
     <WalkMinimapRoot
-      {...rootProps}
+      {...options}
       className={styles.floating}
       render={<Collapsible open={open} onOpenChange={setOpen} />}
     >
-      <CollapsiblePanel className={styles.floating_panel}>{map}</CollapsiblePanel>
+      <CollapsiblePanel className={styles.floating_panel}>{children}</CollapsiblePanel>
       <CollapsibleTrigger
         className={styles.tag}
         aria-label={open ? '撮影地点の地図を閉じる' : '撮影地点の地図を開く'}
@@ -159,15 +126,49 @@ function FloatingMinimap(props: Props) {
   )
 }
 
-/** サイドバーが出る幅ではサイドバーに常駐させ それより狭いときは右下のタグから開く */
-function ResponsiveMinimap({ placement, ...props }: Props & { placement: Placement }) {
-  const isWide = useMediaQuery(SIDEBAR_MEDIA_QUERY)
-  if (isWide === undefined) return null
-  if (placement === 'sidebar') return isWide ? <SidebarMinimap {...props} /> : null
-  return isWide ? null : <FloatingMinimap {...props} />
+function Minimap({ slug, locations, placement }: Props) {
+  const page = useCurrentBlogPage()
+  const router = useRouter()
+  const [preview] = useState(createHoverCardController<number>)
+  const photoHref = (index: number) =>
+    `${blogPostPagePath(slug, locations[index]?.page ?? 1)}${photoFragment(index)}`
+
+  const Frame = placement === 'sidebar' ? SidebarFrame : FloatingFrame
+  return (
+    <Frame
+      locations={locations}
+      page={page}
+      // 写真までのスクロールは WalkMinimapRoot がする
+      onOtherPagePhotoSelect={index => router.push(photoHref(index), { scroll: false })}
+      onMapMoveStart={() => preview.close()}
+    >
+      <div className={styles.map_area}>
+        <WalkMinimapMap className={styles.map} />
+        <WalkMinimapPhotoPoints>
+          {({ photoPoints }) => (
+            <PhotoPoints
+              locations={locations}
+              containers={photoPoints}
+              preview={preview}
+              photoHref={photoHref}
+            />
+          )}
+        </WalkMinimapPhotoPoints>
+        <GoogleMapsLink />
+      </div>
+    </Frame>
+  )
 }
 
-export function WalkMinimap(props: Props & { placement: Placement }) {
+/** サイドバーが出る幅ではサイドバーに常駐させ それより狭いときは右下のタグから開く */
+function ResponsiveMinimap(props: Props) {
+  const isWide = useMediaQuery(SIDEBAR_MEDIA_QUERY)
+  if (isWide === undefined) return null
+  const visiblePlacement = isWide ? 'sidebar' : 'floating'
+  return props.placement === visiblePlacement ? <Minimap {...props} /> : null
+}
+
+export function WalkMinimap(props: Props) {
   if (props.locations.length === 0) return null
   return <ResponsiveMinimap key={props.slug} {...props} />
 }
