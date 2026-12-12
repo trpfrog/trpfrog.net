@@ -1,13 +1,10 @@
-/** 記事の何枚目の写真かを表す URL のフラグメント index は locations の添字 */
-export const photoFragment = (index: number) => `#photo-${index + 1}`
+import type { PostImageLocation } from '@trpfrog.net/posts'
 
-export function readPhotoFragment() {
-  const order = /^#photo-(\d+)$/.exec(window.location.hash)?.[1]
-  return order === undefined ? undefined : Number(order) - 1
-}
+/** 記事の中の写真を指す URL のフラグメント */
+export const photoFragment = ({ id }: Pick<PostImageLocation, 'id'>) =>
+  `#photo-${encodeURIComponent(id)}`
 
-export function clearPhotoFragment() {
-  if (readPhotoFragment() === undefined) return
+export function clearFragment() {
   const { pathname, search } = window.location
   window.history.replaceState(window.history.state, '', pathname + search)
 }

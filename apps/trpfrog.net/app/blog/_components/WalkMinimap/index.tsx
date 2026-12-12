@@ -130,8 +130,8 @@ function Minimap({ slug, locations, placement }: Props) {
   const page = useCurrentBlogPage()
   const router = useRouter()
   const [preview] = useState(createHoverCardController<number>)
-  const photoHref = (index: number) =>
-    `${blogPostPagePath(slug, locations[index]?.page ?? 1)}${photoFragment(index)}`
+  const photoHref = (photo: PostImageLocation) =>
+    blogPostPagePath(slug, photo.page) + photoFragment(photo)
 
   const Frame = placement === 'sidebar' ? SidebarFrame : FloatingFrame
   return (
@@ -139,7 +139,7 @@ function Minimap({ slug, locations, placement }: Props) {
       locations={locations}
       page={page}
       // 写真までのスクロールは WalkMinimapRoot がする
-      onOtherPagePhotoSelect={index => router.push(photoHref(index), { scroll: false })}
+      onOtherPagePhotoSelect={photo => router.push(photoHref(photo), { scroll: false })}
       onMapMoveStart={() => preview.close()}
     >
       <div className={styles.map_area}>

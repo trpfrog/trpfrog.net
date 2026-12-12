@@ -6,6 +6,7 @@ import {
   BLOG_PAGE_NUMBER__ALL,
   type BlogPageNumber,
   BlogPageNumberSchema,
+  type PostImageLocation,
 } from '@trpfrog.net/posts'
 import { validate } from '@trpfrog.net/utils'
 
@@ -46,7 +47,7 @@ type Article = { page: BlogPageNumber; photoKeys: string[]; hiddenPhotoKeys?: st
 function renderMinimap(
   initial: Article = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] },
 ) {
-  const onOtherPagePhotoSelect = vi.fn<(index: number) => void>()
+  const onOtherPagePhotoSelect = vi.fn<(photo: PostImageLocation) => void>()
   const tree = ({ page, photoKeys, hiddenPhotoKeys = [] }: Article, route = locations) => (
     <>
       <article>
@@ -171,7 +172,7 @@ describe('WalkMinimap', () => {
   it('別のページの写真を選ぶとその写真を知らせる', () => {
     const { onOtherPagePhotoSelect } = renderMinimap()
     fireEvent.click(screen.getByRole('link', { name: '写真 3' }))
-    expect(onOtherPagePhotoSelect).toHaveBeenCalledExactlyOnceWith(3)
+    expect(onOtherPagePhotoSelect).toHaveBeenCalledExactlyOnceWith(locations[3])
     expect(scrollTo).not.toHaveBeenCalled()
   })
 
@@ -185,7 +186,7 @@ describe('WalkMinimap', () => {
   })
 
   it('URL で指定された写真が後から描画されてもそこへ移る', () => {
-    window.history.replaceState(null, '', '/blog/walk/2?a=b#photo-4')
+    window.history.replaceState(null, '', '/blog/walk/2?a=b#photo-c')
     const { show } = renderMinimap({ page: page2, photoKeys: [] })
     nextFrame()
     expect(scrollTo).not.toHaveBeenCalled()
@@ -197,7 +198,7 @@ describe('WalkMinimap', () => {
   })
 
   it('URL で指定された写真が後からずれたら 読者がスクロールするまでは合わせ直す', () => {
-    window.history.replaceState(null, '', '/#photo-4')
+    window.history.replaceState(null, '', '/#photo-c')
     const { show } = renderMinimap({ page: page2, photoKeys: ['c'] })
     nextFrame()
 
@@ -215,10 +216,10 @@ describe('WalkMinimap', () => {
   })
 
   it('URL で指定された写真へ移るときに記事の冒頭から現在地をアニメーションさせない', () => {
-    window.history.replaceState(null, '', '/#photo-2')
+    window.history.replaceState(null, '', '/#photo-a~2')
     renderMinimap()
     nextFrame()
-    expect(screen.getByTestId('distance')).toHaveTextContent('1.1km')
+    expect(screen.getByTestId('distance')).toHaveTextContent('2.2km')
   })
 
   it('地図を動かしただけでは現在地へ戻さない', async () => {

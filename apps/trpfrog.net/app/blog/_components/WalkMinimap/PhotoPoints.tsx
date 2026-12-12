@@ -23,7 +23,7 @@ type Props = {
   /** 点を描く場所 locations と同じ順 */
   containers: readonly HTMLElement[]
   preview: HoverCardController<number>
-  photoHref: (index: number) => string
+  photoHref: (photo: PostImageLocation) => string
 }
 
 export function PhotoPoints({ locations, containers, preview, photoHref }: Props) {
@@ -47,7 +47,11 @@ export function PhotoPoints({ locations, containers, preview, photoHref }: Props
             aria-label={`${index + 1} 枚目の写真へ移動`}
             style={{ backgroundImage: photo.backgroundImage }}
             render={
-              <HoverCardTrigger controller={preview} payload={index} href={photoHref(index)} />
+              <HoverCardTrigger
+                controller={preview}
+                payload={index}
+                href={photoHref(photo.location)}
+              />
             }
           />,
           container,

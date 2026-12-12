@@ -13,7 +13,7 @@ import {
   positionAt,
 } from './locate'
 import { createLocationEaser } from './locationEaser'
-import { clearPhotoFragment, readPhotoFragment } from './photoFragment'
+import { clearFragment, photoFragment } from './photoFragment'
 import { scrollToCenter, trackPhotos } from './photoTracker'
 import type { RouteMap } from './routeMap'
 
@@ -21,8 +21,8 @@ export interface WalkMinimapOptions {
   locations: readonly PostImageLocation[]
   /** いま読んでいるページ */
   page: BlogPageNumber
-  /** 別のページにある写真が選ばれた index は locations の添字 */
-  onOtherPagePhotoSelect?: (index: number) => void
+  /** 別のページにある写真が選ばれた */
+  onOtherPagePhotoSelect?: (photo: PostImageLocation) => void
   onMapMoveStart?: () => void
 }
 
@@ -90,10 +90,12 @@ export const walkMinimap = definePrimitive({
     /** リンクで指定された写真へ移り 読者がスクロールするまで位置を保つ */
     const followPhotoLink = () => {
       if (window.scrollY !== linkedPhoto?.scrollY) linkedPhoto = undefined
-      const index = readPhotoFragment() ?? linkedPhoto?.index
+      const { hash } = window.location
+      const linkedIndex = locations.findIndex(photo => photoFragment(photo) === hash)
+      const index = linkedIndex < 0 ? linkedPhoto?.index : linkedIndex
       const target = anchors.find(anchor => anchor.index === index)
       if (!target) return
-      clearPhotoFragment()
+      if (linkedIndex >= 0) clearFragment()
       scrollToCenter(target, 'instant')
       linkedPhoto = { index: target.index, scrollY: window.scrollY }
     }
@@ -154,7 +156,7 @@ export const walkMinimap = definePrimitive({
         const location = locations[index]
         if (!location) return
         if (page !== 'all' && page !== location.page) {
-          options().onOtherPagePhotoSelect?.(index)
+          options().onOtherPagePhotoSelect?.(location)
           return
         }
         const anchor = anchors.find(a => a.index === index)
