@@ -221,6 +221,17 @@ describe('WalkMinimap', () => {
     expect(scrollTo).not.toHaveBeenCalled()
   })
 
+  it('URL で指定された写真より前に写真が増えても同じ写真に合わせ直す', () => {
+    window.history.replaceState(null, '', '/#photo-c')
+    const { show } = renderMinimap({ page: page2, photoKeys: ['c'] })
+    nextFrame()
+
+    const added = { id: 'd', key: 'd', page: 2, lat: 35.03, lng: 139 }
+    show({ page: page2, photoKeys: ['d', 'c'] }, [...locations.slice(0, 3), added, locations[3]])
+    nextFrame()
+    expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
+  })
+
   it('URL で指定された写真へ移るときに記事の冒頭から現在地をアニメーションさせない', () => {
     window.history.replaceState(null, '', '/#photo-a~2')
     renderMinimap()

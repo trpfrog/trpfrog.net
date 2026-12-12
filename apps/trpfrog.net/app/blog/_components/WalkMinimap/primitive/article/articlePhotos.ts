@@ -19,20 +19,20 @@ export function createArticlePhotos(
 ) {
   let anchors: ImageAnchor[] = []
   let tracking: ReturnType<typeof trackPhotos> | undefined
-  let linkedPhoto: { index: number; scrollY: number } | undefined
-
-  const findAnchor = (index: number | undefined) => anchors.find(anchor => anchor.index === index)
+  let linkedPhoto: { id: string; scrollY: number } | undefined
 
   /** リンクで指定された写真へ移り 読者がスクロールするまで位置を保つ */
   const followPhotoLink = () => {
     if (window.scrollY !== linkedPhoto?.scrollY) linkedPhoto = undefined
     const { hash } = window.location
-    const linkedIndex = getArticle().locations.findIndex(photo => photoFragment(photo) === hash)
-    const target = findAnchor(linkedIndex < 0 ? linkedPhoto?.index : linkedIndex)
-    if (!target) return
-    if (linkedIndex >= 0) clearFragment()
+    const { locations } = getArticle()
+    const hashPhoto = locations.find(photo => photoFragment(photo) === hash)
+    const id = hashPhoto?.id ?? linkedPhoto?.id
+    const target = anchors.find(({ index }) => locations[index]?.id === id)
+    if (!id || !target) return
+    if (hashPhoto) clearFragment()
     scrollToCenter(target, 'instant')
-    linkedPhoto = { index: target.index, scrollY: window.scrollY }
+    linkedPhoto = { id, scrollY: window.scrollY }
   }
 
   return {
@@ -52,7 +52,7 @@ export function createArticlePhotos(
     },
     remeasure: () => tracking?.remeasure(),
     scrollTo: (index: number) => {
-      const anchor = findAnchor(index)
+      const anchor = anchors.find(a => a.index === index)
       if (anchor) scrollToCenter(anchor, 'smooth')
     },
   }
