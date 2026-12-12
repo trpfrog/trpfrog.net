@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import { distanceMeters } from '../route/geo'
-import { positionAt } from '../route/route'
+import { distanceMeters, positionAt } from '../route'
 import { locate } from './locate'
 import { matchAnchors } from './photoAnchors'
 

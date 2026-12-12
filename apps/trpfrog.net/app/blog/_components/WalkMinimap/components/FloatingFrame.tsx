@@ -4,8 +4,7 @@ import { faXmark } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { Collapsible, CollapsiblePanel, CollapsibleTrigger } from '@ui-sdk/react/collapsible'
 
-import { WalkMinimapRoot } from '../primitive/parts'
-import type { WalkMinimapOptions } from '../primitive/walk-minimap'
+import { type WalkMinimapOptions, WalkMinimapRoot } from '../primitive'
 import { DirectionArrow, WalkedDistance } from './WalkStatus'
 
 import styles from './FloatingFrame.module.css'

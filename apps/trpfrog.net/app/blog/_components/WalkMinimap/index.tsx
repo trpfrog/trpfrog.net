@@ -12,12 +12,9 @@ import { useMediaQuery } from '@/hooks/useMediaQuery'
 import { blogPostPagePath } from '@blog/paths'
 
 import { useCurrentBlogPage } from '../useCurrentBlogPage'
-import { photoFragment } from './article/photoFragment'
-import { FloatingFrame } from './components/FloatingFrame'
-import { GoogleMapsLink } from './components/GoogleMapsLink'
-import { PhotoPoints } from './components/PhotoPoints'
-import { SidebarFrame } from './components/SidebarFrame'
-import { WalkMinimapMap, WalkMinimapPhotoPoints } from './primitive/parts'
+import { FloatingFrame, GoogleMapsLink, PhotoPoints, SidebarFrame } from './components'
+import { photoFragment } from './photoFragment'
+import { WalkMinimapMap, WalkMinimapPhotoPoints } from './primitive'
 
 import styles from './index.module.css'
 

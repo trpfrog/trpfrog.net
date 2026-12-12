@@ -14,7 +14,7 @@ import type { PostImageLocation } from '@trpfrog.net/posts'
 
 import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
 
-import { WalkMinimapPhoto } from '../primitive/parts'
+import { WalkMinimapPhoto } from '../primitive'
 
 import styles from './PhotoPoints.module.css'
 

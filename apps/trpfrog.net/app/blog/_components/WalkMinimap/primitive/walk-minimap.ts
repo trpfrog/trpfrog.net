@@ -2,16 +2,16 @@ import { css, definePrimitive, live } from '@ui-sdk/core'
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { type Article, createArticlePhotos } from '../article/articlePhotos'
-import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from '../map/mapView'
-import { createLocationEaser } from '../motion/locationEaser'
+import { type Article, createArticlePhotos } from './article'
+import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from './map'
+import { createLocationEaser } from './motion'
 import {
   cumulativeDistances,
   type CurrentLocation,
   distanceAt,
   isSameRoute,
   positionAt,
-} from '../route/route'
+} from './route'
 
 export interface WalkMinimapOptions extends Article {
   /** 別のページにある写真が選ばれた */

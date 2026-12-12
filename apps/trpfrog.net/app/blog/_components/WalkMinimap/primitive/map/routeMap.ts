@@ -2,8 +2,7 @@ import L from 'leaflet'
 
 import 'leaflet/dist/leaflet.css'
 
-import type { LatLng } from '../route/geo'
-import { type CurrentLocation, splitRoute } from '../route/route'
+import { type CurrentLocation, type LatLng, splitRoute } from '../route'
 
 import styles from './routeMap.module.css'
 

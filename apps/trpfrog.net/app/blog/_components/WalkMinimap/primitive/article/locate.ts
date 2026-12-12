@@ -1,7 +1,6 @@
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { interpolateDirection } from '../route/geo'
-import { cumulativeDistances, type RouteProgress, splitRoute } from '../route/route'
+import { cumulativeDistances, interpolateDirection, type RouteProgress, splitRoute } from '../route'
 import type { ImageAnchor } from './photoAnchors'
 
 const SCROLL_METERS_PER_VIEWPORT = 200

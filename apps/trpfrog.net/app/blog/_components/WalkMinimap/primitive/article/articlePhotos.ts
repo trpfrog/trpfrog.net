@@ -1,9 +1,9 @@
 import type { BlogPageNumber, PostImageLocation } from '@trpfrog.net/posts'
 
-import type { RouteProgress } from '../route/route'
+import { clearFragment, photoFragment } from '../../photoFragment'
+import type { RouteProgress } from '../route'
 import { locate } from './locate'
 import { type ImageAnchor, matchAnchors } from './photoAnchors'
-import { clearFragment, photoFragment } from './photoFragment'
 import { scrollToCenter, trackPhotos } from './photoTracker'
 
 export interface Article {

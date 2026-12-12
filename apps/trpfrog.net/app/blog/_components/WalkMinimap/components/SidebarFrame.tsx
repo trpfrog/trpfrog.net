@@ -2,8 +2,7 @@ import type { ReactNode } from 'react'
 
 import { Block } from '@/components/molecules/Block'
 
-import { WalkMinimapRoot } from '../primitive/parts'
-import type { WalkMinimapOptions } from '../primitive/walk-minimap'
+import { type WalkMinimapOptions, WalkMinimapRoot } from '../primitive'
 import { DirectionArrow, WalkedDistance } from './WalkStatus'
 
 import styles from './SidebarFrame.module.css'

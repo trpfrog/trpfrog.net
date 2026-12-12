@@ -18,7 +18,7 @@ const routeMap = vi.hoisted(() => ({
   remove: vi.fn<() => void>(),
   moveMap: (_visiblePhotos: number[]) => {},
 }))
-vi.mock('../map/routeMap', () => ({
+vi.mock('./map/routeMap', () => ({
   createRouteMap: (
     _container: HTMLElement,
     options: {

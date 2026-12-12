@@ -1,7 +1,7 @@
 import { faLocationArrow } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
-import { WalkMinimapDirection, WalkMinimapDistance } from '../primitive/parts'
+import { WalkMinimapDirection, WalkMinimapDistance } from '../primitive'
 
 import styles from './WalkStatus.module.css'
 

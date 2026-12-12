@@ -6,7 +6,7 @@ import type { PostImageLocation } from '@trpfrog.net/posts'
 
 import { thumbHashToBlurDataURL } from '@/lib/thumbhash'
 
-import { WalkMinimapNearestPhoto } from '../primitive/parts'
+import { WalkMinimapNearestPhoto } from '../primitive'
 
 import styles from './GoogleMapsLink.module.css'
 

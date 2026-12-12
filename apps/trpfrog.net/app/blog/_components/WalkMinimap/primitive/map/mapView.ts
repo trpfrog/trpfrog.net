@@ -1,5 +1,4 @@
-import type { LatLng } from '../route/geo'
-import type { CurrentLocation } from '../route/route'
+import type { CurrentLocation, LatLng } from '../route'
 import type { RouteMap } from './routeMap'
 
 export interface MapViewState {
