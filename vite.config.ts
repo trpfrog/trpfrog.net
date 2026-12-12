@@ -7,6 +7,22 @@ const noDistImports = {
   message: 'Import the package by its name instead of reaching into dist/.',
 }
 
+// 脆弱性の影響が大きいので手元でしか動かないコードに限る
+const localOnlyImports = Object.entries({
+  sharp: 'parses images in native code',
+  'heic-decode': 'parses images in native code compiled to Wasm',
+  'exiftool-vendored': 'runs the ExifTool command',
+  clipboardy: 'runs OS commands',
+  'happy-dom': 'can run scripts in the HTML it loads outside of a sandbox',
+  child_process: 'runs OS commands',
+  'node:child_process': 'runs OS commands',
+  vm: 'runs code without a security boundary',
+  'node:vm': 'runs code without a security boundary',
+}).map(([name, risk]) => ({
+  name,
+  message: `It ${risk}. Use it only in code that never reaches production, such as apps/dev-blog-server.`,
+}))
+
 export default defineConfig({
   staged: {
     '*': 'vp check --fix',
@@ -36,7 +52,10 @@ export default defineConfig({
     ],
     ignorePatterns: ['out', 'dist', 'build', 'coverage', '.cloudflare', '.next', 'next-env.d.ts'],
     rules: {
-      'eslint/no-restricted-imports': ['error', { patterns: [noDistImports] }],
+      'eslint/no-restricted-imports': [
+        'error',
+        { patterns: [noDistImports], paths: localOnlyImports },
+      ],
       // React Compiler 系のうち、デフォルト (correctness) に含まれないもの。
       // react/todo は Compiler が未対応の構文を知らせるだけなので入れない
       'react/rules-of-hooks': 'error',
@@ -162,6 +181,12 @@ export default defineConfig({
         },
       },
       {
+        files: ['apps/dev-blog-server/**/*.{js,jsx,ts,tsx}', 'update-tour.ts'],
+        rules: {
+          'eslint/no-restricted-imports': ['error', { patterns: [noDistImports] }],
+        },
+      },
+      {
         files: ['apps/trpfrog.net/**/*.{js,jsx,ts,tsx}'],
         rules: {
           'eslint/no-restricted-imports': [
@@ -169,6 +194,7 @@ export default defineConfig({
             {
               patterns: ['@/app/blog/*', noDistImports],
               paths: [
+                ...localOnlyImports,
                 {
                   name: '@trpfrog.net/posts/fs',
                   message:
