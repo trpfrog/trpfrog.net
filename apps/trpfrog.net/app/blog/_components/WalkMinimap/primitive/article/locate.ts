@@ -1,6 +1,6 @@
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { cumulativeDistances, interpolateDirection, type RouteProgress, splitRoute } from '../route'
+import { interpolateDirection, routeLength, type RouteProgress, splitRoute } from '../route'
 import type { ImageAnchor } from './photoAnchors'
 
 const SCROLL_METERS_PER_VIEWPORT = 200
@@ -53,9 +53,9 @@ export function locate(
   if (!to || center <= start + PHOTO_CENTER_TOLERANCE_PX) return atAnchor(locations, before.index)
 
   // 本文に見つからない写真が間にあっても ルートの線に沿って進める
-  const segments = splitRoute(locations.slice(before.index, after.index + 1))
-  if (segments.length > 1) return atAnchor(locations, before.index)
-  const distance = cumulativeDistances(segments.flat()).at(-1) ?? 0
+  const betweenAnchors = locations.slice(before.index, after.index + 1)
+  if (splitRoute(betweenAnchors).length > 1) return atAnchor(locations, before.index)
+  const distance = routeLength(betweenAnchors)
 
   const span = end - start
   const t = (center - start) / span

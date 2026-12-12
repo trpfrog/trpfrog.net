@@ -5,7 +5,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { Collapsible, CollapsiblePanel, CollapsibleTrigger } from '@ui-sdk/react/collapsible'
 
 import { type WalkMinimapOptions, WalkMinimapRoot } from '../primitive'
-import { DirectionArrow, WalkedDistance } from './WalkStatus'
+import { DirectionArrow } from './DirectionArrow'
 
 import styles from './FloatingFrame.module.css'
 
@@ -25,7 +25,6 @@ export function FloatingFrame({ children, ...options }: Props) {
         aria-label={open ? '撮影地点の地図を閉じる' : '撮影地点の地図を開く'}
       >
         {open ? <FontAwesomeIcon icon={faXmark} /> : <DirectionArrow />}
-        <WalkedDistance />
       </CollapsibleTrigger>
     </WalkMinimapRoot>
   )

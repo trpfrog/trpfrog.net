@@ -10,7 +10,7 @@ import {
 } from '@trpfrog.net/posts'
 import { validate } from '@trpfrog.net/utils'
 
-import { WalkMinimapDistance, WalkMinimapMap, WalkMinimapPhoto, WalkMinimapRoot } from '.'
+import { WalkMinimapMap, WalkMinimapNearestPhoto, WalkMinimapPhoto, WalkMinimapRoot } from '.'
 
 const routeMap = vi.hoisted(() => ({
   create: vi.fn<(options: { locations: readonly unknown[] }) => void>(),
@@ -65,7 +65,13 @@ function renderMinimap(
         page={page}
         onOtherPagePhotoSelect={onOtherPagePhotoSelect}
       >
-        <WalkMinimapDistance data-testid="distance">{({ walked }) => walked}</WalkMinimapDistance>
+        <WalkMinimapNearestPhoto
+          render={(props, { location }) => (
+            <span {...props} data-testid="nearest-photo">
+              {location?.id}
+            </span>
+          )}
+        />
         <WalkMinimapMap />
         {route.map((_location, index) => (
           <WalkMinimapPhoto key={index} value={index} href={`#${index}`}>
@@ -125,11 +131,11 @@ describe('WalkMinimap', () => {
   it('ページを切り替えたときに前のページから現在地をアニメーションさせない', () => {
     const { show } = renderMinimap()
     nextFrame()
-    expect(screen.getByTestId('distance')).toHaveTextContent('0.0km')
+    expect(screen.getByTestId('nearest-photo').textContent).toBe('a')
 
     show({ page: page2, photoKeys: ['c'] })
     nextFrame()
-    expect(screen.getByTestId('distance')).toHaveTextContent('4.4km')
+    expect(screen.getByTestId('nearest-photo').textContent).toBe('c')
   })
 
   it('非表示のまま残っている前のページの写真は現在地の計算に入れない', () => {
@@ -139,7 +145,7 @@ describe('WalkMinimap', () => {
       hiddenPhotoKeys: ['a', 'b', 'a'],
     })
     nextFrame()
-    expect(screen.getByTestId('distance')).toHaveTextContent('1.1km')
+    expect(screen.getByTestId('nearest-photo').textContent).toBe('b')
   })
 
   it.each([
@@ -219,7 +225,7 @@ describe('WalkMinimap', () => {
     window.history.replaceState(null, '', '/#photo-a~2')
     renderMinimap()
     nextFrame()
-    expect(screen.getByTestId('distance')).toHaveTextContent('2.2km')
+    expect(screen.getByTestId('nearest-photo').textContent).toBe('a~2')
   })
 
   it('地図を動かしただけでは現在地へ戻さない', async () => {

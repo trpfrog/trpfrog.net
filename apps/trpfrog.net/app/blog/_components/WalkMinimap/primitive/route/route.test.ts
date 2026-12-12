@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import { cumulativeDistances, distanceAt, positionAt, splitRoute } from './route'
+import { positionAt, routeLength, splitRoute } from './route'
 
 // 緯度 0.001 度はおよそ 111m
 const point = (key: string, lat: number, direction?: number) => ({
@@ -19,22 +19,10 @@ describe('splitRoute', () => {
   })
 })
 
-describe('cumulativeDistances', () => {
-  it('補完しない区間の距離は足さない', () => {
-    const [a, b, c] = cumulativeDistances(locations)
-    expect(a).toBe(0)
-    expect(b).toBeCloseTo(111, 0)
-    expect(c).toBe(b)
-  })
-})
-
-describe('distanceAt', () => {
-  it('地点の間を按分する', () => {
-    expect(distanceAt([0, 100, 300], 1.5)).toBe(200)
-  })
-
-  it('最後の地点より先は最後の距離のまま', () => {
-    expect(distanceAt([0, 100], 1)).toBe(100)
+describe('routeLength', () => {
+  it('地点の間の距離を足し合わせる', () => {
+    const route = [point('a', 35), point('b', 35.001), point('a', 35)]
+    expect(routeLength(route)).toBeCloseTo(222, 0)
   })
 })
 

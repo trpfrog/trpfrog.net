@@ -30,22 +30,10 @@ export function splitRoute(locations: readonly LatLng[]): LatLng[][] {
   return segments
 }
 
-/** 各地点までに歩いた距離 補完しない区間は足さない */
-export function cumulativeDistances(locations: readonly LatLng[]): number[] {
-  let total = 0
-  return locations.map((location, i) => {
-    const previous = locations[i - 1]
-    if (previous && isLinked(previous, location)) total += distanceMeters(previous, location)
-    return total
-  })
-}
-
-/** 進み具合に応じて 歩いた距離を地点の間で按分する */
-export function distanceAt(distances: readonly number[], progress: number): number {
-  const i = Math.floor(progress)
-  const from = distances[i] ?? distances.at(-1) ?? 0
-  const to = distances[i + 1] ?? from
-  return from + (to - from) * (progress - i)
+export function routeLength(locations: readonly LatLng[]): number {
+  return locations
+    .slice(1)
+    .reduce((total, location, i) => total + distanceMeters(locations[i], location), 0)
 }
 
 /** ルート上の進み具合を位置に直す 地点の間は直線で結ぶ */

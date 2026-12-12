@@ -1,10 +1,9 @@
 export { distanceMeters, interpolateDirection, type LatLng } from './geo'
 export {
-  cumulativeDistances,
   type CurrentLocation,
-  distanceAt,
   isSameRoute,
   positionAt,
+  routeLength,
   type RouteProgress,
   splitRoute,
 } from './route'

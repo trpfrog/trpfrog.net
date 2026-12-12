@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import { Block } from '@/components/molecules/Block'
 
 import { type WalkMinimapOptions, WalkMinimapRoot } from '../primitive'
-import { DirectionArrow, WalkedDistance } from './WalkStatus'
+import { DirectionArrow } from './DirectionArrow'
 
 import styles from './SidebarFrame.module.css'
 
@@ -20,7 +20,6 @@ export function SidebarFrame({ children, ...options }: Props) {
       <header className={styles.heading}>
         <DirectionArrow />
         <span>徒歩ルート</span>
-        <WalkedDistance className={styles.distance} />
       </header>
       {children}
     </WalkMinimapRoot>

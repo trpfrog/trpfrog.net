@@ -1,9 +1,9 @@
 import { faLocationArrow } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
-import { WalkMinimapDirection, WalkMinimapDistance } from '../primitive'
+import { WalkMinimapDirection } from '../primitive'
 
-import styles from './WalkStatus.module.css'
+import styles from './DirectionArrow.module.css'
 
 export function DirectionArrow() {
   return (
@@ -11,8 +11,4 @@ export function DirectionArrow() {
       <FontAwesomeIcon icon={faLocationArrow} />
     </WalkMinimapDirection>
   )
-}
-
-export function WalkedDistance({ className }: { className?: string }) {
-  return <WalkMinimapDistance className={className}>{({ walked }) => walked}</WalkMinimapDistance>
 }

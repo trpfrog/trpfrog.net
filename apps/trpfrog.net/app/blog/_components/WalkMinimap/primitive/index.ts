@@ -5,7 +5,6 @@ import { walkMinimap } from './walk-minimap'
 export const {
   Root: WalkMinimapRoot,
   Direction: WalkMinimapDirection,
-  Distance: WalkMinimapDistance,
   Map: WalkMinimapMap,
   PhotoPoints: WalkMinimapPhotoPoints,
   Photo: WalkMinimapPhoto,
@@ -13,7 +12,6 @@ export const {
 } = createParts(walkMinimap, {
   root: 'div',
   direction: 'span',
-  distance: 'span',
   map: 'div',
   'photo-points': 'div',
   photo: 'a',

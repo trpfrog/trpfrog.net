@@ -5,13 +5,7 @@ import type { PostImageLocation } from '@trpfrog.net/posts'
 import { type Article, createArticlePhotos } from './article'
 import { createMapView, EMPTY_MAP_VIEW, type MapViewState } from './map'
 import { createLocationEaser } from './motion'
-import {
-  cumulativeDistances,
-  type CurrentLocation,
-  distanceAt,
-  isSameRoute,
-  positionAt,
-} from './route'
+import { type CurrentLocation, isSameRoute, positionAt } from './route'
 
 export interface WalkMinimapOptions extends Article {
   /** 別のページにある写真が選ばれた */
@@ -21,15 +15,12 @@ export interface WalkMinimapOptions extends Article {
 
 interface WalkMinimapState extends MapViewState {
   current: CurrentLocation | undefined
-  walkedMeters: number
   nearestPhoto: PostImageLocation | undefined
 }
 
 /** 新しいタブで開くなどの修飾キー付きのクリックはリンクのまま通す */
 const isPlainClick = (event: MouseEvent) =>
   event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey
-
-const formatKilometers = (meters: number) => `${(meters / 1000).toFixed(1)}km`
 
 export const walkMinimap = definePrimitive({
   name: 'walk-minimap',
@@ -39,17 +30,15 @@ export const walkMinimap = definePrimitive({
     onOtherPagePhotoSelect: 'callback',
     onMapMoveStart: 'callback',
   },
-  live: ['current', 'walkedMeters', 'nearestPhoto'],
+  live: ['current', 'nearestPhoto'],
   state: (_options: WalkMinimapOptions): WalkMinimapState => ({
     current: undefined,
-    walkedMeters: 0,
     nearestPhoto: undefined,
     ...EMPTY_MAP_VIEW,
   }),
   api: context => {
     const { store, options } = context
     let { locations, page } = options()
-    let distances = cumulativeDistances(locations)
 
     const mapView = createMapView({
       getLocations: () => locations,
@@ -64,7 +53,6 @@ export const walkMinimap = definePrimitive({
         const current = position && { ...position, ...progress }
         store.set({
           current,
-          walkedMeters: current ? distanceAt(distances, current.progress) : 0,
           nearestPhoto: current && locations[Math.round(current.progress)],
         })
         mapView.showCurrent(current)
@@ -76,7 +64,6 @@ export const walkMinimap = definePrimitive({
       if (next.locations === locations && next.page === page) return
       const isRouteChanged = !isSameRoute(next.locations, locations)
       ;({ locations, page } = next)
-      distances = cumulativeDistances(locations)
       // 前のページの現在地から動かさない
       easer.clear()
       if (isRouteChanged) mapView.redraw()
@@ -106,9 +93,6 @@ export const walkMinimap = definePrimitive({
       live: live(state => ({
         style: css({ '--direction': `${state.current?.direction ?? 45}deg` }),
       })),
-    }),
-    distance: slot<{}, { walked: string }>({
-      state: state => ({ walked: formatKilometers(state.walkedMeters) }),
     }),
     map: slot({ bind: (el, part) => part.api.mountMap(el) }),
     'photo-points': slot<{}, { photoPoints: readonly HTMLElement[] }>({
