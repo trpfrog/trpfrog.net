@@ -45,7 +45,7 @@
 - **振る舞いは primitive に、見た目とルーティングは React に置く。**
 - **primitive の中でも、ui-sdk の behavior を先に探す。** フォーカスの移動は `createRovingFocus`、値の変更は `createChange`、操作の通知は `dispatch` に任せる。
 - **合う behavior がなければ、自前の behavior に切り出す。** 汎用の仕組みと機能固有の判断を分け、`primitive/behaviors/` に置く。共通の場所へ移すのは、2 つ目の使い道が出てからでよい。
-- **自前の behavior も、形は ui-sdk にそろえる。** 近い behavior があれば包み、戻り値の形を変えない。後始末は `context.onDestroy` か、`bind` が返す関数に任せ、使う側に `stop` を呼ばせない。
+- **自前の behavior も、形は ui-sdk にそろえる。** 近い behavior があれば包み、戻り値の形を変えない。後始末は `context.onDestroy` か、`bind` が返す関数に任せ、使う側に `stop` を呼ばせない。`context` は、state や `onDestroy` を使うときだけ、使うメンバーに絞って最初の引数で受け取る。
 - **見せるだけの部品は primitive にしない。** ふつうの React コンポーネントで足りる。
 - **欲しい機能が新しい版にないか確かめる。** 更新するときは変更内容を読み、機能の追加とは PR を分ける。
 
