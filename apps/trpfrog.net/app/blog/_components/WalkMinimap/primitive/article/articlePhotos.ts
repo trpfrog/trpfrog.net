@@ -6,6 +6,7 @@ import { locate } from './locate'
 import { type MatchedPhoto, matchPhotosToLocations } from './matchPhotosToLocations'
 import { measurePhotos } from './measurePhotos'
 import { createPhotoNavigation } from './photoNavigation'
+import { groupIntoRows, type PhotoRow } from './photoRows'
 
 export interface Article {
   route: Route<PostImageLocation>
@@ -26,19 +27,19 @@ export function createArticlePhotos({
   onReadingPositionChange: (position: ReadingPosition | undefined) => void
   onLinkedPhotoReach: () => void
 }) {
-  let matchedPhotos: MatchedPhoto[] = []
+  let rows: PhotoRow<MatchedPhoto>[] = []
 
   const navigation = createPhotoNavigation({ onLinkedPhotoReach })
   const pageScroll = createPageScroll({
     // 本文が後から流れてきたり画像が読み込まれたりすると位置がずれるので測り直す
     onLayout: () => {
       const { route, page } = getArticle()
-      matchedPhotos = matchPhotosToLocations(route.photos, page, measurePhotos())
-      navigation.onLayout(matchedPhotos)
+      rows = matchPhotosToLocations(route.photos, page, groupIntoRows(measurePhotos()))
+      navigation.onLayout(rows.flatMap(row => row.photos))
     },
     onViewportChange: viewport =>
       onReadingPositionChange(
-        locate(getArticle().route, matchedPhotos, viewport, {
+        locate(getArticle().route, rows, viewport, {
           preferredPhotoId: navigation.getSelectedPhotoId(),
         }),
       ),
