@@ -19,6 +19,23 @@ describe('formatArticleImageSrc', () => {
     ).toBe('/blog/a.jpg?w=640&lat=35.65858&lng=139.74543&dir=182.5')
   })
 
+  it.each([
+    { lat: 35.658589, lng: 139.745439, query: 'lat=35.65858&lng=139.74543' },
+    { lat: -33.856789, lng: -70.123456, query: 'lat=-33.85678&lng=-70.12345' },
+    { lat: 1.00001, lng: 0.000009, query: 'lat=1.00001&lng=0' },
+  ])('緯度 $lat と経度 $lng は小数第 5 位までで切り捨てる', ({ lat, lng, query }) => {
+    expect(formatArticleImageSrc({ key: 'a.jpg', location: { lat, lng } })).toBe(`/a.jpg?${query}`)
+  })
+
+  it('書いた座標を読んで書き直しても変わらない', () => {
+    const coordinates = Array.from({ length: 2000 }, (_, i) => (13900000 + i * 37) / 1e5)
+    const rewritten = coordinates.map(lng => {
+      const src = formatArticleImageSrc({ key: 'a.jpg', location: { lat: 35, lng } })
+      return parseArticleImageSrc(src).location?.lng
+    })
+    expect(rewritten).toEqual(coordinates)
+  })
+
   it('情報がなければクエリを付けない', () => {
     expect(formatArticleImageSrc({ key: 'blog/a.jpg' })).toBe('/blog/a.jpg')
   })

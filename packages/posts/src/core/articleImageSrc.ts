@@ -14,6 +14,15 @@ export interface ArticleImageSrc {
   location?: ArticleImageLocation
 }
 
+// 約 1m の精度
+const coordinateFractionDigits = 5
+
+/** 掛け算で切り捨てると誤差で最後の桁がずれるので文字列で切る */
+function truncateCoordinate(degrees: number) {
+  const [integer, fraction = ''] = degrees.toFixed(10).split('.')
+  return Number(`${integer}.${fraction.slice(0, coordinateFractionDigits)}`)
+}
+
 export function formatArticleImageSrc({
   key,
   width,
@@ -26,8 +35,8 @@ export function formatArticleImageSrc({
   if (height) params.set('h', String(height))
   if (thumbHash) params.set('th', thumbHash)
   if (location) {
-    params.set('lat', String(location.lat))
-    params.set('lng', String(location.lng))
+    params.set('lat', String(truncateCoordinate(location.lat)))
+    params.set('lng', String(truncateCoordinate(location.lng)))
     if (location.direction !== undefined) params.set('dir', String(location.direction))
   }
   const query = params.toString()

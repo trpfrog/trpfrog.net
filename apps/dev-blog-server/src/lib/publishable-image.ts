@@ -1,22 +1,14 @@
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
-import { tmpdir } from 'node:os'
+import { readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 
 import { exiftool } from 'exiftool-vendored'
 import decodeHeic from 'heic-decode'
 import sharp from 'sharp'
 
+import { withTempDir } from './temp-dir'
+
 const jpegQuality = 90
 const metadataNeededForDisplay = ['Orientation', 'ICC_Profile']
-
-async function withTempDir<T>(fn: (dir: string) => Promise<T>) {
-  const dir = await mkdtemp(path.join(tmpdir(), 'dev-blog-image-'))
-  try {
-    return await fn(dir)
-  } finally {
-    await rm(dir, { recursive: true, force: true })
-  }
-}
 
 /** sharp は出力にメタデータを書かないので撮影場所なども残らない */
 async function heicToJpeg(image: Uint8Array) {
