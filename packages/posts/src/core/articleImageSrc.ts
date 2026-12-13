@@ -1,12 +1,17 @@
 import * as v from 'valibot'
 
-import { safeValidateUnknown } from '@trpfrog.net/utils'
+import { type InferSchemaOutput, safeValidateUnknown } from '@trpfrog.net/utils'
+
+/** 徒歩ルートでの例外 exclude はルートに含めず break は一つ前の地点とつながない */
+const RouteOptionSchema = v.picklist(['exclude', 'break'])
 
 /** 撮影地点 direction は真北から時計回りの度数 */
 export interface ArticleImageLocation {
   lat: number
   lng: number
   direction?: number
+  /** なければ前後の地点とつなぐ */
+  route?: InferSchemaOutput<typeof RouteOptionSchema>
 }
 
 /** 記事の画像構文に書く src で 大きさと ThumbHash と撮影地点をクエリに持つ */
@@ -43,6 +48,7 @@ export function formatArticleImageSrc({
     params.set('lat', String(truncateCoordinate(location.lat)))
     params.set('lng', String(truncateCoordinate(location.lng)))
     if (location.direction !== undefined) params.set('dir', String(location.direction))
+    if (location.route) params.set('route', location.route)
   }
   const query = params.toString()
   return `/${key}${query ? `?${query}` : ''}`
@@ -51,14 +57,20 @@ export function formatArticleImageSrc({
 /** クエリの文字列を度数にする */
 const DegreesSchema = v.pipe(v.string(), v.decimal(), v.toNumber())
 
-/** 緯度経度が正しくなければ全体を捨て 向きだけが正しくなければ向きを捨てる */
+/** 緯度経度が正しくなければ全体を捨て 向きやルートの指定だけが正しくなければその値を捨てる */
 const LocationQuerySchema = v.pipe(
   v.object({
     lat: v.pipe(DegreesSchema, v.minValue(-90), v.maxValue(90)),
     lng: v.pipe(DegreesSchema, v.minValue(-180), v.maxValue(180)),
     dir: v.fallback(v.optional(DegreesSchema), undefined),
+    route: v.fallback(v.optional(RouteOptionSchema), undefined),
   }),
-  v.transform(({ lat, lng, dir }): ArticleImageLocation => ({ lat, lng, direction: dir })),
+  v.transform(({ lat, lng, dir, route }): ArticleImageLocation => ({
+    lat,
+    lng,
+    direction: dir,
+    route,
+  })),
 )
 
 /** 記事に書かれた src を画像の key と付加情報に分ける */
