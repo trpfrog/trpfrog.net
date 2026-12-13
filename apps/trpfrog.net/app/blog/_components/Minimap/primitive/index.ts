@@ -1,6 +1,7 @@
 import { createParts } from '@ui-sdk/react/primitive'
 
-import { createRootWithState } from './createRootWithState'
+import { createRootWithState } from '@/lib/createRootWithState'
+
 import { minimap } from './minimap'
 
 const { Root, useRootState } = createRootWithState(minimap)
