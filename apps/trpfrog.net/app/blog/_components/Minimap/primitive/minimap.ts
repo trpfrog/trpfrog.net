@@ -32,7 +32,7 @@ interface PhotoPoint extends PhotoMarker {
   photo: PostImageLocation
 }
 
-export interface MinimapState {
+interface MinimapState {
   photoPoints: readonly PhotoPoint[]
   visiblePhotoIndexes: readonly number[]
   currentLocation: RouteLocation | undefined
