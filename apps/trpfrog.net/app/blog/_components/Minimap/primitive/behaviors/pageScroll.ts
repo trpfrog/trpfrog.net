@@ -5,8 +5,8 @@ export interface Viewport {
 }
 
 /**
- * ページのスクロールと高さの変化を 1 フレームに 1 回にまとめて知らせる
- * 高さが変わったときは onLayout の後に onViewportChange を呼ぶ
+ * ページのスクロールと 高さや画面の大きさの変化を 1 フレームに 1 回にまとめて知らせる
+ * 高さや画面の大きさが変わったときは onLayout の後に onViewportChange を呼ぶ
  */
 export function createPageScroll(handlers: {
   onLayout: () => void
@@ -40,12 +40,14 @@ export function createPageScroll(handlers: {
       const observer = new ResizeObserver(refresh)
       observer.observe(document.body)
       window.addEventListener('scroll', schedule, { passive: true })
+      window.addEventListener('resize', refresh)
       isBound = true
       refresh()
       return () => {
         isBound = false
         observer.disconnect()
         window.removeEventListener('scroll', schedule)
+        window.removeEventListener('resize', refresh)
         cancelAnimationFrame(frame)
         frame = 0
       }

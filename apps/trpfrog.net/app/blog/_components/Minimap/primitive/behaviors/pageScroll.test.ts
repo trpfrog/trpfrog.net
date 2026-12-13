@@ -78,6 +78,7 @@ describe('createPageScroll', () => {
 
   it.each([
     ['ページの高さが変わったとき', () => changePageHeight()],
+    ['画面の大きさが変わったとき', () => window.dispatchEvent(new Event('resize'))],
     ['refresh を呼んだとき', (refresh: () => void) => refresh()],
   ])('%s は同じフレームのスクロールより先に onLayout を呼ぶ', (_name, changeLayout) => {
     const { bind, refresh, eventsInNextFrame } = setup()
@@ -86,6 +87,16 @@ describe('createPageScroll', () => {
     scrollPageTo(50)
     changeLayout(refresh)
     expect(eventsInNextFrame()).toEqual(['layout', { top: 50, bottom: 850 }])
+  })
+
+  it('画面の高さだけが変わっても 新しい範囲を知らせる', () => {
+    const { bind, eventsInNextFrame } = setup()
+    vi.stubGlobal('scrollY', 100)
+    bind()
+    eventsInNextFrame()
+    vi.stubGlobal('innerHeight', 1000)
+    window.dispatchEvent(new Event('resize'))
+    expect(eventsInNextFrame()).toEqual(['layout', { top: 100, bottom: 1100 }])
   })
 
   it('後始末をすると 予約済みの分も含めて知らせない', () => {
@@ -97,6 +108,7 @@ describe('createPageScroll', () => {
     expect(eventsInNextFrame()).toEqual([])
 
     scrollPageTo(10)
+    window.dispatchEvent(new Event('resize'))
     refresh()
     expect(eventsInNextFrame()).toEqual([])
   })
