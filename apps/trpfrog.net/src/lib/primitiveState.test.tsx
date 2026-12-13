@@ -7,15 +7,28 @@ import { PrimitiveRoot, usePrimitiveState } from './primitiveState'
 const counter = definePrimitive({
   name: 'test-counter',
   options: { step: 'value', onPress: 'callback' },
-  state: (_options: { step: number; onPress?: () => void }) => ({ count: 0, pressed: 0 }),
+  live: ['pointerX'],
+  state: (_options: { step: number; onPress?: () => void }) => ({
+    count: 0,
+    pressed: 0,
+    pointerX: 0,
+  }),
   api: ({ store, options }) => ({
     press: () => {
       const { count, pressed } = store.get()
       store.set({ count: count + options().step, pressed: pressed + 1 })
       options().onPress?.()
     },
+    move: (pointerX: number) => store.set({ pointerX }),
   }),
-  slots: slot => ({ root: slot({ on: { click: (_event, { api }) => api.press() } }) }),
+  slots: slot => ({
+    root: slot({
+      on: {
+        click: (_event, { api }) => api.press(),
+        pointermove: (event, { api }) => api.move(event.clientX),
+      },
+    }),
+  }),
 })
 const Count = () => <output>{usePrimitiveState(counter, state => state.count)}</output>
 
@@ -71,6 +84,27 @@ describe('PrimitiveRoot と usePrimitiveState', () => {
     expect(onRender).not.toHaveBeenCalled()
     await press()
     expect(onRender).toHaveBeenLastCalledWith(true)
+  })
+
+  it('live のキーは読んでいる部品だけを変わるたびに描き直す', async () => {
+    const onCountRender = vi.fn<() => void>()
+    const PointerX = () => <p>{usePrimitiveState(counter, state => state.pointerX)}</p>
+    const CountWithSpy = () => {
+      onCountRender()
+      return <output>{usePrimitiveState(counter, state => state.count)}</output>
+    }
+    render(
+      <PrimitiveRoot primitive={counter} data-testid="root" step={1}>
+        <PointerX />
+        <CountWithSpy />
+      </PrimitiveRoot>,
+    )
+    onCountRender.mockClear()
+    for (const clientX of [10, 20]) {
+      await act(async () => void fireEvent.pointerMove(screen.getByTestId('root'), { clientX }))
+      expect(screen.getByText(clientX)).toBeInTheDocument()
+    }
+    expect(onCountRender).not.toHaveBeenCalled()
   })
 
   it('別の primitive の Root を挟んでも外側の状態を読める', async () => {

@@ -54,7 +54,10 @@ export function PrimitiveRoot<P extends Primitive>({
   )
 }
 
-/** 選んだ値が変わったときだけ描き直す select は状態が同じなら同じ値を返す */
+/**
+ * 選んだ値が変わったときだけ描き直す select は状態が同じなら同じ値を返す
+ * live のキーも変わるたびに描き直すので 動き続ける値は slot の live で要素へ直接書く
+ */
 export function usePrimitiveState<P extends Primitive, Value>(
   primitive: P,
   select: (state: TypesOf<P>['state']) => Value,
