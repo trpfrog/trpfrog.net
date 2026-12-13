@@ -8,7 +8,7 @@ import { useMediaQuery } from '@/hooks/useMediaQuery'
 import { blogPostPagePath } from '@blog/paths'
 
 import { useCurrentBlogPage } from '../useCurrentBlogPage'
-import { Minimap } from './components/Minimap'
+import { MinimapLayout } from './components/MinimapLayout'
 import { clearFragment, photoFragment, useLinkedPhotoId } from './photoFragment'
 
 /** 記事のサイドバーが出る幅 layout.module.css と揃える */
@@ -21,7 +21,7 @@ type Props = {
 }
 
 /** 記事の写真をたどった徒歩ルートの地図 撮影地点がなければ何も出さない */
-export function WalkMinimap(props: Props) {
+export function Minimap(props: Props) {
   if (props.locations.length === 0) return null
   // 別の記事へ移ったら前の記事の状態を持ち越さない
   return <MinimapPlacement key={props.slug} {...props} />
@@ -45,7 +45,7 @@ function MinimapContent({ slug, locations, placement }: Props) {
     blogPostPagePath(slug, photo.page) + photoFragment(photo.id)
 
   return (
-    <Minimap
+    <MinimapLayout
       placement={placement}
       locations={locations}
       page={page}

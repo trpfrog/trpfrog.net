@@ -8,8 +8,8 @@ import { ArticleHeader } from '@blog/_components/ArticleHeader'
 import { ArticleSidebar } from '@blog/_components/ArticleSidebar'
 import { ArticleSkeleton } from '@blog/_components/ArticleSkeleton'
 import { EntryButtons } from '@blog/_components/EntryButtons'
+import { Minimap } from '@blog/_components/Minimap'
 import { RelatedPosts } from '@blog/_components/RelatedPosts'
-import { WalkMinimap } from '@blog/_components/WalkMinimap'
 import { fetchPhotoLocations, fetchPost, fetchPostList } from '@blog/rpc'
 
 import styles from './layout.module.css'
@@ -45,7 +45,7 @@ export default async function Layout(props: LayoutProps<'/blog/[slug]'>) {
       </Block>
       <RelatedPosts tag={tag} relatedPosts={relatedPosts} />
       {/* サイドバーの地図とは画面の幅で出し分ける */}
-      <WalkMinimap placement="floating" slug={slug} locations={imageLocations} />
+      <Minimap placement="floating" slug={slug} locations={imageLocations} />
     </MainWrapper>
   )
 }

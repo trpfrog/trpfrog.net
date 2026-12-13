@@ -41,7 +41,7 @@
 `apps/trpfrog.net` の話。使い方は `apps/trpfrog.net/AGENTS.md` の ui-sdk の節を見る。
 
 - **操作のある部品は、まず ui-sdk で作れないか調べる。** 自前の実装や別のライブラリを足すのは、その後にする。
-- **足りない部品は ui-sdk の primitive として作る。** `useEffect` や `ref` で状態、イベント、DOM の操作をつなぎ始めたら、primitive にする合図と考える。例は `AnglePicker` と `WalkMinimap`。
+- **足りない部品は ui-sdk の primitive として作る。** `useEffect` や `ref` で状態、イベント、DOM の操作をつなぎ始めたら、primitive にする合図と考える。例は `AnglePicker` と `Minimap`。
 - **振る舞いは primitive に、見た目とルーティングは React に置く。** URL の読み書きもルーティングに含める。primitive が `window.location` を直接読むと、使う側とのつながりが props に現れない。
 - **primitive の中でも、ui-sdk の behavior を先に探す。** フォーカスの移動は `createRovingFocus`、値の変更は `createChange`、操作の通知は `dispatch` に任せる。
 - **合う behavior がなければ、自前の behavior に切り出す。** 汎用の仕組みと機能固有の判断を分け、`primitive/behaviors/` に置く。共通の場所へ移すのは、2 つ目の使い道が出てからでよい。

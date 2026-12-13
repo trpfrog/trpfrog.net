@@ -5,9 +5,9 @@ import { BlogPost, PostImageLocation } from '@trpfrog.net/posts'
 import { Block } from '@/components/molecules/Block'
 import { StickToTop } from '@/components/organisms/Header'
 import { ArticleCard } from '@blog/_components/ArticleCard'
+import { Minimap } from '@blog/_components/Minimap'
 import { PageNavigation } from '@blog/_components/PageNavigation'
 import { useCurrentBlogPage } from '@blog/_components/useCurrentBlogPage'
-import { WalkMinimap } from '@blog/_components/WalkMinimap'
 
 import { RichEntryButtons } from './EntryButtons'
 
@@ -43,7 +43,7 @@ export function ArticleSidebar({ post, imageLocations }: Props) {
           <PageNavigation entry={postForPageNavigation} />
         </div>
       </Block>
-      <WalkMinimap placement="sidebar" slug={post.slug} locations={imageLocations} />
+      <Minimap placement="sidebar" slug={post.slug} locations={imageLocations} />
     </StickToTop>
   )
 }

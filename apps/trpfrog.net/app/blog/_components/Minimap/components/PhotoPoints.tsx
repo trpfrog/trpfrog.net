@@ -10,7 +10,7 @@ import {
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { WalkMinimapPhoto, WalkMinimapPhotoPoints } from '../primitive'
+import { MinimapPhoto, MinimapPhotoPoints } from '../primitive'
 import { photoBlurStyle, PhotoThumbnail } from './PhotoThumbnail'
 
 import styles from './PhotoPoints.module.css'
@@ -24,7 +24,7 @@ type Props = {
 export function PhotoPoints({ preview, photoHref }: Props) {
   return (
     <>
-      <WalkMinimapPhotoPoints>
+      <MinimapPhotoPoints>
         {({ photoPoints }) =>
           // Leaflet が作ったマーカーの中に React の部品を描く
           photoPoints.map(({ index, photo, container }) =>
@@ -35,7 +35,7 @@ export function PhotoPoints({ preview, photoHref }: Props) {
             ),
           )
         }
-      </WalkMinimapPhotoPoints>
+      </MinimapPhotoPoints>
       {/* プレビューは 1 つだけ用意して 指している点の写真に差し替える */}
       <HoverCard controller={preview} delay={100} closeDelay={100}>
         <HoverCardContent<PostImageLocation> side="top" sideOffset={10} className={styles.preview}>
@@ -62,7 +62,7 @@ type PhotoPointProps = {
 
 function PhotoPoint({ index, photo, preview, href }: PhotoPointProps) {
   return (
-    <WalkMinimapPhoto
+    <MinimapPhoto
       value={index}
       className={styles.photo_point}
       aria-label={`${index + 1} 枚目の写真へ移動`}

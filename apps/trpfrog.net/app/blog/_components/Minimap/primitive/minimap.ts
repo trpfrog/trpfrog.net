@@ -14,7 +14,7 @@ type PhotoSelectReason = 'photo-press' | 'imperative'
 
 type PhotoSelectDetails = ChangeDetails<PhotoSelectReason> & { isOnCurrentPage: boolean }
 
-export interface WalkMinimapOptions {
+export interface MinimapOptions {
   /** 撮影地点のある写真 歩いた順 */
   locations: readonly PostImageLocation[]
   /** いま読んでいるページ */
@@ -32,7 +32,7 @@ interface PhotoPoint extends PhotoMarker {
   photo: PostImageLocation
 }
 
-interface WalkMinimapState {
+interface MinimapState {
   photoPoints: readonly PhotoPoint[]
   visiblePhotoIndexes: readonly number[]
   currentLocation: RouteLocation | undefined
@@ -46,8 +46,8 @@ const isPlainClick = (event: MouseEvent) =>
   event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey
 
 /** 本文のスクロールに合わせて地図の現在地を動かす 見た目は React 側で付ける */
-export const walkMinimap = definePrimitive({
-  name: 'walk-minimap',
+export const minimap = definePrimitive({
+  name: 'minimap',
   options: {
     locations: 'value',
     page: 'value',
@@ -57,7 +57,7 @@ export const walkMinimap = definePrimitive({
     onMapMoveStart: 'callback',
   },
   live: ['currentLocation', 'nearestPhoto'],
-  state: (_options: WalkMinimapOptions): WalkMinimapState => ({
+  state: (_options: MinimapOptions): MinimapState => ({
     currentLocation: undefined,
     nearestPhoto: undefined,
     focusedPhoto: null,
@@ -185,7 +185,7 @@ export const walkMinimap = definePrimitive({
       })),
     }),
     map: slot({ role: 'group', bind: (el, part) => part.api.bindMap(el) }),
-    'photo-points': slot<{}, Pick<WalkMinimapState, 'photoPoints'>>({
+    'photo-points': slot<{}, Pick<MinimapState, 'photoPoints'>>({
       state: ({ photoPoints }) => ({ photoPoints }),
     }),
     photo: slot<{ value: number }>({

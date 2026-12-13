@@ -4,16 +4,16 @@ import { createHoverCardController } from '@ui-sdk/react/hover-card'
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { WalkMinimapMap, type WalkMinimapOptions } from '../primitive'
+import { MinimapMap, type MinimapOptions } from '../primitive'
 import { FloatingFrame } from './FloatingFrame'
 import { GoogleMapsLink } from './GoogleMapsLink'
 import { PhotoPoints } from './PhotoPoints'
 import { SidebarFrame } from './SidebarFrame'
 
-import styles from './Minimap.module.css'
+import styles from './MinimapLayout.module.css'
 
 type Props = Pick<
-  WalkMinimapOptions,
+  MinimapOptions,
   'locations' | 'page' | 'linkedPhotoId' | 'onLinkedPhotoReach' | 'onPhotoSelect'
 > & {
   placement: 'sidebar' | 'floating'
@@ -22,14 +22,14 @@ type Props = Pick<
 }
 
 /** 枠と地図と写真の点を組み合わせたミニマップ */
-export function Minimap({ placement, photoHref, ...options }: Props) {
+export function MinimapLayout({ placement, photoHref, ...options }: Props) {
   // 写真のプレビューを地図の操作からも閉じられるようにする
   const [preview] = useState(createHoverCardController<PostImageLocation>)
   const Frame = placement === 'sidebar' ? SidebarFrame : FloatingFrame
   return (
     <Frame {...options} onMapMoveStart={() => preview.close()}>
       <div className={styles.map_area}>
-        <WalkMinimapMap className={styles.map} aria-label="写真の撮影地点" />
+        <MinimapMap className={styles.map} aria-label="写真の撮影地点" />
         <PhotoPoints preview={preview} photoHref={photoHref} />
         <GoogleMapsLink />
       </div>

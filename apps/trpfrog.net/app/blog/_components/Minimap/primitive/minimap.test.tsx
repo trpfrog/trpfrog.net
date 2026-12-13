@@ -11,13 +11,13 @@ import {
 import { validate } from '@trpfrog.net/utils'
 
 import {
-  WalkMinimapDirection,
-  WalkMinimapMap,
-  WalkMinimapNearestPhoto,
-  type WalkMinimapOptions,
-  WalkMinimapPhoto,
-  WalkMinimapPhotoPoints,
-  WalkMinimapRoot,
+  MinimapDirection,
+  MinimapMap,
+  MinimapNearestPhoto,
+  type MinimapOptions,
+  MinimapPhoto,
+  MinimapPhotoPoints,
+  MinimapRoot,
 } from '.'
 import { photoLocation } from './photoLocation.fixture'
 
@@ -71,7 +71,7 @@ type Article = {
 function renderMinimap(
   initial: Article = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] },
 ) {
-  const onPhotoSelect = vi.fn<NonNullable<WalkMinimapOptions['onPhotoSelect']>>()
+  const onPhotoSelect = vi.fn<NonNullable<MinimapOptions['onPhotoSelect']>>()
   const onLinkedPhotoReach = vi.fn<() => void>()
   const tree = (
     { page, photoKeys, hiddenPhotoKeys = [], linkedPhotoId }: Article,
@@ -88,31 +88,31 @@ function renderMinimap(
           <div key={i} data-geo-key={key} data-hidden />
         ))}
       </article>
-      <WalkMinimapRoot
+      <MinimapRoot
         locations={route}
         page={page}
         linkedPhotoId={linkedPhotoId}
         onLinkedPhotoReach={onLinkedPhotoReach}
         onPhotoSelect={onPhotoSelect}
       >
-        <WalkMinimapNearestPhoto
+        <MinimapNearestPhoto
           render={(props, { location }) => (
             <span {...props} data-testid="nearest-photo">
               {location?.id}
             </span>
           )}
         />
-        <WalkMinimapDirection data-testid="direction" />
-        <WalkMinimapMap />
-        <WalkMinimapPhotoPoints data-testid="photo-points">
+        <MinimapDirection data-testid="direction" />
+        <MinimapMap />
+        <MinimapPhotoPoints data-testid="photo-points">
           {({ photoPoints }) => photoPoints.map(({ photo }) => photo.id).join(' ')}
-        </WalkMinimapPhotoPoints>
+        </MinimapPhotoPoints>
         {route.map((_location, index) => (
-          <WalkMinimapPhoto key={index} value={index} href={`#${index}`}>
+          <MinimapPhoto key={index} value={index} href={`#${index}`}>
             {`写真 ${index}`}
-          </WalkMinimapPhoto>
+          </MinimapPhoto>
         ))}
-      </WalkMinimapRoot>
+      </MinimapRoot>
     </>
   )
   const { rerender } = render(tree(initial))
@@ -132,7 +132,7 @@ const nextFrame = () =>
     vi.advanceTimersToNextFrame()
   })
 
-describe('WalkMinimap', () => {
+describe('Minimap', () => {
   const scrollTo = vi.fn<(options: ScrollToOptions) => void>()
 
   beforeEach(() => {

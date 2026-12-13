@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
 import { BLOG_PAGE_NUMBER__1 } from '@trpfrog.net/posts'
 
-import { WalkMinimapPhoto } from '../primitive'
+import { MinimapPhoto } from '../primitive'
 import { photoLocation } from '../primitive/photoLocation.fixture'
 import { FloatingFrame } from './FloatingFrame'
 
@@ -39,9 +39,9 @@ describe('FloatingFrame', () => {
     const onPhotoSelect = vi.fn<() => void>()
     render(
       <FloatingFrame locations={locations} page={BLOG_PAGE_NUMBER__1} onPhotoSelect={onPhotoSelect}>
-        <WalkMinimapPhoto value={0} href="#a">
+        <MinimapPhoto value={0} href="#a">
           写真
-        </WalkMinimapPhoto>
+        </MinimapPhoto>
       </FloatingFrame>,
     )
     await act(async () => screen.getByRole('button', { name: '撮影地点の地図を開く' }).click())

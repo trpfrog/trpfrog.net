@@ -4,20 +4,20 @@ import { faXmark } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { Collapsible, CollapsiblePanel, CollapsibleTrigger } from '@ui-sdk/react/collapsible'
 
-import { type WalkMinimapOptions, WalkMinimapRoot } from '../primitive'
+import { type MinimapOptions, MinimapRoot } from '../primitive'
 import { DirectionArrow } from './DirectionArrow'
 import { BottomRightResizableBox, ResizableBoxRoot } from './ResizableBox'
 
 import styles from './FloatingFrame.module.css'
 
-type Props = WalkMinimapOptions & { children: ReactNode }
+type Props = MinimapOptions & { children: ReactNode }
 
 /** 狭い画面で右下のタグから開く地図の枠 開くとタグを押し上げて画面の隅に付く */
 export function FloatingFrame({ children, onPhotoSelect, ...options }: Props) {
   const [open, setOpen] = useState(false)
   const mapRef = useRef<HTMLDivElement>(null)
   return (
-    <WalkMinimapRoot
+    <MinimapRoot
       {...options}
       onPhotoSelect={(photo, details) => {
         onPhotoSelect?.(photo, details)
@@ -45,7 +45,7 @@ export function FloatingFrame({ children, onPhotoSelect, ...options }: Props) {
           </div>
         </BottomRightResizableBox>
       </CollapsiblePanel>
-    </WalkMinimapRoot>
+    </MinimapRoot>
   )
 }
 
