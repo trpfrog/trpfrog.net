@@ -1,5 +1,6 @@
 import type { BlogPageNumber, PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
+import { isPhotoOnPage } from './article'
 import type { MeasuredPhoto } from './measurePhotos'
 
 /** 本文の写真 撮影地点がなければ location を持たない */
@@ -19,13 +20,12 @@ export function matchPhotosToLocations(
   page: BlogPageNumber,
   photos: readonly MeasuredPhoto[],
 ): ArticlePhoto[] {
-  const isOnPage = (location: PostImageLocation) => page === 'all' || location.page === page
   // 割り当てた地点より前には戻らない
   let searchFrom = 0
   const match = (key: string): ArticlePhoto['location'] => {
     if (!key) return undefined
     const index = locations.findIndex(
-      (location, i) => i >= searchFrom && location.key === key && isOnPage(location),
+      (location, i) => i >= searchFrom && location.key === key && isPhotoOnPage(location, page),
     )
     if (index < 0) return undefined
     searchFrom = index + 1

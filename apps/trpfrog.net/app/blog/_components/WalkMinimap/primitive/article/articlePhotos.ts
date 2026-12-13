@@ -1,18 +1,14 @@
-import type { BlogPageNumber, PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
+import type { PostPhotoId } from '@trpfrog.net/posts'
 
 import { createPageScroll } from '../behaviors/pageScroll'
-import type { ReadingPosition, Route } from '../route/route'
-import { locate, type LocatedRow, toLocatedRows } from './locate'
+import type { Article } from './article'
+import { locate } from './locate'
+import { type LocatedRow, toLocatedRows } from './locatedRow'
 import { matchPhotosToLocations } from './matchPhotosToLocations'
 import { measurePhotos } from './measurePhotos'
 import { createPhotoNavigation } from './photoNavigation'
 import { groupIntoRows } from './photoRows'
-
-export interface Article {
-  route: Route<PostImageLocation>
-  /** いま読んでいるページ */
-  page: BlogPageNumber
-}
+import type { ReadingPosition } from './readingPosition'
 
 /**
  * 本文の写真を撮影地点と結びつける
@@ -27,6 +23,7 @@ export function createArticlePhotos({
   onReadingPositionChange: (position: ReadingPosition | undefined) => void
   onLinkedPhotoReach: () => void
 }) {
+  /** 次にレイアウトが変わるまで スクロールのたびに使う */
   let rows: LocatedRow[] = []
 
   const navigation = createPhotoNavigation({ onLinkedPhotoReach })

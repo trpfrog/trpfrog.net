@@ -2,12 +2,13 @@ import { type ChangeDetails, css, definePrimitive, dispatch, live, selects } fro
 
 import type { PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
-import { type Article, createArticlePhotos } from './article/articlePhotos'
+import { type Article, isPhotoOnPage } from './article/article'
+import { createArticlePhotos } from './article/articlePhotos'
 import { createIndexedRovingFocus } from './behaviors/indexedRovingFocus'
 import type { PhotoMarker } from './map/leafletRouteMap'
 import { createMapController } from './map/mapController'
 import { createLocationEaser } from './motion/locationEaser'
-import { createRoute, type CurrentLocation, type DisplayedPosition } from './route/route'
+import { createRoute, type RouteLocation, type RoutePosition } from './route/route'
 
 type PhotoSelectReason = 'photo-press' | 'imperative'
 
@@ -34,7 +35,7 @@ interface PhotoPoint extends PhotoMarker {
 interface WalkMinimapState {
   photoPoints: readonly PhotoPoint[]
   visiblePhotoIndexes: readonly number[]
-  currentLocation: CurrentLocation | undefined
+  currentLocation: RouteLocation | undefined
   nearestPhoto: PostImageLocation | undefined
   /** Tab で地図に入ったときにフォーカスする写真の点 */
   focusedPhoto: string | null
@@ -81,7 +82,7 @@ export const walkMinimap = definePrimitive({
     })
     const locationEaser = createLocationEaser(context, {
       getRoute: () => article.route,
-      onChange: updateDisplayedPosition,
+      onChange: showPosition,
     })
     const articlePhotos = createArticlePhotos({
       getArticle: () => article,
@@ -90,7 +91,7 @@ export const walkMinimap = definePrimitive({
     })
     articlePhotos.awaitLinkedPhoto(linkedPhotoId)
 
-    function updateDisplayedPosition(position: DisplayedPosition | undefined) {
+    function showPosition(position: RoutePosition | undefined) {
       const resolved = position && article.route.resolve(position)
       store.set({ currentLocation: resolved?.location, nearestPhoto: resolved?.nearestPhoto })
       mapController.showCurrentLocation(resolved?.location)
@@ -161,8 +162,7 @@ export const walkMinimap = definePrimitive({
       ) => {
         const photo = article.route.photos[index]
         if (!photo) return
-        // 全ページ表示ではどの写真もいまのページにある
-        const isOnCurrentPage = article.page === 'all' || article.page === photo.page
+        const isOnCurrentPage = isPhotoOnPage(photo, article.page)
         const isCanceled = dispatch(context, 'onPhotoSelect', photo, {
           ...details,
           isOnCurrentPage,

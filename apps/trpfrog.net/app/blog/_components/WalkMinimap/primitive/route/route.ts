@@ -1,24 +1,18 @@
-import { distanceMeters, interpolate, type LatLng } from './geo'
+import { distanceMeters, interpolate, isSamePlace, type LatLng } from './geo'
 
 /** これより離れた 2 枚の間は電車や別の日の写真とみなして補完しない */
 const MAX_INTERPOLATION_METERS = 3000
 
-/** 本文をどこまで読んだかを表す ルート上の目標位置 */
-export interface ReadingPosition {
+/** ルート上の位置と そこで向いている方角 */
+export interface RoutePosition {
   /** 何枚目の写真か 12.3 なら添字 12 から 13 の写真へ 3 割進んだところ */
   fractionalPhotoIndex: number
-  direction?: number
-  /** 写真の撮影地点か 前後の写真の間を補って出した場所か */
-  source: 'photo' | 'between-photos'
-}
-
-/** いま見せている位置 目標位置へ動いている途中のこともある */
-export interface DisplayedPosition {
-  fractionalPhotoIndex: number
+  /** 分からなければ undefined */
   direction?: number
 }
 
-export interface CurrentLocation extends DisplayedPosition, LatLng {}
+/** ルート上の位置に地図の座標を付けたもの */
+export interface RouteLocation extends RoutePosition, LatLng {}
 
 /** ルート上の 2 点の間 */
 interface RouteSection {
@@ -67,16 +61,15 @@ export function createRoute<Photo extends LatLng>(photos: readonly Photo[]) {
     },
     /** 位置を 地図の座標と一番近い写真に直す */
     resolve: (
-      position: DisplayedPosition,
-    ): { location: CurrentLocation; nearestPhoto: Photo } | undefined => {
+      position: RoutePosition,
+    ): { location: RouteLocation; nearestPhoto: Photo } | undefined => {
       const latLng = latLngAt(position.fractionalPhotoIndex)
       const nearestPhoto = photos[Math.round(position.fractionalPhotoIndex)]
       return latLng && nearestPhoto && { location: { ...latLng, ...position }, nearestPhoto }
     },
     /** 配列が作り直されただけなら同じルートとみなす */
     isSameAs: (others: readonly LatLng[]) =>
-      photos.length === others.length &&
-      photos.every(({ lat, lng }, i) => lat === others[i]?.lat && lng === others[i]?.lng),
+      photos.length === others.length && photos.every((photo, i) => isSamePlace(photo, others[i])),
   }
 }
 

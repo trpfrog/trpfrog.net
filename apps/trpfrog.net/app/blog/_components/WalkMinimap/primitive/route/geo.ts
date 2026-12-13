@@ -3,6 +3,9 @@ export interface LatLng {
   lng: number
 }
 
+/** 同じ地点か */
+export const isSamePlace = (a: LatLng, b: LatLng) => a.lat === b.lat && a.lng === b.lng
+
 const EARTH_RADIUS_METERS = 6_371_000
 const toRadians = (degrees: number) => (degrees * Math.PI) / 180
 

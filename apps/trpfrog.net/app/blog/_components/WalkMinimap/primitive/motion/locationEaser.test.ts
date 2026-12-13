@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
-import { createRoute, type DisplayedPosition, type ReadingPosition } from '../route/route'
+import type { ReadingPosition } from '../article/readingPosition'
+import { createRoute, type RoutePosition } from '../route/route'
 import { createLocationEaser } from './locationEaser'
 
 const route = createRoute([
@@ -21,7 +22,7 @@ const routeOf = (meters: number) =>
   ])
 
 function setup(getRoute = () => route) {
-  const onChange = vi.fn<(current: DisplayedPosition | undefined) => void>()
+  const onChange = vi.fn<(current: RoutePosition | undefined) => void>()
   return {
     easer: createLocationEaser({ onDestroy: () => {} }, { getRoute, onChange }),
     onChange,

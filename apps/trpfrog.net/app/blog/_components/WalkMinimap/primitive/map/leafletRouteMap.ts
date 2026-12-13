@@ -4,7 +4,7 @@ import 'leaflet/dist/leaflet.css'
 
 import { prefersReducedMotion } from '../behaviors/prefersReducedMotion'
 import type { LatLng } from '../route/geo'
-import type { CurrentLocation, Route } from '../route/route'
+import type { Route } from '../route/route'
 
 import styles from './leafletRouteMap.module.css'
 
@@ -38,8 +38,13 @@ export interface PhotoMarker {
   container: HTMLElement
 }
 
+/** 現在地のマーカーを描くのに要るもの */
+interface MarkerLocation extends LatLng {
+  direction?: number
+}
+
 interface LeafletRouteMapOptions {
-  route: Route
+  route: Pick<Route, 'photos' | 'segments'>
   center: LatLng
   onMoveStart: () => void
   onMoveEnd: () => void
@@ -57,42 +62,19 @@ export function createLeafletRouteMap(
     [center.lat, center.lng],
     INITIAL_ZOOM,
   )
-  map.attributionControl.setPrefix(false)
-  L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
-    attribution:
-      '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">地理院タイル</a>',
-    minZoom: 5,
-    maxZoom: 18,
-  }).addTo(map)
+  addTiles(map)
+  addRouteLines(map, route.segments)
+  const photoMarkers = addPhotoMarkers(map, route.photos)
 
-  // 電車などで離れた区間は線でつながない
-  for (const segment of route.segments) {
-    L.polyline(
-      segment.map((p): L.LatLngTuple => [p.lat, p.lng]),
-      { className: styles.route, interactive: false },
-    ).addTo(map)
-  }
-
-  const photoMarkers = route.photos.flatMap((photo, index): PhotoMarker[] => {
-    const container = L.marker([photo.lat, photo.lng], {
-      icon: photoIcon(),
-      interactive: false,
-      keyboard: false,
-    })
-      .addTo(map)
-      .getElement()
-    return container ? [{ index, container }] : []
-  })
-
-  let isMoving = false
+  /** 地図の端から edgeRatio の割合を除いた内側にあるか */
+  const isInside = ({ lat, lng }: LatLng, edgeRatio: number) =>
+    map.getBounds().pad(-edgeRatio).contains([lat, lng])
   const reportVisiblePhotos = () =>
     onVisiblePhotosChange(
       route.photos.flatMap((photo, index) => (isInside(photo, HIDDEN_EDGE_RATIO) ? index : [])),
     )
-  /** 地図の端から edgeRatio の割合を除いた内側にあるか */
-  const isInside = ({ lat, lng }: LatLng, edgeRatio: number) =>
-    map.getBounds().pad(-edgeRatio).contains([lat, lng])
 
+  let isMoving = false
   map.on('movestart', () => {
     isMoving = true
     onMoveStart()
@@ -104,42 +86,21 @@ export function createLeafletRouteMap(
   })
   reportVisiblePhotos()
 
-  const currentMarker = L.marker([center.lat, center.lng], {
-    icon: currentIcon(),
-    interactive: false,
-    keyboard: false,
-    // 写真の点より手前に出す
-    zIndexOffset: 1000,
-  })
+  const currentMarker = createCurrentMarker(map)
 
   /** 中心を保って大きさを合わせる 見えていた現在地は縮めても隠さない */
-  const fitToContainer = () => {
-    const isCurrentVisible =
-      map.hasLayer(currentMarker) && map.getBounds().contains(currentMarker.getLatLng())
+  const resizeObserver = new ResizeObserver(() => {
+    const wasCurrentVisible = currentMarker.isVisible()
     map.invalidateSize({ animate: false })
-    if (!isCurrentVisible) return
-    map.panInside(currentMarker.getLatLng(), {
-      padding: [CURRENT_MARKER_SIZE / 2, CURRENT_MARKER_SIZE / 2],
-      animate: false,
-    })
-  }
-  const resizeObserver = new ResizeObserver(fitToContainer)
+    if (wasCurrentVisible) currentMarker.panIntoView()
+  })
   resizeObserver.observe(container)
 
   return {
     photoMarkers,
     isMoving: () => isMoving,
     isInside,
-    setCurrentLocation: (currentLocation: CurrentLocation | undefined) => {
-      if (!currentLocation) {
-        currentMarker.remove()
-        return
-      }
-      currentMarker.setLatLng(currentLocation).addTo(map)
-      const element = currentMarker.getElement()
-      element?.toggleAttribute('data-no-direction', currentLocation.direction === undefined)
-      element?.style.setProperty('--direction', `${currentLocation.direction ?? 0}deg`)
-    },
+    setCurrentLocation: currentMarker.setLocation,
     /** animate を渡さなければ 1 画面に収まらない距離だけ一度に移る */
     panTo: ({ lat, lng }: LatLng, { animate }: { animate?: boolean } = {}) =>
       void map.panTo([lat, lng], {
@@ -150,5 +111,67 @@ export function createLeafletRouteMap(
       resizeObserver.disconnect()
       map.remove()
     },
+  }
+}
+
+function addTiles(map: L.Map) {
+  map.attributionControl.setPrefix(false)
+  L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
+    attribution:
+      '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">地理院タイル</a>',
+    minZoom: 5,
+    maxZoom: 18,
+  }).addTo(map)
+}
+
+/** 電車などで離れた区間は線でつながない */
+function addRouteLines(map: L.Map, segments: Route['segments']) {
+  for (const segment of segments) {
+    L.polyline(
+      segment.map((p): L.LatLngTuple => [p.lat, p.lng]),
+      { className: styles.route, interactive: false },
+    ).addTo(map)
+  }
+}
+
+function addPhotoMarkers(map: L.Map, photos: Route['photos']) {
+  return photos.flatMap((photo, index): PhotoMarker[] => {
+    const container = L.marker([photo.lat, photo.lng], {
+      icon: photoIcon(),
+      interactive: false,
+      keyboard: false,
+    })
+      .addTo(map)
+      .getElement()
+    return container ? [{ index, container }] : []
+  })
+}
+
+/** 現在地と向きを示すマーカー 場所を渡すまでは地図に出さない */
+function createCurrentMarker(map: L.Map) {
+  const marker = L.marker([0, 0], {
+    icon: currentIcon(),
+    interactive: false,
+    keyboard: false,
+    // 写真の点より手前に出す
+    zIndexOffset: 1000,
+  })
+  return {
+    setLocation: (location: MarkerLocation | undefined) => {
+      if (!location) {
+        marker.remove()
+        return
+      }
+      marker.setLatLng(location).addTo(map)
+      const element = marker.getElement()
+      element?.toggleAttribute('data-no-direction', location.direction === undefined)
+      element?.style.setProperty('--direction', `${location.direction ?? 0}deg`)
+    },
+    isVisible: () => map.hasLayer(marker) && map.getBounds().contains(marker.getLatLng()),
+    panIntoView: () =>
+      void map.panInside(marker.getLatLng(), {
+        padding: [CURRENT_MARKER_SIZE / 2, CURRENT_MARKER_SIZE / 2],
+        animate: false,
+      }),
   }
 }

@@ -1,6 +1,6 @@
-import type { LatLng } from '../route/geo'
-import type { CurrentLocation, Route } from '../route/route'
-import type { LeafletRouteMap, PhotoMarker } from './leafletRouteMap'
+import { isSamePlace, type LatLng } from '../route/geo'
+import type { Route, RouteLocation } from '../route/route'
+import type { createLeafletRouteMap, LeafletRouteMap, PhotoMarker } from './leafletRouteMap'
 
 /** 現在地が地図の端からこの割合まで近づいたら地図を動かす */
 const FOLLOW_EDGE_RATIO = 0.25
@@ -14,17 +14,20 @@ export function createMapController({
   onVisiblePhotosChange,
 }: {
   getRoute: () => Route
-  getCurrentLocation: () => CurrentLocation | undefined
+  getCurrentLocation: () => RouteLocation | undefined
   onMoveStart: () => void
   onPhotoMarkersChange: (markers: readonly PhotoMarker[]) => void
   onVisiblePhotosChange: (indexes: readonly number[]) => void
 }) {
   let map: LeafletRouteMap | undefined
-  let recreateMap: (() => void) | undefined
+  /** 地図を作るのに要るもの Leaflet を読み込んでから画面から消えるまで持つ */
+  let mount:
+    | { container: HTMLElement; createLeafletRouteMap: typeof createLeafletRouteMap }
+    | undefined
   /** 最後に見せた現在地 ページを移る間などに現在地が消えても覚えておく */
-  let lastLocation: CurrentLocation | undefined
+  let lastLocation: RouteLocation | undefined
   /** 地図が動き終わったら続ける追従 */
-  let pendingFollow: { location: CurrentLocation; animate: boolean } | undefined
+  let pendingFollow: { target: LatLng; animate: boolean } | undefined
 
   const removeMap = () => {
     map?.remove()
@@ -36,17 +39,17 @@ export function createMapController({
   }
 
   /** 現在地が端に近づいたときだけ地図を動かす 毎フレーム動かすと酔うし 動いている途中でやり直すとカクつく */
-  const followLocation = (location: CurrentLocation, { animate }: { animate: boolean }) => {
+  const follow = (target: LatLng, { animate }: { animate: boolean }) => {
     if (!map) return
     if (map.isMoving()) {
-      pendingFollow = { location, animate: animate && (pendingFollow?.animate ?? true) }
+      pendingFollow = { target, animate: animate && (pendingFollow?.animate ?? true) }
       return
     }
     pendingFollow = undefined
-    if (!map.isInside(location, FOLLOW_EDGE_RATIO)) map.panTo(location, { animate })
+    if (!map.isInside(target, FOLLOW_EDGE_RATIO)) map.panTo(target, { animate })
   }
 
-  const showCurrentLocation = (location: CurrentLocation | undefined) => {
+  const showCurrentLocation = (location: RouteLocation | undefined) => {
     map?.setCurrentLocation(location)
     if (!location) {
       pendingFollow = undefined
@@ -57,47 +60,49 @@ export function createMapController({
     // 画像の読み込みなどで同じ現在地が届いても 読者が動かした地図を戻さない
     if (previous && isSamePlace(previous, location)) return
     // 歩いていない区間の上は 地図も通らずに移る
-    followLocation(location, { animate: !previous || isWalkable(previous, location) })
+    follow(location, { animate: !previous || isWalkable(previous, location) })
   }
 
-  const isWalkable = (from: CurrentLocation, to: CurrentLocation) =>
+  const isWalkable = (from: RouteLocation, to: RouteLocation) =>
     getRoute().sectionBetween(from.fractionalPhotoIndex, to.fractionalPhotoIndex).isConnected
+
+  /** いまのルートと現在地で地図を作り直す */
+  const recreateMap = () => {
+    if (!mount) return
+    removeMap()
+    const route = getRoute()
+    const currentLocation = getCurrentLocation()
+    // 現在地がまだ決まっていなければ最初の写真を中心にする
+    const center = currentLocation ?? route.photos[0]
+    if (!center) return
+    map = mount.createLeafletRouteMap(mount.container, {
+      route,
+      center,
+      onMoveStart,
+      onMoveEnd: () => pendingFollow && follow(pendingFollow.target, pendingFollow),
+      onVisiblePhotosChange,
+    })
+    onPhotoMarkersChange(map.photoMarkers)
+    showCurrentLocation(currentLocation)
+  }
 
   return {
     bind: (container: HTMLElement) => {
       // 読み込んでいる間に画面から消えたら地図を作らない
       let isCanceled = false
-      void import('./leafletRouteMap').then(({ createLeafletRouteMap }) => {
+      void import('./leafletRouteMap').then(leaflet => {
         if (isCanceled) return
-        recreateMap = () => {
-          removeMap()
-          const route = getRoute()
-          const currentLocation = getCurrentLocation()
-          // 現在地がまだ決まっていなければ最初の写真を中心にする
-          const center = currentLocation ?? route.photos[0]
-          if (!center) return
-          map = createLeafletRouteMap(container, {
-            route,
-            center,
-            onMoveStart,
-            onMoveEnd: () => pendingFollow && followLocation(pendingFollow.location, pendingFollow),
-            onVisiblePhotosChange,
-          })
-          onPhotoMarkersChange(map.photoMarkers)
-          showCurrentLocation(currentLocation)
-        }
+        mount = { container, createLeafletRouteMap: leaflet.createLeafletRouteMap }
         recreateMap()
       })
       return () => {
         isCanceled = true
-        recreateMap = undefined
+        mount = undefined
         removeMap()
       }
     },
-    recreateMap: () => recreateMap?.(),
+    recreateMap,
     showCurrentLocation,
     revealPhoto: (photo: LatLng) => map?.panTo(photo),
   }
 }
-
-const isSamePlace = (a: LatLng, b: LatLng) => a.lat === b.lat && a.lng === b.lng
