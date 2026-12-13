@@ -1597,7 +1597,7 @@ tweet: 鬼ホニウム
 
 \*歩道橋のタイプ ... 歩道橋のこっち側の階段が進行方向に対して順方向か逆方向か、それとも螺旋階段か折れ曲がってるやつか、あっち側の階段がどんな向きなのか で決まる歩道橋のタイプ。逆方向・逆方向が最悪のタイプで、**逆歩道橋**と勝手に呼んでいます。
 
-![](/blog/a21a28c3f69c28de.jpg?w=1024&h=768&th=XucJJYZgh4h9dnh6eIeIlbyw0wtL&lat=35.53424&lng=139.71205&dir=68 "**逆歩道橋の例**<br>右側の歩道を写真奥向きに歩いているとき、これは逆歩道橋になります<br>この写真では直前の横断歩道を渡ることにより「逆歩道橋キャンセル」を試みています")
+![](/blog/a21a28c3f69c28de.jpg?w=1024&h=768&th=XucJJYZgh4h9dnh6eIeIlbyw0wtL&lat=35.53424&lng=139.71205&dir=68&route=exclude "**逆歩道橋の例**<br>右側の歩道を写真奥向きに歩いているとき、これは逆歩道橋になります<br>この写真では直前の横断歩道を渡ることにより「逆歩道橋キャンセル」を試みています")
 
 ということで歩道橋のタイプを当ててみます。(今は左側の歩道)
 
@@ -2095,7 +2095,7 @@ image: https://media.trpfrog.net/blog/601f439a52009a7e.jpg
 
 </details>
 
-![](/blog/c8331d797b6d9788.jpg?w=1024&h=768&th=YwgKDYJWhoaGlYeQioiXirx_fd32&lat=35.68900&lng=139.70075&dir=346 "尿マン")
+![](/blog/c8331d797b6d9788.jpg?w=1024&h=768&th=YwgKDYJWhoaGlYeQioiXirx_fd32&lat=35.68900&lng=139.70075&dir=346&route=break "尿マン")
 
 新宿周りで帰ってきました。大宮 → 稲田堤 → 調布 より 大宮 → 新宿 → 調布 の方が安いのバグだろ
 
@@ -2107,7 +2107,7 @@ image: https://media.trpfrog.net/blog/601f439a52009a7e.jpg
 
 ということで今日の記録です。
 
-![](/blog/ba9be792b674dbc3.jpg?w=768&h=1024&th=WggKDQLEdaeGBziDiFuY1slpQIwH&lat=35.90653&lng=139.62520&dir=354 "記録")
+![](/blog/ba9be792b674dbc3.jpg?w=768&h=1024&th=WggKDQLEdaeGBziDiFuY1slpQIwH&lat=35.90653&lng=139.62520&dir=354&route=break "記録")
 
 ```result-box
 時間: 約12時間

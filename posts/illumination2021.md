@@ -219,7 +219,7 @@ description: 馬券購入オタク観測愛好オタク / 工研部長頑張れ�
 橋
 ```
 
-![](/blog/307d54c813aa47cb.jpg?w=1200&h=900&th=ThgGDYIMdYeGh3dhi5h4dn-E-nVH&lat=35.68133&lng=139.76545&dir=308)
+![](/blog/307d54c813aa47cb.jpg?w=1200&h=900&th=ThgGDYIMdYeGh3dhi5h4dn-E-nVH&lat=35.68133&lng=139.76545&dir=308&route=exclude)
 
 
 運命さんからもらったピカピカ (ところでこれ[何か](https://twitter.com/TrpFrog/status/1474697466985730055)に似ていませんか？)

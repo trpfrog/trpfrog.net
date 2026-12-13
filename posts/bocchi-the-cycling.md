@@ -355,8 +355,8 @@ https://anime-eupho.com/news/?id=512
 たった150円程度のアイスを2つ買うだけで、描き下ろし激ヤバ絵柄クリアファイルがもらえる怖いキャンペーンです。**これもうクリアファイルにアイスが付いてきてるようなものだろ**
 
 ```horizontal-images
-![](/blog/664eae206b42397d.jpg?w=1024&h=768&th=khgKDYCQmmiyVoaDiriVd7929e4h&lat=35.60063&lng=139.50878&dir=206)
-![](/blog/255b3b45a735b912.jpg?w=1024&h=768&th=TQgKDYAgindol3iRaqiGl0eCcIAW&lat=35.59631&lng=139.50811&dir=127)
+![](/blog/664eae206b42397d.jpg?w=1024&h=768&th=khgKDYCQmmiyVoaDiriVd7929e4h&lat=35.60063&lng=139.50878&dir=206&route=exclude)
+![](/blog/255b3b45a735b912.jpg?w=1024&h=768&th=TQgKDYAgindol3iRaqiGl0eCcIAW&lat=35.59631&lng=139.50811&dir=127&route=exclude)
 新百合ヶ丘のイオンから西麻布のイオンまではしご徒歩している様子 (12月8日)
 ```
 

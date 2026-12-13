@@ -1480,7 +1480,7 @@ id:
 
  
 
-![](/blog/3334b405ae7246c5.jpg?w=1200&h=900&th=ERkGHYBVR5lgdGZniBhGmYZ_Mp9q&lat=35.31107&lng=139.48735&dir=108 "江ノ島駅")
+![](/blog/3334b405ae7246c5.jpg?w=1200&h=900&th=ERkGHYBVR5lgdGZniBhGmYZ_Mp9q&lat=35.31107&lng=139.48735&dir=108&route=break "江ノ島駅")
 
 電車に揺らされること30分。江ノ島駅につきました。時刻は19時48分。**残り42分**です。**勝ちました。** ゆっくり行ってエスカーに乗れば、間に合います。**エスカー最高！**
 

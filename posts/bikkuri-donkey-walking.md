@@ -413,7 +413,7 @@ cSCC-oEb_QA
 
 ![](/blog/aae173e73fbdc10a.jpg?w=1024&h=768&th=INcFJYRqaFrKiJefeXhzU2VwQwZG&lat=35.64772&lng=139.45262&dir=316 "駅までの道のりで見つけたしましま道路")
 
-![](/blog/a52d529d7d28b0de.jpg?w=1024&h=768&th=XBgGFYKIaHghamr1erUqhpFFUIgD&lat=35.66210&lng=139.41293&dir=80 "多摩動物公園線")
+![](/blog/a52d529d7d28b0de.jpg?w=1024&h=768&th=XBgGFYKIaHghamr1erUqhpFFUIgD&lat=35.66210&lng=139.41293&dir=80&route=break "多摩動物公園線")
 
 ![](/blog/0bbcdabf492892c2.png?w=662&h=679&th=qQgSHwKHmYh6h4dvd4d4l3l291IFPVkA)
 

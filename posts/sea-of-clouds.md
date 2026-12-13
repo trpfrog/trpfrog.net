@@ -29,7 +29,7 @@ thumbnail: >-
 
 ## 10月2日 (月) 1:05 所沢航空記念公園
 
-![](/blog/d9c0f4df24813c06.jpg?w=2048&h=1536&th=EugNFYBGZ3ePdneCiFiHeXiAhr-o&lat=35.79876&lng=139.47238&dir=216)
+![](/blog/d9c0f4df24813c06.jpg?w=2048&h=1536&th=EugNFYBGZ3ePdneCiFiHeXiAhr-o&lat=35.79876&lng=139.47238&dir=216&route=break)
 
 時間があったので[**所沢航空記念公園**](https://www.parks.or.jp/tokorozawa-kokuu/)に寄り道しました。
 
@@ -47,7 +47,7 @@ thumbnail: >-
 
 ## 2:55 道の駅 果樹公園あしがくぼ
 
-![](/blog/680c96080340a0b5.jpg?w=2048&h=1536&th=jecJHYQFdnhqh4h3iddZloqQkghJ&lat=35.97731&lng=139.13615&dir=205)
+![](/blog/680c96080340a0b5.jpg?w=2048&h=1536&th=jecJHYQFdnhqh4h3iddZloqQkghJ&lat=35.97731&lng=139.13615&dir=205&route=break)
 
 秩父へと続く山道にある道の駅、[**道の駅 果樹公園あしがくぼ**](https://maps.app.goo.gl/ZYruSjG8336yjUi26) に着きました。<br>
 少しトイレ休憩をします。
@@ -66,7 +66,7 @@ thumbnail: >-
 
 ![障害者専用駐車スペースに「健常者駐車禁止」と大きく赤文字で書かれた看板が置かれている](/blog/d25e5edb297ef6fb.jpg?w=1536&h=2048&th=y_cJDQIot4B2aaeImIWYZ_1F9MwD&lat=35.97689&lng=139.13578&dir=323 "語気の強い看板")
 
-![](/blog/563213f0027b68d8.jpg?w=2048&h=1536&th=iBgGFYQHhnqRineBerhmZTaDcEII&lat=35.98604&lng=139.10360&dir=276 "歩道橋")
+![](/blog/563213f0027b68d8.jpg?w=2048&h=1536&th=iBgGFYQHhnqRineBerhmZTaDcEII&lat=35.98604&lng=139.10360&dir=276&route=break "歩道橋")
 
 ```conversation
 つまみ: あ！歩道橋があります！
@@ -82,7 +82,7 @@ thumbnail: >-
 
 ## 4:10 秩父湖
 
-![](/blog/8bd543b558db1b82.jpg?w=2048&h=1536&th=0PcRHYJXd3h_d4d8iJeIdqdwhQxH&lat=35.94123&lng=138.90739&dir=193 "秩父湖")
+![](/blog/8bd543b558db1b82.jpg?w=2048&h=1536&th=0PcRHYJXd3h_d4d8iJeIdqdwhQxH&lat=35.94123&lng=138.90739&dir=193&route=break "秩父湖")
 
 **秩父湖**に着きました。トイレ休憩などをします。
 
@@ -94,7 +94,7 @@ thumbnail: >-
 
 ## 4:50 三峰神社駐車場
 
-![細い人型に見える交通整理用の柵が灯の少ない駐車場の真ん中にポツンと立っている](/blog/d792192f5c90d4f0.jpg?w=2048&h=1536&th=jPgJHYRzlnaRd3iAeceXmlNyoAeZ&lat=35.92108&lng=138.93328&dir=324)
+![細い人型に見える交通整理用の柵が灯の少ない駐車場の真ん中にポツンと立っている](/blog/d792192f5c90d4f0.jpg?w=2048&h=1536&th=jPgJHYRzlnaRd3iAeceXmlNyoAeZ&lat=35.92108&lng=138.93328&dir=324&route=break)
 
 ```conversation
 つまみ: あそこに細いエイリアンがいますよ
