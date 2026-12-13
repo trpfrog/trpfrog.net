@@ -142,6 +142,7 @@ describe('Minimap', () => {
     routeMap.markers = []
     vi.stubGlobal('scrollY', 0)
     vi.stubGlobal('scrollTo', scrollTo)
+    vi.spyOn(Element.prototype, 'scrollHeight', 'get').mockReturnValue(20000)
     scrollTo.mockImplementation(({ top }) => void vi.stubGlobal('scrollY', top))
     vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (
       this: HTMLElement,
@@ -267,6 +268,37 @@ describe('Minimap', () => {
     expect(select(1)).toBe('b')
     expect(select(0)).toBe('a')
   })
+
+  it.each([
+    { edge: '上端', tops: [100, 100, 300], index: 1, selected: 'b', awayY: 200, away: 'a~2' },
+    { edge: '下端', tops: [2600, 2900, 2900], index: 2, selected: 'a~2', awayY: 1500, away: 'a' },
+  ])(
+    'ページ端で中央に寄せきれない写真を選んでも 読者がスクロールするまでその撮影地点を表示する ($edge)',
+    ({ tops, index, selected, awayY, away }) => {
+      const pageHeight = 3000
+      const maxScrollY = pageHeight - window.innerHeight
+      vi.spyOn(Element.prototype, 'scrollHeight', 'get').mockReturnValue(pageHeight)
+      scrollTo.mockImplementation(({ top = 0 }) => {
+        vi.stubGlobal('scrollY', Math.min(Math.max(top, 0), maxScrollY))
+      })
+      renderMinimap()
+      document.querySelectorAll<HTMLElement>('[data-top]').forEach((photo, i) => {
+        photo.dataset.top = String(tops[i])
+      })
+      nextFrame()
+      const settledPhoto = () => {
+        fireEvent.scroll(window)
+        act(() => void vi.advanceTimersByTime(1000))
+        return screen.getByTestId('nearest-photo').textContent
+      }
+
+      fireEvent.click(screen.getByRole('link', { name: `写真 ${index}` }))
+      expect(settledPhoto()).toBe(selected)
+
+      vi.stubGlobal('scrollY', awayY)
+      expect(settledPhoto()).toBe(away)
+    },
+  )
 
   it('ページを移ったら 前のページで中央に合わせた写真へ引き戻さない', () => {
     const [photoA] = locations

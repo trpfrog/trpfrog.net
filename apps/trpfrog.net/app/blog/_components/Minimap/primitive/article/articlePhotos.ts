@@ -6,7 +6,7 @@ import { matchPhotosToLocations } from './matchPhotosToLocations'
 import { measurePhotos } from './measurePhotos'
 import { createPhotoNavigation } from './photoNavigation'
 import { type LocatedRow, toLocatedRows } from './photoRows'
-import { type ReadingPosition, readingPositionAt } from './readingPosition'
+import { atPhoto, type ReadingPosition, readingPositionAt } from './readingPosition'
 
 /**
  * 本文の写真を撮影地点と結びつける
@@ -33,12 +33,17 @@ export function createArticlePhotos({
       rows = toLocatedRows(photos)
       navigation.onLayout(photos)
     },
-    onViewportChange: viewport =>
+    onViewportChange: viewport => {
+      const { route } = getArticle()
+      const centeredPhotoIndex = navigation.getCenteredPhotoIndex()
       onReadingPositionChange(
-        readingPositionAt(getArticle().route, rows, viewport, {
-          preferredPhotoId: navigation.getSelectedPhotoId(),
-        }),
-      ),
+        centeredPhotoIndex === undefined
+          ? readingPositionAt(route, rows, viewport, {
+              preferredPhotoId: navigation.getSelectedPhotoId(),
+            })
+          : atPhoto(route, centeredPhotoIndex),
+      )
+    },
   })
 
   return {

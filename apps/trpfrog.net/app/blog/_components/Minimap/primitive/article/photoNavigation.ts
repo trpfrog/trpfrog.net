@@ -1,7 +1,12 @@
 import type { PostPhotoId } from '@trpfrog.net/posts'
 
+import { clamp } from '@/lib/utils'
+
 import { prefersReducedMotion } from '../behaviors/prefersReducedMotion'
 import type { ArticlePhoto } from './matchPhotosToLocations'
+
+/** スクロール位置の端数で写真から離れたとみなさないための余裕 */
+const TOLERANCE_PX = 1
 
 /** 選ばれた写真やリンクで指定された写真まで 本文をスクロールする */
 export function createPhotoNavigation({ onLinkedPhotoReach }: { onLinkedPhotoReach: () => void }) {
@@ -20,6 +25,12 @@ export function createPhotoNavigation({ onLinkedPhotoReach }: { onLinkedPhotoRea
   return {
     /** 読者が最後に選んだ写真 スクロールで離れていることもある */
     getSelectedPhotoId: () => selectedPhotoId,
+
+    /** 選んだ写真をできるだけ画面中央に寄せた位置にいれば その写真がルートの何番目かを返す */
+    getCenteredPhotoIndex: () => {
+      const photo = selectedPhotoId && findPhoto(selectedPhotoId)
+      return photo && isCentered(photo) ? photo.location?.index : undefined
+    },
 
     /** まだ本文になければ 現れてから移る */
     requestScrollTo: (id: PostPhotoId) => {
@@ -67,7 +78,18 @@ export function createPhotoNavigation({ onLinkedPhotoReach }: { onLinkedPhotoRea
 
 const hasScrolledFrom = ({ scrollY }: { scrollY: number }) => window.scrollY !== scrollY
 
-/** 写真が画面の中央に来るようにスクロールする */
-function scrollToCenter({ top, bottom }: ArticlePhoto, behavior: ScrollBehavior) {
-  window.scrollTo({ top: (top + bottom - window.innerHeight) / 2, behavior })
+/** 写真が画面の中央に来るスクロール位置 ページ端を超えることもある */
+const scrollYToCenter = ({ top, bottom }: ArticlePhoto) => (top + bottom - window.innerHeight) / 2
+
+function scrollToCenter(photo: ArticlePhoto, behavior: ScrollBehavior) {
+  window.scrollTo({ top: scrollYToCenter(photo), behavior })
+}
+
+/** ページ端の写真は中央まで寄せきれないので スクロールできる範囲で一番近い位置なら中央とみなす */
+function isCentered(photo: ArticlePhoto) {
+  const maxScrollY = Math.max(document.documentElement.scrollHeight - window.innerHeight, 0)
+  const toReachable = (scrollY: number) => clamp(scrollY, 0, maxScrollY)
+  // 端で引っ張ったときに scrollY もページの外へ出るブラウザがある
+  const distance = toReachable(window.scrollY) - toReachable(scrollYToCenter(photo))
+  return Math.abs(distance) <= TOLERANCE_PX
 }

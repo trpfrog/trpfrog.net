@@ -69,7 +69,7 @@ function walkBetweenRows(
 }
 
 /** 写真の撮影地点にちょうどいる */
-function atPhoto({ photos }: Article['route'], index: number): ReadingPosition {
+export function atPhoto({ photos }: Article['route'], index: number): ReadingPosition {
   return { fractionalPhotoIndex: index, direction: photos[index]?.direction, source: 'photo' }
 }
 
