@@ -2,7 +2,7 @@ import { act, fireEvent, render, screen } from '@testing-library/react'
 import { definePrimitive } from '@ui-sdk/core'
 import { describe, expect, it, vi } from 'vite-plus/test'
 
-import { createRootWithState } from './createRootWithState'
+import { PrimitiveRoot, usePrimitiveState } from './primitiveState'
 
 const counter = definePrimitive({
   name: 'test-counter',
@@ -17,14 +17,22 @@ const counter = definePrimitive({
   }),
   slots: slot => ({ root: slot({ on: { click: (_event, { api }) => api.press() } }) }),
 })
-const { Root, useRootState } = createRootWithState(counter)
+const Count = () => <output>{usePrimitiveState(counter, state => state.count)}</output>
 
 const press = () => act(async () => void fireEvent.click(screen.getByTestId('root')))
 
-describe('createRootWithState', () => {
+describe('PrimitiveRoot と usePrimitiveState', () => {
   it('設定は primitive へ 残りの属性は要素へ渡す', async () => {
     const onPress = vi.fn<() => void>()
-    render(<Root data-testid="root" aria-label="カウンター" step={2} onPress={onPress} />)
+    render(
+      <PrimitiveRoot
+        primitive={counter}
+        data-testid="root"
+        aria-label="カウンター"
+        step={2}
+        onPress={onPress}
+      />,
+    )
     const root = screen.getByTestId('root')
     expect(root).toHaveAttribute('aria-label', 'カウンター')
     expect(root).not.toHaveAttribute('step')
@@ -33,11 +41,10 @@ describe('createRootWithState', () => {
   })
 
   it('渡し直した設定で動いた状態を読める', async () => {
-    const Count = () => <output>{useRootState(state => state.count)}</output>
     const tree = (step: number) => (
-      <Root data-testid="root" step={step}>
+      <PrimitiveRoot primitive={counter} data-testid="root" step={step}>
         <Count />
-      </Root>
+      </PrimitiveRoot>
     )
     const { rerender } = render(tree(1))
     expect(screen.getByRole('status')).toHaveTextContent('0')
@@ -50,13 +57,13 @@ describe('createRootWithState', () => {
   it('選んだ値が変わらなければ描き直さない', async () => {
     const onRender = vi.fn<(isLarge: boolean) => void>()
     const IsLarge = () => {
-      onRender(useRootState(state => state.count >= 3))
+      onRender(usePrimitiveState(counter, state => state.count >= 3))
       return null
     }
     render(
-      <Root data-testid="root" step={1}>
+      <PrimitiveRoot primitive={counter} data-testid="root" step={1}>
         <IsLarge />
-      </Root>,
+      </PrimitiveRoot>,
     )
     onRender.mockClear()
     await press()
@@ -66,9 +73,29 @@ describe('createRootWithState', () => {
     expect(onRender).toHaveBeenLastCalledWith(true)
   })
 
+  it('別の primitive の Root を挟んでも外側の状態を読める', async () => {
+    const inner = definePrimitive({
+      name: 'test-inner',
+      state: () => ({ label: '内側' }),
+      api: () => ({}),
+      slots: slot => ({ root: slot({}) }),
+    })
+    const Label = () => <p>{usePrimitiveState(inner, state => state.label)}</p>
+    render(
+      <PrimitiveRoot primitive={counter} data-testid="root" step={1}>
+        <PrimitiveRoot primitive={inner}>
+          <Count />
+          <Label />
+        </PrimitiveRoot>
+      </PrimitiveRoot>,
+    )
+    await press()
+    expect(screen.getByRole('status')).toHaveTextContent('1')
+    expect(screen.getByText('内側')).toBeInTheDocument()
+  })
+
   it('Root の外で読むとエラーになる', () => {
     vi.spyOn(console, 'error').mockImplementation(() => {})
-    const Count = () => <output>{useRootState(state => state.count)}</output>
     expect(() => render(<Count />)).toThrow('Root の中で')
     vi.restoreAllMocks()
   })
