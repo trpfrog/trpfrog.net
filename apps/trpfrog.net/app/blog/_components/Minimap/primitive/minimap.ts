@@ -32,7 +32,7 @@ interface PhotoPoint extends PhotoMarker {
   photo: PostImageLocation
 }
 
-interface MinimapState {
+export interface MinimapState {
   photoPoints: readonly PhotoPoint[]
   visiblePhotoIndexes: readonly number[]
   currentLocation: RouteLocation | undefined
@@ -185,9 +185,6 @@ export const minimap = definePrimitive({
       })),
     }),
     map: slot({ role: 'group', bind: (el, part) => part.api.bindMap(el) }),
-    'photo-points': slot<{}, Pick<MinimapState, 'photoPoints'>>({
-      state: ({ photoPoints }) => ({ photoPoints }),
-    }),
     photo: slot<{ value: number }>({
       props: { value: 'number' },
       // フォーカスが移っても描き直すのは前後の 2 点だけにする
@@ -203,10 +200,6 @@ export const minimap = definePrimitive({
         keydown: (event, { props, api }) =>
           api.photoFocus.keydown(event as KeyboardEvent, props.value),
       },
-    }),
-    'nearest-photo': slot<{}, { location: PostImageLocation | undefined }>({
-      present: state => state.nearestPhoto !== undefined,
-      state: state => ({ location: state.nearestPhoto }),
     }),
   }),
   agent: { actions: ['selectPhoto'] },

@@ -2,20 +2,12 @@ import { createParts } from '@ui-sdk/react/primitive'
 
 import { minimap } from './minimap'
 
+export { MinimapRoot, useNearestPhoto, usePhotoPoints } from './MinimapRoot'
+
 export const {
-  Root: MinimapRoot,
   Direction: MinimapDirection,
   Map: MinimapMap,
-  PhotoPoints: MinimapPhotoPoints,
   Photo: MinimapPhoto,
-  NearestPhoto: MinimapNearestPhoto,
-} = createParts(minimap, {
-  root: 'div',
-  direction: 'span',
-  map: 'div',
-  'photo-points': 'div',
-  photo: 'a',
-  'nearest-photo': 'a',
-})
+} = createParts(minimap, { direction: 'span', map: 'div', photo: 'a' })
 
 export type { MinimapOptions } from './minimap'

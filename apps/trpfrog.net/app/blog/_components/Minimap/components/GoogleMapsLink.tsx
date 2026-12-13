@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { MinimapNearestPhoto } from '../primitive'
+import { useNearestPhoto } from '../primitive'
 import { PhotoThumbnail } from './PhotoThumbnail'
 
 import styles from './GoogleMapsLink.module.css'
@@ -14,21 +14,18 @@ function googleMapsUrl({ lat, lng }: PostImageLocation) {
 
 /** 現在地に一番近い写真の撮影地点を Google マップで開くリンク */
 export function GoogleMapsLink() {
+  const photo = useNearestPhoto()
+  if (!photo) return null
   return (
-    <MinimapNearestPhoto
+    <a
+      href={googleMapsUrl(photo)}
       target="_blank"
       rel="noreferrer"
       className={styles.google_maps_link}
-      render={(props, { location }) => {
-        if (!location) return <></>
-        return (
-          <a {...props} href={googleMapsUrl(location)}>
-            <PhotoThumbnail photo={location} />
-            <span className={styles.google_maps_label}>Googleマップで表示</span>
-            <FontAwesomeIcon icon={faArrowUpRightFromSquare} />
-          </a>
-        )
-      }}
-    />
+    >
+      <PhotoThumbnail photo={photo} />
+      <span className={styles.google_maps_label}>Googleマップで表示</span>
+      <FontAwesomeIcon icon={faArrowUpRightFromSquare} />
+    </a>
   )
 }

@@ -13,11 +13,11 @@ import { validate } from '@trpfrog.net/utils'
 import {
   MinimapDirection,
   MinimapMap,
-  MinimapNearestPhoto,
   type MinimapOptions,
   MinimapPhoto,
-  MinimapPhotoPoints,
   MinimapRoot,
+  useNearestPhoto,
+  usePhotoPoints,
 } from '.'
 import { photoLocation } from './photoLocation.fixture'
 
@@ -68,6 +68,15 @@ type Article = {
   linkedPhotoId?: PostPhotoId
 }
 
+const NearestPhotoId = () => <span data-testid="nearest-photo">{useNearestPhoto()?.id}</span>
+const PhotoPointIds = () => (
+  <span data-testid="photo-points">
+    {usePhotoPoints()
+      .map(({ photo }) => photo.id)
+      .join(' ')}
+  </span>
+)
+
 function renderMinimap(
   initial: Article = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b', 'a'] },
 ) {
@@ -95,18 +104,10 @@ function renderMinimap(
         onLinkedPhotoReach={onLinkedPhotoReach}
         onPhotoSelect={onPhotoSelect}
       >
-        <MinimapNearestPhoto
-          render={(props, { location }) => (
-            <span {...props} data-testid="nearest-photo">
-              {location?.id}
-            </span>
-          )}
-        />
+        <NearestPhotoId />
         <MinimapDirection data-testid="direction" />
         <MinimapMap />
-        <MinimapPhotoPoints data-testid="photo-points">
-          {({ photoPoints }) => photoPoints.map(({ photo }) => photo.id).join(' ')}
-        </MinimapPhotoPoints>
+        <PhotoPointIds />
         {route.map((_location, index) => (
           <MinimapPhoto key={index} value={index} href={`#${index}`}>
             {`写真 ${index}`}

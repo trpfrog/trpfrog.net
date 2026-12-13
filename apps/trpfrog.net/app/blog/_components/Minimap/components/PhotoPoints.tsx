@@ -10,7 +10,7 @@ import {
 
 import type { PostImageLocation } from '@trpfrog.net/posts'
 
-import { MinimapPhoto, MinimapPhotoPoints } from '../primitive'
+import { MinimapPhoto, usePhotoPoints } from '../primitive'
 import { photoBlurStyle, PhotoThumbnail } from './PhotoThumbnail'
 
 import styles from './PhotoPoints.module.css'
@@ -22,20 +22,17 @@ type Props = {
 
 /** 地図上の写真の点と カーソルを合わせたときのプレビュー */
 export function PhotoPoints({ preview, photoHref }: Props) {
+  const photoPoints = usePhotoPoints()
   return (
     <>
-      <MinimapPhotoPoints>
-        {({ photoPoints }) =>
-          // Leaflet が作ったマーカーの中に React の部品を描く
-          photoPoints.map(({ index, photo, container }) =>
-            createPortal(
-              <PhotoPoint index={index} photo={photo} preview={preview} href={photoHref(photo)} />,
-              container,
-              photo.id,
-            ),
-          )
-        }
-      </MinimapPhotoPoints>
+      {/* Leaflet が作ったマーカーの中に React の部品を描く */}
+      {photoPoints.map(({ index, photo, container }) =>
+        createPortal(
+          <PhotoPoint index={index} photo={photo} preview={preview} href={photoHref(photo)} />,
+          container,
+          photo.id,
+        ),
+      )}
       {/* プレビューは 1 つだけ用意して 指している点の写真に差し替える */}
       <HoverCard controller={preview} delay={100} closeDelay={100}>
         <HoverCardContent<PostImageLocation> side="top" sideOffset={10} className={styles.preview}>
