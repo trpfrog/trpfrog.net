@@ -1,7 +1,7 @@
 import L from 'leaflet'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
-import { createRoute } from '../route/route'
+import { createRoute } from '../../lib/route/route'
 import { createLeafletRouteMap } from './leafletRouteMap'
 
 const photos = [35, 35.001, 35.002].map(lat => ({ lat, lng: 139 }))

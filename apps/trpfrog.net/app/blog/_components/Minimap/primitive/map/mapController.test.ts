@@ -1,18 +1,21 @@
 import L from 'leaflet'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
+import { createRoute, type RouteLocation } from '../../lib/route/route'
 import { photoLocation } from '../photoLocation.fixture'
-import { createRoute } from '../route/route'
 import { createMapController } from './mapController'
 
 const start = photoLocation({ id: 'a', lat: 35, lng: 139 })
-/** 歩いては行けない距離にある */
-const farAway = photoLocation({ id: 'b', lat: 35, lng: 139.5 })
+/** ルートがつながっていない */
+const farAway = photoLocation({ id: 'b', lat: 35, lng: 139.5, route: 'break' })
 const route = createRoute([start, farAway])
-const locationAt = (lng: number, fractionalPhotoIndex = 0) => ({
+const locationAt = (lng: number, segment = 0): RouteLocation => ({
+  type: 'on-route',
   lat: 35,
   lng,
-  fractionalPhotoIndex,
+  segment,
+  distanceMeters: 0,
+  nearestPhotoIndex: segment,
 })
 
 describe('createMapController', () => {
@@ -87,14 +90,14 @@ describe('createMapController', () => {
     expect(centerLng()).toBe(movedTo)
   })
 
-  it('歩いていない区間を挟むときは 地図も一度に移る', async () => {
+  it('つながっていない区間を挟むときは 地図も一度に移る', async () => {
     const { showCurrentLocation } = await create()
     showCurrentLocation(locationAt(139))
     showCurrentLocation(locationAt(farAway.lng, 1))
     expect(centerLng()).toBeCloseTo(farAway.lng, 3)
   })
 
-  it('ページを移る間に現在地が消えても 歩いていない区間の上は通らない', async () => {
+  it('ページを移る間に現在地が消えても つながっていない区間の上は通らない', async () => {
     const { showCurrentLocation } = await create()
     showCurrentLocation(locationAt(139))
     showCurrentLocation(undefined)
@@ -102,7 +105,7 @@ describe('createMapController', () => {
     expect(centerLng()).toBeCloseTo(farAway.lng, 3)
   })
 
-  it('地図が動いている間は 歩いていない区間を挟んでも割り込まない', async () => {
+  it('地図が動いている間は つながっていない区間を挟んでも割り込まない', async () => {
     const { showCurrentLocation } = await create()
     showCurrentLocation(locationAt(139.005))
     showCurrentLocation(locationAt(farAway.lng, 1))

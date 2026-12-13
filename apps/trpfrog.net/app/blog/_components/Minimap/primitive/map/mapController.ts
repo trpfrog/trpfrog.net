@@ -1,5 +1,5 @@
-import { isSamePlace, type LatLng } from '../route/geo'
-import type { Route, RouteLocation } from '../route/route'
+import { isSamePlace, type LatLng } from '../../lib/route/geo'
+import { isConnected, type Route, type RouteLocation } from '../../lib/route/route'
 import type { createLeafletRouteMap, LeafletRouteMap, PhotoMarker } from './leafletRouteMap'
 
 /** 現在地が地図の端からこの割合まで近づいたら地図を動かす */
@@ -59,12 +59,9 @@ export function createMapController({
     lastLocation = location
     // 画像の読み込みなどで同じ現在地が届いても 読者が動かした地図を戻さない
     if (previous && isSamePlace(previous, location)) return
-    // 歩いていない区間の上は 地図も通らずに移る
-    follow(location, { animate: !previous || isWalkable(previous, location) })
+    // つながっていない場所へは 地図も途中を通らずに移る
+    follow(location, { animate: !previous || isConnected(previous, location) })
   }
-
-  const isWalkable = (from: RouteLocation, to: RouteLocation) =>
-    getRoute().sectionBetween(from.fractionalPhotoIndex, to.fractionalPhotoIndex).isConnected
 
   /** いまのルートと現在地で地図を作り直す */
   const recreateMap = () => {

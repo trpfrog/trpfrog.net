@@ -4,12 +4,10 @@ import { isPhotoOnPage } from './article'
 import type { MeasuredPhoto } from './measurePhotos'
 
 /** 本文の写真 撮影地点がなければ location を持たない */
-export interface ArticlePhoto {
-  top: number
-  bottom: number
+export interface ArticlePhoto extends Pick<MeasuredPhoto, 'element' | 'bounds'> {
   location?: {
     id: PostPhotoId
-    /** ルートの何番目の写真か */
+    /** 記事の何番目の写真か */
     index: number
   }
 }
@@ -31,5 +29,5 @@ export function matchPhotosToLocations(
     searchFrom = index + 1
     return { id: locations[index].id, index }
   }
-  return photos.map(({ key, top, bottom }) => ({ top, bottom, location: match(key) }))
+  return photos.map(({ key, element, bounds }) => ({ element, bounds, location: match(key) }))
 }

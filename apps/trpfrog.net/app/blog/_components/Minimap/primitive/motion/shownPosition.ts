@@ -1,52 +1,46 @@
-import type { ReadingPosition } from '../article/readingPosition'
-import { shortestTurn } from '../route/geo'
-import type { RoutePosition } from '../route/route'
+import { shortestTurn } from '../../lib/route/geo'
+import { isConnected, type RoutePosition } from '../../lib/route/route'
 
-/** 地図に見せている位置 次の動かし方を決める情報も持つ */
+/** 地図に見せている位置 */
 export interface ShownPosition {
-  fractionalPhotoIndex: number
+  position: RoutePosition
   /** 向きが分からない間は最後に分かった向き 回り続けると 360 度を超えたり負になったりする */
   direction: number
-  hasDirection: boolean
-  /** 目標位置の求め方 動いている途中でも変わらない */
-  source: ReadingPosition['source']
 }
 
-/** 読書位置を 直前の向きから近い方へ回って着く位置にする */
+/** 読んでいる位置を 直前の向きから近い方へ回って着く位置にする */
 export function toShownPosition(
-  reading: ReadingPosition,
+  position: RoutePosition,
   previous: ShownPosition | undefined,
 ): ShownPosition {
-  const lastDirection = previous?.direction ?? 0
+  const last = previous?.direction ?? 0
+  const { direction } = position
   return {
-    fractionalPhotoIndex: reading.fractionalPhotoIndex,
-    direction:
-      reading.direction === undefined
-        ? lastDirection
-        : lastDirection + shortestTurn(lastDirection, reading.direction),
-    hasDirection: reading.direction !== undefined,
-    source: reading.source,
+    position,
+    direction: direction === undefined ? last : last + shortestTurn(last, direction),
   }
 }
 
-export const interpolateShownPosition = (
+/** つながった区間の道のりに沿って補間する 一番近い写真は着く先のものにする */
+export function interpolateShownPosition(
   from: ShownPosition,
   to: ShownPosition,
   ratio: number,
-): ShownPosition => ({
-  fractionalPhotoIndex:
-    from.fractionalPhotoIndex + (to.fractionalPhotoIndex - from.fractionalPhotoIndex) * ratio,
-  direction: from.direction + (to.direction - from.direction) * ratio,
-  hasDirection: to.hasDirection,
-  source: to.source,
-})
+): ShownPosition {
+  const mix = (a: number, b: number) => a + (b - a) * ratio
+  const isWalked = isConnected(from.position, to.position) && ratio < 1
+  if (!isWalked || from.position.type !== 'on-route' || to.position.type !== 'on-route') return to
+  return {
+    position: {
+      ...to.position,
+      distanceMeters: mix(from.position.distanceMeters, to.position.distanceMeters),
+    },
+    direction: mix(from.direction, to.direction),
+  }
+}
 
-/** 動かし方の情報を落とし 分からない向きは分からないまま渡す */
-export const toRoutePosition = ({
-  fractionalPhotoIndex,
-  direction,
-  hasDirection,
-}: ShownPosition): RoutePosition => ({
-  fractionalPhotoIndex,
-  direction: hasDirection ? direction : undefined,
+/** 分からない向きは分からないまま渡す */
+export const toRoutePosition = ({ position, direction }: ShownPosition): RoutePosition => ({
+  ...position,
+  direction: position.direction === undefined ? undefined : direction,
 })

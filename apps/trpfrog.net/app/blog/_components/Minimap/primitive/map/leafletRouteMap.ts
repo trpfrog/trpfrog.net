@@ -2,9 +2,9 @@ import L from 'leaflet'
 
 import 'leaflet/dist/leaflet.css'
 
+import type { LatLng } from '../../lib/route/geo'
+import type { Route } from '../../lib/route/route'
 import { prefersReducedMotion } from '../behaviors/prefersReducedMotion'
-import type { LatLng } from '../route/geo'
-import type { Route } from '../route/route'
 
 import styles from './leafletRouteMap.module.css'
 
@@ -124,7 +124,7 @@ function addTiles(map: L.Map) {
   }).addTo(map)
 }
 
-/** 電車などで離れた区間は線でつながない */
+/** つながっていない区間には線を引かない */
 function addRouteLines(map: L.Map, segments: Route['segments']) {
   for (const segment of segments) {
     L.polyline(

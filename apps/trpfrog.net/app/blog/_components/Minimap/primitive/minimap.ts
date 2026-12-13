@@ -2,13 +2,13 @@ import { type ChangeDetails, css, definePrimitive, dispatch, live, selects } fro
 
 import type { PostImageLocation, PostPhotoId } from '@trpfrog.net/posts'
 
+import { createRoute, type RouteLocation, type RoutePosition } from '../lib/route/route'
 import { type Article, isPhotoOnPage } from './article/article'
 import { createArticlePhotos } from './article/articlePhotos'
 import { createIndexedRovingFocus } from './behaviors/indexedRovingFocus'
 import type { PhotoMarker } from './map/leafletRouteMap'
 import { createMapController } from './map/mapController'
 import { createLocationEaser } from './motion/locationEaser'
-import { createRoute, type RouteLocation, type RoutePosition } from './route/route'
 
 type PhotoSelectReason = 'photo-press' | 'imperative'
 
@@ -80,10 +80,7 @@ export const minimap = definePrimitive({
       onPhotoMarkersChange: updatePhotoPoints,
       onVisiblePhotosChange: visiblePhotoIndexes => store.set({ visiblePhotoIndexes }),
     })
-    const locationEaser = createLocationEaser(context, {
-      getRoute: () => article.route,
-      onChange: showPosition,
-    })
+    const locationEaser = createLocationEaser(context, { onChange: showPosition })
     const articlePhotos = createArticlePhotos({
       getArticle: () => article,
       onReadingPositionChange: locationEaser.moveTo,

@@ -1,69 +1,66 @@
 import { describe, expect, it } from 'vite-plus/test'
 
-import type { ReadingPosition } from '../article/readingPosition'
-import { createRoute } from '../route/route'
+import type { RoutePosition } from '../../lib/route/route'
 import { decideLocationMove } from './locationMove'
-import { toShownPosition } from './shownPosition'
 
-const at = (lat: number) => ({ lat, lng: 139 })
-/** 2 枚目と 3 枚目の間だけ歩いては行けない距離にある */
-const route = createRoute([at(35), at(35.001), at(35.5)])
-
-const shownAt = (fractionalPhotoIndex: number, source: ReadingPosition['source'] = 'photo') =>
-  toShownPosition({ fractionalPhotoIndex, source }, undefined)
+const onRoute = (distanceMeters: number, segment = 0): RoutePosition => ({
+  type: 'on-route',
+  segment,
+  distanceMeters,
+  nearestPhotoIndex: 0,
+})
+const offRoute: RoutePosition = { type: 'off-route', nearestPhotoIndex: 1 }
 
 describe('decideLocationMove', () => {
   it.each([
+    { name: '初めて見せるときは一度に移す', from: undefined, to: onRoute(10), expected: 'jump' },
     {
-      name: '初めて見せるときは一度に移す',
-      from: undefined,
-      to: shownAt(1),
-      isMoving: false,
-      expected: 'jump',
-    },
-    {
-      name: '写真から写真へ跳んだときは途中を見せる',
-      from: shownAt(0),
-      to: shownAt(1),
-      isMoving: false,
+      name: '離れた写真を選んだときは途中を見せる',
+      from: onRoute(0),
+      to: onRoute(100),
       expected: 'ease',
     },
     {
-      name: '写真の間を読み進めたときはそのまま追う',
-      from: shownAt(0),
-      to: shownAt(0.1, 'between-photos'),
-      isMoving: false,
+      name: '読み進めたときは どれだけ進んでもそのまま追う',
+      from: onRoute(0),
+      to: onRoute(800),
+      change: 'scroll',
       expected: 'jump',
     },
     {
       name: '動いている途中に読み進めたときは動きを続ける',
-      from: shownAt(0.5),
-      to: shownAt(0.9, 'between-photos'),
+      from: onRoute(50),
+      to: onRoute(90),
+      change: 'scroll',
       isMoving: true,
       expected: 'ease',
     },
     {
-      name: '写真の間からでも 1 枚分以上跳んだら途中を見せる',
-      from: shownAt(1, 'between-photos'),
-      to: shownAt(0, 'between-photos'),
-      isMoving: false,
-      expected: 'ease',
-    },
-    {
-      name: '歩いていない区間を挟むときは一度に移す',
-      from: shownAt(1),
-      to: shownAt(2),
-      isMoving: false,
+      name: '同じ場所に留まるなら動きを始めない',
+      from: onRoute(50),
+      to: onRoute(50),
       expected: 'jump',
     },
     {
-      name: '動いている途中でも 歩いていない区間の先へは一度に移す',
-      from: shownAt(0.5),
-      to: shownAt(2),
+      name: 'ルートが切れた先へは一度に移す',
+      from: onRoute(50),
+      to: onRoute(0, 1),
       isMoving: true,
       expected: 'jump',
     },
-  ])('$name', ({ from, to, isMoving, expected }) => {
-    expect(decideLocationMove(route, { from, to, isMoving }).type).toBe(expected)
+    { name: 'ルート外の写真へは一度に移す', from: onRoute(50), to: offRoute, expected: 'jump' },
+    {
+      name: 'ルート外の写真からも一度に戻る',
+      from: offRoute,
+      to: onRoute(50),
+      expected: 'jump',
+    },
+  ] as const)('$name', ({ from, to, expected, ...rest }) => {
+    const { change = 'leap', isMoving = false } = {
+      change: undefined,
+      isMoving: undefined,
+      ...rest,
+    }
+    expect(decideLocationMove({ from, to, change, isMoving }).type).toBe(expected)
   })
 })

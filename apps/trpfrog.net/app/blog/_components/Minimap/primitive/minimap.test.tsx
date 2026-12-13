@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react'
+
 import { act, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
@@ -9,6 +11,8 @@ import {
   type PostPhotoId,
 } from '@trpfrog.net/posts'
 import { validate } from '@trpfrog.net/utils'
+
+import { Details } from '@/components/atoms/Details'
 
 import {
   MinimapDirection,
@@ -92,9 +96,9 @@ function renderMinimap(
           <div key={i} data-geo-key={key} data-top={(i + 1) * PHOTO_INTERVAL} />
         ))}
       </article>
-      <article>
+      <article data-hidden>
         {hiddenPhotoKeys.map((key, i) => (
-          <div key={i} data-geo-key={key} data-hidden />
+          <div key={i} data-geo-key={key} />
         ))}
       </article>
       <MinimapRoot
@@ -300,6 +304,142 @@ describe('Minimap', () => {
     },
   )
 
+  describe('写真を選んだ後', () => {
+    const maxScrollY = 20000 - window.innerHeight
+    const nearestPhoto = () => screen.getByTestId('nearest-photo').textContent
+    const scrollPageTo = (y: number) => {
+      vi.stubGlobal('scrollY', y)
+      fireEvent.scroll(window)
+      act(() => void vi.advanceTimersByTime(1000))
+    }
+    const select = (index: number) => {
+      fireEvent.click(screen.getByRole('link', { name: `写真 ${index}` }))
+      act(() => void vi.advanceTimersByTime(1000))
+    }
+
+    // ブラウザは少しずつスクロールするので 呼ばれてもすぐには動かない
+    const scrollSmoothly = () => scrollTo.mockImplementation(() => {})
+
+    it('そこへスクロールしている間も 選んだ写真を見せ続ける', () => {
+      scrollSmoothly()
+      renderMinimap()
+      scrollPageTo(0)
+      select(1)
+      expect(nearestPhoto()).toBe('b')
+      scrollPageTo(centerOfPhoto(1))
+      expect(nearestPhoto()).toBe('b')
+    })
+
+    it('離れてから同じ位置へ戻っても 前に選んだ写真を優先しない', () => {
+      renderMinimap()
+      document.querySelectorAll<HTMLElement>('[data-top]').forEach((photo, i) => {
+        photo.dataset.top = String(i < 2 ? 2000 : 6000)
+      })
+      nextFrame()
+      scrollPageTo(0)
+      const rowY = centerOfPhoto(1)
+      const initial = (scrollPageTo(rowY - 100), nearestPhoto())
+      select(1)
+      expect(nearestPhoto()).toBe('b')
+      scrollPageTo(maxScrollY)
+      scrollPageTo(rowY - 100)
+      expect(nearestPhoto()).toBe(initial)
+      expect(initial).toBe('a')
+    })
+
+    it.each([
+      { name: 'ホイール', interrupt: () => fireEvent.wheel(window) },
+      { name: 'タッチ', interrupt: () => fireEvent.touchMove(window) },
+      { name: 'キー', interrupt: () => fireEvent.keyDown(window, { key: 'PageUp' }) },
+      { name: 'スクロールバー', interrupt: () => scrollPageTo(0) },
+    ])('着く前に読者が自分でスクロールしたら 読んでいる場所に戻す ($name)', ({ interrupt }) => {
+      scrollSmoothly()
+      renderMinimap()
+      scrollPageTo(0)
+      select(1)
+      scrollPageTo(100)
+      interrupt()
+      scrollPageTo(110)
+      expect(nearestPhoto()).toBe('a')
+    })
+  })
+
+  describe('折りたたみの中の写真', () => {
+    const photo = (key: string, top: number) => <div data-geo-key={key} data-top={top} />
+
+    function renderArticle(children: ReactNode, linkedPhotoId?: PostPhotoId) {
+      render(
+        <>
+          <article>{children}</article>
+          <MinimapRoot
+            locations={locations}
+            page={BLOG_PAGE_NUMBER__1}
+            linkedPhotoId={linkedPhotoId}
+          >
+            <NearestPhotoId />
+            <MinimapPhoto value={1} href="#1">
+              写真 1
+            </MinimapPhoto>
+          </MinimapRoot>
+        </>,
+      )
+      nextFrame()
+      nextFrame()
+    }
+
+    const cases = [
+      {
+        name: '閉じた details',
+        details: <Details summary="閉じた">{photo('b', 4000)}</Details>,
+      },
+      {
+        name: '入れ子の details',
+        details: (
+          <Details summary="外">
+            <Details summary="内">{photo('b', 4000)}</Details>
+          </Details>
+        ),
+      },
+      {
+        name: '開くまで描画しない details',
+        details: (
+          <Details summary="閉じた" lazy data-lazy-geo-keys="b">
+            <Details summary="内" lazy data-lazy-geo-keys="b">
+              {photo('b', 4000)}
+            </Details>
+          </Details>
+        ),
+      },
+    ]
+
+    it.each(cases)('地図から選ぶと開いてから移り フォーカスは地図に残す ($name)', ({ details }) => {
+      renderArticle([photo('a', 2000), details])
+      const link = screen.getByRole('link', { name: '写真 1' })
+      act(() => link.focus())
+      fireEvent.click(link)
+      // 折りたたみを開くと本文の高さが変わる
+      for (let i = 0; i < 3; i++) {
+        act(() => void fireEvent(window, new Event('resize')))
+        nextFrame()
+      }
+      expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
+      act(() => void vi.advanceTimersByTime(1000))
+      expect(screen.getByTestId('nearest-photo').textContent).toBe('b')
+      expect(link).toHaveFocus()
+    })
+
+    it('直接リンクで開いても 折りたたみを開いてから移る', () => {
+      renderArticle([photo('a', 2000), cases[0].details], locations[1].id)
+      act(() => void fireEvent(window, new Event('resize')))
+      nextFrame()
+      expect(screen.getByRole('button', { name: '閉じた' })).toHaveAttribute(
+        'aria-expanded',
+        'true',
+      )
+      expect(scrollTo).toHaveBeenLastCalledWith({ top: centerOfPhoto(2), behavior: 'instant' })
+    })
+  })
+
   it('ページを移ったら 前のページで中央に合わせた写真へ引き戻さない', () => {
     const [photoA] = locations
     const page1 = { page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] }
@@ -314,8 +454,8 @@ describe('Minimap', () => {
     expect(scrollTo).not.toHaveBeenCalled()
   })
 
-  it('歩いていない区間を挟む写真へ移るとき 地図に途中の場所を渡さない', async () => {
-    const far = photoLocation({ id: 'far', key: 'b', lat: 36, lng: 139 })
+  it('つながっていない写真へ移るとき 地図に途中の場所を渡さない', async () => {
+    const far = photoLocation({ id: 'far', key: 'b', lat: 36, lng: 139, route: 'break' })
     const { show } = renderMinimap({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] })
     show({ page: BLOG_PAGE_NUMBER__1, photoKeys: ['a', 'b'] }, [locations[0], far])
     nextFrame()

@@ -1,32 +1,23 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 
-import type { ReadingPosition } from '../article/readingPosition'
-import { createRoute, type RoutePosition } from '../route/route'
+import type { OnRoutePosition, RoutePosition } from '../../lib/route/route'
 import { createLocationEaser } from './locationEaser'
 
-const route = createRoute([
-  { lat: 35, lng: 139 },
-  { lat: 35.001, lng: 139 },
-])
-const atPhoto = (index: number, direction?: number): ReadingPosition => ({
+const at = (distanceMeters: number, direction?: number): OnRoutePosition => ({
+  type: 'on-route',
+  segment: 0,
+  distanceMeters,
+  nearestPhotoIndex: 0,
   direction,
-  fractionalPhotoIndex: index,
-  source: 'photo',
 })
 
-/** 2 地点が北へ meters だけ離れたルート */
-const routeOf = (meters: number) =>
-  createRoute([
-    { lat: 0, lng: 139 },
-    { lat: meters / 111_195, lng: 139 },
-  ])
-
-function setup(getRoute = () => route) {
+function setup() {
   const onChange = vi.fn<(current: RoutePosition | undefined) => void>()
-  return {
-    easer: createLocationEaser({ onDestroy: () => {} }, { getRoute, onChange }),
-    onChange,
+  const meters = () => {
+    const position = onChange.mock.lastCall?.[0]
+    return position?.type === 'on-route' ? position.distanceMeters : undefined
   }
+  return { easer: createLocationEaser({ onDestroy: () => {} }, { onChange }), onChange, meters }
 }
 
 describe('createLocationEaser', () => {
@@ -37,65 +28,64 @@ describe('createLocationEaser', () => {
     vi.useRealTimers()
   })
 
-  it('写真から写真へ跳ぶときは途中の位置を通って着く', () => {
-    const { easer, onChange } = setup()
-    easer.moveTo(atPhoto(0))
-    easer.moveTo(atPhoto(1))
+  it('離れた写真へ移るときは 道のりの途中を通って着く', () => {
+    const { easer, meters } = setup()
+    easer.moveTo(at(0), 'leap')
+    easer.moveTo(at(100), 'leap')
 
     vi.advanceTimersByTime(100)
-    const midway = onChange.mock.lastCall?.[0]?.fractionalPhotoIndex
-    expect(midway).toBeGreaterThan(0)
-    expect(midway).toBeLessThan(1)
+    expect(meters()).toBeGreaterThan(0)
+    expect(meters()).toBeLessThan(100)
 
     vi.advanceTimersByTime(1000)
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({ fractionalPhotoIndex: 1 })
+    expect(meters()).toBe(100)
   })
 
-  it('スクロールで補完中の位置から写真に着いたらすぐその地点を表示する', () => {
-    const { easer, onChange } = setup()
-    easer.moveTo({ fractionalPhotoIndex: 0.99, source: 'between-photos' })
-    easer.moveTo(atPhoto(1))
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({ fractionalPhotoIndex: 1 })
+  it('スクロールにはすぐ追従する', () => {
+    const { easer, meters } = setup()
+    easer.moveTo(at(0), 'leap')
+    easer.moveTo(at(0), 'leap')
+    easer.moveTo(at(30), 'scroll')
+    expect(meters()).toBe(30)
   })
 
-  it('同じ写真の地点に留まった後もスクロールにすぐ追従する', () => {
-    const { easer, onChange } = setup()
-    easer.moveTo(atPhoto(0))
-    easer.moveTo(atPhoto(0))
-    easer.moveTo({ fractionalPhotoIndex: 0.01, source: 'between-photos' })
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({ fractionalPhotoIndex: 0.01 })
+  it('離れた場所へ動いている途中に読み進めたら 行き先だけを変えて同じ時間で着く', () => {
+    const { easer, meters } = setup()
+    easer.moveTo(at(0), 'leap')
+    easer.moveTo(at(100), 'leap')
+    vi.advanceTimersByTime(200)
+    easer.moveTo(at(120), 'scroll')
+    expect(meters()).toBeLessThan(100)
+    vi.advanceTimersByTime(200)
+    expect(meters()).toBe(120)
   })
 
   it('向きのない写真に着いたら向きを渡さない', () => {
     const { easer, onChange } = setup()
-    easer.moveTo(atPhoto(0, 90))
-    easer.moveTo(atPhoto(1))
+    easer.moveTo(at(0, 90), 'leap')
+    easer.moveTo(at(100), 'leap')
     vi.advanceTimersByTime(1000)
-    expect(onChange.mock.lastCall?.[0]).toMatchObject({
-      fractionalPhotoIndex: 1,
-      direction: undefined,
-    })
+    expect(onChange.mock.lastCall?.[0]).toMatchObject({ distanceMeters: 100, direction: undefined })
   })
 
   it('向きのない写真を通った後は直前の向きから回し始める', () => {
     const { easer, onChange } = setup()
-    easer.moveTo(atPhoto(0, 90))
-    easer.moveTo(atPhoto(0))
-    easer.moveTo(atPhoto(1, 180))
+    easer.moveTo(at(0, 90), 'leap')
+    easer.moveTo(at(0), 'scroll')
+    easer.moveTo(at(100, 180), 'leap')
     vi.advanceTimersByTime(20)
     expect(onChange.mock.lastCall?.[0]?.direction).toBeGreaterThanOrEqual(90)
     expect(onChange.mock.lastCall?.[0]?.direction).toBeLessThan(100)
   })
 
   it('遠いほど出だしがゆっくりで時間もかかる', () => {
-    const near = setup(() => routeOf(10))
-    const far = setup(() => routeOf(1000))
-    for (const { easer } of [near, far]) {
-      easer.moveTo(atPhoto(0))
-      easer.moveTo(atPhoto(1))
+    const near = { ...setup(), total: 10 }
+    const far = { ...setup(), total: 1000 }
+    for (const { easer, total } of [near, far]) {
+      easer.moveTo(at(0), 'leap')
+      easer.moveTo(at(total), 'leap')
     }
-    const progressOf = ({ onChange }: typeof near) =>
-      onChange.mock.lastCall?.[0]?.fractionalPhotoIndex ?? 0
+    const progressOf = ({ meters, total }: typeof near) => (meters() ?? NaN) / total
 
     vi.advanceTimersByTime(50)
     expect(progressOf(far)).toBeLessThan(progressOf(near))
@@ -105,30 +95,24 @@ describe('createLocationEaser', () => {
   })
 
   it('どれだけ遠くまで歩いても 650 ミリ秒ほどで着く', () => {
-    const photoCount = 100
-    const longWalk = createRoute(
-      Array.from({ length: photoCount }, (_, i) => ({ lat: i * 0.02, lng: 139 })),
-    )
-    const { easer, onChange } = setup(() => longWalk)
-    easer.moveTo(atPhoto(0))
-    easer.moveTo(atPhoto(photoCount - 1))
+    const { easer, meters } = setup()
+    easer.moveTo(at(0), 'leap')
+    easer.moveTo(at(220_000), 'leap')
     vi.advanceTimersByTime(630)
-    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBeLessThan(photoCount - 1)
+    expect(meters()).toBeLessThan(220_000)
     vi.advanceTimersByTime(40)
-    expect(onChange.mock.lastCall?.[0]?.fractionalPhotoIndex).toBe(photoCount - 1)
+    expect(meters()).toBe(220_000)
   })
 
-  it('歩いていない区間を挟むときは 途中の位置を見せずに移る', () => {
-    const far = { lat: 35.5, lng: 139 }
-    const { easer, onChange } = setup(() =>
-      createRoute([...route.photos, far, { ...far, lat: 35.501 }]),
-    )
-    easer.moveTo(atPhoto(0))
+  it('ルート外の写真へは 途中の位置を見せずに移る', () => {
+    const { easer, onChange } = setup()
+    easer.moveTo(at(0), 'leap')
     onChange.mockClear()
 
-    easer.moveTo(atPhoto(3))
+    const offRoute = { type: 'off-route', nearestPhotoIndex: 3 } as const
+    easer.moveTo(offRoute, 'leap')
     vi.advanceTimersByTime(1000)
-    expect(onChange.mock.calls.map(([position]) => position?.fractionalPhotoIndex)).toEqual([3])
+    expect(onChange.mock.calls).toEqual([[offRoute]])
   })
 
   it.each([
@@ -139,7 +123,7 @@ describe('createLocationEaser', () => {
   ])('$directions の順に向くときは短い向きに回る', ({ directions, turned }) => {
     const { easer, onChange } = setup()
     for (const [i, direction] of directions.entries()) {
-      easer.moveTo(atPhoto(i % 2, direction))
+      easer.moveTo(at((i % 2) * 100, direction), 'leap')
       vi.advanceTimersByTime(1000)
     }
     const first = onChange.mock.calls[0]?.[0]?.direction ?? 0

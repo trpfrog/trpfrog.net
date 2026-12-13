@@ -1,6 +1,6 @@
 import type { BlogPageNumber, PostImageLocation } from '@trpfrog.net/posts'
 
-import type { Route } from '../route/route'
+import type { Route } from '../../lib/route/route'
 
 /** 地図と結びつける記事 */
 export interface Article {
