@@ -2107,7 +2107,7 @@ image: https://media.trpfrog.net/blog/601f439a52009a7e.jpg
 
 ということで今日の記録です。
 
-![](/blog/ba9be792b674dbc3.jpg?w=768&h=1024&th=WggKDQLEdaeGBziDiFuY1slpQIwH&lat=35.90653&lng=139.62520&dir=354&route=break "記録")
+![](/blog/ba9be792b674dbc3.jpg?w=768&h=1024&th=WggKDQLEdaeGBziDiFuY1slpQIwH&lat=35.90653&lng=139.62520&dir=354&route=exclude "記録")
 
 ```result-box
 時間: 約12時間
