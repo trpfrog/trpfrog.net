@@ -473,7 +473,7 @@ tweet: @sirominogame 歩け❗️
 
 ## 12:40 横浜駅
 
-![](/blog/ac2b33ad69eccc30.jpg?w=4032&h=3024&th=WxgKDYKSdYaZmYdvljd5eKmPFfoo&lat=35.46532&lng=139.62329 "横浜駅")
+![](/blog/ac2b33ad69eccc30.jpg?w=4032&h=3024&th=WxgKDYKSdYaZmYdvljd5eKmPFfoo&lat=35.46532&lng=139.62329&route=break "横浜駅")
 
 ということで一瞬でワープしてしまいました。現代技術すごすぎ！**もう歩くな**
 

@@ -57,7 +57,7 @@ date: 2021-07-30
 
 ## 7:05 青梅駅
 
-![](/blog/18376cf689d2013c.jpg?w=1024&h=768&th=HdcFLYYLS2maiHmHR9iHTLhgdQtH&lat=35.79041&lng=139.25906&dir=348 "青梅駅")
+![](/blog/18376cf689d2013c.jpg?w=1024&h=768&th=HdcFLYYLS2maiHmHR9iHTLhgdQtH&lat=35.79041&lng=139.25906&dir=348&route=break "青梅駅")
 
 **青梅駅**に来ました。
 
@@ -90,7 +90,7 @@ gotti: やったー！**青海**に来ました
 
 ## 7:45 御嶽駅
 
-![](/blog/0d4b5a3197a9a8ad.jpg?w=1024&h=768&th=nKYJZYqEiHevZ4eFmUiIV4lwiAiY&lat=35.80150&lng=139.18241&dir=235 "御嶽駅")
+![](/blog/0d4b5a3197a9a8ad.jpg?w=1024&h=768&th=nKYJZYqEiHevZ4eFmUiIV4lwiAiY&lat=35.80150&lng=139.18241&dir=235&route=break "御嶽駅")
 
 ということで<ruby><b>御嶽</b><rp>(</rp><rt>みたけ</rt><rp>)</rp></ruby>**駅**につきました。**山！！！！！！**
 わくわくしてきました。駅を降りましょう！
@@ -731,7 +731,7 @@ gottiさんにお湯を沸かしてもらい……
 
 ## 16:50 河辺駅
 
-![](/blog/81760c657429730d.jpg?w=1024&h=768&th=YLYFNYSDhLt6qVdwmLZliIhwmgem&lat=35.78486&lng=139.28483&dir=47 "左の建物の屋上に温泉がある")
+![](/blog/81760c657429730d.jpg?w=1024&h=768&th=YLYFNYSDhLt6qVdwmLZliIhwmgem&lat=35.78486&lng=139.28483&dir=47&route=break "左の建物の屋上に温泉がある")
 
 <ruby><b>河辺</b><rp>(</rp><rt>かべ</rt><rp>)</rp></ruby>**駅**にやってきました。全身ベトベトの怪物になっているので温泉に行きます。
 

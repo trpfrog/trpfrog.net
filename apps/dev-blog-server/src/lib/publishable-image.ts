@@ -1,22 +1,15 @@
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
-import { tmpdir } from 'node:os'
+import { readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 
 import { exiftool } from 'exiftool-vendored'
 import decodeHeic from 'heic-decode'
 import sharp from 'sharp'
 
-const jpegQuality = 90
-const metadataNeededForDisplay = ['Orientation', 'ICC_Profile']
+import { withTempDir } from './temp-dir'
 
-async function withTempDir<T>(fn: (dir: string) => Promise<T>) {
-  const dir = await mkdtemp(path.join(tmpdir(), 'dev-blog-image-'))
-  try {
-    return await fn(dir)
-  } finally {
-    await rm(dir, { recursive: true, force: true })
-  }
-}
+const jpegQuality = 90
+/** 消すと写真の向きや色が変わってしまうメタデータ */
+const metadataNeededForDisplay = ['Orientation', 'ICC_Profile']
 
 /** sharp は出力にメタデータを書かないので撮影場所なども残らない */
 async function heicToJpeg(image: Uint8Array) {
@@ -34,6 +27,7 @@ async function heicToJpeg(image: Uint8Array) {
   })
 }
 
+/** 画素を圧縮し直さずにメタデータだけを消す */
 async function stripMetadata(image: Uint8Array) {
   return withTempDir(async dir => {
     const file = path.join(dir, 'image')

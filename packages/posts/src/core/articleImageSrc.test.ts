@@ -100,6 +100,20 @@ describe('parseArticleImageSrc', () => {
     })
   })
 
+  it.each(['exclude', 'break'] as const)('ルートの指定 %s を読み戻せる', route => {
+    const src = '/blog/a.jpg?lat=35.1&lng=139.2&dir=90&route=' + route
+    const parsed = parseArticleImageSrc(src)
+    expect(parsed.location).toEqual({ lat: 35.1, lng: 139.2, direction: 90, route })
+    expect(formatArticleImageSrc(parsed)).toBe(src)
+  })
+
+  it('知らないルートの指定は通常の写真として読む', () => {
+    expect(parseArticleImageSrc('/blog/a.jpg?lat=35.1&lng=139.2&route=skip').location).toEqual({
+      lat: 35.1,
+      lng: 139.2,
+    })
+  })
+
   it('緯度か経度が欠けていれば撮影地点はない', () => {
     expect(parseArticleImageSrc('/blog/a.jpg?lat=35.1&dir=90').location).toBeUndefined()
   })

@@ -37,6 +37,7 @@
     "dayjs": "catalog:",
     "hono": "catalog:",
     "jotai": "catalog:",
+    "leaflet": "catalog:",
     "next": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
@@ -47,6 +48,7 @@
   "devDependencies": {
     "@cloudflare/vite-plugin": "2.0.0-rc.7",
     "@trpfrog.net/config-typescript": "workspace:*",
+    "@types/leaflet": "catalog:",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",

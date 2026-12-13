@@ -18,6 +18,7 @@ const getTagEmoji = (tag: string) => {
     数学: '📐',
     お出かけ: '🚃',
     長編記事: '📜',
+    ミニマップ: '🗺',
   } as { [tagName: string]: string }
 
   if (tag in tags) {

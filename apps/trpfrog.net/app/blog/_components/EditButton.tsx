@@ -1,3 +1,4 @@
+// oxlint-disable-next-line eslint/no-restricted-imports -- 開発中にエディタを開くためだけに使う
 import { execSync } from 'child_process'
 import fs from 'fs'
 

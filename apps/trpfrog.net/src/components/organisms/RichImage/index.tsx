@@ -62,8 +62,6 @@ export async function RichImage({
   }
 
   const image = parseArticleImageSrc(src)
-  width ??= image.width ?? 1000
-  height ??= image.height ?? 750
 
   return (
     <>
@@ -73,10 +71,12 @@ export async function RichImage({
           <VideoPlayer src={src} label={alt || caption || '動画'} className={styles.video} />
         ) : (
           <Image
+            // ミニマップが本文の写真と撮影地点を対応づけるための目印
+            data-geo-key={image.location ? image.key : ''}
             src={image.key}
             alt={alt}
-            width={width}
-            height={height}
+            width={width ?? image.width}
+            height={height ?? image.height}
             withSpoiler={spoiler}
             thumbHash={image.thumbHash}
           />

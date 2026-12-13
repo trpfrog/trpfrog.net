@@ -46,6 +46,11 @@ export function buildBlogPost(
   const { attrs, body } = parseFrontMatter(markdownString)
 
   const frontMatter = validateUnknown(BlogFrontMatterSchema, attrs)
+  // 地図のある記事をタグから探せるようにする
+  const tags =
+    frontMatter.minimap === 'enabled' && !frontMatter.tags.includes('ミニマップ')
+      ? [...frontMatter.tags, 'ミニマップ']
+      : frontMatter.tags
 
   const numberOfPhotos = body.split('\n').filter(e => /^(!\[)|(<img)|(image[234]?:)/.test(e)).length
 
@@ -61,6 +66,7 @@ export function buildBlogPost(
   const post = {
     slug,
     ...frontMatter,
+    tags,
     content: pageContent,
     numberOfPages,
     currentPage: options.pagePos1Indexed,

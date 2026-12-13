@@ -12,8 +12,10 @@ export function ImageUploaderSection(props: {
   isDragging: boolean
   dropTargetProps: DropTargetProps
   horizontalImages: boolean
+  includeLocation: boolean
   appendToFileEnd: boolean
   onHorizontalImagesChange: (value: boolean) => void
+  onIncludeLocationChange: (value: boolean) => void
   onAppendToFileEndChange: (value: boolean) => void
 }) {
   return (
@@ -42,6 +44,9 @@ export function ImageUploaderSection(props: {
           onChange={props.onHorizontalImagesChange}
         >
           Horizontal Images
+        </LabelledCheckbox>
+        <LabelledCheckbox checked={props.includeLocation} onChange={props.onIncludeLocationChange}>
+          撮影地点を画像 URL に含める
         </LabelledCheckbox>
         <LabelledCheckbox checked={props.appendToFileEnd} onChange={props.onAppendToFileEndChange}>
           ファイル末尾に追記

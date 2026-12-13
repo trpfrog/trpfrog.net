@@ -105,7 +105,7 @@ gottiさんとはなんやかんやで合流、松屋で朝ご飯を食べまし
 
 ## 7:20 小島新田駅
 
-![](/blog/97496b396732df04.jpg?w=2048&h=1536&th=H-cVHYRneXePeId2h2h3eHqQqQeo&lat=35.53475&lng=139.74812&dir=229 "小島新田駅")
+![](/blog/97496b396732df04.jpg?w=2048&h=1536&th=H-cVHYRneXePeId2h2h3eHqQqQeo&lat=35.53475&lng=139.74812&dir=229&route=break "小島新田駅")
 
 小島新田駅にやってきました。川崎駅から小島新田駅までは[虚無であることが知られている](https://trpfrog.net/blog/entry/skybridge-walk)ので電車でワープしました。
 

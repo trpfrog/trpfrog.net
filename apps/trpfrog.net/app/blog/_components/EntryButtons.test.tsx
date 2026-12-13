@@ -1,19 +1,16 @@
 import { render, screen } from '@testing-library/react'
-import { describe, expect, it, vi } from 'vite-plus/test'
+import { describe, expect, it } from 'vite-plus/test'
 
 import { RichEntryButtons } from './EntryButtons'
 
-vi.mock('next/navigation', () => ({ usePathname: () => '/blog/x' }))
-
-const post = { slug: 'x', numberOfPages: 2, currentPage: 1 } as never
+const post = { slug: 'x' } as never
 
 describe('RichEntryButtons', () => {
   it('renders each entry as one link, not a button inside a link', () => {
-    render(<RichEntryButtons post={post} extended />)
+    render(<RichEntryButtons post={post} />)
     const expected = [
       ['記事一覧', '/blog'],
       ['訂正依頼', 'https://github.com/TrpFrog/trpfrog.net/issues'],
-      ['全文表示', '/blog/x/all'],
     ] as const
     for (const [name, href] of expected) {
       const link = screen.getByRole('link', { name })

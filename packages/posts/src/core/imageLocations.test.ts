@@ -30,6 +30,17 @@ describe('extractImageLocations', () => {
     ])
   })
 
+  it('徒歩ルートの指定も持たせる', () => {
+    const content = ['a.jpg?', 'b.jpg?route=exclude&', 'c.jpg?route=break&'].map(
+      image => `![](/blog/${image}lat=35&lng=139)`,
+    )
+    expect(extractImageLocations(content).map(l => l.route)).toEqual([
+      undefined,
+      'exclude',
+      'break',
+    ])
+  })
+
   it('元のページ番号を付ける', () => {
     const content = [
       '<span id="original-page-1"/>\n\n![](/blog/a.jpg?lat=35.1&lng=139.1)',

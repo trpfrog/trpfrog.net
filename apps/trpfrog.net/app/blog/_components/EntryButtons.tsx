@@ -11,15 +11,13 @@ import { BlogPost } from '@trpfrog.net/posts'
 import { RichButton } from '@/components/atoms/RichButton'
 import { useShareTweetURL } from '@/hooks/useShareTweetURL'
 import { EntryButton } from '@blog/_components/EntryButton'
-import { TogglePageViewLink } from '@blog/_components/TogglePageViewLink'
 
 type EntryButtonProps = Except<React.ComponentPropsWithoutRef<'div'>, 'children'> & {
   post: BlogPost
-  extended?: boolean
 }
 
 export function RichEntryButtons(props: EntryButtonProps) {
-  const { post, extended, ...rest } = props
+  const { post, ...rest } = props
   const tweetURL = useShareTweetURL(`/blog/${post.slug}`)
   return (
     <div {...rest} style={{ display: 'flex' }}>
@@ -30,7 +28,6 @@ export function RichEntryButtons(props: EntryButtonProps) {
         icon={faPencil}
         text="訂正依頼"
       />
-      {extended && post.numberOfPages >= 2 && <TogglePageViewLink post={post} />}
     </div>
   )
 }

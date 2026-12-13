@@ -1,0 +1,104 @@
+.box {
+  --edge: 8px;
+  /* 指でもつかめるように 箱の外まで当たり判定を広げる 中の操作は邪魔しない */
+  --overhang: 16px;
+  --grip-width: 3px;
+  position: relative;
+  box-sizing: border-box;
+  padding: var(--edge);
+  border-radius: calc(var(--edge) * 2);
+}
+
+.top,
+.left,
+.corner {
+  position: absolute;
+  top: calc(-1 * var(--overhang));
+  left: calc(-1 * var(--overhang));
+  --grip-opacity: 0.3;
+
+  /* マウスなら 地図に触れるまでつまみを隠しておく */
+  @media (hover: hover) {
+    --grip-opacity: 0;
+
+    .box:is(:hover, :active, :has(:focus-visible)) & {
+      --grip-opacity: 0.3;
+    }
+  }
+
+  .box &:is(:hover, :active) {
+    --grip-opacity: 0.6;
+  }
+}
+
+.top,
+.left {
+  display: grid;
+
+  /* つかめることを示すつまみ */
+  &::before {
+    content: '';
+    border-radius: 999px;
+    background: currentColor;
+    opacity: var(--grip-opacity);
+    transition: opacity 0.15s;
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+}
+
+.top {
+  right: 0;
+  height: calc(var(--overhang) + var(--edge));
+  /* 箱の外に広げた分を除いて つまみを辺の真ん中に置く */
+  padding: var(--overhang) 0 0 var(--overhang);
+  place-items: center;
+
+  &::before {
+    width: 32px;
+    height: var(--grip-width);
+  }
+}
+
+.left {
+  bottom: 0;
+  width: calc(var(--overhang) + var(--edge));
+  padding: var(--overhang) 0 0 var(--overhang);
+  place-items: center;
+
+  &::before {
+    width: var(--grip-width);
+    height: 32px;
+  }
+}
+
+.corner {
+  width: calc(var(--overhang) + var(--edge) + 6px);
+  height: calc(var(--overhang) + var(--edge) + 6px);
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  background: none;
+  color: inherit;
+
+  & svg {
+    position: absolute;
+    /* 線を枠の真ん中に通す */
+    top: calc(var(--overhang) + (var(--edge) - var(--grip-width)) / 2);
+    left: calc(var(--overhang) + (var(--edge) - var(--grip-width)) / 2);
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: var(--grip-width);
+    stroke-linecap: round;
+    opacity: var(--grip-opacity);
+    transition: opacity 0.15s;
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+}

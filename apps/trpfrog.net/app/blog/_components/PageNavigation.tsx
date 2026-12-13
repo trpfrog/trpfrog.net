@@ -2,7 +2,8 @@
 
 import { useCallback } from 'react'
 
-import { BlogPost } from '@trpfrog.net/posts'
+import { BlogPost, BlogSinglePageNumberSchema } from '@trpfrog.net/posts'
+import { validate } from '@trpfrog.net/utils'
 
 import { PageNavigation as SharedPageNavigation } from '@/components/organisms/PageNavigation'
 import { NODE_ENV } from '@/env/client'
@@ -19,7 +20,7 @@ export const PageNavigation = ({ entry, doNotShowOnFirst = false }: Props) => {
     (pageNo: number) => {
       let href = entry.previewContentId
         ? `/blog/preview/${entry.previewContentId}/${pageNo}`
-        : blogPostPagePath(entry.slug, pageNo)
+        : blogPostPagePath(entry.slug, validate(BlogSinglePageNumberSchema, pageNo))
 
       if (NODE_ENV === 'production') {
         href += '#article'

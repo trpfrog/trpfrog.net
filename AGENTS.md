@@ -27,6 +27,9 @@
 - Run `vp check` before pushing; the pre-commit hook also runs `vp staged` on staged files.
 - Naming patterns: PascalCase for React components (`HeaderNav.tsx`), `useX.ts(x)` for hooks, `*.test.ts(x)` for tests.
 
+## Design & Review Criteria
+- Read `REVIEW.md` before you build or change a feature, not only when you review one. It lists what the owner cares about in UX, motion, visuals, privacy, and code.
+
 ## Commit & Pull Request Guidelines
 - Use Conventional Commits: `type(scope): subject` or `type: subject`.
 - Valid types used in this repo: `feat`, `fix`, `chore`, `refactor`, `style`, `docs`, `test`, `pref`.
