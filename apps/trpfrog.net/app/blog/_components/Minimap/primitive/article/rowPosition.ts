@@ -1,19 +1,30 @@
-import type { Bounds, PhotoRow } from './photoRows'
+import type { Viewport } from '../behaviors/pageScroll'
+import type { Bounds, LocatedRow } from './photoRows'
 
 /** スクロール位置の端数で行に着いたり離れたりしないための余裕 */
 const TOLERANCE_PX = 1
 
-export type RowPosition<Row> =
-  | { type: 'before-first' | 'at-row' | 'after-last'; row: Row }
-  | { type: 'between-rows'; previous: Row; next: Row; scrolledPx: number; scrollLengthPx: number }
+/** 本文のどこを読んでいるかを 写真の行との位置関係で表したもの */
+export type RowPosition =
+  | { type: 'before-first' | 'at-row' | 'after-last'; row: LocatedRow }
+  | BetweenRows
+
+/** 前の行を出発して次の行に着くまでの scrollLengthPx のうち scrolledPx だけ進んだ */
+export interface BetweenRows {
+  type: 'between-rows'
+  previous: LocatedRow
+  next: LocatedRow
+  scrolledPx: number
+  scrollLengthPx: number
+}
 
 const centerOf = ({ top, bottom }: Bounds) => (top + bottom) / 2
 
 /** 画面中央にある行か 前後の行の間を何 px 進んだかを求める */
-export function locateRow<Photo extends Bounds>(
-  rows: readonly PhotoRow<Photo>[],
-  viewport: Bounds,
-): RowPosition<PhotoRow<Photo>> | undefined {
+export function rowPositionAt(
+  rows: readonly LocatedRow[],
+  viewport: Viewport,
+): RowPosition | undefined {
   const center = centerOf(viewport)
   const halfHeight = (viewport.bottom - viewport.top) / 2
   const nextIndex = rows.findIndex(row => lowestCenter(row) >= center - TOLERANCE_PX)
@@ -37,11 +48,11 @@ export function locateRow<Photo extends Bounds>(
   }
 }
 
-const highestCenter = ({ photos }: PhotoRow<Bounds>) => Math.min(...photos.map(centerOf))
-const lowestCenter = ({ photos }: PhotoRow<Bounds>) => Math.max(...photos.map(centerOf))
+const highestCenter = ({ photos }: LocatedRow) => Math.min(...photos.map(centerOf))
+const lowestCenter = ({ photos }: LocatedRow) => Math.max(...photos.map(centerOf))
 
 /** この行だけが画面に全部映っている間の画面中央の範囲 */
-function arrivalRange(row: PhotoRow<Bounds>, halfHeight: number) {
+function arrivalRange(row: LocatedRow, halfHeight: number) {
   const start = Math.max(row.bottom - halfHeight, row.previousRowBottom + halfHeight)
   const end = Math.min(row.top + halfHeight, row.nextRowTop - halfHeight)
   // 地図の点を押して 行のどの写真を画面中央に寄せても この範囲に入るようにする

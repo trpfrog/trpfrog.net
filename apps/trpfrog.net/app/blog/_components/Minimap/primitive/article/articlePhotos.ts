@@ -2,13 +2,11 @@ import type { PostPhotoId } from '@trpfrog.net/posts'
 
 import { createPageScroll } from '../behaviors/pageScroll'
 import type { Article } from './article'
-import { locate } from './locate'
-import { type LocatedRow, toLocatedRows } from './locatedRow'
 import { matchPhotosToLocations } from './matchPhotosToLocations'
 import { measurePhotos } from './measurePhotos'
 import { createPhotoNavigation } from './photoNavigation'
-import { groupIntoRows } from './photoRows'
-import type { ReadingPosition } from './readingPosition'
+import { type LocatedRow, toLocatedRows } from './photoRows'
+import { type ReadingPosition, readingPositionAt } from './readingPosition'
 
 /**
  * 本文の写真を撮影地点と結びつける
@@ -32,12 +30,12 @@ export function createArticlePhotos({
     onLayout: () => {
       const { route, page } = getArticle()
       const photos = matchPhotosToLocations(route.photos, page, measurePhotos())
-      rows = toLocatedRows(groupIntoRows(photos))
+      rows = toLocatedRows(photos)
       navigation.onLayout(photos)
     },
     onViewportChange: viewport =>
       onReadingPositionChange(
-        locate(getArticle().route, rows, viewport, {
+        readingPositionAt(getArticle().route, rows, viewport, {
           preferredPhotoId: navigation.getSelectedPhotoId(),
         }),
       ),
