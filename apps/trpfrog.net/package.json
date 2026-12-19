@@ -91,7 +91,7 @@
     "use-sound": "catalog:"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.0-rc.7",
+    "@cloudflare/vite-plugin": "2.0.3",
     "@mdx-js/rollup": "catalog:",
     "@shikijs/transformers": "catalog:",
     "@tailwindcss/postcss": "catalog:",
@@ -108,7 +108,7 @@
     "@vitejs/plugin-react": "catalog:",
     "@vitejs/plugin-rsc": "catalog:",
     "autoprefixer": "catalog:",
-    "cf": "1.0.0-rc.7",
+    "cf": "1.1.0",
     "clipboardy": "catalog:",
     "cssnano": "catalog:",
     "oxc-transform-react": "catalog:",
