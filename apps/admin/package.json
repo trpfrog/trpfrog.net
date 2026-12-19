@@ -45,14 +45,14 @@
     "ts-pattern": "catalog:"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.0-rc.7",
+    "@cloudflare/vite-plugin": "2.0.3",
     "@trpfrog.net/config-typescript": "workspace:*",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "catalog:",
     "@vitejs/plugin-rsc": "catalog:",
-    "cf": "1.0.0-rc.7",
+    "cf": "1.1.0",
     "oxc-transform-react": "catalog:",
     "postcss": "catalog:",
     "postcss-preset-mantine": "catalog:",
